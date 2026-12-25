@@ -187,7 +187,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "は、はい……",
-  "en": "I'll be counting on you."
+  "en": "I'm counting on you."
  },
  {
   "id": "ov03:001b80",
@@ -2199,15 +2199,15 @@
   "jp": "そ、そんな……",
   "page": 199,
   "speaker": "c1",
-  "en": "H-Hey, that's... I think you've got the",
-  "text": "H-Hey, that's... I think you've got the wrong idea..."
+  "en": "N-No, that's a misunderstanding... I",
+  "text": "N-No, that's a misunderstanding... I think..."
  },
  {
   "id": "ov03:0035e8",
   "jp": "誤解……だと思うよ……",
   "page": 199,
   "speaker": "c1",
-  "en": "wrong idea..."
+  "en": "think..."
  },
  {
   "id": "ov03:003600",

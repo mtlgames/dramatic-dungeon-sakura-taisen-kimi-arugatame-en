@@ -132,7 +132,7 @@
   "page": 13,
   "row": 2,
   "with": "ジャンヌは、私たちの",
-  "en": "She did come to understand it."
+  "en": "She truly understood it."
  },
  {
   "id": "ov32:000c08",
@@ -164,7 +164,7 @@
   "page": 20,
   "row": 1,
   "with": "わからねぇんだ……!!",
-  "en": "Then why is it that you"
+  "en": "Why can't you"
  },
  {
   "id": "ov32:000c6c",
@@ -172,7 +172,7 @@
   "page": 21,
   "row": 2,
   "with": "なぜ、お前にはそれが",
-  "en": "just don't get it...!!"
+  "en": "even get that...!!"
  },
  {
   "id": "ov32:000c84",
@@ -209,7 +209,7 @@
   "page": 25,
   "row": 1,
   "with": "思いをわかってくれた。",
-  "en": "Jeanne saw how our lot felt, y'see."
+  "en": "Jeanne knew how we all felt."
  },
  {
   "id": "ov32:000d08",
@@ -254,7 +254,7 @@
   "page": 32,
   "row": 2,
   "with": "なぜ、お前にはそれが",
-  "en": "can't understand it...!?"
+  "en": "understand it...!?"
  },
  {
   "id": "ov32:000d9c",
@@ -322,7 +322,7 @@
   "page": 43,
   "row": 2,
   "with": "ジャンヌは、私たちの",
-  "en": "She did come to understand it..."
+  "en": "She truly understood it..."
  },
  {
   "id": "ov32:000ea0",
@@ -425,7 +425,7 @@
   "page": 60,
   "row": 1,
   "with": "ジャンヌは、星組たちの",
-  "en": "Jeanne felt the Flower Division's love."
+  "en": "Jeanne felt the Flower Division's will."
  },
  {
   "id": "ov32:000ffc",
@@ -433,7 +433,7 @@
   "page": 61,
   "row": 2,
   "with": "ジャンヌは、花組たちの",
-  "en": "Jeanne felt the Star Division's love."
+  "en": "Jeanne felt the Star Division's will."
  },
  {
   "id": "ov32:001014",
@@ -477,15 +477,15 @@
   "jp": "ジャンヌ……？",
   "page": 82,
   "speaker": "c101",
-  "en": "Jeanne...? And what of that",
-  "text": "Jeanne...? And what of that good-for-nothing?"
+  "en": "Jeanne...? What about that useless",
+  "text": "Jeanne...? What about that useless wretch?"
  },
  {
   "id": "ov32:0010b4",
   "jp": "あの役立たずがどうしたって？",
   "page": 82,
   "speaker": "c101",
-  "en": "good-for-nothing?"
+  "en": "wretch?"
  },
  {
   "id": "ov32:0010d4",
@@ -541,14 +541,14 @@
   "page": 86,
   "speaker": "c101",
   "en": "In the end, she only ever does as",
-  "text": "In the end, she only ever does as others tell her. A good-for-nothing!"
+  "text": "In the end, she only ever does as others tell her. A useless wretch!"
  },
  {
   "id": "ov32:0011ac",
   "jp": "したがうだけの、役立たずよ！",
   "page": 86,
   "speaker": "c101",
-  "en": "others tell her. A good-for-nothing!"
+  "en": "others tell her. A useless wretch!"
  },
  {
   "id": "ov32:0011cc",
@@ -655,14 +655,14 @@
   "id": "ov32:001344",
   "jp": "ずるいぞ……ジャンヌのこと、",
   "page": 105,
-  "en": "No fair... You were tricking Jeanne",
-  "text": "No fair... You were tricking Jeanne this whole time!!"
+  "en": "That's dirty... You were tricking",
+  "text": "That's dirty... You were tricking Jeanne this whole time!!"
  },
  {
   "id": "ov32:001364",
   "jp": "ずっとだましてたんだなっ!!",
   "page": 105,
-  "en": "this whole time!!"
+  "en": "Jeanne this whole time!!"
  },
  {
   "id": "ov32:001380",
@@ -707,7 +707,7 @@
   "page": 113,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": "That's low... You meant to use Jeanne"
+  "en": "Disgusting... You meant to use Jeanne"
  },
  {
   "id": "ov32:001430",
@@ -731,7 +731,7 @@
   "page": 120,
   "row": 2,
   "with": "ジル・ド・レイ……",
-  "en": "You, I will never forgive!"
+  "en": "You, above all, I will never forgive!"
  },
  {
   "id": "ov32:001480",

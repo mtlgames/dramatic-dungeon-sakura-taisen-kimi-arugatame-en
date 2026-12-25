@@ -584,8 +584,8 @@
   "jp": "戸じまり役ですって……カンナ",
   "page": 45,
   "speaker": "c9",
-  "en": "\"Dictator\", she says... Kanna-san",
-  "text": "\"Dictator\", she says... Kanna-san leaves me speechless."
+  "en": "\"Dictator,\" she says... Kanna-san",
+  "text": "\"Dictator,\" she says... Kanna-san leaves me speechless."
  },
  {
   "id": "ov01:003e5c",
@@ -1610,8 +1610,8 @@
   "jp": "お兄ちゃん！",
   "page": 136,
   "speaker": "c12",
-  "en": "Big Brother! Iris is gonna do her best!",
-  "text": "Big Brother! Iris is gonna do her best!"
+  "en": "Big Brother! Iris will do her best!",
+  "text": "Big Brother! Iris will do her best!"
  },
  {
   "id": "ov01:004bbc",
@@ -1625,15 +1625,15 @@
   "jp": "新ちゃん！",
   "page": 137,
   "speaker": "c12",
-  "en": "Shin-chan! Iris is gonna do her best,",
-  "text": "Shin-chan! Iris is gonna do her best, okay?"
+  "en": "Shin-chan! Iris will do her best, okay?",
+  "text": "Shin-chan! Iris will do her best, okay?"
  },
  {
   "id": "ov01:004be0",
   "jp": "アイリス、がんばるからね！",
   "page": 137,
   "speaker": "c12",
-  "en": "okay?"
+  "en": " "
  },
  {
   "id": "ov01:004bfc",
@@ -2045,23 +2045,23 @@
   "jp": "月組の隠密活動の一環として",
   "page": 175,
   "speaker": "c13",
-  "en": "I hear he's running Pass Rescue as",
-  "text": "I hear he's running Pass Rescue as part of the Moon Division's spy work."
+  "en": "I hear Password Rescue is part of the",
+  "text": "I hear Password Rescue is part of the Moon Division's spy work."
  },
  {
   "id": "ov01:00518c",
   "jp": "パス救助を始めたらしいで。",
   "page": 175,
   "speaker": "c13",
-  "en": "part of the Moon Division's spy work."
+  "en": "Moon Division's spy work."
  },
  {
   "id": "ov01:0051a8",
   "jp": "パス救助……？",
   "page": 176,
   "speaker": "c1",
-  "en": "Pass Rescue...? What's that...?",
-  "text": "Pass Rescue...? What's that...?"
+  "en": "Password Rescue...? What's that...?",
+  "text": "Password Rescue...? What's that...?"
  },
  {
   "id": "ov01:0051b8",
@@ -3857,7 +3857,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "向かっていただけますか？",
-  "en": "It's Fukagawa Manor, Ogami-san."
+  "en": "Ogami-san, please, Fukagawa Manor..."
  },
  {
   "id": "ov01:006a10",
@@ -4007,7 +4007,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "向かっていただけますか？",
-  "en": "It's Notre-Dame, Ogami-san."
+  "en": "Ogami-san, Notre-Dame needs you."
  },
  {
   "id": "ov01:006c40",
@@ -4025,7 +4025,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ああ……了解だ！",
-  "en": "It's Notre-Dame, Taiga-san."
+  "en": "Taiga-san, Notre-Dame needs you."
  },
  {
   "id": "ov01:006c74",

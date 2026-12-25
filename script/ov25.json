@@ -34,7 +34,7 @@
   "jp": "そうですね……",
   "page": 3,
   "speaker": "c2",
-  "en": "Yes, you're right..."
+  "en": "Um, let's see..."
  },
  {
   "id": "ov25:0022c8",
@@ -363,15 +363,15 @@
   "jp": "人には、人の使命があります。",
   "page": 26,
   "speaker": "c16",
-  "en": "People have a mission as people. No",
-  "text": "People have a mission as people. No one can take the Lord's place!"
+  "en": "People have their own calling. No one",
+  "text": "People have their own calling. No one can take the Lord's place!"
  },
  {
   "id": "ov25:0027cc",
   "jp": "神に代わることはできません。",
   "page": 26,
   "speaker": "c16",
-  "en": "one can take the Lord's place!"
+  "en": "can take the Lord's place!"
  },
  {
   "id": "ov25:0027ec",
@@ -598,7 +598,7 @@
  {
   "id": "ov25:002280",
   "jp": "ジャンヌが生きていた理由は？",
-  "en": "Why was Jeanne still alive?"
+  "en": "Why is Jeanne still alive?"
  },
  {
   "id": "ov25:0022a0",
@@ -1458,7 +1458,7 @@
   "page": 113,
   "row": 1,
   "with": "何とかしなければ……",
-  "en": "The Philosopher's Stone is close..."
+  "en": "Before the Philosopher's Stone forms,"
  },
  {
   "id": "ov25:003658",
@@ -1648,7 +1648,7 @@
   "jp": "摩天楼では後れをとったが……",
   "page": 130,
   "speaker": "c1",
-  "en": "You beat me back at the skyscraper,"
+  "en": "You beat me at Skyscraper Tower,"
  },
  {
   "id": "ov25:0038a4",

@@ -936,7 +936,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "はい……",
-  "en": "Yes, ma'am!"
+  "en": "Understood!"
  },
  {
   "id": "ov04:002914",
@@ -2183,14 +2183,14 @@
   "page": 191,
   "speaker": "c29",
   "en": "Oh, my... Flattery won't get you",
-  "text": "Oh, my... Flattery won't get you anything, you know, Ogami-kun."
+  "text": "Oh, my... Flattery won't get you anything, Ogami-kun."
  },
  {
   "id": "ov04:0038ec",
   "jp": "何も出ないわよ、大神くん。",
   "page": 191,
   "speaker": "c29",
-  "en": "anything, you know, Ogami-kun."
+  "en": "anything, Ogami-kun."
  },
  {
   "id": "ov04:003908",

@@ -2,21 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate: all text and graphics are in English; batch review fixes and the story pass are running.
+- **Phase:** 7. Insert, fit, check: not started. Phase 6 (translate) is done and proved by `tools/translated.py`.
 - **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`), phase 2 (debug tool: `tools/debug/`, 160 scenes, string
   viewer; `docs/re/scripts.md`), phase 3 (identity build), phase 4 (extract to `script/*.json`), phase 5 (proportional
   ASCII engine, marker build, width gate `tools/boxgate.py`; `docs/re/text.md`).
-- **Phase 6 so far:** 15,498 units translated in 93 batches (`tools/batches.py`); 16 graphics groups redrawn or kept
+- **Phase 6:** 15,498 units translated in 93 batches (`tools/batches.py`); 16 graphics groups redrawn or kept
   (`docs/re/graphics.md`, `tools/gfx.py`, words in `gfx/*.tsv`); word puzzles rebuilt in English and played once in s076;
   menu windows grow to their text; Kotodama tags are drawn at their English width (`docs/re/text.md` §English on top of
-  the engine). Batch reports in `work/review/`, story reports in `work/qa/story/reports`. `tools/translated.py` proves the
-  done-when.
-- **Next:** phase 7 (`tools/romdiff`-style check of writes outside allowed ranges, one-command check, `docs/polish.md`
-  fully ticked), then the emulator tour of phase 8.
+  the engine). Every batch reviewed; every chapter read by the story reviewer, those with issues up to four times
+  (`work/qa/story/reports*`, verdicts beside them). Editing any English makes that chapter's verdict stale: read the
+  change, write a new verdict, run `tools/translated.py`. `batches.py fix` copies English to lines with the same Japanese
+  and speaker and prints each copy: read them, a reply can be wrong in the other scene.
+- **Next:** phase 7 (`tools/romdiff`-style check of writes outside allowed ranges, one-command check; `docs/polish.md`
+  is already ticked), then the emulator tour of phase 8.
 - **To look at in phase 8:**
   - Kotodama tag row of gear in the item window (tags past x 220 aren't drawn) and the slot rule.
   - The password keyboard and revival passwords are kana (data, not text): they stay; check that the pages read well.
   - Every word puzzle set, not only s076 (`docs/word-puzzles.md`); endings, credits and chapter cards in game.
+  - "Kotodama, boss?" (arm9:1ad954) follows a tag drawn on its own: check the gap (erase a Kotodama, New York shop).
   - Profile pages show the name twice (Japanese and English lines in the original).
   - A few log lines read "1 items": the count is a variable.
 - **Debug tool gaps:** ending/credits not reached; allies' dungeon lines (`voice`) never came up in play, their box is

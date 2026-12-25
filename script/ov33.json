@@ -1963,7 +1963,7 @@
   "page": 515,
   "row": 3,
   "with": "……新次郎。",
-  "en": "No need to worry about those girls."
+  "en": "No need to worry about them."
  },
  {
   "id": "ov33:0063f0",
@@ -2001,14 +2001,14 @@
   "id": "ov33:006458",
   "jp": "……タイガー。",
   "page": 548,
-  "en": "...Tiger. Those girls will be just fine,",
-  "text": "...Tiger. Those girls will be just fine, honey."
+  "en": "...Tiger. They'll all be just fine, honey.",
+  "text": "...Tiger. They'll all be just fine, honey."
  },
  {
   "id": "ov33:006468",
   "jp": "あの子たちなら、大丈夫よん。",
   "page": 548,
-  "en": "honey."
+  "en": " "
  },
  {
   "id": "ov33:006488",
@@ -2627,7 +2627,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "隊長がいるから……",
-  "en": "we can keep on fighting."
+  "en": "everyone can keep going."
  },
  {
   "id": "ov33:006c24",
@@ -3537,7 +3537,7 @@
   "page": 805,
   "row": 2,
   "with": "そんな顔をしていたら、",
-  "en": "you'll have the girls worried...!"
+  "en": "you'll have them all worried...!"
  },
  {
   "id": "ov33:007764",
@@ -3546,7 +3546,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": "You see, you and those girls"
+  "en": "You see, you and your team"
  },
  {
   "id": "ov33:007780",
@@ -3813,7 +3813,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": "Tiger, honey, you and those girls"
+  "en": "Tiger, honey, you and the team"
  },
  {
   "id": "ov33:007a9c",
@@ -3831,7 +3831,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "守ってくれると思うから……",
-  "en": "those girls can fight."
+  "en": "they can all fight."
  },
  {
   "id": "ov33:007ad8",

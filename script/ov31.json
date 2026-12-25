@@ -1553,7 +1553,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Kaede-san and I..."
+  "en": "You and I, Kaede-san..."
  },
  {
   "id": "ov31:004c28",
@@ -1602,7 +1602,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Kasumi-kun and I..."
+  "en": "You and I, Kasumi-kun..."
  },
  {
   "id": "ov31:004cb8",
@@ -1638,7 +1638,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Yuri-kun and I..."
+  "en": "You and I, Yuri-kun..."
  },
  {
   "id": "ov31:004d1c",
@@ -1671,7 +1671,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Tsubaki-chan and I..."
+  "en": "You and I, Tsubaki-chan..."
  },
  {
   "id": "ov31:004d80",
@@ -1704,7 +1704,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Mell-kun and I..."
+  "en": "You and I, Mell-kun..."
  },
  {
   "id": "ov31:004de0",
@@ -1731,7 +1731,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Ci-kun and I..."
+  "en": "You and I, Ci-kun..."
  },
  {
   "id": "ov31:004e28",
@@ -1823,7 +1823,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": "Ratchet-san and I..."
+  "en": "You and I, Ratchet-san..."
  },
  {
   "id": "ov31:004f38",
@@ -1889,7 +1889,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": "Plum-san and I..."
+  "en": "You and I, Plum-san..."
  },
  {
   "id": "ov31:005008",
@@ -1942,7 +1942,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": "Anri-kun and I..."
+  "en": "You and I, Anri-kun..."
  },
  {
   "id": "ov31:0050a0",
@@ -2574,7 +2574,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want us to live on, Tsubaki-chan."
+  "en": "want to live on with you, Tsubaki-chan"
  },
  {
   "id": "ov31:005818",
@@ -2781,7 +2781,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Kaede-san..."
+  "en": "In a world without you, Kaede-san..."
  },
  {
   "id": "ov31:005aa0",
@@ -2806,7 +2806,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Kasumi-kun..."
+  "en": "In a world without you, Kasumi-kun..."
  },
  {
   "id": "ov31:005af0",
@@ -2815,7 +2815,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Yuri-kun..."
+  "en": "In a world without you, Yuri-kun..."
  },
  {
   "id": "ov31:005b0c",
@@ -2824,7 +2824,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Tsubaki-chan..."
+  "en": "In a world without you, Tsubaki-chan"
  },
  {
   "id": "ov31:005b28",
@@ -2833,7 +2833,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Mell-kun..."
+  "en": "In a world without you, Mell-kun..."
  },
  {
   "id": "ov31:005b44",
@@ -2842,7 +2842,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Ci-kun..."
+  "en": "In a world without you, Ci-kun..."
  },
  {
   "id": "ov31:005b60",
@@ -2873,7 +2873,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "ぼくは……どうすればいい？",
-  "en": "In a world without Ratchet-san,"
+  "en": "In a world without you, Ratchet-san,"
  },
  {
   "id": "ov31:005bbc",
@@ -2920,7 +2920,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "ぼくは……どうすればいい？",
-  "en": "In a world without Plum-san,"
+  "en": "In a world without you, Plum-san,"
  },
  {
   "id": "ov31:005c50",
@@ -2936,7 +2936,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "ぼくは……どうすればいい？",
-  "en": "In a world without Anri-kun,"
+  "en": "In a world without you, Anri-kun,"
  },
  {
   "id": "ov31:005c7c",

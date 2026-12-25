@@ -14,3 +14,5 @@
 - references/translation.md §Batches: give one agent the encyclopedia's label forms (Entry No., Type, Family) before the others start; four agents made three variants.
 - scripts/review_agent.py: reports sometimes give the fix as plain text after the last " - ", not as a code span; a parser must take both.
 - platform-nds.md: hand-assembled Thumb with `ldr rX,[pc,#n]` literals: recompute every offset after the code grows; a wrong one crashes the emulator (0xC0000005) with no message.
+- translation.md (review): `batches.py fix` copies a fix to every line with the same Japanese and speaker. In late review rounds that broke five replies in other scenes ("Yes, ma'am!" to a man, "You're right" after a question): it now prints each copied line; read them.
+- translation.md (story pass): after the last fixes, diff each chapter against the prompt its reviewer read; only the changed lines need a second look.

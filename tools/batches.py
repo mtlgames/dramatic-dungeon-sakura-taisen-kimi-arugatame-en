@@ -458,6 +458,8 @@ def merge(new, overwrite):
         for e in entries:
             en = new.get(entry_key(e), by_twin.get(twin(e)))
             if en is not None and e.get("en") != en:
+                if entry_key(e) not in new and e.get("en"):  # a twin in another scene may need its own words
+                    print(f"  also changed {e['id']}: {e['en']!r} -> {en!r}")
                 units.store(e, en, font_widths())
                 touched = True
                 changed += 1

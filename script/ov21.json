@@ -3053,15 +3053,15 @@
   "jp": "ちょっと、あなた……",
   "page": 235,
   "speaker": "c9",
-  "en": "One moment, you... What did you say",
-  "text": "One moment, you... What did you say just now?"
+  "en": "One moment, you there... What did you",
+  "text": "One moment, you there... What did you say just now?"
  },
  {
   "id": "ov21:0050c8",
   "jp": "今なんとおっしゃいまして？",
   "page": 235,
   "speaker": "c9",
-  "en": "just now?"
+  "en": "say just now?"
  },
  {
   "id": "ov21:0050e4",
@@ -3077,15 +3077,15 @@
   "jp": "フッ……",
   "page": 238,
   "speaker": "c25",
-  "en": "Heh... Gemini, the way you put that...",
-  "text": "Heh... Gemini, the way you put that..."
+  "en": "Heh...",
+  "text": "Heh...[n]Gemini, the way you put that..."
  },
  {
   "id": "ov21:005104",
   "jp": "ジェミニ、その言い方では……",
   "page": 238,
   "speaker": "c25",
-  "en": " "
+  "en": "Gemini, the way you put that..."
  },
  {
   "id": "ov21:005124",
