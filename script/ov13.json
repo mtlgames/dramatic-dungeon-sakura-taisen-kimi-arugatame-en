@@ -81,8 +81,8 @@
   "id": "ov13:0025d8",
   "jp": "はいな……！",
   "page": 13,
-  "en": "Righto...!",
-  "text": "Righto...![n]Understooood!"
+  "en": "'Course...!",
+  "text": "'Course...![n]Understooood!"
  },
  {
   "id": "ov13:0025e8",
@@ -95,13 +95,13 @@
   "jp": "了解。",
   "page": 14,
   "en": "Understood.",
-  "text": "Understood.[n]Mm...!"
+  "text": "Understood.[n]Indeed...!"
  },
  {
   "id": "ov13:002600",
   "jp": "うむ……！",
   "page": 14,
-  "en": "Mm...!"
+  "en": "Indeed...!"
  },
  {
   "id": "ov13:00260c",
@@ -481,15 +481,15 @@
   "jp": "これや！",
   "page": 52,
   "speaker": "c13",
-  "en": "This is it! This is the model number I",
-  "text": "This is it! This is the model number I wanted to see!"
+  "en": "This is it! I wanted to see the model",
+  "text": "This is it! I wanted to see the model number on this!"
  },
  {
   "id": "ov13:002a94",
   "jp": "これの型番を見たかったんや！",
   "page": 52,
   "speaker": "c13",
-  "en": "wanted to see!"
+  "en": "number on this!"
  },
  {
   "id": "ov13:002ab4",
@@ -505,15 +505,15 @@
   "jp": "おおきに、大神はん！",
   "page": 55,
   "speaker": "c13",
-  "en": "Much obliged, Ogami-han! As thanks, I",
-  "text": "Much obliged, Ogami-han! As thanks, I reckon you should have it."
+  "en": "Thanks a bunch, Ogami-han! Here, you",
+  "text": "Thanks a bunch, Ogami-han! Here, you can have it in return."
  },
  {
   "id": "ov13:002ae4",
   "jp": "お礼に、それはあげますわ。",
   "page": 55,
   "speaker": "c13",
-  "en": "reckon you should have it."
+  "en": "can have it in return."
  },
  {
   "id": "ov13:002b00",
@@ -1326,15 +1326,15 @@
   "jp": "そうだ、しんじろー。さっきの",
   "page": 128,
   "speaker": "c23",
-  "en": "Oh yeah, Shinjiro. That item from",
-  "text": "Oh yeah, Shinjiro. That item from before, Rika gives it to you!"
+  "en": "Oh yeah, Shinjiro. Rika's giving you",
+  "text": "Oh yeah, Shinjiro. Rika's giving you that item from before!"
  },
  {
   "id": "ov13:003590",
   "jp": "アイテムは、やるからな！",
   "page": 128,
   "speaker": "c23",
-  "en": "before, Rika gives it to you!"
+  "en": "that item from before!"
  },
  {
   "id": "ov13:0035ac",
@@ -1523,7 +1523,7 @@
   "speaker": "c25",
   "row": 1,
   "with": "大河が持って行くといい。",
-  "en": "And that weapon we found earlier..."
+  "en": "Oh, right. That weapon we found..."
  },
  {
   "id": "ov13:0037f8",
@@ -1548,8 +1548,8 @@
   "jp": "さあ、それじゃ……",
   "page": 147,
   "speaker": "c25",
-  "en": "Now, then... Let us return to the",
-  "text": "Now, then... Let us return to the Theater."
+  "en": "Now, then... Let's go back to the",
+  "text": "Now, then... Let's go back to the Theater."
  },
  {
   "id": "ov13:00383c",
@@ -2214,15 +2214,15 @@
   "jp": "ステキな青空だったわね～ん！",
   "page": 209,
   "speaker": "c35",
-  "en": "What a gorgeous blue sky that was,",
-  "text": "What a gorgeous blue sky that was, honey! How'd you like it, Tiger?"
+  "en": "What a gorgeous blue sky that waaas!",
+  "text": "What a gorgeous blue sky that waaas! How'd you like it, Tiger?"
  },
  {
   "id": "ov13:004054",
   "jp": "どうだった、タイガー？",
   "page": 209,
   "speaker": "c35",
-  "en": "honey! How'd you like it, Tiger?"
+  "en": "How'd you like it, Tiger?"
  },
  {
   "id": "ov13:00406c",
@@ -2244,15 +2244,15 @@
   "jp": "よかったわ～ん！",
   "page": 211,
   "speaker": "c35",
-  "en": "I'm sooo glad, honey! Oh, that's right,",
-  "text": "I'm sooo glad, honey! Oh, that's right, Tiger..."
+  "en": "I'm sooo glad! Oh, that's right, Tiger...",
+  "text": "I'm sooo glad! Oh, that's right, Tiger..."
  },
  {
   "id": "ov13:0040b0",
   "jp": "そうそう、タイガー……",
   "page": 211,
   "speaker": "c35",
-  "en": "Tiger..."
+  "en": " "
  },
  {
   "id": "ov13:0040c8",

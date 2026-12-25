@@ -221,15 +221,15 @@
   "jp": "よし、行こう！",
   "page": 16,
   "speaker": "c2",
-  "en": "All right, let's go! Let's eat something",
-  "text": "All right, let's go! Let's eat something legendary yummy...!"
+  "en": "All right, let's go! Off to eat",
+  "text": "All right, let's go! Off to eat something \"legendary yummy\"...!"
  },
  {
   "id": "ov07:00198c",
   "jp": "うまさ伝説級を食べに……！",
   "page": 16,
   "speaker": "c2",
-  "en": "legendary yummy...!"
+  "en": "something \"legendary yummy\"...!"
  },
  {
   "id": "ov07:0019a8",
@@ -1749,8 +1749,8 @@
   "jp": "うう……しまった……",
   "page": 138,
   "speaker": "c2",
-  "en": "Ohh... Oh, no... I ended up peeping",
-  "text": "Ohh... Oh, no... I ended up peeping after all..."
+  "en": "Ugh... Oh no... I ended up peeping",
+  "text": "Ugh... Oh no... I ended up peeping after all..."
  },
  {
   "id": "ov07:002c48",
@@ -1924,8 +1924,8 @@
   "jp": "うう……",
   "page": 154,
   "speaker": "c2",
-  "en": "Ohh... I shouldn't have done it...",
-  "text": "Ohh... I shouldn't have done it..."
+  "en": "Ugh... I shouldn't have done it...",
+  "text": "Ugh... I shouldn't have done it..."
  },
  {
   "id": "ov07:002e28",

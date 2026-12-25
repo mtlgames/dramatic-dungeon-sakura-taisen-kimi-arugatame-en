@@ -187,7 +187,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "は、はい……",
-  "en": "I'm counting on you."
+  "en": "I will be counting on you."
  },
  {
   "id": "ov03:001b80",
@@ -1241,15 +1241,15 @@
   "jp": "ムッシュがいない間の留守は",
   "page": 103,
   "speaker": "c122",
-  "en": "While you're away, Monsieur, I'm leaving",
-  "text": "While you're away, Monsieur, I'm leaving the house to Erica and the others."
+  "en": "While you're away, Monsieur, Erica and",
+  "text": "While you're away, Monsieur, Erica and the others will mind the house."
  },
  {
   "id": "ov03:002984",
   "jp": "エリカたちにまかせてある。",
   "page": 103,
   "speaker": "c122",
-  "en": "the house to Erica and the others."
+  "en": "the others will mind the house."
  },
  {
   "id": "ov03:0029a0",
@@ -1965,7 +1965,7 @@
   "speaker": "c34",
   "row": 2,
   "with": "大神さんのために、いろいろ",
-  "en": "all kinds of items togetherrr!"
+  "en": "all kiiinds of items together!"
  },
  {
   "id": "ov03:003314",

@@ -378,8 +378,8 @@
   "jp": "待っていてくれ……",
   "page": 45,
   "speaker": "c1",
-  "en": "Hold on... I'll break the ice right now!",
-  "text": "Hold on... I'll break the ice right now!"
+  "en": "Hold on... I'll break this ice right now!",
+  "text": "Hold on... I'll break this ice right now!"
  },
  {
   "id": "ov28:002c9c",
@@ -393,7 +393,7 @@
   "jp": "くそっ！",
   "page": 46,
   "speaker": "c1",
-  "en": "Blast it!"
+  "en": "Damn it!"
  },
  {
   "id": "ov28:002cc4",
@@ -852,8 +852,8 @@
   "jp": "隊長さん……さっさと",
   "page": 97,
   "speaker": "c14",
-  "en": "Captain-san... Go away, over there,",
-  "text": "Captain-san... Go away, over there, right nooow!"
+  "en": "Captain-san... Hurry and go away,",
+  "text": "Captain-san... Hurry and go away, right nooow!"
  },
  {
   "id": "ov28:0031f4",
@@ -1569,15 +1569,15 @@
   "jp": "ウチ、それまでは……",
   "page": 231,
   "speaker": "c13",
-  "en": "Until then... I'll hold out somehow, just",
-  "text": "Until then... I'll hold out somehow, just you watch!"
+  "en": "Until then... I'll hold out, you'll see!",
+  "text": "Until then... I'll hold out, you'll see!"
  },
  {
   "id": "ov28:003ad8",
   "jp": "もちこたえてみせるで！",
   "page": 231,
   "speaker": "c13",
-  "en": "you watch!"
+  "en": " "
  },
  {
   "id": "ov28:003af0",
@@ -1608,8 +1608,8 @@
   "jp": "うっ……ううっ……",
   "page": 240,
   "speaker": "c14",
-  "en": "Hic... sniff... I feel so... so",
-  "text": "Hic... sniff... I feel so... so relieeeved..."
+  "en": "Sob... sniff... I feel so... so",
+  "text": "Sob... sniff... I feel so... so relieeeved..."
  },
  {
   "id": "ov28:003b54",

@@ -2128,7 +2128,7 @@
  {
   "id": "citr:00416",
   "jp": "『北大路花火　一の舞　金枝玉葉』",
-  "en": "\"Hanabi, First Dance: Kinshi Gyokuyo\""
+  "en": "\"Hanabi Kitaoji, Ichi no Mai: Kinshi Gyokuyo\""
  },
  {
   "id": "citr:00417",
@@ -5931,7 +5931,7 @@
  {
   "id": "citr:01160",
   "jp": "『わたしの気持ちよ、飛んでいけ～』",
-  "en": "\"Fly away, feelings of mine!\""
+  "en": "\"Take flight, my feelings!\""
  },
  {
   "id": "citr:01161",
@@ -13429,12 +13429,12 @@
   "id": "citr:02617",
   "jp": "料理は日々の修行の積み重ね。まずは",
   "en": "Cooking is daily training. For starters, it",
-  "text": "Cooking is daily training. For starters, it turns bullets, medicine and seals into bento. One learns to cook by failing."
+  "text": "Cooking is daily training. For starters, it turns bullets, medicine and Seals into bento. One learns to cook by failing."
  },
  {
   "id": "citr:02618",
   "jp": "前菜として、弾、薬、封紙を弁当化。",
-  "en": "turns bullets, medicine and seals into"
+  "en": "turns bullets, medicine and Seals into"
  },
  {
   "id": "citr:02619",
@@ -13563,12 +13563,12 @@
   "id": "citr:02643",
   "jp": "料理は日々の修行の積み重ね。",
   "en": "Cooking is daily training. Turning bullets,",
-  "text": "Cooking is daily training. Turning bullets, medicine and seals into bento is easy. To cook is to talk with the ingredients."
+  "text": "Cooking is daily training. Turning bullets, medicine and Seals into bento is easy. To cook is to talk with the ingredients."
  },
  {
   "id": "citr:02644",
   "jp": "弾、薬、封紙の弁当化は、お手の物。",
-  "en": "medicine and seals into bento is easy. To"
+  "en": "medicine and Seals into bento is easy. To"
  },
  {
   "id": "citr:02645",
@@ -25021,27 +25021,27 @@
   "id": "citr:04867",
   "jp": "困惑が怒りの表情へとなった魔物。",
   "en": "A monster whose troubled look turned to",
-  "text": "A monster whose troubled look turned to anger. What became of an alchemist who hates himself for his alchemy obsession and the institute that drove him into solitude. It misuses its skills."
+  "text": "A monster whose troubled look turned to anger. What became of an alchemist angry at himself for his alchemy obsession, and bitter at the institute that isolated him. It misuses its skills."
  },
  {
   "id": "citr:04868",
   "jp": "錬金術にのめり込んだ自分への怒り、",
-  "en": "anger. What became of an alchemist who"
+  "en": "anger. What became of an alchemist angry"
  },
  {
   "id": "citr:04869",
   "jp": "孤独へ追いやった研究機関への怨みを",
-  "en": "hates himself for his alchemy obsession"
+  "en": "at himself for his alchemy obsession, and"
  },
  {
   "id": "citr:04870",
   "jp": "抱き続ける錬金術師の成れの果て。",
-  "en": "and the institute that drove him into"
+  "en": "bitter at the institute that isolated him. It"
  },
  {
   "id": "citr:04871",
   "jp": "手にした技術は悪用している。",
-  "en": "solitude. It misuses its skills."
+  "en": "misuses its skills."
  },
  {
   "id": "citr:04872",
@@ -25958,23 +25958,23 @@
  {
   "id": "citr:05049",
   "jp": "本日ご紹介する兵器は、こちらです。",
-  "en": "Today's featured weapon is this one! It is",
-  "text": "Today's featured weapon is this one! It is far more mobile than the old model. Its grip is stronger too, so it throws enemy units with even more power. Now you can destroy them with peace of mind."
+  "en": "Today we present this weapon! It is far",
+  "text": "Today we present this weapon! It is far more mobile than the old model. Its grip is stronger too, so it throws enemy units with even more power. Now you can destroy them with peace of mind."
  },
  {
   "id": "citr:05050",
   "jp": "従来品より機動性が、見違えるほどに",
-  "en": "far more mobile than the old model. Its"
+  "en": "more mobile than the old model. Its grip is"
  },
  {
   "id": "citr:05051",
   "jp": "向上しています。敵機を挟む力も強く、",
-  "en": "grip is stronger too, so it throws enemy"
+  "en": "stronger too, so it throws enemy units"
  },
  {
   "id": "citr:05052",
   "jp": "よりパワフルに投げ飛ばしてくれます。",
-  "en": "units with even more power. Now you can"
+  "en": "with even more power. Now you can"
  },
  {
   "id": "citr:05053",
@@ -26226,28 +26226,28 @@
  {
   "id": "citr:05101",
   "jp": "通常の蒸気重機じゃ敵機を投げれない、",
-  "en": "\"A normal steam machine can't throw enemy",
-  "text": "\"A normal steam machine can't throw enemy units!\" Then we have good news! An unstoppable weapon of destruction, soon at your door. Now with full demonic power. It's no weapon, it's a monster."
+  "en": "\"Normal steam machines can't throw",
+  "text": "\"Normal steam machines can't throw enemies!\" Good news! An unstoppable weapon of destruction, soon at your door. Now at full demonic power. This is no longer a weapon, but a monster."
  },
  {
   "id": "citr:05102",
   "jp": "そんなあなたに朗報です！",
-  "en": "units!\" Then we have good news! An"
+  "en": "enemies!\" Good news! An unstoppable"
  },
  {
   "id": "citr:05103",
   "jp": "誰にも止められない破壊兵器が、すぐ",
-  "en": "unstoppable weapon of destruction, soon"
+  "en": "weapon of destruction, soon at your"
  },
  {
   "id": "citr:05104",
   "jp": "あなたの元へ。今なら妖力全開です。",
-  "en": "at your door. Now with full demonic power."
+  "en": "door. Now at full demonic power. This is no"
  },
  {
   "id": "citr:05105",
   "jp": "これはもう兵器ではなく魔物です。",
-  "en": "It's no weapon, it's a monster."
+  "en": "longer a weapon, but a monster."
  },
  {
   "id": "citr:05106",

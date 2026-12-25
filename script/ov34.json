@@ -426,14 +426,14 @@
   "page": 36,
   "speaker": "c125",
   "en": "Hey, that's my line. Oh boy, did you",
-  "text": "Hey, that's my line. Oh boy, did you have us worried..."
+  "text": "Hey, that's my line. Oh boy, did you have me worried..."
  },
  {
   "id": "ov34:0010c4",
   "jp": "いやぁ、心配したよ……",
   "page": 36,
   "speaker": "c125",
-  "en": "have us worried..."
+  "en": "have me worried..."
  },
  {
   "id": "ov34:0010dc",
@@ -470,23 +470,23 @@
   "jp": "ふむ……それぐらいなら",
   "page": 39,
   "speaker": "c22",
-  "en": "Hmm... If that's all, then given the",
-  "text": "Hmm... If that's all, then given the circumstances, not guilty."
+  "en": "Hmm... If that's all, extenuating",
+  "text": "Hmm... If that's all, extenuating circumstances. Not guilty."
  },
  {
   "id": "ov34:001170",
   "jp": "情状酌量で、無罪だね。",
   "page": 39,
   "speaker": "c22",
-  "en": "circumstances, not guilty."
+  "en": "circumstances. Not guilty."
  },
  {
   "id": "ov34:001188",
   "jp": "病院での生活なら、色々と",
   "page": 40,
   "speaker": "c24",
-  "en": "If it's life in a hospital, I can give you",
-  "text": "If it's life in a hospital, I can give you all sorts of advice."
+  "en": "As for hospital life, I can offer you",
+  "text": "As for hospital life, I can offer you all sorts of advice."
  },
  {
   "id": "ov34:0011a4",
@@ -697,15 +697,15 @@
   "jp": "新次郎が言わないなら、",
   "page": 65,
   "speaker": "c21",
-  "en": "If you won't say it, Shinjiro, then I'm",
-  "text": "If you won't say it, Shinjiro, then I'm gonna, y'know?"
+  "en": "If you won't say it, Shinjiro, then I will,",
+  "text": "If you won't say it, Shinjiro, then I will, y'know?"
  },
  {
   "id": "ov34:001494",
   "jp": "ボクが言っちゃうよ？",
   "page": 65,
   "speaker": "c21",
-  "en": "gonna, y'know?"
+  "en": "y'know?"
  },
  {
   "id": "ov34:0014ac",

@@ -149,15 +149,15 @@
   "jp": "あらぁん、タイガー。",
   "page": 12,
   "speaker": "c35",
-  "en": "Ooh, Tiger. Won't you stay and have",
-  "text": "Ooh, Tiger. Won't you stay and have some tea with me, honey?"
+  "en": "Oooh, Tiger. Won't you stay and have",
+  "text": "Oooh, Tiger. Won't you stay and have some tea with me?"
  },
  {
   "id": "ov09:0018cc",
   "jp": "一緒にお茶していかない？",
   "page": 12,
   "speaker": "c35",
-  "en": "some tea with me, honey?"
+  "en": "some tea with me?"
  },
  {
   "id": "ov09:0018e8",
@@ -194,8 +194,8 @@
   "jp": "図書館に異常は……",
   "page": 15,
   "speaker": "c2",
-  "en": "Nothing wrong at the library... ...Huh?",
-  "text": "Nothing wrong at the library... ...Huh?"
+  "en": "Nothing wrong at the library... Huh?",
+  "text": "Nothing wrong at the library... Huh?"
  },
  {
   "id": "ov09:001960",
@@ -269,8 +269,8 @@
   "jp": "やっぱり、自分の部屋が",
   "page": 20,
   "speaker": "c2",
-  "en": "I knew it, my own room is where I feel",
-  "text": "I knew it, my own room is where I feel most at ease..."
+  "en": "My own room really is where I feel",
+  "text": "My own room really is where I feel most at ease..."
  },
  {
   "id": "ov09:001a40",
@@ -442,14 +442,14 @@
   "page": 33,
   "speaker": "c2",
   "en": "Could that have been... Okay, I'll try",
-  "text": "Could that have been... Okay, I'll try calling out loud."
+  "text": "Could that have been... Okay, I'll try calling out loudly."
  },
  {
   "id": "ov09:001c4c",
   "jp": "よし、大声で呼んでみよう。",
   "page": 33,
   "speaker": "c2",
-  "en": "calling out loud."
+  "en": "calling out loudly."
  },
  {
   "id": "ov09:001c68",
@@ -598,8 +598,8 @@
   "jp": "いっぺん、食ってみろっ！",
   "page": 44,
   "speaker": "c23",
-  "en": "You gotta eat some! See you, Shinjiro!",
-  "text": "You gotta eat some! See you, Shinjiro!"
+  "en": "You gotta try 'em! See you, Shinjiro!",
+  "text": "You gotta try 'em! See you, Shinjiro!"
  },
  {
   "id": "ov09:001e4c",
@@ -1660,7 +1660,7 @@
  {
   "id": "ov09:002ba8",
   "jp": "金 [13] 0,4;%d[13] 0, 0; で修理できるぞ。",
-  "en": "I can repair it for [13] 0,4;%d[13] 0, 0; gold."
+  "en": "I can mend it for [13] 0,4;%d[13] 0, 0; gold, sir."
  },
  {
   "id": "ov09:002bcc",
@@ -1710,14 +1710,14 @@
   "page": 129,
   "speaker": "c126",
   "en": "%s-dono, you do not seem to",
-  "text": "%s-dono, you do not seem to carry anything of the kind."
+  "text": "%s-dono, you do not seem to have anything of the kind."
  },
  {
   "id": "ov09:002c88",
   "jp": "お持ちではないようですな。",
   "page": 129,
   "speaker": "c126",
-  "en": "carry anything of the kind."
+  "en": "have anything of the kind."
  },
  {
   "id": "ov09:002ca4",

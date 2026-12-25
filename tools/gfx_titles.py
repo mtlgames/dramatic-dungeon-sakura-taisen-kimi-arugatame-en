@@ -45,11 +45,10 @@ def plate(im, blank, clean):
 
 
 def lettering(text):
-    """Jersey 10 where it fits the plate, otherwise Tiny5 at double height (same height, narrower)."""
+    """Jersey 10 where it fits the plate, otherwise the tall Tiny5 (same height, narrower)."""
     ink = gfx.mask(text, gfx.BIG)
     if ink.width > W * 8 - 2:
-        ink = gfx.mask(text, gfx.SMALL)
-        ink = ink.resize((ink.width, ink.height * 2), Image.NEAREST)
+        ink = gfx.tall_mask(text)
     assert ink.width <= W * 8 - 2, f"too wide: {text}"
     return ink
 
@@ -60,7 +59,7 @@ def draw(old, bare, text):
     ink_colour = tuple(round(statistics.median(p[c] for p in dark)) for c in range(3))
     ink = lettering(text)
     box = ink.getbbox()
-    xy = ((W * 8 - ink.width) // 2, 8 - (box[1] + box[3]) // 2)
+    xy = ((W * 8 - ink.width) // 2, min(8 - (box[1] + box[3]) // 2, 13 - box[3]))  # ink and outline stay off row 14
     new = bare.copy()
     big = Image.new("L", new.size)
     big.paste(ink, xy)

@@ -390,14 +390,14 @@
   "page": 31,
   "speaker": "c26",
   "en": "Jeanne's group chased the mayor, and",
-  "text": "Jeanne's group chased the mayor, and he is hiding in the Skyscraper Tower."
+  "text": "Jeanne's group chased the mayor, and he is hiding in Skyscraper Tower."
  },
  {
   "id": "ov20:002e38",
   "jp": "摩天楼タワーに身を隠したわ。",
   "page": 31,
   "speaker": "c26",
-  "en": "he is hiding in the Skyscraper Tower."
+  "en": "he is hiding in Skyscraper Tower."
  },
  {
   "id": "ov20:002e58",
@@ -574,8 +574,8 @@
   "jp": "着いたぞ……ここが、",
   "page": 48,
   "speaker": "c2",
-  "en": "We're here... This is the high-rise, the",
-  "text": "We're here... This is the high-rise, the Skyscraper Tower."
+  "en": "We're here... This is the high-rise,",
+  "text": "We're here... This is the high-rise, Skyscraper Tower."
  },
  {
   "id": "ov20:0030a4",
@@ -886,15 +886,15 @@
   "jp": "ああ……？　そんなことは",
   "page": 72,
   "speaker": "c134",
-  "en": "What...? I don't need a boy to tell me",
-  "text": "What...? I don't need a boy to tell me that!"
+  "en": "What...? I don't need you to tell me",
+  "text": "What...? I don't need you to tell me that, boy!"
  },
  {
   "id": "ov20:0034fc",
   "jp": "ボーイに言われるまでもねぇ！",
   "page": 72,
   "speaker": "c134",
-  "en": "that!"
+  "en": "that, boy!"
  },
  {
   "id": "ov20:00351c",
@@ -962,14 +962,14 @@
   "page": 78,
   "speaker": "c2",
   "en": "All right... While we have the chance,",
-  "text": "All right... While we have the chance, let's move out to Skyscraper Tower!!"
+  "text": "All right... While we have the chance, let's move into Skyscraper Tower!!"
  },
  {
   "id": "ov20:0035f4",
   "jp": "摩天楼タワーに、出撃です!!",
   "page": 78,
   "speaker": "c2",
-  "en": "let's move out to Skyscraper Tower!!"
+  "en": "let's move into Skyscraper Tower!!"
  },
  {
   "id": "ov20:00333c",
@@ -2054,15 +2054,15 @@
   "jp": "いっ……一郎叔父を、",
   "page": 178,
   "speaker": "c2",
-  "en": "D-Don't you dare... insult Uncle",
-  "text": "D-Don't you dare... insult Uncle Ichirooo!!"
+  "en": "D-Don't you dare... insult Uncle Ichiro!!",
+  "text": "D-Don't you dare... insult Uncle Ichiro!!"
  },
  {
   "id": "ov20:00437c",
   "jp": "馬鹿にするなあぁぁーっ!!",
   "page": 178,
   "speaker": "c2",
-  "en": "Ichirooo!!"
+  "en": " "
  },
  {
   "id": "ov20:004398",

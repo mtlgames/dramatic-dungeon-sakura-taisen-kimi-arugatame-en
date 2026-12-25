@@ -693,8 +693,8 @@
   "jp": "そうだ、みんなは……",
   "page": 57,
   "speaker": "c1",
-  "en": "That's right, what about everyone... Is",
-  "text": "That's right, what about everyone... Is everyone else safe!?"
+  "en": "Wait, what about everyone... Is",
+  "text": "Wait, what about everyone... Is everyone else safe!?"
  },
  {
   "id": "ov22:0027cc",
@@ -797,15 +797,15 @@
   "jp": "これは……エイハブに積んで",
   "page": 65,
   "speaker": "c1",
-  "en": "These are... the items that were",
-  "text": "These are... the items that were loaded on the Ahab, it seems."
+  "en": "These look like... the items that were",
+  "text": "These look like... the items that were loaded on the Ahab."
  },
  {
   "id": "ov22:002908",
   "jp": "あったアイテムのようだな。",
   "page": 65,
   "speaker": "c1",
-  "en": "loaded on the Ahab, it seems."
+  "en": "loaded on the Ahab."
  },
  {
   "id": "ov22:002924",

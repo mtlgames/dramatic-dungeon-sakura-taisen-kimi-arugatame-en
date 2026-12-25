@@ -233,15 +233,15 @@
   "jp": "いえ、どうぞ見まわりを続けて",
   "page": 20,
   "speaker": "c10",
-  "en": "No, please continue your patrol... If",
-  "text": "No, please continue your patrol... If you will excuse me."
+  "en": "Not at all. Please continue your",
+  "text": "Not at all. Please continue your patrol... Excuse me."
  },
  {
   "id": "ov05:001e88",
   "jp": "ください……では失礼します。",
   "page": 20,
   "speaker": "c10",
-  "en": "you will excuse me."
+  "en": "patrol... Excuse me."
  },
  {
   "id": "ov05:001ea8",
@@ -456,15 +456,15 @@
   "jp": "ありがとう。隊長が",
   "page": 40,
   "speaker": "c15",
-  "en": "Thank you. If you come with me,",
-  "text": "Thank you. If you come with me, Captain... I'll be glad."
+  "en": "Thank you. Having you along,",
+  "text": "Thank you. Having you along, Captain... makes me glad."
  },
  {
   "id": "ov05:00216c",
   "jp": "来てくれると……うれしい。",
   "page": 40,
   "speaker": "c15",
-  "en": "Captain... I'll be glad."
+  "en": "Captain... makes me glad."
  },
  {
   "id": "ov05:002188",
@@ -972,15 +972,15 @@
   "jp": "結構いい服を作るのよねー。",
   "page": 86,
   "speaker": "c31",
-  "en": "The clothes are pretty nice, too. I",
-  "text": "The clothes are pretty nice, too. I just have to see who makes them!"
+  "en": "Their clothes are pretty nice! I just",
+  "text": "Their clothes are pretty nice! I just have to see what they're like!"
  },
  {
   "id": "ov05:0027f8",
   "jp": "どんな人か見てみたくって！",
   "page": 86,
   "speaker": "c31",
-  "en": "just have to see who makes them!"
+  "en": "have to see what they're like!"
  },
  {
   "id": "ov05:002814",
@@ -1017,15 +1017,15 @@
   "jp": "えーと、たしか……巴里の",
   "page": 89,
   "speaker": "c31",
-  "en": "Um, let me think... Monstre-san from",
-  "text": "Um, let me think... Monstre-san from Paris, I believe it was."
+  "en": "Um, let's see... Monstre-san from",
+  "text": "Um, let's see... Monstre-san from Paris, I think it was."
  },
  {
   "id": "ov05:00289c",
   "jp": "モンストルさんだったかな。",
   "page": 89,
   "speaker": "c31",
-  "en": "Paris, I believe it was."
+  "en": "Paris, I think it was."
  },
  {
   "id": "ov05:0028b8",
@@ -1069,15 +1069,15 @@
   "jp": "あ、大神さん発見！",
   "page": 95,
   "speaker": "c31",
-  "en": "Oh, I've spotted Ogami-san! Got any",
-  "text": "Oh, I've spotted Ogami-san! Got any juicy scoops for me?"
+  "en": "Oh, Ogami-san spotted! Got any juicy",
+  "text": "Oh, Ogami-san spotted! Got any juicy scoops for me?"
  },
  {
   "id": "ov05:002954",
   "jp": "なにかスクープのネタない？",
   "page": 95,
   "speaker": "c31",
-  "en": "juicy scoops for me?"
+  "en": "scoops for me?"
  },
  {
   "id": "ov05:002970",
@@ -1288,15 +1288,15 @@
   "jp": "事件の解決に忙しいのに、",
   "page": 113,
   "speaker": "c29",
-  "en": "You're so busy with the case, and",
-  "text": "You're so busy with the case, and here you are on patrol, too. I'm sorry."
+  "en": "You're so busy with the case, and on",
+  "text": "You're so busy with the case, and on patrol too. Sorry about that."
  },
  {
   "id": "ov05:002c00",
   "jp": "見まわりまで悪いわね。",
   "page": 113,
   "speaker": "c29",
-  "en": "here you are on patrol, too. I'm sorry."
+  "en": "patrol too. Sorry about that."
  },
  {
   "id": "ov05:002c18",
@@ -1597,15 +1597,15 @@
   "jp": "あれは……だれだろう？",
   "page": 139,
   "speaker": "c1",
-  "en": "Who... is that? Okay, I'll give them a",
-  "text": "Who... is that? Okay, I'll give them a loud shout."
+  "en": "Who... is that? Okay, I'll call out loudly.",
+  "text": "Who... is that? Okay, I'll call out loudly."
  },
  {
   "id": "ov05:002fe8",
   "jp": "よし、大声で呼んでみよう。",
   "page": 139,
   "speaker": "c1",
-  "en": "loud shout."
+  "en": " "
  },
  {
   "id": "ov05:003004",
@@ -2199,7 +2199,7 @@
   "speaker": "c29",
   "row": 2,
   "with": "ああ……",
-  "en": "Keep up the good work, Ogami-kun."
+  "en": "Good work out there, Ogami-kun."
  },
  {
   "id": "ov05:0036c0",
@@ -2238,7 +2238,7 @@
   "speaker": "c29",
   "row": 2,
   "with": "ふふっ……",
-  "en": "And you're the commander. I'm sorry."
+  "en": "Sorry to make the commander do it."
  },
  {
   "id": "ov05:003730",

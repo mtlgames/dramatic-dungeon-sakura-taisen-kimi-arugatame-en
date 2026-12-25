@@ -255,8 +255,8 @@
   "jp": "よし……作戦指令室に",
   "page": 20,
   "speaker": "c1",
-  "en": "Good... Let's go back to the Command",
-  "text": "Good... Let's go back to the Command Room and get ready."
+  "en": "Okay... Let's go back to the Command",
+  "text": "Okay... Let's go back to the Command Room and get ready."
  },
  {
   "id": "ov11:001494",
@@ -784,8 +784,8 @@
   "jp": "そうだ、大神くんにあげるよ。",
   "page": 63,
   "speaker": "c123",
-  "en": "I know, Ogami-kun, you can have it.",
-  "text": "I know, Ogami-kun, you can have it. You'd make better use of it."
+  "en": "I know! Ogami-kun, you can have it.",
+  "text": "I know! Ogami-kun, you can have it. You'd make better use of it."
  },
  {
   "id": "ov11:001b70",
@@ -1309,8 +1309,8 @@
   "jp": "まったく、",
   "page": 102,
   "speaker": "c19",
-  "en": "Sheesh... You're such a kid.",
-  "text": "Sheesh... You're such a kid."
+  "en": "Really... You're such a kid.",
+  "text": "Really... You're such a kid."
  },
  {
   "id": "ov11:0021f4",

@@ -702,7 +702,7 @@
   "id": "campdata:00137",
   "jp": "[c:05]■ダンジョン内での下画面の見かた[c:02]",
   "en": "[c:05]Reading the Lower Screen in Dungeons[c:02]",
-  "text": "[c:05]Reading the Lower Screen in Dungeons[c:02][n][n]The top shows a simple status of the hero and your allies. (The letters change color when you are hungry.)[n][c:06]Blue bar[c:02]: [c:06]HP / max HP[c:02][n][c:07]Red bar[c:02]: [c:07]SP / max SP[c:02][n]Upper right: the money you have now"
+  "text": "[c:05]Reading the Lower Screen in Dungeons[c:02][n][n]The top shows a simple status of the hero and your allies. (The text changes color when you are hungry.)[n][c:06]Blue bar[c:02]: [c:06]HP / max HP[c:02][n][c:07]Red bar[c:02]: [c:07]SP / max SP[c:02][n]Upper right: the money you have now"
  },
  {
   "id": "campdata:00138",
@@ -717,12 +717,12 @@
  {
   "id": "campdata:00140",
   "jp": "ステータスが表示されています。　",
-  "en": "hero and your allies. (The letters"
+  "en": "hero and your allies. (The text"
  },
  {
   "id": "campdata:00141",
   "jp": "（空腹時は文字の色が変わります）",
-  "en": "change color when you are hungry.)"
+  "en": "changes color when you are hungry.)"
  },
  {
   "id": "campdata:00142",
@@ -2818,7 +2818,7 @@
   "id": "campdata:00551",
   "jp": "[c:05]■Ｒボタンで複数アイテムを選択！[c:02]",
   "en": "[c:05]Select Multiple Items with R![c:02]",
-  "text": "[c:05]Select Multiple Items with R![c:02][n][n]When you [c:03]put items in a bag[c:02] or[n][c:03]buy and sell items at a shop,[n]do you ever wish you could pick several at once? Use the [c:05]R Button[c:02] to[n][c:03]select them at once[c:02]."
+  "text": "[c:05]Select Multiple Items with R![c:02][n][n]When you [c:03]put items in a bag[c:02] or[n][c:03]buy and sell items at a shop,[n]do you ever wish you could pick several at once? Use the [c:05]R Button[c:02] to[n][c:03]select them together[c:02]."
  },
  {
   "id": "campdata:00552",
@@ -2848,7 +2848,7 @@
  {
   "id": "campdata:00557",
   "jp": "[c:05]Ｒボタン[c:02]で[c:03]まとめて選択[c:02]することが",
-  "en": "[c:03]select them at once[c:02]."
+  "en": "[c:03]select them together[c:02]."
  },
  {
   "id": "campdata:00558",

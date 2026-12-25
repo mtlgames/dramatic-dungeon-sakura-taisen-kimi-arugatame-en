@@ -328,8 +328,8 @@
   "jp": "帝都で起きている現象と",
   "page": 27,
   "speaker": "c26",
-  "en": "is very likely the same phenomenon",
-  "text": "is very likely the same phenomenon happening in Tokyo."
+  "en": "...is very likely the same phenomenon",
+  "text": "...is very likely the same phenomenon happening in Tokyo."
  },
  {
   "id": "ov19:0035c0",
@@ -1399,14 +1399,14 @@
   "page": 119,
   "speaker": "c22",
   "en": "You're a thousand years too early to",
-  "text": "You're a thousand years too early to surround me!!"
+  "text": "You're a thousand years too early to try surrounding me!!"
  },
  {
   "id": "ov19:00435c",
   "jp": "１０００年早いんだよ!!",
   "page": 119,
   "speaker": "c22",
-  "en": "surround me!!"
+  "en": "try surrounding me!!"
  },
  {
   "id": "ov19:004374",
@@ -1669,7 +1669,7 @@
   "jp": "ううっ……",
   "page": 141,
   "speaker": "c2",
-  "en": "Ugh..."
+  "en": "Ngh..."
  },
  {
   "id": "ov19:0046a4",
@@ -3009,15 +3009,15 @@
   "jp": "いったん、シアターに",
   "page": 251,
   "speaker": "c2",
-  "en": "let's go back to the Theater for now!",
-  "text": "let's go back to the Theater for now!"
+  "en": "...let's go back to the Theater for",
+  "text": "...let's go back to the Theater for now!"
  },
  {
   "id": "ov19:00579c",
   "jp": "戻りましょう！",
   "page": 251,
   "speaker": "c2",
-  "en": " "
+  "en": "now!"
  },
  {
   "id": "ov19:0057ac",

@@ -5277,7 +5277,7 @@
   "speaker": "c27",
   "row": 1,
   "with": "また来てくれよな！",
-  "en": "Put your items in storage first,"
+  "en": "Put your items in storage first."
  },
  {
   "id": "arm9:17a198",
@@ -14175,7 +14175,7 @@
   "id": "arm9:18a098",
   "jp": "早すぎってかんじ！",
   "speaker": "c14",
-  "en": "That's, like, way too faaast!"
+  "en": "This is way too faaast!"
  },
  {
   "id": "arm9:18a0ac",
@@ -15128,7 +15128,7 @@
   "id": "arm9:18b104",
   "jp": "大神さん……[n]無理しちゃダメよ。",
   "speaker": "c31",
-  "en": "Ogami-san... You mustn't overdo it."
+  "en": "Ogami-san... Don't overdo it, okay?"
  },
  {
   "id": "arm9:18b124",
@@ -16623,8 +16623,8 @@
   "id": "arm9:1959cc",
   "jp": "リカ、げんきだぞっ！[n]どんどん撃っとくーっ!!",
   "speaker": "c23",
-  "en": "Rika's all better! Rika's gonna shoot[n]and shoot!!",
-  "text": "Rika's all better! Rika's gonna shoot and shoot!!"
+  "en": "Rika's doing great! Rika's gonna shoot[n]and shoot!!",
+  "text": "Rika's doing great! Rika's gonna shoot and shoot!!"
  },
  {
   "id": "arm9:1959f8",
@@ -17141,8 +17141,8 @@
   "id": "arm9:196794",
   "jp": "はいな……ほな、ウチは[n]発明品の開発にもどります。",
   "speaker": "c13",
-  "en": "Righto... Then I'll get back to[n]developin' my inventions.",
-  "text": "Righto... Then I'll get back to developin' my inventions."
+  "en": "Sure... Then I'll get back to developin'[n]my inventions.",
+  "text": "Sure... Then I'll get back to developin' my inventions."
  },
  {
   "id": "arm9:1967c8",
@@ -17216,8 +17216,8 @@
   "id": "arm9:1969d0",
   "jp": "わたし、バカだなぁ……[n]どうしてこんな人のこと……",
   "speaker": "c36",
-  "en": "I'm such a fool... Why do I... for[n]someone like him...",
-  "text": "I'm such a fool... Why do I... for someone like him..."
+  "en": "I'm such a fool... Why would I... for[n]someone like him...",
+  "text": "I'm such a fool... Why would I... for someone like him..."
  },
  {
   "id": "arm9:196a04",
@@ -17370,8 +17370,8 @@
   "id": "arm9:196e48",
   "jp": "アイツ、軽そうだからな……[n]上の階まで飛んでったか？",
   "speaker": "c19",
-  "en": "That one looked pretty light... Blown[n]clear up to the floor above?",
-  "text": "That one looked pretty light... Blown clear up to the floor above?"
+  "en": "He looked pretty light... Blown clear[n]up to the floor above?",
+  "text": "He looked pretty light... Blown clear up to the floor above?"
  },
  {
   "id": "arm9:196e7c",
@@ -18042,7 +18042,7 @@
  {
   "id": "arm9:197b50",
   "jp": "安らぎ",
-  "en": "Serene"
+  "en": "Serenity"
  },
  {
   "id": "arm9:197b58",
@@ -23643,7 +23643,7 @@
   "id": "arm9:1a7295",
   "jp": "説明",
   "max": 6,
-  "en": "Info"
+  "en": "About"
  },
  {
   "id": "arm9:1a729d",
@@ -23918,7 +23918,7 @@
  {
   "id": "arm9:1a7c04",
   "jp": "水の中に落ちた。",
-  "en": "Fell into the water."
+  "en": "fell into the water."
  },
  {
   "id": "arm9:1a7c18",
@@ -23928,7 +23928,7 @@
  {
   "id": "arm9:1a7c30",
   "jp": "水溜りに落ちた。",
-  "en": "Fell into a puddle."
+  "en": "fell into a puddle."
  },
  {
   "id": "arm9:1a7c44",
@@ -23938,7 +23938,7 @@
  {
   "id": "arm9:1a7c58",
   "jp": "地面に落ちた。",
-  "en": "Fell to the ground."
+  "en": "fell to the ground."
  },
  {
   "id": "arm9:1a7c68",
@@ -23953,7 +23953,7 @@
  {
   "id": "arm9:1a7c90",
   "jp": "もうかじれない……",
-  "en": "It can't be gnawed any more..."
+  "en": "can't be gnawed any more..."
  },
  {
   "id": "arm9:1a7ca4",
@@ -24028,7 +24028,7 @@
  {
   "id": "arm9:1a7e18",
   "jp": "しけって こわれてしまった。",
-  "en": "It got damp and fell apart."
+  "en": "got damp and fell apart."
  },
  {
   "id": "arm9:1a7e34",
@@ -24902,7 +24902,7 @@
  {
   "id": "arm9:1a8e2c",
   "jp": "こわれてしまった！",
-  "en": "It broke!"
+  "en": "broke!"
  },
  {
   "id": "arm9:1a8e40",
@@ -26430,7 +26430,7 @@
   "page": 197,
   "row": 1,
   "with": "新しい「スキル」を……",
-  "en": "Ogami-han, us lot can pick up"
+  "en": "Ogami-han, we can pick up"
  },
  {
   "id": "arm9:1ab270",
@@ -26446,7 +26446,7 @@
   "page": 201,
   "row": 2,
   "with": "ひらめいたスキルの効果は",
-  "en": "just have a word with us lot..."
+  "en": "just have a word with us..."
  },
  {
   "id": "arm9:1ab2a4",
@@ -27682,14 +27682,14 @@
   "id": "arm9:1ad8cc",
   "jp": "%sッス。",
   "page": 225,
-  "en": "Here's %s, boss. Come again,",
-  "text": "Here's %s, boss. Come again, y'hear?"
+  "en": "Here's %s, boss. Come again",
+  "text": "Here's %s, boss. Come again anytime!"
  },
  {
   "id": "arm9:1ad8d8",
   "jp": "またヨロシクッス。",
   "page": 225,
-  "en": "y'hear?"
+  "en": "anytime!"
  },
  {
   "id": "arm9:1ad8ec",

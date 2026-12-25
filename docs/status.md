@@ -9,9 +9,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase 6:** 15,498 units translated in 93 batches (`tools/batches.py`); 16 graphics groups redrawn or kept
   (`docs/re/graphics.md`, `tools/gfx.py`, words in `gfx/*.tsv`); word puzzles rebuilt in English and played once in s076;
   menu windows grow to their text; Kotodama tags are drawn at their English width (`docs/re/text.md` §English on top of
-  the engine). Every batch reviewed; every chapter read by the story reviewer, those with issues up to four times
-  (`work/qa/story/reports*`, verdicts beside them). Editing any English makes that chapter's verdict stale: read the
-  change, write a new verdict, run `tools/translated.py`. `batches.py fix` copies English to lines with the same Japanese
+  the engine). Every batch reviewed; every chapter passed by the story reviewer as it stands
+  (`work/qa/story/reports`, verdicts beside them; older rounds in `archive/`). Editing any English makes that chapter's
+  verdict stale: run `tools/review.py --story`, which reviews the changed chapters and writes the verdicts (never by
+  hand), settle its Minor findings in `docs/polish.md`, then run `tools/translated.py`. `batches.py fix` copies English to lines with the same Japanese
   and speaker and prints each copy: read them, a reply can be wrong in the other scene.
 - **Next:** phase 7 (`tools/romdiff`-style check of writes outside allowed ranges, one-command check; `docs/polish.md`
   is already ticked), then the emulator tour of phase 8.

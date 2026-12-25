@@ -238,6 +238,18 @@ def mask(text, name_size):
     return im
 
 
+def tall_mask(text):
+    """Tiny5 as high as Jersey 10 and narrower: the capitals' 5 rows doubled; the dot and tail rows stay single, so that
+    all 12 rows and an outline fit a 14-row plate."""
+    ink = mask(text, SMALL)
+    w = ink.width
+    im = Image.new("L", (w, 12))
+    im.paste(ink.crop((0, 0, w, 1)), (0, 0))
+    im.paste(ink.crop((0, 1, w, 6)).resize((w, 10), Image.NEAREST), (0, 1))
+    im.paste(ink.crop((0, 6, w, 7)), (0, 11))
+    return im
+
+
 def letter(im, xy, ink, top, bottom, edge):
     """Paste the ink mask at xy: vertical blend from colour top to bottom, 1 px outline in edge."""
     big = Image.new("L", im.size)

@@ -228,7 +228,8 @@
   "jp": "お礼にウチの新発明……",
   "page": 17,
   "speaker": "c13",
-  "en": "As a thank-you, my new invention..."
+  "en": "As a thank-you, here's my new[n]invention...",
+  "text": "As a thank-you, here's my new invention..."
  },
  {
   "id": "ov15:003490",
@@ -283,15 +284,15 @@
   "jp": "なんや、冷たいなぁ。そないな",
   "page": 22,
   "speaker": "c13",
-  "en": "Aw, that's cold. Keep talking like that,",
-  "text": "Aw, that's cold. Keep talking like that, and my new invention..."
+  "en": "Aw, that's cold. Keep that up, and",
+  "text": "Aw, that's cold. Keep that up, and here comes my new invention..."
  },
  {
   "id": "ov15:00351c",
   "jp": "こと言うと、ウチの新発明……",
   "page": 22,
   "speaker": "c13",
-  "en": "and my new invention..."
+  "en": "here comes my new invention..."
  },
  {
   "id": "ov15:00353c",
@@ -360,15 +361,15 @@
   "jp": "そないなことばっか言っとると",
   "page": 29,
   "speaker": "c13",
-  "en": "Keep on saying things like that, and",
-  "text": "Keep on saying things like that, and my new invention..."
+  "en": "Keep saying that, and here comes my",
+  "text": "Keep saying that, and here comes my new invention..."
  },
  {
   "id": "ov15:003600",
   "jp": "ウチの新発明……",
   "page": 29,
   "speaker": "c13",
-  "en": "my new invention..."
+  "en": "new invention..."
  },
  {
   "id": "ov15:003614",

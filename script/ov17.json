@@ -27,14 +27,14 @@
   "page": 3,
   "speaker": "c14",
   "en": "Oh, Sumire-san is heeere. I thought",
-  "text": "Oh, Sumire-san is heeere. I thought she was a company directeee!"
+  "text": "Oh, Sumire-san is heeere. I thought she was a company directee!"
  },
  {
   "id": "ov17:0026cc",
   "jp": "取り締まられ役のはずで～す！",
   "page": 3,
   "speaker": "c14",
-  "en": "she was a company directeee!"
+  "en": "she was a company directee!"
  },
  {
   "id": "ov17:0026ec",
@@ -176,15 +176,15 @@
   "jp": "老化を遅らせる効果がある……",
   "page": 13,
   "speaker": "c29",
-  "en": "It has the effect of slowing down",
-  "text": "It has the effect of slowing down aging... That's it, isn't it?"
+  "en": "So it slows down aging... That's what",
+  "text": "So it slows down aging... That's what you mean, isn't it?"
  },
  {
   "id": "ov17:0028d0",
   "jp": "そういうことね。",
   "page": 13,
   "speaker": "c29",
-  "en": "aging... That's it, isn't it?"
+  "en": "you mean, isn't it?"
  },
  {
   "id": "ov17:0028e4",
@@ -609,15 +609,15 @@
   "jp": "『生命の霊薬』の加工方法が",
   "page": 44,
   "speaker": "c27",
-  "en": "The way to process the Elixir of Life",
-  "text": "The way to process the Elixir of Life may be written on it."
+  "en": "How to refine the Elixir of Life may be",
+  "text": "How to refine the Elixir of Life may be written on it."
  },
  {
   "id": "ov17:002ef8",
   "jp": "記されている可能性がある。",
   "page": 44,
   "speaker": "c27",
-  "en": "may be written on it."
+  "en": "written on it."
  },
  {
   "id": "ov17:002f14",
@@ -669,15 +669,15 @@
   "jp": "そうですね。",
   "page": 48,
   "speaker": "c1",
-  "en": "You're right, sir. All right, then",
-  "text": "You're right, sir. All right, then everyone..."
+  "en": "You're right, sir. All right, everyone...",
+  "text": "You're right, sir. All right, everyone..."
  },
  {
   "id": "ov17:002fd0",
   "jp": "よし、それでは各自……",
   "page": 48,
   "speaker": "c1",
-  "en": "everyone..."
+  "en": " "
  },
  {
   "id": "ov17:002fe8",
@@ -795,14 +795,14 @@
   "page": 59,
   "speaker": "c129",
   "en": "My big brother said no... and he ran",
-  "text": "My big brother said no... and he ran away inside!"
+  "text": "My big brother said no... and he ran off inside!"
  },
  {
   "id": "ov17:003164",
   "jp": "中に入っていっちゃったの！",
   "page": 59,
   "speaker": "c129",
-  "en": "away inside!"
+  "en": "off inside!"
  },
  {
   "id": "ov17:003180",
@@ -890,8 +890,8 @@
   "jp": "神のために奉仕できるのです。",
   "page": 66,
   "speaker": "c28",
-  "en": "You may be of service to God. Hand",
-  "text": "You may be of service to God. Hand that over quietly."
+  "en": "You can be of service to God. Hand",
+  "text": "You can be of service to God. Hand that over quietly."
  },
  {
   "id": "ov17:0032b8",
@@ -1295,8 +1295,8 @@
   "jp": "『生命の霊薬』はもらった。",
   "page": 99,
   "speaker": "c99",
-  "en": "We have the Elixir of Life. Won't you",
-  "text": "We have the Elixir of Life. Won't you go home quietly?"
+  "en": "The Elixir of Life is ours. Would you",
+  "text": "The Elixir of Life is ours. Would you go home quietly?"
  },
  {
   "id": "ov17:00377c",
@@ -1339,8 +1339,8 @@
   "jp": "……！",
   "page": 103,
   "speaker": "c99",
-  "en": "...! Th-That's...",
-  "text": "...! Th-That's..."
+  "en": "...! Th-That is...",
+  "text": "...! Th-That is..."
  },
  {
   "id": "ov17:00381c",
@@ -1457,7 +1457,7 @@
   "jp": "……信念のためだ。",
   "page": 113,
   "speaker": "c1",
-  "en": "...My convictions."
+  "en": "...For my convictions."
  },
  {
   "id": "ov17:003978",
@@ -2072,8 +2072,8 @@
   "jp": "そ、そんな……",
   "page": 173,
   "speaker": "c127",
-  "en": "N-No... You did this... for me...",
-  "text": "N-No... You did this... for me..."
+  "en": "N-No... You took that... for me...",
+  "text": "N-No... You took that... for me..."
  },
  {
   "id": "ov17:00407c",
@@ -2117,8 +2117,8 @@
   "jp": "約束通り、『生命の霊薬』は",
   "page": 176,
   "speaker": "c28",
-  "en": "As promised, I shall take the Elixir of",
-  "text": "As promised, I shall take the Elixir of Life."
+  "en": "As agreed, I shall take the Elixir of",
+  "text": "As agreed, I shall take the Elixir of Life."
  },
  {
   "id": "ov17:004114",

@@ -1,10 +1,12 @@
 """Independent review of pairs files or story chapters by the review agent (docs/decisions.md), several at a time.
 
     python -X utf8 tools/review.py work/review/b015.txt ...           -> work/review/b015.md
-    python -X utf8 tools/review.py --story work/qa/story/chapters/x.txt ... --out work/qa/story/reports
+    python -X utf8 tools/review.py --story       every chapter without a current passing verdict -> work/qa/story/reports,
+                                                 its verdict, and its Minor findings into docs/polish.md
 
 The agent only reads its prompt: brief, style reference, glossary, (story: synopsis) and the file. A file whose prompt
 is unchanged since its last report is skipped. Exit 1 if a report is missing or doesn't state the file's entry count.
+Story verdicts come only from here: tools/translated.py fails a chapter whose report was written for other text.
 """
 import argparse
 import hashlib
@@ -17,6 +19,9 @@ from pathlib import Path
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parent.parent
+STORY = ROOT / "work/qa/story"
+GATE = Path(SKILL) / "scripts/qa_gate.py"
+MARK = "the text to review =====\n"
 AGENT = "antigravity:gemini-4-neon-high"
 RULES = """
 Everything you need is in this message; don't open files or run commands. Reply with the report only, in the format of
@@ -30,7 +35,7 @@ def prompt(file, story):
     names = ["docs/story-reviewer-brief.md", "docs/synopsis_hub.md", "docs/synopsis.md"] if story else ["docs/reviewer-brief.md"]
     names += ["docs/style-reference.md", "docs/word-puzzles.md", "glossary.md"]
     parts = [f"===== {n} =====\n{(ROOT / n).read_text(encoding='utf-8')}" for n in names]
-    return "\n\n".join([RULES, *parts, f"===== {file.name}: the text to review =====\n{file.read_text(encoding='utf-8')}"])
+    return "\n\n".join([RULES, *parts, f"===== {file.name}: {MARK}{file.read_text(encoding='utf-8')}"])
 
 
 def review(file, out, story):
@@ -57,17 +62,55 @@ def review(file, out, story):
     return f"{file.stem}: FAILED {why}"
 
 
+def run(*args):
+    return subprocess.run([sys.executable, "-X", "utf8", *map(str, args)], cwd=ROOT).returncode
+
+
+def refresh():
+    """Chapter files and manifest from today's script/: a chapter whose text changed loses its verdict."""
+    return run("tools/batches.py", "chapters") or run(GATE, "init", STORY / "manifest.tsv", STORY / "chapters", "--glob", "*.txt")
+
+
+def reviewed(chapter):
+    """The chapter's report was written for exactly this text, and its verdict is the one the report gives."""
+    try:
+        sent = (STORY / f"reports/{chapter.stem}.md.prompt.md").read_text(encoding="utf-8").split(MARK)[-1]
+        said = (STORY / f"reports/{chapter.stem}.md").read_text(encoding="utf-8").split("### Assessment")[-1]
+        verdict = (STORY / f"verdicts/{chapter.stem}.tsv").read_text(encoding="utf-8").split("\t")[1]
+    except (OSError, IndexError):
+        return False
+    lines = [[ln for ln in t.splitlines() if ln.strip()] for t in (sent, chapter.read_text(encoding="utf-8"))]
+    return lines[0] == lines[1] and verdict == "ok" and said.strip(" \n`*").lower().startswith("ok")
+
+
+def story(jobs):
+    if refresh():
+        return 1
+    files = [f for f in (STORY / "chapters").glob("*.txt") if not reviewed(f)]
+    files.sort(key=lambda f: -f.stat().st_size)  # the longest reviews first, so none is left running alone at the end
+    out = STORY / "reports"
+    out.mkdir(parents=True, exist_ok=True)
+    with ThreadPoolExecutor(jobs) as pool:
+        failed = 0
+        for f, line in zip(files, pool.map(lambda f: review(f, out, True), files)):
+            print(line, flush=True)
+            failed |= "FAILED" in line or run(GATE, "verdict", out / f"{f.stem}.md", STORY / f"verdicts/{f.stem}.tsv",
+                                              "--polish", "docs/polish.md")
+    return failed
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("files", nargs="+", type=Path)
+    ap.add_argument("files", nargs="*", type=Path)
     ap.add_argument("--story", action="store_true")
-    ap.add_argument("--out", type=Path)
-    ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--jobs", type=int, default=6)
     a = ap.parse_args()
-    if a.out:
-        a.out.mkdir(parents=True, exist_ok=True)
+    if a.story == bool(a.files):
+        ap.error("give pairs files, or --story alone")
+    if a.story:
+        return story(a.jobs)
     with ThreadPoolExecutor(a.jobs) as pool:
-        lines = list(pool.map(lambda f: review(f, a.out or f.parent, a.story), a.files))
+        lines = list(pool.map(lambda f: review(f, f.parent, False), a.files))
     print("\n".join(lines))
     return any("FAILED" in ln for ln in lines)
 

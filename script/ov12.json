@@ -384,15 +384,15 @@
   "jp": "やっぱり、自分の部屋が。",
   "page": 31,
   "speaker": "c1",
-  "en": "Sure enough, my own room really is",
-  "text": "Sure enough, my own room really is the most relaxing..."
+  "en": "My own room really is the most",
+  "text": "My own room really is the most relaxing, after all..."
  },
  {
   "id": "ov12:0018c0",
   "jp": "一番おちつくなあ……",
   "page": 31,
   "speaker": "c1",
-  "en": "the most relaxing..."
+  "en": "relaxing, after all..."
  },
  {
   "id": "ov12:0018d8",
@@ -415,14 +415,14 @@
   "page": 33,
   "speaker": "c1",
   "en": "The sender is... my sister Futaba!?",
-  "text": "The sender is... my sister Futaba!? She even sends them to Paris..."
+  "text": "The sender is... my sister Futaba!? She even sent one to Paris..."
  },
  {
   "id": "ov12:001920",
   "jp": "巴里にまで送ってくるとは……",
   "page": 33,
   "speaker": "c1",
-  "en": "She even sends them to Paris..."
+  "en": "She even sent one to Paris..."
  },
  {
   "id": "ov12:001940",
@@ -931,15 +931,15 @@
   "jp": "やあ、エリカくん……",
   "page": 75,
   "speaker": "c1",
-  "en": "Hello, Erica-kun... So this is where you",
-  "text": "Hello, Erica-kun... So this is where you were."
+  "en": "Hello, Erica-kun... So you came to this",
+  "text": "Hello, Erica-kun... So you came to this room."
  },
  {
   "id": "ov12:001fd8",
   "jp": "この部屋に来ていたのか。",
   "page": 75,
   "speaker": "c1",
-  "en": "were."
+  "en": "room."
  },
  {
   "id": "ov12:001ff4",
@@ -1021,15 +1021,15 @@
   "jp": "ハイ！　それじゃ大神さん、",
   "page": 81,
   "speaker": "c16",
-  "en": "Yes! Well then, Ogami-san, please",
-  "text": "Yes! Well then, Ogami-san, please excuse me!"
+  "en": "Yes! Well then, Ogami-san, I'll be going!",
+  "text": "Yes! Well then, Ogami-san, I'll be going!"
  },
  {
   "id": "ov12:0020f8",
   "jp": "わたしは失礼しますね。",
   "page": 81,
   "speaker": "c16",
-  "en": "excuse me!"
+  "en": " "
  },
  {
   "id": "ov12:002110",
@@ -1306,15 +1306,15 @@
   "jp": "あれは……だれだろう？",
   "page": 109,
   "speaker": "c1",
-  "en": "Who... is that? Okay, I'll give them a",
-  "text": "Who... is that? Okay, I'll give them a loud shout."
+  "en": "Who... is that? Okay, I'll call out loudly.",
+  "text": "Who... is that? Okay, I'll call out loudly."
  },
  {
   "id": "ov12:002458",
   "jp": "よし、大声で呼んでみよう。",
   "page": 109,
   "speaker": "c1",
-  "en": "loud shout."
+  "en": " "
  },
  {
   "id": "ov12:002474",

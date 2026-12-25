@@ -330,7 +330,7 @@
   "page": 48,
   "row": 1,
   "with": "それがわからないんだ……!?",
-  "en": "So why is it that you"
+  "en": "How come you"
  },
  {
   "id": "ov32:000eb4",
@@ -447,14 +447,14 @@
   "id": "ov32:001034",
   "jp": "どうして、あなたにはそれが",
   "page": 75,
-  "en": "So why is it that you don't",
-  "text": "So why is it that you don't understaaand it...!?"
+  "en": "Why is it that you don't understaaand",
+  "text": "Why is it that you don't understaaand it...!?"
  },
  {
   "id": "ov32:001050",
   "jp": "わからないんですかぁ……!?",
   "page": 75,
-  "en": "understaaand it...!?"
+  "en": "it...!?"
  },
  {
   "id": "ov32:00106c",
@@ -588,7 +588,7 @@
   "page": 91,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": "Why, you... You meant to use Jeanne"
+  "en": "This guy... He meant to use Jeanne"
  },
  {
   "id": "ov32:001260",
@@ -699,7 +699,7 @@
   "page": 110,
   "row": 2,
   "with": "まさか……ジャンヌを最初から",
-  "en": "right from the very start...?"
+  "en": "all along...?"
  },
  {
   "id": "ov32:001414",
@@ -739,6 +739,6 @@
   "page": 122,
   "row": 2,
   "with": "ジル・ド・レイ……",
-  "en": "I will never, ever forgive you!"
+  "en": "You, I will never, ever forgive!"
  }
 ]

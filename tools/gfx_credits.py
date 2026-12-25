@@ -3,10 +3,12 @@
 A roll is the container's pictures stacked into one 256 px wide column; lines cross the joins, so it is drawn whole and
 cut up again. Palettes and tile counts stay; tiles are re-deduplicated with flips, as the originals are.
 """
+import itertools
 import re
 import struct
 
-from PIL import Image, ImageDraw
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
 
 import gfx
 
@@ -99,41 +101,74 @@ def small_mask(text):
     return im
 
 
-def draw(im, lines, outline, tight=False):
-    """Replace each line of `im` with its row (English, layout); "=" keeps the original. `tight` moves lines onto the
-    tile grid, for pictures with little tile room."""
+def place(im, top, en, layout):
+    """[(x, y, ink, colour)] of one line's texts where its layout wants them."""
+    out, end = [], 0
+    for text, how in zip(en.split("|"), layout.split(), strict=True):
+        how, _, at = how.partition("@")
+        colour, small = PINK if "p" in how else WHITE, "s" in how
+        how = how.rstrip("ps")
+        ink = small_mask(text) if small else gfx.mask(text, gfx.BIG)
+        n =int(how[1:]) if how[1:] else im.width // 2
+        x = n if how[0] == "l" else n - ink.width if how[0] == "r" else n - ink.width // 2
+        x = max(1, min(x, im.width - ink.width - 1))
+        assert end <= x and ink.width <= im.width - 2, f"{text}: overlaps or too wide"
+        end = x + ink.width + 2
+        out.append((x, int(at) if at else top + 1 if small else max(0, top - 1), ink, colour))
+    return out
+
+
+def cleared(im, lines, bg):
+    """(`im` without the lines that have English, [(top row, line)] of those)."""
     found = bands(im)
     assert len(found) == len(lines), (len(found), len(lines), lines[0])
-    out = im.copy()
-    bg = KEY if outline else (0, 0, 0)
-    for (top, bottom), (en, layout) in zip(found, lines):
-        if en != "=":  # the originals' own outline reaches a pixel or two past the bright rows
+    out, todo = im.copy(), []
+    for (top, bottom), line in zip(found, lines):
+        if line[0] != "=":  # the originals' own outline reaches a pixel or two past the bright rows
             out.paste(bg, (0, max(0, top - 2), im.width, min(im.height, bottom + 2)))
-    for (top, _), (en, layout) in zip(found, lines):
-        if en == "=":
-            continue
-        end = 0
-        for text, how in zip(en.split("|"), layout.split(), strict=True):
-            how, _, at = how.partition("@")
-            colour, small = PINK if "p" in how else WHITE, "s" in how
-            how = how.rstrip("ps")
-            ink = small_mask(text) if small else gfx.mask(text, gfx.BIG)
-            n = int(how[1:]) if how[1:] else im.width // 2
-            x = n if how[0] == "l" else n - ink.width if how[0] == "r" else n - ink.width // 2
-            x = max(1, min(x, im.width - ink.width - 1))
-            assert end <= x and ink.width <= im.width - 2, f"{text}: overlaps or too wide"
-            end = x + ink.width + 2
-            y = top + 1 if small else max(0, top - 1)
-            if tight:  # keep each line, outline and all, on as few tiles as it can
-                y = (top + 3) // 8 * 8 + (1 if small else 2)
-                if outline:
-                    x = (x + 2) // 8 * 8 + 1
-                    x = x - 8 if x + ink.width >= im.width else x
-            y = int(at) if at else y
-            if outline:
-                gfx.letter(out, (x, y), ink, colour, colour, (0, 0, 0))
-            else:
-                out.paste(colour, (x, y), ink)
+            todo.append((top, line))
+    return out, todo
+
+
+def draw_roll(im, lines, tight):
+    """Each line of `im` in English; "=" keeps the original. `tight` moves lines onto the tile grid: fewer tiles."""
+    out, todo = cleared(im, lines, (0, 0, 0))
+    for top, (en, layout) in todo:
+        for (x, y, ink, colour), how in zip(place(im, top, en, layout), layout.split()):
+            if tight and "@" not in how:
+                y = (top + 3) // 8 * 8 + (1 if "s" in how else 2)
+            out.paste(colour, (x, y), ink)
+    return out
+
+
+def touched(texts, size):
+    """How many tiles the outlined texts cover."""
+    big = Image.new("L", size)
+    for x, y, ink, _ in texts:
+        big.paste(ink, (x, y))
+    a = np.asarray(big.filter(ImageFilter.MaxFilter(3)))
+    return int(a.reshape(size[1] // 8, 8, size[0] // 8, 8).any(axis=(1, 3)).sum())
+
+
+def draw_overlay(im, lines, weight):
+    """Each line in English with a 1 px outline, near its original place; the higher `weight`, the further it moves to
+    save tiles. Outlines stay in the picture and 3 rows or more lie between two lines' ink; None if that can't be had."""
+    out, todo = cleared(im, lines, KEY)
+    low = 1
+    for top, (en, layout) in todo:
+        texts = place(im, top, en, layout)
+        first = min(y + ink.getbbox()[1] for _, y, ink, _ in texts)
+        last = max(y + ink.getbbox()[3] for _, y, ink, _ in texts)
+        moves = [(dx, dy) for dx in range(-3, 4) for dy in range(-4, 5)
+                 if first + dy >= low and last + dy <= im.height - 1
+                 and all(1 <= x + dx <= im.width - ink.width - 1 for x, _, ink, _ in texts)]
+        if not moves:
+            return None
+        moved = {m: [(x + m[0], y + m[1], ink, colour) for x, y, ink, colour in texts] for m in moves}
+        best = min(moves, key=lambda m: weight * touched(moved[m], im.size) + 3 * abs(m[0]) + abs(m[1]))  # off centre shows
+        for x, y, ink, colour in moved[best]:
+            gfx.letter(out, (x, y), ink, colour, colour, (0, 0, 0))
+        low = last + best[1] + 3
     return out
 
 
@@ -174,20 +209,23 @@ def edits(read):
         for k in ks:
             im, lines = read_picture(b, k, 22), rows[f"{file}:{k}"]
             small = [(en, " ".join(w.rstrip("s") + "s" for w in lay.split())) for en, lay in lines]
-            # out of tiles: first move onto the tile grid, then the whole picture in the small font
-            for rows_, tight in ((lines, False), (lines, True), (small, False), (small, True)):
+            # out of tiles: move the lines further; then the whole picture in the small font
+            for rows_, weight in itertools.product((lines, small), (0, .1, .2, .5, 1, 2, 99)):
+                drawn = draw_overlay(im, rows_, weight)
                 try:
-                    write_picture(new, b, k, draw(im, rows_, True, tight))
-                    break
+                    if drawn:
+                        write_picture(new, b, k, drawn)
+                        break
                 except AssertionError:
-                    if rows_ is small and tight:
-                        raise
+                    pass
+            else:
+                raise AssertionError(f"{file}:{k}: no layout fits its tiles")
         out[file] = bytes(new)
     for file, count in ROLLS.items():
         b = read(file)
         whole, heights = roll(b, count)
         for tight in (False, True):
-            drawn, new, y = draw(whole, rows[str(file)], False, tight), bytearray(b), 0
+            drawn, new, y = draw_roll(whole, rows[str(file)], tight), bytearray(b), 0
             try:
                 for k, h in enumerate(heights):
                     part = drawn.crop((0, y, 256, y + h))

@@ -1,10 +1,25 @@
 # Polish list
 
-Minor findings put off to phase 7; that phase's check fails while a line is unticked.
+Minor findings of the reviewers. `tools/review.py --story` adds them as `- [ ]`; the phase 6 and 7 checks fail while a
+line is unticked. Settled ones are summed up per round; wordings that are final are in `glossary.md` (Decisions).
 
-- [x] Story pass, Minor findings: each was applied or declined during phase 6; none was put off. Declined for good:
-  "EXP" -> "Experience" (window width), "Kana" -> "Katakana" (the keyboard's label), "plating" -> "coating" for メッキ,
-  "Cleared the ... basement!" (reads better than the dungeon's name), and rewordings that a later round took back.
-- [x] Story pass, declined Important findings: ov03:0027ac names Ogami on both routes because the Japanese does;
-  ov32:001240 "Why, you... You meant to use Jeanne" keeps "you" because the shared second row speaks to Gilles;
-  ov26:006d18 (Jeanne's soft laugh) was flagged in every wording tried, "Ah... haha..." is the ruling.
+- [x] Story pass, rounds 1-4: each Minor was applied or declined. Declined: "EXP" -> "Experience" (window width), "Kana"
+  -> "Katakana" (the keyboard's label), "plating" -> "coating" for メッキ, "Cleared the ... basement!" (reads better than
+  the dungeon's name), and rewordings that a later round took back.
+- [x] Story pass, round 5 (all 39 chapters): 78 applied. Declined: no room in the box for ov01:0069f4, ov31:0057fc,
+  ov31:005b0c, ov32:000c84, citr:04613 04639 04665 04691, citr:06647, arm9:1a7295; ov14:006fa4 "N-Not good" is stiffer
+  than "O-Oh no"; campdata:00542's second colour tag has no effect on screen and the lint wants the original's count.
+- [x] Story pass, round 6 (the 37 changed chapters): 47 of 53 applied. Declined: campdata:00542 again; ov14:0067c8 keeps
+  "swords" (Ogami fights with two); ov33:007568 ", right?" (だろう？); ov24:005198 "him" (Ogami is the subject of the scene);
+  ov15:003478 (its own round 5 wording taken back); ov06:0026bc (そ、それは…… is that stammer).
+- [x] Story pass, round 7 (the 23 changed chapters): 18 of 23 applied. Declined: ov21:0040d0 "Haaah" (はあ is a sigh);
+  ov19:0033d8 (それって…… leads into the joke branch as well); ov28:003b40 (round 6's own wording); ov10:001ffc (vowel
+  count); ov32:001204 "fiend" (外道: here it is an insult, not the monster family).
+- [x] Story pass, round 8 (the 12 changed chapters, all `ok`): 9 of 17 applied. Declined: arm9:18a034 and arm9:18a174
+  "Reckon" (round 6 called that a drawl), arm9:18ab9c, ov31:00543c and ov03:003260 (stretched vowels), ov04:00273c,
+  ov04:0034f4, ov25:00337c: a matter of taste, each fits its voice row.
+- [x] Story pass, round 9 (5 changed chapters, all `ok`): 2 of 3 applied. Declined: ov21:004380 (no room in the box).
+- [x] Story pass, round 10 (ov21 alone, `ok`): 1 of 2 applied. Declined: ov21:0030fc keeps the lawyer's formal
+  introduction.
+- [x] Story pass, round 11 (ov21 alone, `ok`): both declined. ov21:0030fc again; ov21:005894 "strap yourself to
+  something" is what 体を固定して says.

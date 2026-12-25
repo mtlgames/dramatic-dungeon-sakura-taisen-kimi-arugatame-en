@@ -844,7 +844,7 @@
   "speaker": "c31",
   "row": 2,
   "with": "大神さん……",
-  "en": "That's enough now."
+  "en": "You can stop now."
  },
  {
   "id": "ov31:004268",
@@ -1841,7 +1841,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": "Kayama-san and I, both of us..."
+  "en": "You and I both, Kayama-san..."
  },
  {
   "id": "ov31:004f70",
@@ -2386,15 +2386,15 @@
   "jp": "わ、わかったんだ……",
   "page": 344,
   "speaker": "c36",
-  "en": "S-So you get it now... Then why don't",
-  "text": "S-So you get it now... Then why don't you hurry up and go...?"
+  "en": "O-Oh, \"all right\"...? Then why don't you",
+  "text": "O-Oh, \"all right\"...? Then why don't you hurry up and go...?"
  },
  {
   "id": "ov31:0055f8",
   "jp": "じゃあ、早く行けば……？",
   "page": 344,
   "speaker": "c36",
-  "en": "you hurry up and go...?"
+  "en": "hurry up and go...?"
  },
  {
   "id": "ov31:005614",
@@ -2574,7 +2574,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to live on with you, Tsubaki-chan"
+  "en": "want to live with you, Tsubaki-chan."
  },
  {
   "id": "ov31:005818",
@@ -2824,7 +2824,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without you, Tsubaki-chan"
+  "en": "Without you here, Tsubaki-chan..."
  },
  {
   "id": "ov31:005b28",
@@ -3045,7 +3045,7 @@
   "speaker": "c31",
   "row": 2,
   "with": "あの……本当に、",
-  "en": "thanks a lot..."
+  "en": "thanks so much..."
  },
  {
   "id": "ov31:005df0",
@@ -3088,15 +3088,15 @@
   "jp": "ありがとうございましたぁ！",
   "page": 513,
   "speaker": "c34",
-  "en": "Thank you sooo much! That's our",
-  "text": "Thank you sooo much! That's our Ogami-san! Woo-woo!"
+  "en": "Thank you sooo much! Way to go!",
+  "text": "Thank you sooo much! Way to go! Woo-woo!"
  },
  {
   "id": "ov31:005e8c",
   "jp": "さすがですね、ヒューヒュー！",
   "page": 513,
   "speaker": "c34",
-  "en": "Ogami-san! Woo-woo!"
+  "en": "Woo-woo!"
  },
  {
   "id": "ov31:005eac",
@@ -3245,7 +3245,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ここは危ない……",
-  "en": "We'd better hurry on!"
+  "en": "Let's hurry on!"
  },
  {
   "id": "ov31:006074",
@@ -3375,7 +3375,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ええ……絶対ですよ。",
-  "en": "Now, let's be on our way!"
+  "en": "Now, let's get going!"
  },
  {
   "id": "ov31:0061b8",

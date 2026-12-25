@@ -3645,15 +3645,15 @@
   "jp": "……言うべき事が無ければ、",
   "page": 287,
   "speaker": "c28",
-  "en": "...If you have nothing worth saying,",
-  "text": "...If you have nothing worth saying, then please take your leave."
+  "en": "...If you have nothing to say, then",
+  "text": "...If you have nothing to say, then please take your leave."
  },
  {
   "id": "ov14:006e24",
   "jp": "これでお引き取りください。",
   "page": 287,
   "speaker": "c28",
-  "en": "then please take your leave."
+  "en": "please take your leave."
  },
  {
   "id": "ov14:006e40",
@@ -3936,8 +3936,8 @@
   "jp": "『生命の霊薬』と言ったな……",
   "page": 309,
   "speaker": "c1",
-  "en": "She said Elixir of Life... What could",
-  "text": "She said Elixir of Life... What could that be...?"
+  "en": "She said \"Elixir of Life\"... What could",
+  "text": "She said \"Elixir of Life\"... What could that be...?"
  },
  {
   "id": "ov14:0071b4",

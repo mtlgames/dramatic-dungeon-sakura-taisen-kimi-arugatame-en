@@ -27,7 +27,8 @@ or another group's files; don't run the build, an emulator or git. Edit .py and 
 
 ## Style
 - Match the original's colour, gradient, outline and position. Full words, no abbreviations. Small letters must sit on the
-  font's own grid: `gfx.BIG` (Jersey 10, 10 px capitals) and `gfx.SMALL` (Tiny5, 5 px capitals), also at whole multiples.
+  font's own grid: `gfx.BIG` (Jersey 10, 10 px capitals) and `gfx.SMALL` (Tiny5, 5 px capitals), also at whole multiples; `gfx.tall_mask`
+  is Tiny5 at 10 px capitals in 12 rows.
   Another font only from Google Fonts' OFL set, saved under `fonts/` with its licence as `<Name>-OFL.txt`; report it.
 - Over artwork, fill the removed Japanese from the pixels around it (inpaint), never with a flat box, unless the original
   has a flat box there.

@@ -475,22 +475,22 @@
   "jp": "はい、わかりました！",
   "page": 35,
   "speaker": "c2",
-  "en": "Yes, I understand!"
+  "en": "Yes, I've got it!"
  },
  {
   "id": "ov25:00298c",
   "jp": "よし、二人とも……",
   "page": 36,
   "speaker": "c121",
-  "en": "All right, both of you... I'm damn well",
-  "text": "All right, both of you... I'm damn well counting on you!"
+  "en": "All right, both of you... I'm counting on",
+  "text": "All right, both of you... I'm counting on you!"
  },
  {
   "id": "ov25:0029a0",
   "jp": "しっかり頼んだぞ！",
   "page": 36,
   "speaker": "c121",
-  "en": "counting on you!"
+  "en": "you!"
  },
  {
   "id": "ov25:0029b4",
@@ -1281,20 +1281,20 @@
   "id": "ov25:0033c4",
   "jp": "すごい霊力を感じるよ……",
   "page": 98,
-  "en": "Iris feels amazing spirit power..."
+  "en": "Iris feels so much spirit power..."
  },
  {
   "id": "ov25:0033e0",
   "jp": "なんや……",
   "page": 99,
-  "en": "What's this...? I'm sensing a ton of",
-  "text": "What's this...? I'm sensing a ton of spirit power..."
+  "en": "What's this...? I'm feelin' a ton of spirit",
+  "text": "What's this...? I'm feelin' a ton of spirit power..."
  },
  {
   "id": "ov25:0033ec",
   "jp": "えらい霊力を感じるで……",
   "page": 99,
-  "en": "spirit power..."
+  "en": "power..."
  },
  {
   "id": "ov25:003408",
@@ -1495,13 +1495,13 @@
   "jp": "了解……！",
   "page": 118,
   "en": "Understood...!",
-  "text": "Understood...![n]Okaaay!"
+  "text": "Understood...![n]Gotcha!"
  },
  {
   "id": "ov25:0036b8",
   "jp": "りょーかい！",
   "page": 118,
-  "en": "Okaaay!"
+  "en": "Gotcha!"
  },
  {
   "id": "ov25:0036c8",
@@ -1714,13 +1714,13 @@
   "jp": "了解……！",
   "page": 138,
   "en": "Understood...!",
-  "text": "Understood...![n]Okaaay!"
+  "text": "Understood...![n]Gotcha!"
  },
  {
   "id": "ov25:003978",
   "jp": "りょーかい！",
   "page": 138,
-  "en": "Okaaay!"
+  "en": "Gotcha!"
  },
  {
   "id": "ov25:003988",
@@ -2026,8 +2026,8 @@
   "jp": "ジャン……ヌ……",
   "page": 168,
   "speaker": "c99",
-  "en": "Jean... ne... Stop... this...",
-  "text": "Jean... ne... Stop... this..."
+  "en": "Jean...ne... Stop... this...",
+  "text": "Jean...ne... Stop... this..."
  },
  {
   "id": "ov25:003d5c",
@@ -2150,8 +2150,8 @@
   "id": "ov25:003edc",
   "jp": "……もういい。",
   "page": 180,
-  "en": "...That's enough. Stay there and rest",
-  "text": "...That's enough. Stay there and rest quietly."
+  "en": "...It's all right. Stay there and rest",
+  "text": "...It's all right. Stay there and rest quietly."
  },
  {
   "id": "ov25:003eec",
@@ -2228,14 +2228,14 @@
   "page": 187,
   "speaker": "c99",
   "en": "free from... God's chains... from the",
-  "text": "free from... God's chains... from the spell... that binds her..."
+  "text": "free from... God's chains... from the curse... that binds her..."
  },
  {
   "id": "ov25:004020",
   "jp": "解き放って……やってくれ……",
   "page": 187,
   "speaker": "c99",
-  "en": "spell... that binds her..."
+  "en": "curse... that binds her..."
  },
  {
   "id": "ov25:004040",

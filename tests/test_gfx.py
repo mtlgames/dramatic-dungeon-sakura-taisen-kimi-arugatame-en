@@ -7,6 +7,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import boxgate
 import gfx
+import gfx_credits
 import gfx_lips
 
 pytestmark = pytest.mark.skipif(not (gfx.ROOT / "work/unpacked/cpk").exists(), reason="dump not unpacked")
@@ -33,6 +34,16 @@ def test_texture():
     pal = f.with_suffix(".ntfp").read_bytes()
     im = gfx.texture(f.read_bytes(), pal, 64)
     assert gfx.texture(gfx.put_texture(pal, im), pal, 64).tobytes() == im.tobytes()
+
+
+def test_credit_overlays():
+    """Outlines lie inside the picture and don't touch the next line's."""
+    new = gfx_credits.edits(gfx.unpacked)
+    for file, ks in gfx_credits.OVERLAYS.items():
+        for k in ks:
+            rows = gfx_credits.bands(gfx_credits.read_picture(new[file], k, 22))
+            assert rows[0][0] >= 1 and rows[-1][1] <= 63, (file, k)
+            assert all(b[0] - a[1] >= 3 for a, b in zip(rows, rows[1:])), (file, k)
 
 
 def test_word_puzzles():

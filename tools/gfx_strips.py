@@ -21,14 +21,14 @@ def words(im, pal, x0, x, text, end=None):
         new.paste((*pal[colour], 255), (x0, y, im.width, y + 1))
     lines = text.split("|")
     for n, line in enumerate(lines):
-        font, tall, y = (gfx.SMALL, 1, 1 + 7 * n) if len(lines) > 1 else (gfx.BIG, 1, 2)
-        if len(lines) == 1 and x + gfx.mask(line, font).width >= end:
-            font, tall = gfx.SMALL, 2  # Tiny5 at double height: as tall as Jersey 10, narrower
-        ink = gfx.mask(line, font)
-        ink = ink.resize((ink.width, ink.height * tall), Image.NEAREST)
+        ink = gfx.mask(line, gfx.SMALL if len(lines) > 1 else gfx.BIG)
+        if len(lines) == 1 and x + ink.width >= end:
+            ink = gfx.tall_mask(line)
+        _, top, _, bottom = ink.getbbox()
+        y = 7 * n if len(lines) > 1 else min(2 - top, 13 - bottom)
         assert x + ink.width < end, f"too wide: {line}"
-        top = gfx.mask("H", font).getbbox()[1] * tall  # y is where the capitals start
-        gfx.letter(new, (x, y - top), ink, pal[FILL], pal[SHADE], pal[EDGE])
+        assert y + top >= 1 and y + bottom <= 13, f"outline cut off or on the underline: {line}"
+        gfx.letter(new, (x, y), ink, pal[FILL], pal[SHADE], pal[EDGE])
     return new
 
 

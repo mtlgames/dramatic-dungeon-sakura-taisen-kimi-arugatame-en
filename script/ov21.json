@@ -155,14 +155,14 @@
   "page": 11,
   "speaker": "c26",
   "en": "The mayor wasn't feeling well, so we",
-  "text": "The mayor wasn't feeling well, so we sent him to a hospital."
+  "text": "The mayor wasn't feeling well, so we sent him to the hospital."
  },
  {
   "id": "ov21:002b44",
   "jp": "ことで病院にお送りしました。",
   "page": 11,
   "speaker": "c26",
-  "en": "sent him to a hospital."
+  "en": "sent him to the hospital."
  },
  {
   "id": "ov21:002b64",
@@ -939,30 +939,30 @@
   "jp": "　同時にその文は、すべての",
   "page": 66,
   "speaker": "c22",
-  "en": "At the same time, its text is said to be",
-  "text": "At the same time, its text is said to be what all alchemists seek..."
+  "en": "The text is also said to give every",
+  "text": "The text is also said to give every alchemist a cipher for..."
  },
  {
   "id": "ov21:0035cc",
   "jp": "　錬金術師たちが求める……",
   "page": 66,
   "speaker": "c22",
-  "en": "what all alchemists seek..."
+  "en": "alchemist a cipher for..."
  },
  {
   "id": "ov21:0035e8",
   "jp": "　究極の秘宝の錬成方法の",
   "page": 67,
   "speaker": "c22",
-  "en": "a cipher for making the ultimate",
-  "text": "a cipher for making the ultimate treasure,\" huh."
+  "en": "making the ultimate treasure they all",
+  "text": "making the ultimate treasure they all seek,\" huh."
  },
  {
   "id": "ov21:003604",
   "jp": "　暗号とも言われている」か。",
   "page": 67,
   "speaker": "c22",
-  "en": "treasure,\" huh."
+  "en": "seek,\" huh."
  },
  {
   "id": "ov21:003624",
@@ -1149,14 +1149,14 @@
   "page": 81,
   "speaker": "c1",
   "en": "Come to think of it, I haven't",
-  "text": "Come to think of it, I haven't introduced you to the Star Division."
+  "text": "Come to think of it, I haven't introduced them to the Star Division."
  },
  {
   "id": "ov21:0038cc",
   "jp": "まだ紹介していなかったな。",
   "page": 81,
   "speaker": "c1",
-  "en": "introduced you to the Star Division."
+  "en": "introduced them to the Star Division."
  },
  {
   "id": "ov21:0038e8",
@@ -2655,8 +2655,8 @@
   "jp": "ところで……",
   "page": 204,
   "speaker": "c24",
-  "en": "By the way... if you don't mind, what is",
-  "text": "By the way... if you don't mind, what is rafute?"
+  "en": "By the way... if I may ask, what is",
+  "text": "By the way... if I may ask, what is rafute?"
  },
  {
   "id": "ov21:004b70",
@@ -3257,8 +3257,8 @@
   "jp": "さらに、巴里の方角から",
   "page": 251,
   "speaker": "c36",
-  "en": "Multiple spirit power readings, too,",
-  "text": "Multiple spirit power readings, too, closing in from Paris...!!"
+  "en": "And multiple spirit power readings",
+  "text": "And multiple spirit power readings closing in from Paris...!!"
  },
  {
   "id": "ov21:005380",
@@ -3482,7 +3482,7 @@
   "jp": "もう……ダメなのか……",
   "page": 267,
   "speaker": "c2",
-  "en": "Is it... all over..."
+  "en": "Is it... all over...?"
  },
  {
   "id": "ov21:005694",

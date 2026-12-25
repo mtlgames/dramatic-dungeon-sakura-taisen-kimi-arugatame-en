@@ -153,15 +153,15 @@
   "jp": "はい……氷にはさまれて、",
   "page": 16,
   "speaker": "c16",
-  "en": "Yes... It's only that the ice got me,",
-  "text": "Yes... It's only that the ice got me, and now my foot won't come out..."
+  "en": "Yes... My foot is just caught in the",
+  "text": "Yes... My foot is just caught in the ice and won't come out..."
  },
  {
   "id": "ov29:001dc4",
   "jp": "足が抜けないだけですから……",
   "page": 16,
   "speaker": "c16",
-  "en": "and now my foot won't come out..."
+  "en": "ice and won't come out..."
  },
  {
   "id": "ov29:001de4",
@@ -264,8 +264,8 @@
   "jp": "待っていてくれ……",
   "page": 29,
   "speaker": "c1",
-  "en": "Hold on... I'll break the ice right now!",
-  "text": "Hold on... I'll break the ice right now!"
+  "en": "Hold on... I'll break this ice right now!",
+  "text": "Hold on... I'll break this ice right now!"
  },
  {
   "id": "ov29:001f38",
@@ -279,7 +279,7 @@
   "jp": "くそっ！",
   "page": 30,
   "speaker": "c1",
-  "en": "Blast it!"
+  "en": "Damn it!"
  },
  {
   "id": "ov29:001f60",

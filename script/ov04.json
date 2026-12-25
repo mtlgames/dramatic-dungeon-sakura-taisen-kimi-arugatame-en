@@ -239,15 +239,15 @@
   "jp": "ああ、見まわりの途中か……",
   "page": 22,
   "speaker": "c11",
-  "en": "Oh, you're in the middle of your",
-  "text": "Oh, you're in the middle of your patrol... Join me next time, then!"
+  "en": "Oh, in the middle of patrol, huh... Come",
+  "text": "Oh, in the middle of patrol, huh... Come along next time, ya hear!"
  },
  {
   "id": "ov04:002030",
   "jp": "また今度つきあってくれよ！",
   "page": 22,
   "speaker": "c11",
-  "en": "patrol... Join me next time, then!"
+  "en": "along next time, ya hear!"
  },
  {
   "id": "ov04:00204c",
@@ -1256,15 +1256,15 @@
   "jp": "だれかいるのかな……？",
   "page": 118,
   "speaker": "c1",
-  "en": "Is somebody there...? Okay, I'll give",
-  "text": "Is somebody there...? Okay, I'll give them a loud shout."
+  "en": "Is somebody there...? Okay, I'll try",
+  "text": "Is somebody there...? Okay, I'll try calling out loudly."
  },
  {
   "id": "ov04:002d64",
   "jp": "よし、大声で呼んでみよう。",
   "page": 118,
   "speaker": "c1",
-  "en": "them a loud shout."
+  "en": "calling out loudly."
  },
  {
   "id": "ov04:002d80",
@@ -1739,8 +1739,8 @@
   "jp": "舞台にいると集中できるんだ。",
   "page": 156,
   "speaker": "c11",
-  "en": "I can really focus on the stage. Let's",
-  "text": "I can really focus on the stage. Let's spar again sometime, Captain!"
+  "en": "Being on stage helps me focus. Let's",
+  "text": "Being on stage helps me focus. Let's spar again sometime, Captain!"
  },
  {
   "id": "ov04:00334c",
@@ -1900,14 +1900,14 @@
   "page": 169,
   "speaker": "c13",
   "en": "I was looking out at the seats, y'see.",
-  "text": "I was looking out at the seats, y'see. 'Course, they're all empty now..."
+  "text": "I was looking out at the seats, y'see. Though they're all empty now..."
  },
  {
   "id": "ov04:003548",
   "jp": "いまは誰もおらへんけど……",
   "page": 169,
   "speaker": "c13",
-  "en": "'Course, they're all empty now..."
+  "en": "Though they're all empty now..."
  },
  {
   "id": "ov04:003564",
@@ -1986,15 +1986,15 @@
   "jp": "さすがは隊長さんでーす！",
   "page": 176,
   "speaker": "c14",
-  "en": "That is our Captain-san! Do you see",
-  "text": "That is our Captain-san! Do you see through everythiiing?"
+  "en": "That is our Captain-san! Can you see",
+  "text": "That is our Captain-san! Can you see everythiiing?"
  },
  {
   "id": "ov04:00364c",
   "jp": "なんでもお見通しですかー？",
   "page": 176,
   "speaker": "c14",
-  "en": "through everythiiing?"
+  "en": "everythiiing?"
  },
  {
   "id": "ov04:003668",
@@ -2373,7 +2373,7 @@
   "speaker": "c31",
   "row": 2,
   "with": "あら、大神さん……",
-  "en": "There'll be rumors about us, y'know?"
+  "en": "People will talk about us, you know?"
  },
  {
   "id": "ov04:003b4c",

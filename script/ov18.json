@@ -234,15 +234,15 @@
   "jp": "な、なにしに来たんだろう、",
   "page": 19,
   "speaker": "c2",
-  "en": "Wh-What did he come here for, I",
-  "text": "Wh-What did he come here for, I wonder? Kayama-san..."
+  "en": "Wh-What on earth did Kayama-san",
+  "text": "Wh-What on earth did Kayama-san come here for...?"
  },
  {
   "id": "ov18:0031e0",
   "jp": "加山さん……",
   "page": 19,
   "speaker": "c2",
-  "en": "wonder? Kayama-san..."
+  "en": "come here for...?"
  },
  {
   "id": "ov18:0031f0",
@@ -733,7 +733,7 @@
   "jp": "いっただきまー……",
   "page": 60,
   "speaker": "c2",
-  "en": "Thank you for the fo--"
+  "en": "Time to dig i--"
  },
  {
   "id": "ov18:0037bc",
@@ -1914,8 +1914,8 @@
   "jp": "あ……ダイアナさん。",
   "page": 153,
   "speaker": "c2",
-  "en": "Oh... Diana-san. Why mustn't I?",
-  "text": "Oh... Diana-san. Why mustn't I?"
+  "en": "Oh... Diana-san. Why shouldn't I?",
+  "text": "Oh... Diana-san. Why shouldn't I?"
  },
  {
   "id": "ov18:004638",
@@ -2166,7 +2166,7 @@
   "jp": "……わかりました。",
   "page": 189,
   "speaker": "c24",
-  "en": "...I see."
+  "en": "...I know what they are now."
  },
  {
   "id": "ov18:004944",
@@ -2270,8 +2270,8 @@
   "jp": "ふふふ……",
   "page": 197,
   "speaker": "c24",
-  "en": "Hehehe... Thank you very much.",
-  "text": "Hehehe... Thank you very much."
+  "en": "Hehe... Thank you very much.",
+  "text": "Hehe... Thank you very much."
  },
  {
   "id": "ov18:004a6c",
