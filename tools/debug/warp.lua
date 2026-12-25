@@ -61,7 +61,8 @@ end
 
 -- String viewer: --var "VIEW='ov14:2280160,citr:12,camp:3,arm9:217e198'" shows those ids, in order and looping, in
 -- place of the dialogue lines of the warped scene (use with SCENE=s050 and --mash 40). id = ovNN:/arm9:<RAM address,
--- hex> or citr:/camp:<table index>, read from work/unpacked (tools/unpack.py).
+-- hex> or citr:/camp:<table index>, read from work/unpacked (tools/unpack.py): the Japanese, whatever the build says.
+-- hex:<bytes> shows any text: python tools/debug/view.py "English line" ... prints them encoded (textfmt.encode).
 local SHOW_LINE = 0x20e5ac4        -- show_line(r0 = SJIS string): one dialogue box line
 local BUF, SLOTS = 0x23C0000, 16   -- scratch RAM above the game's heap use; ring so a drawing line isn't overwritten
 local function u32(s, i)
@@ -71,6 +72,7 @@ end
 local function read_id(id)
   local src, num = id:match("^(%w+):(%x+)$")
   if not src then error("warp.lua: bad string id " .. id) end
+  if src == "hex" then return (num:gsub("%x%x", function(h) return string.char(tonumber(h, 16)) end)) end
   local file = ({ citr = "fs/text/CITR.DAT", camp = "fs/text/CAMPDATA.DAT" })[src] or (src .. ".bin")
   local f = assert(io.open(ROOT .. "work/unpacked/" .. file, "rb"))
   local data = f:read("*a"); f:close()
@@ -96,8 +98,14 @@ if VIEW then
   end)
 end
 
+-- The three books list everything as known: --var BOOK=1 (monster / item "seen" checks return 3)
+local BOOK_CHECKS = { 0x208b4f8, 0x208b4a8, 0x208b664 }
+
 local last
 L.on_frame(function(n)
+  if BOOK and n == 2000 then
+    for _, a in ipairs(BOOK_CHECKS) do memory.writeword(a, 0x2003); memory.writeword(a + 2, 0x4770) end
+  end
   if n == FRAMES then L.log("IDX " .. memory.readbyte(0x220D186)) end  -- the value a new scenes.tsv row needs
   if SCENE_FLAG then
     local ok = warped and memory.readbyte(SCENE_FLAG) == SCENE_VAL

@@ -27,7 +27,7 @@ def main():
     ap.add_argument("--shot-every", type=int, default=60)
     ap.add_argument("--jobs", type=int, default=6)  # emu.py also caps emulators machine-wide
     ap.add_argument("scene", nargs="*")
-    a = ap.parse_args()
+    a = ap.parse_intermixed_args()
 
     def run(s):
         out = Path(a.out) / s

@@ -1,0 +1,49 @@
+# group	wrap	line_max (px)	shot	note
+dialogue	px	196	work/qa/shots/box_dialogue.png	2 lines; 240x64 window, text x 42 beside the portrait (238 without one)
+choice	px	192	work/qa/shots/box_choice.png	1 line; story choice, centred in 192x48
+msg	px	236	work/qa/shots/box_msg.png	2 lines; dungeon message, %s wraps at a space
+voice	px	196	work/qa/shots/box_voice.png	2 lines; ally's line in a dungeon, dialogue box; shot through the string viewer
+box	px	228	work/qa/shots/box_box.png	window fits itself to the text; 240 is the screen less the frame
+button	px	180	work/qa/shots/box_button.png	1 line; fits itself to the text, 16 px button icon in front
+top_name	px	82	work/qa/shots/box_top_name.png	1 line; top screen party list, HP and hunger to its right
+top_stat	px	86	work/qa/shots/box_top_stat.png	1 line; right-aligned after top_name
+top_desc	px	208	work/qa/shots/box_top_desc.png	top screen help text
+profile	px	160	work/qa/shots/box_profile.png	1 line; name, rank, unit and monster habit beside the portrait
+profile_stat	px	76	work/qa/shots/box_profile_stat.png	1 line; monster stats, two columns
+book	px	216	work/qa/shots/box_book.png	1 line; 5 lines a page
+record	px	200	work/qa/shots/box_record.png	1 line; end-of-run record
+record_left	px	96	work/qa/shots/box_record_left.png	1 line
+record_right	px	104	work/qa/shots/box_record_right.png	1 line
+place	px	120	work/qa/shots/box_place.png	1 line; dungeon name on the record
+save_warning	px	232	work/qa/shots/box_save_warning.png	1 line; opened by calling 0x2086AB8
+help_chapter	px	140	work/qa/shots/box_help_chapter.png	1 line; after "%2d."
+help_title	px	184	work/qa/shots/box_help_title.png	1 line
+help_page	px	200	work/qa/shots/box_help_page.png	1 line; 8 lines a page
+item_name	px	124	work/qa/shots/box_item_name.png	1 line; item book list, after the icon
+item_desc	px	208	work/qa/shots/box_item_desc.png	item window 216, top screen 208
+item_effect	px	176	work/qa/shots/box_item_effect.png	1 line; second page of the item window, after the icon
+effect_icon	px	36	work/qa/shots/box_effect_icon.png	1 line; coloured tag, next tag 36 px on
+effect_label	px	28	work/qa/shots/box_effect_label.png	1 line; the first tag is at x 36
+insert_word	px	48	work/qa/shots/box_insert_word.png	1 line; put into another line
+msg_name	px	124	work/qa/shots/box_msg_name.png	1 line; monster book list, after the icon
+keyboard	px	44	work/qa/shots/box_keyboard.png	1 line; password keyboard's tabs, 45 px apart
+key_ok	px	24	work/qa/shots/box_keyboard.png	1 line; at the window's right edge
+pause	px	64	work/qa/shots/box_pause.png	1 line; dungeon pause list
+verb	px	40	work/qa/shots/box_verb.png	1 line; item command window; 6 bytes in the table
+debug	px	184	work/qa/shots/box_debug.png	leftover debug menus, never shown to a player
+w40	px	40	work/qa/shots/box_w40.png	1 line
+w48	px	48	work/qa/shots/box_w48.png	1 line
+w56	px	56	work/qa/shots/box_w56.png	1 line
+w64	px	66	work/qa/shots/box_w64.png	1 line
+w72	px	72	work/qa/shots/box_w72.png	1 line
+w96	px	96	work/qa/shots/box_w96.png	1 line
+w112	px	112	work/qa/shots/box_w112.png	1 line
+w120	px	120	work/qa/shots/box_w120.png	1 line; opened by calling 0x207A464
+w128	px	128	work/qa/shots/box_w128.png	1 line
+w144	px	144	work/qa/shots/box_w144.png	x
+w152	px	152	work/qa/shots/box_w152.png	x
+w160	px	160	work/qa/shots/box_w160.png	x
+w176	px	176	work/qa/shots/box_w176.png	x
+w184	px	184	work/qa/shots/box_w184.png	x
+w196	px	196	work/qa/shots/box_w196.png	1 line
+w200	px	200	work/qa/shots/box_w200.png	x

@@ -4,4 +4,9 @@
 - scripts/cpk.py: `rebuild_itoc` assumes the ITOC sits before the content and dies (`assert b''`) on a CPK with it after (fixed in the repo copy `tools/cpk.py` only).
 - emulator-qa.md: a first boot without a save stops at a "save formatted" box that only takes A, so `emu.py --selfcheck` fails with its default Start; use `--mash-key a`.
 - emulator-qa.md: DeSmuME's Lua runs from another folder: a warp script must prefix repo paths with `ROOT` (a relative `L.load_route` exits 2).
+- pipeline.md §Marker: a VWF that patches only the advance keeps the engine's fixed-cell edge test, so a narrow last letter (". ! ]") at the box edge is dropped; end every width-stress line in a narrow glyph to see it.
+- pipeline.md §Marker: scan the marker build's draw log for kana/kanji: whatever is left is a string the extractor missed (here one 装備 in an inline table) or data.
+- pipeline.md §Width gate: story choices often share the extractor's "dialogue" kind; take them from the calls that set them. This game finds the picked choice by comparing texts, so both copies need the same English.
+- emulator-qa.md §Debug tool: a string viewer that reads the unpacked dump can't show a build's text; let it take raw bytes too.
+- platform-nds.md: a CRI CPK in a DS game may take entries stored uncompressed (seen here for all 508), so no CRILAYLA compressor.
 - SKILL.md ground rules: private-use characters (U+E000..) typed into a Write/Edit body are silently dropped, leaving e.g. a regex range as a bare `-`; write them as `\ue000` escapes and check with `ascii()`.

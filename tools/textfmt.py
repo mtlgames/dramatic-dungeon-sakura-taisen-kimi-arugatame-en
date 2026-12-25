@@ -140,7 +140,7 @@ def arm9_slots(d):
     for i in range(37):
         yield 0x18B7F8 + 36 * i, 16
     # command verbs: [u8 kind][name], each record padded to 4 bytes
-    o = 0x1A71EC
+    o = 0x1A71E4
     while o < 0x1A72A4:
         end = d.index(b"\0", o + 1)
         size = (end + 1 - o + 3) & ~3

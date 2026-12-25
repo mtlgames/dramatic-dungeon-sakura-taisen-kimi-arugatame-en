@@ -4,8 +4,8 @@
 
 | Format | Layout | State |
 |---|---|---|
-| `cpk/faCpkData.cpk` | CRI CPK, ITOC only, ITOC after the content (1616 ids; `tools/cpk.py`); 1042 are ADX audio | verified (`tests/test_identity.py`: repack is byte-identical, a resized entry reads back with the parser; not yet in game) |
-| CPK compressed entries (508) | CRILAYLA with the 8-byte magic zeroed (`tools/crilayla.py`) | verified (output sizes, images render). A compressor is needed to put edits back |
+| `cpk/faCpkData.cpk` | CRI CPK, ITOC only, ITOC after the content (1616 ids; `tools/cpk.py`); 1042 are ADX audio | verified (`tests/test_identity.py`: repack is byte-identical, a resized entry reads back with the parser; in game: all 508 compressed entries stored plain, ROM 74 MB, title, story, dungeon and menu look the same) |
+| CPK compressed entries (508) | CRILAYLA with the 8-byte magic zeroed (`tools/crilayla.py`) | verified (output sizes, images render). Edits go back uncompressed: no compressor needed |
 | `CLUT`/`CHAR`/`END ` blocks (`.bin`, CPK) | BGR555 palette from +8 to `CHAR`; u32 after `CHAR` = tiles<<4 \| 2; 8bpp tiles, 4bpp with a 16-colour palette | verified by rendering; map width is not stored there (sheets guess 32 tiles, so wide art looks sheared) |
 | CPK containers (`00 00 NN 00` header) | pack of `CLUT` blocks and `RECN`/`RGCN`/`RLCN` sprite sets | header not reversed; members found by magic |
 | CPK raw pairs | 512-byte palette, next id 8bpp 256-wide bitmap | verified by rendering |

@@ -10,7 +10,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Extract:  `python -X utf8 tools/extract.py`   -> `script/*.json` from the dump; keeps `en` (`docs/re/text.md`)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/sakura-kimi-arugatame_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 5000 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene; `docs/re/scripts.md`)
 - Scenes:   `python -X utf8 tools/debug/regen.py` (every scene from a cold boot -> `work/states/`, ~10 min)
-- Strings:  warp with `--var "SCENE='s050'" --var "VIEW='citr:100,ov14:22801c8'" --mash 40` (ids: warp.lua header)
+- Strings:  warp with `--var "SCENE='s050'" --var "VIEW='citr:100,ov14:22801c8'" --mash 40` (ids: warp.lua header; English: `tools/debug/view.py`); `--var BOOK=1` fills the three books
+- Boxes:    `python -X utf8 tools/boxgate.py` (width gate: `docs/boxes.tsv`; `--groups` lists them). Marker build: `tools/build.py --marker`, `tools/debug/tour.py`, then `tools/boxlog.py LOGDIR... --check` and `tools/debug/marker_left.py LOGDIR...` (`docs/re/text.md` §Boxes)
 - Release:  `python -X utf8 tools/release.py` (from phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

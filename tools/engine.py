@@ -23,7 +23,10 @@ PATCHES = [
                                 "2078641c20380c214843034989684018c07a2d18704700bfc40b1d02"),
     (0x201EBA6, "ad1d641c", "fff741fb"),                          # measure: bl 201E22C instead of 6 px
     (0x1FF8112, "1822996e2420", "9a6e118b0398407a0918908c40189084c046"),  # draw: x += spacing + advance
-    (0x2022142, "2028", "7f28"),                                  # automatic line break: at our space
+    # glyph blit's right-edge test: an ASCII cell may start up to 2 px before the edge (was 6: a final "." or "!" was
+    # dropped); blank columns past the edge aren't written. Needs the text itself to fit (boxgate.py).
+    (0x201E6CC, "0199002912db0c99ca00191c521a009991420bdc", "019a002a12db0c9ad200521a043bc0469a420bdb"),
+    (0x2022142, "2028", "7f28"),                                # automatic line break: at our space
     (0x2022294, "2028", "7f28"),
 ]
 # Menu code sizes windows and centres text as strlen * 6 px. CELLS returns the drawn width in 6 px cells instead

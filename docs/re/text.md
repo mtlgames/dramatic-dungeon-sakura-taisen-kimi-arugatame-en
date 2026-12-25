@@ -13,7 +13,7 @@ Shift-JIS (cp932), NUL-terminated. CITR also holds ASCII names ("Ichiro Ogami");
 | overlays 1-34 (all load at 0x227C3C0, uncompressed) | Thumb code with u32 absolute pointers (literal pools, tables) to strings in the same overlay | story / event scripts, one string per box line | verified (extraction + coverage test) |
 | `arm9.bin` 0x150000-0x1B0000 | u32 absolute pointers | menus, dungeon messages, items | verified (coverage test) |
 | `arm9.bin` 0x18B7F8 | 37 records of 36 bytes, name in 16 bytes at +0 | character / object names | field size is a guess from the zero fill |
-| `arm9.bin` 0x1A71EC-0x1A72A4 | `[u8 kind][name]` padded to 4 | command verbs | guess: how code walks it is unknown |
+| `arm9.bin` 0x1A71E4-0x1A72A4 | `[u8 kind][name]` padded to 4 (all 8 bytes) | item command verbs | verified (drawn in the item command window); how code walks it is unknown |
 | overlays 35-37, CPK, other NitroFS files | - | no kana runs (CPK entries scanned decompressed) | verified by scan |
 
 ## Extraction (`tools/extract.py` -> `script/<source>.json`, codec and locations in `tools/textfmt.py`)
@@ -35,14 +35,36 @@ Unpointed Japanese listed in `NOT_SCRIPT` in the test. Eight of them are 8-chara
 
 ## Fonts (`font/`)
 - `LD937714.dat`: 1885 records of 2-byte SJIS code + 18 bytes = 12x12 1bpp (verified count and codes). No ASCII codes.
-- `LD937742.dat`: 95 records of 2-byte code + 10 bytes = 8x10 1bpp, bit 0 leftmost (guess, from rendering 3 glyphs):
-  full-width symbols, digits, letters.
+- `LD937742.dat`: 95 records of 2-byte SJIS code + 9 bytes of 6x12 1bpp (bit 0 leftmost) + a spare byte: the game's
+  half-width symbols, digits, letters. ASCII text is drawn from it (verified: engine patches and torture line).
 - `font_color.bin`: a CLUT block.
-- English needs half-width / VWF drawing; the draw routine is not found yet (phase 5).
 
-## Free space (guess, nothing trap-tested)
-- ARM9 has no zero run of 2000 bytes or more.
-- The ROM and NitroFS files can grow.
-- Longer strings: repoint u32 pointers. Story overlays can grow only if nothing sits above the largest one
-  (ov33, ends 0x2284740 + bss); check where the heap starts. Fallback: an autoload block at the arena start
-  (platform-nds notes).
+## Engine (`tools/engine.py`; verified in game on the marker build, all 160 scenes)
+- 7 text layers of 0x54 bytes at 0x21D0BE0: +0x18 spacing, +0x1A line pitch, +0x1C/+0x1E size in tiles, +0x20/+0x22
+  start x/y, +0x24/+0x26 current x/y, +0x38 speed.
+- `draw_string(layer, str)` 0x201DBE4 -> ITCM renderer 0x1FF8010 -> glyph lookup 0x201E20C (ASCII) / 0x201E838 (SJIS,
+  12 px) -> blit 0x201E6A4. `measure(w*, h*, fmt, ...)` 0x201E8B0. 14 call sites draw all text (`tools/debug/drawlog.lua`
+  logs each as `DRAW caller layer x,y WxH frame bytes`).
+- Patched: ASCII advances by the width in the font's spare byte (draw, measure, window sizing and centring); digits and
+  0x20 stay 6 px for number columns; our space is 0x7F, 4 px (`insert.to_game`); a line may end on the window's edge.
+- Text wider than its window doesn't stop at the edge: dungeon messages wrap at a space, elsewhere glyphs are dropped, and
+  one cut by the edge reappears at the left. The width gate must stay green.
+- Windows: `new(w)` 0x20206A4, `pos` 0x2020814, `size` 0x202085C (negative = n x 12 / n x 16 px), `org` 0x20208F8,
+  `text(w, fmt, ...)` 0x2020AD8, `item(w, row, fmt, ...)` 0x2020BEC, `draw(w)` 0x2020D00. Boxes that fit themselves to
+  the text: 0x203B164, 0x203B170, 0x203B17C, 0x203B250, button 0x203B2F4.
+- Story: `show_line(str)` 0x20E5AC4; `set_choice(n, str)` 0x20E639C; `chosen_is(str)` 0x20E64E0 compares the picked
+  choice with str **by content, over str's length**: a choice and its copy need the same English, and no choice may start
+  with the whole text of another one of its question. The gate checks the first rule.
+
+## Boxes (`docs/boxes.tsv`, `tools/text_groups.tsv`, `tools/boxgate.py`)
+- 48 groups; the px are the window less the text's x. Each full-width line was drawn to its last character in game, except
+  `item_effect`, `verb`, `save_warning`, `w120`, `effect_icon`, `keyboard`, `key_ok`, `button`, `w196` (window size and
+  shot only, or before the edge fix).
+- `voice` lines go through the dungeon message function (0x20854B0, 0x209503C, 0x20A4CE8): read from code, not seen in play.
+- Item effects: pointers 0x19E8EC-0x19EAB8 = text, 0x19EAB8-0x19EC84 = coloured tag (1-3 kanji, 36 px).
+- `debug` strings are leftover debug menus.
+
+## Room for longer text
+- Freed Japanese is reused first. Overlays may grow 0x4000 past 0x2284760 (end of the largest); ARM9 text that no longer
+  fits goes into an autoload block at 0x2288760 (up to 0x10000) and the arena start moves past it.
+- Lowest free heap seen: 0x4C948 bytes. CITR/CAMPDATA and the ROM can grow.

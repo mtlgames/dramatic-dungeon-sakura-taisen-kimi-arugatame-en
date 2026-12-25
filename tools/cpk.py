@@ -83,7 +83,7 @@ def _subtable(old, rows):
     return bytes(out)
 
 def rebuild_itoc(f, info, ents, repl):
-    """ITOC-only CPK: replaced files are stored plain (not yet seen read by this game), IDs keep their order and Align,
+    """ITOC-only CPK: replaced files are stored plain (the game reads them: docs/re/files.md), IDs keep their order and Align,
     a size over 0xFFFF moves its row to DataH. The ITOC is before the content or, as in this game, after it."""
     r = info.rows[0]; base, align = r['ItocOffset'], r['Align']
     trailing = base >= r['ContentOffset']

@@ -20,7 +20,7 @@ def is_data(id_):
 
 def px(text, widths):
     """Drawn width of one line of script text: codes 0, full-width 12, ASCII from the font."""
-    text = CODE.sub("", text)
+    text = CODE.sub("", text).replace("[5B]", "[")
     return sum(widths[engine.SPACE if c == " " else c] if " " <= c <= "~" else 12 for c in text)
 
 
