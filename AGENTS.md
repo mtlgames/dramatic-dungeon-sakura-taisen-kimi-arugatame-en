@@ -7,7 +7,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> build/sakura-kimi-arugatame_en.nds (from phase 3; checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/smoke.py`  (cold boot of the build to the title menu, or of the dump while there is no build)
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/sakura-kimi-arugatame_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (from phase 2; scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/sakura-kimi-arugatame_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 5000 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene; `docs/re/scripts.md`)
+- Scenes:   `python -X utf8 tools/debug/regen.py` (every scene from a cold boot -> `work/states/`, ~10 min)
+- Strings:  warp with `--var "SCENE='s050'" --var "VIEW='citr:100,ov14:22801c8'" --mash 40` (ids: warp.lua header)
 - Release:  `python -X utf8 tools/release.py` (from phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

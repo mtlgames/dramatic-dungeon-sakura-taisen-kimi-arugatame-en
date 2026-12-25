@@ -12,6 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | [text.md](text.md) | encoding, text sources, pointers, control codes, fonts, free space | formats verified; codes and free space partly guessed |
+| [scripts.md](scripts.md) | scenario table, overlay loader, dialogue call, debug warp and viewer | verified by warps |
 | [files.md](files.md) | CPK, CRILAYLA, graphics formats | verified by rendering |
 | [graphics.md](graphics.md) | graphics-text survey | static sweep done; marker tour later |
 

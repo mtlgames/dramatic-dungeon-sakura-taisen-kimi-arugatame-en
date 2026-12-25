@@ -10,7 +10,7 @@ Shift-JIS (cp932), NUL-terminated. CITR also holds ASCII names ("Ichiro Ogami");
 |---|---|---|---|
 | `text/CAMPDATA.DAT` | u32 offset table (703), then strings | tutorial / help pages | verified (`tests/test_recon.py`) |
 | `text/CITR.DAT` | u32 offset table (7565), then strings | names, profiles, item / monster / skill text | format verified; content sampled |
-| overlays 1-34 (all load at 0x227C3C0, uncompressed) | Thumb code with u32 absolute pointers (literal pools, tables) to strings in the same overlay | story / event scripts, one string per box line | pointer form verified (ov01); script structure not reversed |
+| overlays 1-34 (all load at 0x227C3C0, uncompressed) | Thumb code with u32 absolute pointers (literal pools, tables) to strings in the same overlay | story / event scripts, one string per box line | pointer form verified (ov01); lines go to `show_line` (`scripts.md`) |
 | `arm9.bin` (0x2000000) | u32 absolute pointers | menus, dungeon messages, items (about 5,400 pointed-at strings, some noise) | counted by pointer scan, not read one by one |
 | overlays 35-37 | code | only scan noise and network debug strings seen | guess: no game text |
 
