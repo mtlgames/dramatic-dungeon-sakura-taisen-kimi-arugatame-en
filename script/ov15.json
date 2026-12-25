@@ -34,8 +34,8 @@
   "jp": "『生命の霊薬』……",
   "page": 3,
   "speaker": "c1",
-  "en": "The \"Elixir of Life\"... That's what she",
-  "text": "The \"Elixir of Life\"... That's what she said."
+  "en": "The Elixir of Life... That's what she",
+  "text": "The Elixir of Life... That's what she said."
  },
  {
   "id": "ov15:0031bc",
@@ -79,45 +79,45 @@
   "jp": "『生命の霊薬』……錬金術で",
   "page": 6,
   "speaker": "c29",
-  "en": "The \"Elixir of Life\"... A phantom",
-  "text": "The \"Elixir of Life\"... A phantom medicine, said to be made by alchemy."
+  "en": "The Elixir of Life... A fabled medicine,",
+  "text": "The Elixir of Life... A fabled medicine, said to be made by alchemy."
  },
  {
   "id": "ov15:003258",
   "jp": "生成されたと言われる幻の薬。",
   "page": 6,
   "speaker": "c29",
-  "en": "medicine, said to be made by alchemy."
+  "en": "said to be made by alchemy."
  },
  {
   "id": "ov15:003278",
   "jp": "不老不死の薬とも、死の毒薬",
   "page": 7,
   "speaker": "c29",
-  "en": "Some say it grants eternal youth.",
-  "text": "Some say it grants eternal youth. Others say it's a deadly poison..."
+  "en": "Some say it grants immortality. Others",
+  "text": "Some say it grants immortality. Others say it's a deadly poison..."
  },
  {
   "id": "ov15:003294",
   "jp": "とも言われている……",
   "page": 7,
   "speaker": "c29",
-  "en": "Others say it's a deadly poison..."
+  "en": "say it's a deadly poison..."
  },
  {
   "id": "ov15:0032ac",
   "jp": "ジャンヌ・ダルクと錬金術か。",
   "page": 8,
   "speaker": "c121",
-  "en": "Jeanne d'Arc and alchemy, huh. This is",
-  "text": "Jeanne d'Arc and alchemy, huh. This is starting to smell fishy..."
+  "en": "Jeanne d'Arc and alchemy, huh. Smells",
+  "text": "Jeanne d'Arc and alchemy, huh. Smells like trouble's brewing..."
  },
  {
   "id": "ov15:0032cc",
   "jp": "きなくさくなってきたぜ……",
   "page": 8,
   "speaker": "c121",
-  "en": "starting to smell fishy..."
+  "en": "like trouble's brewing..."
  },
  {
   "id": "ov15:0032e8",
@@ -228,8 +228,7 @@
   "jp": "お礼にウチの新発明……",
   "page": 17,
   "speaker": "c13",
-  "en": "As a thank-you, here's my new[n]invention...",
-  "text": "As a thank-you, here's my new invention..."
+  "en": "As a thank-you, my new invention..."
  },
  {
   "id": "ov15:003490",
@@ -284,8 +283,8 @@
   "jp": "なんや、冷たいなぁ。そないな",
   "page": 22,
   "speaker": "c13",
-  "en": "My, that's cold. Keep talking like that,",
-  "text": "My, that's cold. Keep talking like that, and my new invention..."
+  "en": "Aw, that's cold. Keep talking like that,",
+  "text": "Aw, that's cold. Keep talking like that, and my new invention..."
  },
  {
   "id": "ov15:00351c",
@@ -378,7 +377,7 @@
   "speaker": "c13",
   "row": 2,
   "with": "「薔薇組（ばらぐみ）ロボ」",
-  "en": "I'll treat you to a taste of it, hear?"
+  "en": "I'll give you a taste of it, y'know?"
  },
  {
   "id": "ov15:003628",
@@ -489,15 +488,15 @@
   "jp": "日課になっているとは思うが、",
   "page": 42,
   "speaker": "c121",
-  "en": "I figure it's routine by now, but",
-  "text": "I figure it's routine by now, but \"patrol\" the Imperial Theater too."
+  "en": "It's routine by now, but do your",
+  "text": "It's routine by now, but do your \"patrol\" of the theater too."
  },
  {
   "id": "ov15:00379c",
   "jp": "帝劇の「見まわり」も頼むぜ。",
   "page": 42,
   "speaker": "c121",
-  "en": "\"patrol\" the Imperial Theater too."
+  "en": "\"patrol\" of the theater too."
  },
  {
   "id": "ov15:0037bc",
@@ -653,7 +652,7 @@
   "jp": "えらいすいまへんなあ。",
   "page": 54,
   "speaker": "c13",
-  "en": "I'm awful sorry about this."
+  "en": "I'm so sorry about this."
  },
  {
   "id": "ov15:0039f0",
@@ -864,7 +863,7 @@
   "speaker": "c13",
   "row": 1,
   "with": "今使うたるさかい、よう見とき！",
-  "en": "I'm mighty glad you asked!"
+  "en": "I'm sure glad you asked!"
  },
  {
   "id": "ov15:003cd0",
@@ -912,15 +911,15 @@
   "jp": "……爆発しない？",
   "page": 74,
   "speaker": "c1",
-  "en": "...It won't explode? It's one of",
-  "text": "...It won't explode? It's one of Kohran's new inventions, right...?"
+  "en": "...It won't explode? Kohran, it's your",
+  "text": "...It won't explode? Kohran, it's your new invention, right...?"
  },
  {
   "id": "ov15:003d50",
   "jp": "紅蘭の新しい発明だろ……？",
   "page": 74,
   "speaker": "c1",
-  "en": "Kohran's new inventions, right...?"
+  "en": "new invention, right...?"
  },
  {
   "id": "ov15:003d6c",
@@ -1008,15 +1007,15 @@
   "jp": "いろんな状態異常を、たまに",
   "page": 82,
   "speaker": "c13",
-  "en": "Every now and then, it gives a",
-  "text": "Every now and then, it gives a monster one of all sorts of ailments."
+  "en": "Every now and then, it can hit a",
+  "text": "Every now and then, it can hit a monster with all sorts of ailments."
  },
  {
   "id": "ov15:003e64",
   "jp": "魔物に与えることが出来るんや。",
   "page": 82,
   "speaker": "c13",
-  "en": "monster one of all sorts of ailments."
+  "en": "monster with all sorts of ailments."
  },
  {
   "id": "ov15:003e84",
@@ -1262,15 +1261,15 @@
   "jp": "せや、神崎重工の取締役やろ？",
   "page": 100,
   "speaker": "c13",
-  "en": "Yeah, aren't you a director of Kanzaki",
-  "text": "Yeah, aren't you a director of Kanzaki Heavy Industries? Is this okay?"
+  "en": "Aren't you a Kanzaki Heavy Industries",
+  "text": "Aren't you a Kanzaki Heavy Industries director? Should you be here?"
  },
  {
   "id": "ov15:0041e0",
   "jp": "こんな所におって大丈夫なんか？",
   "page": 100,
   "speaker": "c13",
-  "en": "Heavy Industries? Is this okay?"
+  "en": "director? Should you be here?"
  },
  {
   "id": "ov15:004200",
@@ -1872,15 +1871,15 @@
   "jp": "あ～ら、いたらぬ隊員が",
   "page": 143,
   "speaker": "c9",
-  "en": "Ohhh, do forgive us our inept member",
-  "text": "Ohhh, do forgive us our inept member for causing you such trouble..."
+  "en": "Ohhh, do forgive our inept member for",
+  "text": "Ohhh, do forgive our inept member for causing you such trouble..."
  },
  {
   "id": "ov15:004a18",
   "jp": "ご迷惑をおかけしまして……",
   "page": 143,
   "speaker": "c9",
-  "en": "for causing you such trouble..."
+  "en": "causing you such trouble..."
  },
  {
   "id": "ov15:004a34",
@@ -2326,8 +2325,8 @@
   "jp": "そ、そんな！",
   "page": 177,
   "speaker": "c9",
-  "en": "N-No! Do something about it, will you!?",
-  "text": "N-No! Do something about it, will you!?"
+  "en": "N-No! Do something about it at once!",
+  "text": "N-No! Do something about it at once!"
  },
  {
   "id": "ov15:004fc4",
@@ -2904,7 +2903,7 @@
   "jp": "起こらない……？",
   "page": 226,
   "speaker": "c11",
-  "en": "Happening...?"
+  "en": "...happening...?"
  },
  {
   "id": "ov15:0056ec",

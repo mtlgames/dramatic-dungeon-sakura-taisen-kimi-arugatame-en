@@ -564,7 +564,7 @@
   "id": "campdata:00110",
   "jp": "[c:05]■上画面「パーティー情報」とは　[c:02]",
   "en": "[c:05]Upper Screen: \"Party Information\"[c:02]",
-  "text": "[c:05]Upper Screen: \"Party Information\"[c:02][n][n]See a simple status list of the hero and the allies with you.[n][n]Allies who have lost HP wear a pained look. Be kind and heal them soon."
+  "text": "[c:05]Upper Screen: \"Party Information\"[c:02][n][n]See a simple status list of the hero and the allies with you.[n][n]Allies who have lost HP wear a pained look. Be sure to heal them soon."
  },
  {
   "id": "campdata:00111",
@@ -594,7 +594,7 @@
  {
   "id": "campdata:00116",
   "jp": "な表情をしています。早めに回復を",
-  "en": "look. Be kind and heal them soon."
+  "en": "look. Be sure to heal them soon."
  },
  {
   "id": "campdata:00117",
@@ -794,7 +794,7 @@
   "id": "campdata:00155",
   "jp": "[c:05]■「武器と防具と指輪」について　[c:02]",
   "en": "[c:05]Weapons, Armor and Rings[c:02]",
-  "text": "[c:05]Weapons, Armor and Rings[c:02][n][n][c:03]Weapons and armor[c:02] raise your Attack and Defense when you \"Equip\" them. Some have special effects too.[n][c:03]Rings[c:02] work the effect hidden in them when you \"Equip\" them.[n][c:05]Only the hero can \"Equip\" items."
+  "text": "[c:05]Weapons, Armor and Rings[c:02][n][n][c:03]Weapons and armor[c:02] raise your Attack and Defense when you \"Equip\" them. Some have special effects too.[n][c:03]Rings[c:02] activate their hidden effect when you \"Equip\" them.[n][c:05]Only the hero can \"Equip\" items."
  },
  {
   "id": "campdata:00156",
@@ -819,7 +819,7 @@
  {
   "id": "campdata:00160",
   "jp": "[c:03]指輪[c:02]は「装備」することで、その　",
-  "en": "[c:03]Rings[c:02] work the effect hidden in them"
+  "en": "[c:03]Rings[c:02] activate their hidden effect"
  },
  {
   "id": "campdata:00161",
@@ -1024,7 +1024,7 @@
   "id": "campdata:00200",
   "jp": "[c:05]■「袋」について　　　　　　　　[c:02]",
   "en": "[c:05]Bags[c:02]",
-  "text": "[c:05]Bags[c:02][n][n]Each [c:03]bag[c:02] does something to the items you \"Put In\". A number like [5B]4] is the [c:03]size of the bag[c:02].[n][c:03]- Storage Bag[c:02]: items go in and out[n][c:03]- Identify Bag[c:02]: identifies items[n][c:03]- Recovery Bag[c:02]: add items to heal HP"
+  "text": "[c:05]Bags[c:02][n][n]Each [c:03]bag[c:02] does something to the items you \"Put In\". A number like [5B]4] is the [c:03]size of the bag[c:02].[n][c:03]- Storage Bag[c:02]: store and take items[n][c:03]- Identify Bag[c:02]: identifies items[n][c:03]- Recovery Bag[c:02]: add items to heal HP"
  },
  {
   "id": "campdata:00201",
@@ -1049,7 +1049,7 @@
  {
   "id": "campdata:00205",
   "jp": "[c:03]・保存の袋[c:02]　アイテムを出し入れ可",
-  "en": "[c:03]- Storage Bag[c:02]: items go in and out"
+  "en": "[c:03]- Storage Bag[c:02]: store and take items"
  },
  {
   "id": "campdata:00206",
@@ -1161,8 +1161,8 @@
  {
   "id": "campdata:00227",
   "jp": "[c:05]■水に濡れると？（お弁当、封紙）[c:02]",
-  "en": "[c:05]If They Get Wet? (Bentos, Seals)[c:02]",
-  "text": "[c:05]If They Get Wet? (Bentos, Seals)[c:02][n][n][c:03]Bentos[c:02] dropped in water go [c:03]rotten[c:02]. Better not force yourself to eat one...[n][c:03]Seals[c:02] get [c:03]wet[c:02] and can't be read, but go to the next floor and they dry out and can be read again."
+  "en": "[c:05]If They Get Wet (Bentos, Seals)[c:02]",
+  "text": "[c:05]If They Get Wet (Bentos, Seals)[c:02][n][n][c:03]Bentos[c:02] dropped in water go [c:03]rotten[c:02]. Better not force yourself to eat one...[n][c:03]Seals[c:02] get [c:03]wet[c:02] and can't be read, but go to the next floor and they dry out and can be read again."
  },
  {
   "id": "campdata:00228",
@@ -1208,7 +1208,7 @@
   "id": "campdata:00236",
   "jp": "[c:05]■装備品の強化値について　　　　[c:02]",
   "en": "[c:05]Upgrade Values of Gear[c:02]",
-  "text": "[c:05]Upgrade Values of Gear[c:02][n][n]If you see [c:05]+1[c:02] after the name of a weapon or armor, it's a bargain: it is[n][c:05]1 stronger[c:02] than the usual kind.[n][n]Raise this upgrade value with a[n][c:03]Weapon or Armor Upgrade Seal."
+  "text": "[c:05]Upgrade Values of Gear[c:02][n][n]If you see [c:05]+1[c:02] after the name of a weapon or armor, you're in luck: it is[n][c:05]1 stronger[c:02] than the usual kind.[n][n]Raise this upgrade value with a[n][c:03]Weapon or Armor Upgrade Seal."
  },
  {
   "id": "campdata:00237",
@@ -1223,7 +1223,7 @@
  {
   "id": "campdata:00239",
   "jp": "[c:05]＋１[c:02]と書かれていたら、普通よりも",
-  "en": "weapon or armor, it's a bargain: it is"
+  "en": "weapon or armor, you're in luck: it is"
  },
  {
   "id": "campdata:00240",
@@ -1346,7 +1346,7 @@
   "id": "campdata:00263",
   "jp": "[c:05]■「アイテム合成」とは？　　　　[c:02]",
   "en": "[c:05]What Is Item Synthesis?[c:02]",
-  "text": "[c:05]What Is Item Synthesis?[c:02][n][n]Combine [c:03]weapons[c:02] or [c:03]armor[c:02] that have a [c:05]Kotodama[c:02] to make powerful gear with several Kotodama and all their upgrade values added up.[n]Put [c:03]weapons[c:02] or [c:03]armor[c:02] in a[n][c:05]Synthesis Bag[c:02] and give it a try."
+  "text": "[c:05]What Is Item Synthesis?[c:02][n][n]Synthesize [c:03]weapons[c:02] with weapons, or [c:03]armor[c:02] with armor, to make strong gear with several [c:05]Kotodama[c:02] and combined upgrade values.[n]Put [c:03]weapons[c:02] or [c:03]armor[c:02] in a[n][c:05]Synthesis Bag[c:02] and give it a try."
  },
  {
   "id": "campdata:00264",
@@ -1356,22 +1356,22 @@
  {
   "id": "campdata:00265",
   "jp": "[c:05]言霊[c:02]を持った[c:03]武器同士[c:02]、[c:03]防具同士[c:02]を",
-  "en": "Combine [c:03]weapons[c:02] or [c:03]armor[c:02] that have a"
+  "en": "Synthesize [c:03]weapons[c:02] with weapons, or"
  },
  {
   "id": "campdata:00266",
   "jp": "「合成」すると、複数の言霊を持ち",
-  "en": "[c:05]Kotodama[c:02] to make powerful gear with"
+  "en": "[c:03]armor[c:02] with armor, to make strong gear"
  },
  {
   "id": "campdata:00267",
   "jp": "強化値も合算された強力な装備品を",
-  "en": "several Kotodama and all their upgrade"
+  "en": "with several [c:05]Kotodama[c:02] and combined"
  },
  {
   "id": "campdata:00268",
   "jp": "作ることができます。　　　　　　",
-  "en": "values added up."
+  "en": "upgrade values."
  },
  {
   "id": "campdata:00269",
@@ -1714,7 +1714,7 @@
   "id": "campdata:00335",
   "jp": "[c:05]■仲間の「特殊能力」について　　[c:02]",
   "en": "[c:05]Your Allies' Special Abilities[c:02]",
-  "text": "[c:05]Your Allies' Special Abilities[c:02][n][n]Besides Skills and Special Attacks, allies have [c:05]special abilities[c:02]. For example, [c:03]Sumire[c:02] may strike back when she takes damage, and [c:03]Iris[c:02] can move to any place you like with \"Teleport\" in the ally menu."
+  "text": "[c:05]Your Allies' Special Abilities[c:02][n][n]Besides Skills and Special Attacks, allies have [c:05]special abilities[c:02]. For example, [c:03]Sumire[c:02] may strike back when she takes damage, and with [c:03]Iris[c:02], \"Teleport\" in the ally menu moves you anywhere you like."
  },
  {
   "id": "campdata:00336",
@@ -1739,17 +1739,17 @@
  {
   "id": "campdata:00340",
   "jp": "反撃することがあり、[c:03]アイリス[c:02]なら",
-  "en": "she takes damage, and [c:03]Iris[c:02] can move to"
+  "en": "she takes damage, and with [c:03]Iris[c:02],"
  },
  {
   "id": "campdata:00341",
   "jp": "仲間メニューの「テレポート」で、",
-  "en": "any place you like with \"Teleport\" in"
+  "en": "\"Teleport\" in the ally menu moves you"
  },
  {
   "id": "campdata:00342",
   "jp": "好きな場所に移動できるなどです。",
-  "en": "the ally menu."
+  "en": "anywhere you like."
  },
  {
   "id": "campdata:00343",
@@ -1760,7 +1760,7 @@
   "id": "campdata:00344",
   "jp": "[c:05]■仲間との「協力攻撃」について　[c:02]",
   "en": "[c:05]Team Attacks with Allies[c:02]",
-  "text": "[c:05]Team Attacks with Allies[c:02][n][n]When you attack a monster that another ally nearby can also reach, a [c:05]Team Attack[c:02] may happen and deal tremendous damage. They say it comes more or less often depending on how well the two get along..."
+  "text": "[c:05]Team Attacks with Allies[c:02][n][n]When attacking a monster that a nearby ally can also reach, a [c:05]Team Attack[c:02] may happen and deal tremendous damage. They say it triggers more or less often depending on how well the two get along..."
  },
  {
   "id": "campdata:00345",
@@ -1770,32 +1770,32 @@
  {
   "id": "campdata:00346",
   "jp": "魔物を攻撃する時、近くにいる他の",
-  "en": "When you attack a monster that"
+  "en": "When attacking a monster that a"
  },
  {
   "id": "campdata:00347",
   "jp": "仲間と攻撃範囲が重なっていると、",
-  "en": "another ally nearby can also reach, a"
+  "en": "nearby ally can also reach, a [c:05]Team"
  },
  {
   "id": "campdata:00348",
   "jp": "[c:05]「協力攻撃」[c:02]が発生することがあり",
-  "en": "[c:05]Team Attack[c:02] may happen and deal"
+  "en": "Attack[c:02] may happen and deal"
  },
  {
   "id": "campdata:00349",
   "jp": "絶大なダメージを与えられます。　",
-  "en": "tremendous damage. They say it comes"
+  "en": "tremendous damage. They say it"
  },
  {
   "id": "campdata:00350",
   "jp": "仲間同士の相性で、出やすかったり",
-  "en": "more or less often depending on how"
+  "en": "triggers more or less often depending"
  },
  {
   "id": "campdata:00351",
   "jp": "出にくかったりするとか……　　　",
-  "en": "well the two get along..."
+  "en": "on how well the two get along..."
  },
  {
   "id": "campdata:00352",
@@ -1984,13 +1984,13 @@
  {
   "id": "campdata:00388",
   "jp": "魔物の属性",
-  "en": "Monster Elements"
+  "en": "Monster Types"
  },
  {
   "id": "campdata:00389",
   "jp": "[c:05]■魔物の「属性」について　　　　[c:02]",
-  "en": "[c:05]Monster Elements[c:02]",
-  "text": "[c:05]Monster Elements[c:02][n][n]Most monsters have an [c:05]element[c:02], such as \"Plant\" for trees and grass. Some weapons and armor are[n][c:03]strong against one element[c:02]. Learn the elements of monsters that give you trouble and gain the upper hand."
+  "en": "[c:05]Monster Types[c:02]",
+  "text": "[c:05]Monster Types[c:02][n][n]Most monsters have a [c:05]type[c:02], such as \"Plant\" for trees and grass. Some weapons and armor are[n][c:03]strong against specific types[c:02]. Learn the types of monsters that give you trouble and gain the upper hand."
  },
  {
   "id": "campdata:00390",
@@ -2000,12 +2000,12 @@
  {
   "id": "campdata:00391",
   "jp": "魔物には大抵[c:05]「属性」[c:02]があります。",
-  "en": "Most monsters have an [c:05]element[c:02], such"
+  "en": "Most monsters have a [c:05]type[c:02], such as"
  },
  {
   "id": "campdata:00392",
   "jp": "木や草の魔物なら「植物系」などで",
-  "en": "as \"Plant\" for trees and grass. Some"
+  "en": "\"Plant\" for trees and grass. Some"
  },
  {
   "id": "campdata:00393",
@@ -2015,12 +2015,12 @@
  {
   "id": "campdata:00394",
   "jp": "発揮する武器や防具があります。　",
-  "en": "[c:03]strong against one element[c:02]. Learn the"
+  "en": "[c:03]strong against specific types[c:02]. Learn"
  },
  {
   "id": "campdata:00395",
   "jp": "自分が苦手な魔物の属性を覚えて、",
-  "en": "elements of monsters that give you"
+  "en": "the types of monsters that give you"
  },
  {
   "id": "campdata:00396",
@@ -2404,7 +2404,7 @@
   "id": "campdata:00470",
   "jp": "[c:05]■「混乱」と「乱心」について　　[c:02]",
   "en": "[c:05]Confusion and Frenzy[c:02]",
-  "text": "[c:05]Confusion and Frenzy[c:02][n][n][c:05]Confusion[c:02] keeps you from walking straight, and you attack in random directions too.[n][c:05]Frenzy[c:02] is even worse: you lose control, wander around as you please and even attack your allies."
+  "text": "[c:05]Confusion and Frenzy[c:02][n][n][c:05]Confusion[c:02] keeps you from walking straight, and you attack in random directions too.[n][c:05]Frenzy[c:02] is even worse: you lose control, wander around at random and even attack your allies."
  },
  {
   "id": "campdata:00471",
@@ -2434,12 +2434,12 @@
  {
   "id": "campdata:00476",
   "jp": "となって、好き勝手に歩き回ったり",
-  "en": "control, wander around as you please"
+  "en": "control, wander around at random and"
  },
  {
   "id": "campdata:00477",
   "jp": "仲間を攻撃してしまったりします。",
-  "en": "and even attack your allies."
+  "en": "even attack your allies."
  },
  {
   "id": "campdata:00478",
@@ -2817,8 +2817,8 @@
  {
   "id": "campdata:00551",
   "jp": "[c:05]■Ｒボタンで複数アイテムを選択！[c:02]",
-  "en": "[c:05]Select Many Items with the R Button![c:02]",
-  "text": "[c:05]Select Many Items with the R Button![c:02][n][n]When you [c:03]choose items for a bag[c:02] or[n][c:03]buy and sell items at a shop,[n]do you ever wish you could pick several at once? Use the [c:05]R Button[c:02] to[n][c:03]select them all together[c:02]."
+  "en": "[c:05]Select Multiple Items with R![c:02]",
+  "text": "[c:05]Select Multiple Items with R![c:02][n][n]When you [c:03]put items in a bag[c:02] or[n][c:03]buy and sell items at a shop,[n]do you ever wish you could pick several at once? Use the [c:05]R Button[c:02] to[n][c:03]select them at once[c:02]."
  },
  {
   "id": "campdata:00552",
@@ -2828,7 +2828,7 @@
  {
   "id": "campdata:00553",
   "jp": "[c:03]袋に入れるアイテムを選ぶ場合[c:02]や、",
-  "en": "When you [c:03]choose items for a bag[c:02] or"
+  "en": "When you [c:03]put items in a bag[c:02] or"
  },
  {
   "id": "campdata:00554",
@@ -2848,7 +2848,7 @@
  {
   "id": "campdata:00557",
   "jp": "[c:05]Ｒボタン[c:02]で[c:03]まとめて選択[c:02]することが",
-  "en": "[c:03]select them all together[c:02]."
+  "en": "[c:03]select them at once[c:02]."
  },
  {
   "id": "campdata:00558",
@@ -3048,7 +3048,7 @@
   "id": "campdata:00596",
   "jp": "[c:05]■セーブせずに電源を切ると？　　[c:02]",
   "en": "[c:05]What If You Turn Off Without Saving?[c:02]",
-  "text": "[c:05]What If You Turn Off Without Saving?[c:02][n][n]In a dungeon, [c:05]always[c:02] end the game with \"Save and Quit\" in the stairs menu.[n][c:05]If you turn it off in a dungeon,[n]you are treated as [c:03]having fallen[c:02] there and sent back above ground or elsewhere."
+  "text": "[c:05]What If You Turn Off Without Saving?[c:02][n][n]In a dungeon, [c:05]always[c:02] end the game with \"Save and Quit\" in the stairs menu.[n][c:05]If you power off in a dungeon,[n]you are treated as [c:03]having fallen[c:02] there and sent back to the surface or base."
  },
  {
   "id": "campdata:00597",
@@ -3068,7 +3068,7 @@
  {
   "id": "campdata:00600",
   "jp": "ゲームを終了してください。　　　",
-  "en": "[c:05]If you turn it off in a dungeon,"
+  "en": "[c:05]If you power off in a dungeon,"
  },
  {
   "id": "campdata:00601",
@@ -3078,12 +3078,12 @@
  {
   "id": "campdata:00602",
   "jp": "ダンジョンで[c:03]倒れたことになって[c:02]、",
-  "en": "and sent back above ground or"
+  "en": "and sent back to the surface or base."
  },
  {
   "id": "campdata:00603",
   "jp": "地上などにもどされてしまいます。",
-  "en": "elsewhere."
+  "en": " "
  },
  {
   "id": "campdata:00604",
@@ -3232,7 +3232,7 @@
   "id": "campdata:00632",
   "jp": "[c:05]■「嵐」に注意！　　　　　　　　[c:02]",
   "en": "[c:05]Beware of Storms![c:02]",
-  "text": "[c:05]Beware of Storms![c:02][n][n]If you [c:05]stay on one floor[c:02] of a dungeon too long, a [c:05]storm[c:02] blows. The third storm blows you out of the dungeon, and you are [c:03]treated as fallen[c:02]. When a storm blows, give up exploring that floor and head for the stairs."
+  "text": "[c:05]Beware of Storms![c:02][n][n]If you [c:05]stay on one floor[c:02] of a dungeon too long, a [c:05]storm[c:02] hits. The third storm blows you out of the dungeon, and you are [c:03]treated as fallen[c:02]. When a storm hits, give up exploring that floor and head for the stairs."
  },
  {
   "id": "campdata:00633",
@@ -3247,27 +3247,27 @@
  {
   "id": "campdata:00635",
   "jp": "留まっていると[c:05]「嵐」[c:02]が吹きます。",
-  "en": "too long, a [c:05]storm[c:02] blows. The third"
+  "en": "too long, a [c:05]storm[c:02] hits. The third storm"
  },
  {
   "id": "campdata:00636",
   "jp": "３回目の嵐でダンジョンの外に吹き",
-  "en": "storm blows you out of the dungeon,"
+  "en": "blows you out of the dungeon, and you"
  },
  {
   "id": "campdata:00637",
   "jp": "飛ばされ、[c:03]倒れたことに[c:02]なります。",
-  "en": "and you are [c:03]treated as fallen[c:02]. When a"
+  "en": "are [c:03]treated as fallen[c:02]. When a storm"
  },
  {
   "id": "campdata:00638",
   "jp": "嵐が吹いたら、そのフロアの探索を",
-  "en": "storm blows, give up exploring that"
+  "en": "hits, give up exploring that floor and"
  },
  {
   "id": "campdata:00639",
   "jp": "あきらめ、階段を目指しましょう。",
-  "en": "floor and head for the stairs."
+  "en": "head for the stairs."
  },
  {
   "id": "campdata:00640",
@@ -3324,7 +3324,7 @@
   "id": "campdata:00650",
   "jp": "[c:05]■「霊水」に注意！　　　　　　　[c:02]",
   "en": "[c:05]Beware of Spirit Water![c:02]",
-  "text": "[c:05]Beware of Spirit Water![c:02][n][n]Dungeons have [c:03]puddles[c:02] of [c:05]Spirit Water[c:02], which holds spirit power. Step in one for one of [c:05]many effects[c:02], after which it turns into plain water. Once you get used to them, you may be able to roughly tell them apart by [c:03]color[c:02]."
+  "text": "[c:05]Beware of Spirit Water![c:02][n][n]Dungeons have [c:03]puddles[c:02] of [c:05]Spirit Water[c:02], which holds spirit power. Stepping in one triggers [c:05]various effects[c:02], then turns it into plain water. Once you get used to them, you may be able to roughly tell them apart by [c:03]color[c:02]."
  },
  {
   "id": "campdata:00651",
@@ -3339,17 +3339,17 @@
  {
   "id": "campdata:00653",
   "jp": "霊力を秘めた[c:03]水たまり[c:02]があります。",
-  "en": "which holds spirit power. Step in one"
+  "en": "which holds spirit power. Stepping in"
  },
  {
   "id": "campdata:00654",
   "jp": "踏むと[c:05]様々な効果[c:02]を発揮しますが、",
-  "en": "for one of [c:05]many effects[c:02], after which"
+  "en": "one triggers [c:05]various effects[c:02], then"
  },
  {
   "id": "campdata:00655",
   "jp": "ただの水になってしまいます。　　",
-  "en": "it turns into plain water. Once you get"
+  "en": "turns it into plain water. Once you get"
  },
  {
   "id": "campdata:00656",
@@ -3416,7 +3416,7 @@
   "id": "campdata:00668",
   "jp": "[c:05]■友達に「救助」してもらおう！　[c:02]",
   "en": "[c:05]Let a Friend Rescue You![c:02]",
-  "text": "[c:05]Let a Friend Rescue You![c:02][n][n]When the hero falls, choose[n][c:05]\"Wait for Rescue\"[n]to be shown an [c:05]SOS Password[c:02].[n]Tell it to a friend who has the game. If they manage to rescue you, you can[n][c:03]go on from the floor where you fell[c:02]."
+  "text": "[c:05]Let a Friend Rescue You![c:02][n][n]When the hero falls, choose[n][c:05]\"Wait for Rescue\"[n]to be shown an [c:05]SOS Password[c:02].[n]Give it to a friend who has the game. If they manage to rescue you, you can[n][c:03]resume on the floor where you fell[c:02]."
  },
  {
   "id": "campdata:00669",
@@ -3441,7 +3441,7 @@
  {
   "id": "campdata:00673",
   "jp": "ゲームを持っている友達に教えて、",
-  "en": "Tell it to a friend who has the game. If"
+  "en": "Give it to a friend who has the game. If"
  },
  {
   "id": "campdata:00674",
@@ -3451,7 +3451,7 @@
  {
   "id": "campdata:00675",
   "jp": "[c:03]倒れたフロアから再開[c:02]できます。　",
-  "en": "[c:03]go on from the floor where you fell[c:02]."
+  "en": "[c:03]resume on the floor where you fell[c:02]."
  },
  {
   "id": "campdata:00676",
@@ -3462,7 +3462,7 @@
   "id": "campdata:00677",
   "jp": "[c:05]■薬や発明品は投げても使える！　[c:02]",
   "en": "[c:05]Throw Medicine and Inventions Too![c:02]",
-  "text": "[c:05]Throw Medicine and Inventions Too![c:02][n][n][c:05]Medicine[c:02] isn't just for drinking. Throw it and it [c:03]affects whoever it hits[c:02]. Poison and such is for throwing, not drinking.[n][c:05]Inventions[c:02] also work when they hit, so throw them when [c:03]no uses are left[c:02]."
+  "text": "[c:05]Throw Medicine and Inventions Too![c:02][n][n][c:05]Medicine[c:02] isn't just for drinking. Throw it to [c:03]affect whoever it hits[c:02]. Don't drink poison or the like; throw it.[n][c:05]Inventions[c:02] also work when thrown at a target, so throw them when [c:03]no uses are left[c:02]."
  },
  {
   "id": "campdata:00678",
@@ -3477,27 +3477,27 @@
  {
   "id": "campdata:00680",
   "jp": "[c:03]当たった相手に[c:02]効果があります。　",
-  "en": "it and it [c:03]affects whoever it hits[c:02]."
+  "en": "it to [c:03]affect whoever it hits[c:02]. Don't"
  },
  {
   "id": "campdata:00681",
   "jp": "毒薬などは飲まずに投げましょう。",
-  "en": "Poison and such is for throwing, not"
+  "en": "drink poison or the like; throw it."
  },
  {
   "id": "campdata:00682",
   "jp": "[c:05]「発明品」[c:02]も投げて当たると効果を",
-  "en": "drinking."
+  "en": "[c:05]Inventions[c:02] also work when thrown at a"
  },
  {
   "id": "campdata:00683",
   "jp": "発揮しますので、[c:03]残り回数がゼロ[c:02]に",
-  "en": "[c:05]Inventions[c:02] also work when they hit, so"
+  "en": "target, so throw them when [c:03]no uses"
  },
  {
   "id": "campdata:00684",
   "jp": "なったら投げつけて使いましょう。",
-  "en": "throw them when [c:03]no uses are left[c:02]."
+  "en": "are left[c:02]."
  },
  {
   "id": "campdata:00685",
@@ -3508,7 +3508,7 @@
   "id": "campdata:00686",
   "jp": "[c:05]■アイテムを水中に落とした！　　[c:02]",
   "en": "[c:05]Dropped an Item in the Water![c:02]",
-  "text": "[c:05]Dropped an Item in the Water![c:02][n][n]If you drop an item in the water, try one of these.[n]- Evaporation Seal: dry up the water[n]- Great Hall Seal: make it a great hall[n]- Blast-Off-kun: fly to the other side[n]- Birdlime-kun: pull the item to you"
+  "text": "[c:05]Dropped an Item in the Water![c:02][n][n]If you drop an item in the water, try one of these.[n]- Evaporation Seal: dry up the water[n]- Great Hall Seal: make it a great hall[n]- Blast-Off-kun: send the item across[n]- Birdlime-kun: pull the item to you"
  },
  {
   "id": "campdata:00687",
@@ -3538,7 +3538,7 @@
  {
   "id": "campdata:00692",
   "jp": "・「ぶっとびくん」で向こう岸に　",
-  "en": "- Blast-Off-kun: fly to the other side"
+  "en": "- Blast-Off-kun: send the item across"
  },
  {
   "id": "campdata:00693",

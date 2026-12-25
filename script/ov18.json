@@ -205,14 +205,14 @@
   "page": 17,
   "speaker": "c2",
   "en": "Eeep! Kayama-san!? Wh-Where did you",
-  "text": "Eeep! Kayama-san!? Wh-Where did you get in!?"
+  "text": "Eeep! Kayama-san!? Wh-Where did you come in from!?"
  },
  {
   "id": "ov18:003164",
   "jp": "ど、どこから入ったんですか!?",
   "page": 17,
   "speaker": "c2",
-  "en": "get in!?"
+  "en": "come in from!?"
  },
  {
   "id": "ov18:003184",
@@ -614,8 +614,8 @@
   "jp": "もう、だらしないなぁ。",
   "page": 50,
   "speaker": "c21",
-  "en": "Jeez, what a wimp. You'll feel better",
-  "text": "Jeez, what a wimp. You'll feel better once you eat!"
+  "en": "Jeez, that won't do. You'll feel better",
+  "text": "Jeez, that won't do. You'll feel better once you eat!"
  },
  {
   "id": "ov18:003678",
@@ -1211,14 +1211,14 @@
   "page": 95,
   "speaker": "c21",
   "en": "Looks like that machine brought them",
-  "text": "Looks like that machine brought them for us... and then blew itself up."
+  "text": "Looks like that machine brought them for us... though it blew itself up."
  },
  {
   "id": "ov18:003d78",
   "jp": "みたいだね……自爆したけど。",
   "page": 95,
   "speaker": "c21",
-  "en": "for us... and then blew itself up."
+  "en": "for us... though it blew itself up."
  },
  {
   "id": "ov18:003d98",
@@ -1470,8 +1470,8 @@
   "jp": "こんなところで、",
   "page": 116,
   "speaker": "c2",
-  "en": "To think I'd meet you in a place like",
-  "text": "To think I'd meet you in a place like this..."
+  "en": "To think I'd see you in a place like",
+  "text": "To think I'd see you in a place like this..."
  },
  {
   "id": "ov18:003f64",
@@ -1793,8 +1793,8 @@
   "jp": "テキトーに飲んでみろっ！",
   "page": 142,
   "speaker": "c23",
-  "en": "Just drink any of them! Then you'll",
-  "text": "Just drink any of them! Then you'll know!!"
+  "en": "Just take one at random! Then you'll",
+  "text": "Just take one at random! Then you'll know!!"
  },
  {
   "id": "ov18:004498",
@@ -1838,8 +1838,8 @@
   "jp": "それじゃあ、",
   "page": 145,
   "speaker": "c21",
-  "en": "Okay then, I'll try drinking them!",
-  "text": "Okay then, I'll try drinking them!"
+  "en": "Okay then, I'll try taking them!",
+  "text": "Okay then, I'll try taking them!"
  },
  {
   "id": "ov18:004528",
@@ -1860,8 +1860,8 @@
   "jp": "じゃあ、",
   "page": 147,
   "speaker": "c21",
-  "en": "Then will you try drinking them,",
-  "text": "Then will you try drinking them, Shinjiro?"
+  "en": "Then will you try taking them,",
+  "text": "Then will you try taking them, Shinjiro?"
  },
  {
   "id": "ov18:004568",
@@ -1907,7 +1907,7 @@
   "speaker": "c24",
   "row": 2,
   "with": "ダメですよ！　ダメですよ!!",
-  "en": "Taiga-san, you mustn't drink it."
+  "en": "Taiga-san, you mustn't take it."
  },
  {
   "id": "ov18:004620",
@@ -2000,14 +2000,14 @@
   "page": 160,
   "speaker": "c21",
   "en": "That's mean, Shinjiro! Fine, then I'll",
-  "text": "That's mean, Shinjiro! Fine, then I'll drink them!"
+  "text": "That's mean, Shinjiro! Fine, then I'll take them!"
  },
  {
   "id": "ov18:00474c",
   "jp": "もういいよ、ボクが飲むから！",
   "page": 160,
   "speaker": "c21",
-  "en": "drink them!"
+  "en": "take them!"
  },
  {
   "id": "ov18:00476c",
@@ -2016,7 +2016,7 @@
   "speaker": "c24",
   "row": 2,
   "with": "ダメですよ！　ダメですよ!!",
-  "en": "Gemini-san, don't drink it!"
+  "en": "Gemini-san, you mustn't take it!"
  },
  {
   "id": "ov18:00478c",
@@ -2047,7 +2047,7 @@
   "jp": "リカ、飲んでみる？",
   "page": 168,
   "speaker": "c2",
-  "en": "Rika, want to try drinking them?"
+  "en": "Rika, want to try taking them?"
  },
  {
   "id": "ov18:0047e4",
@@ -2100,14 +2100,14 @@
   "page": 178,
   "speaker": "c2",
   "en": "It won't be fine if you end up broken...",
-  "text": "It won't be fine if you end up broken... Do I have to drink them...?"
+  "text": "It won't be fine if you end up broken... Do I have to take them...?"
  },
  {
   "id": "ov18:004880",
   "jp": "ぼくが飲むしかないのか……？",
   "page": 178,
   "speaker": "c2",
-  "en": "Do I have to drink them...?"
+  "en": "Do I have to take them...?"
  },
  {
   "id": "ov18:0048a0",
@@ -2173,15 +2173,15 @@
   "jp": "これとこれは朝晩２回で、",
   "page": 190,
   "speaker": "c24",
-  "en": "This one and this one are twice a day,",
-  "text": "This one and this one are twice a day, and this one is for bedtime."
+  "en": "These two are for morning and",
+  "text": "These two are for morning and evening, and this one is for bedtime."
  },
  {
   "id": "ov18:004960",
   "jp": "こちらは寝る前ですよ。",
   "page": 190,
   "speaker": "c24",
-  "en": "and this one is for bedtime."
+  "en": "evening, and this one is for bedtime."
  },
  {
   "id": "ov18:004978",

@@ -1827,7 +1827,7 @@
  {
   "id": "arm9:158ae0",
   "jp": "属性　　",
-  "en": "Element"
+  "en": "Type"
  },
  {
   "id": "arm9:158aec",
@@ -8134,12 +8134,12 @@
  {
   "id": "arm9:183604",
   "jp": "属性　　　　　：　%s",
-  "en": "Element: %s"
+  "en": "Type: %s"
  },
  {
   "id": "arm9:18361c",
   "jp": "属性　　：　%s",
-  "en": "Element: %s"
+  "en": "Type: %s"
  },
  {
   "id": "arm9:18362c",
@@ -23698,8 +23698,8 @@
  {
   "id": "arm9:1a756c",
   "jp": "武器か防具に異種合成すれば、[n]スロット数を増やすことができる。[n]スロット数は最大１５まで。[n]",
-  "en": "Synthesize this into a weapon or armor[n]and you can add to its number of slots.[n]The most slots it can have is 15.[n]",
-  "text": "Synthesize this into a weapon or armor and you can add to its number of slots. The most slots it can have is 15."
+  "en": "Cross-synthesize this into a weapon or[n]armor to increase its slots. The maximum[n]is 15.[n]",
+  "text": "Cross-synthesize this into a weapon or armor to increase its slots. The maximum is 15."
  },
  {
   "id": "arm9:1a75c8",

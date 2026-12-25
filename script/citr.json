@@ -1453,27 +1453,27 @@
   "id": "citr:00285",
   "jp": "「赤い貴族」とも呼ばれる名家の娘。",
   "en": "Daughter of a noble house, also called",
-  "text": "Daughter of a noble house, also called the \"Red Noble\". Cheerful to the core. She had gone home to Italy, but is back at the Imperial Theater for the Flower Division's \"The Maid of Orleans\"."
+  "text": "Daughter of a noble house, also called the \"Red Noble\". A cheerful optimist. She had gone home to Italy, but is back at the Imperial Theater for the Flower Division's \"The Maid of Orleans\"."
  },
  {
   "id": "citr:00286",
   "jp": "根っから陽気で楽天家。",
-  "en": "the \"Red Noble\". Cheerful to the core."
+  "en": "the \"Red Noble\". A cheerful optimist. She"
  },
  {
   "id": "citr:00287",
   "jp": "母国・イタリアに帰国していたが、",
-  "en": "She had gone home to Italy, but is back at"
+  "en": "had gone home to Italy, but is back at the"
  },
  {
   "id": "citr:00288",
   "jp": "帝劇花組公演「オルレアンの少女」に",
-  "en": "the Imperial Theater for the Flower"
+  "en": "Imperial Theater for the Flower Division's"
  },
  {
   "id": "citr:00289",
   "jp": "出演するため、帝劇に戻ってきた。",
-  "en": "Division's \"The Maid of Orleans\"."
+  "en": "\"The Maid of Orleans\"."
  },
  {
   "id": "citr:00290",
@@ -1658,8 +1658,8 @@
  {
   "id": "citr:00325",
   "jp": "人助けを生きがいとしている真面目で",
-  "en": "A serious and very cheerful nun who lives",
-  "text": "A serious and very cheerful nun who lives to help people. A natural klutz who often bumps her head on signs. In the mornings she takes her maracas or tambourine and dances you the Good Morning Dance."
+  "en": "An earnest, very cheerful nun who lives",
+  "text": "An earnest, very cheerful nun who lives to help people. A natural klutz who often bumps her head on signs. In the mornings she takes maracas or a tambourine and dances you the Good Morning Dance."
  },
  {
   "id": "citr:00326",
@@ -1674,7 +1674,7 @@
  {
   "id": "citr:00328",
   "jp": "朝にはマラカスやタンバリンを持ち、",
-  "en": "she takes her maracas or tambourine and"
+  "en": "she takes maracas or a tambourine and"
  },
  {
   "id": "citr:00329",
@@ -2133,18 +2133,18 @@
  {
   "id": "citr:00417",
   "jp": "部屋内の全ての魔物めがけて、",
-  "en": "Shoots arrow after arrow charged with",
-  "text": "Shoots arrow after arrow charged with spirit power at all monsters in the room. Can also put them to sleep."
+  "en": "Shoots spirit power arrows at all",
+  "text": "Shoots spirit power arrows at all monsters in the room, dealing damage. May also put them to sleep."
  },
  {
   "id": "citr:00418",
   "jp": "霊力を高めた矢を連続で撃ち放ち、",
-  "en": "spirit power at all monsters in the room."
+  "en": "monsters in the room, dealing damage. May"
  },
  {
   "id": "citr:00419",
   "jp": "ダメージを与え、まれに眠らせる。",
-  "en": "Can also put them to sleep."
+  "en": "also put them to sleep."
  },
  {
   "id": "citr:00420",
@@ -2380,28 +2380,28 @@
  {
   "id": "citr:00465",
   "jp": "銃の腕前は超一流で知られている",
-  "en": "A bounty hunter (she hunts for prize",
-  "text": "A bounty hunter (she hunts for prize money) known as a first-class shot. Cheerful and quick to learn. Her partner is Noko the ferret, her \"just-in-case dinner\" (emergency rations)."
+  "en": "A bounty hunter known as a first-class",
+  "text": "A bounty hunter known as a first-class shot. Cheerful and quick to learn. Her partner is Noko the ferret, her \"just-in-case dinner\" (emergency rations)."
  },
  {
   "id": "citr:00466",
   "jp": "バウンティハンター（賞金稼ぎ）。",
-  "en": "money) known as a first-class shot."
+  "en": "shot. Cheerful and quick to learn. Her"
  },
  {
   "id": "citr:00467",
   "jp": "明るい性格で、学習能力が高い。",
-  "en": "Cheerful and quick to learn. Her partner"
+  "en": "partner is Noko the ferret, her"
  },
  {
   "id": "citr:00468",
   "jp": "相棒は「もしものごはん（非常食）」",
-  "en": "is Noko the ferret, her \"just-in-case"
+  "en": "\"just-in-case dinner\" (emergency"
  },
  {
   "id": "citr:00469",
   "jp": "のフェレットのノコ。",
-  "en": "dinner\" (emergency rations)."
+  "en": "rations)."
  },
  {
   "id": "citr:00470",
@@ -2485,7 +2485,7 @@
   "id": "citr:00485",
   "jp": "鳥や花などの自然を愛する。病弱だが",
   "en": "Loves nature, birds and flowers. In poor",
-  "text": "Loves nature, birds and flowers. In poor health, yet a medical intern. Has immense spirit power. Oddly, she slips into Tosa dialect when excited. Taiga dressed as a woman gets her excited, too."
+  "text": "Loves nature, birds and flowers. In poor health, yet a medical intern. Has immense spirit power. Oddly, she slips into Tosa dialect when worked up. Taiga dressed as a woman gets her excited, too."
  },
  {
   "id": "citr:00486",
@@ -2500,12 +2500,12 @@
  {
   "id": "citr:00488",
   "jp": "不思議さを持つ。大河の女装姿に対し",
-  "en": "dialect when excited. Taiga dressed as a"
+  "en": "dialect when worked up. Taiga dressed as"
  },
  {
   "id": "citr:00489",
   "jp": "興奮してしまう一面を持ち合わせる。",
-  "en": "woman gets her excited, too."
+  "en": "a woman gets her excited, too."
  },
  {
   "id": "citr:00490",
@@ -2547,12 +2547,12 @@
   "id": "citr:00497",
   "jp": "高い霊力を活かし、美しい花を生み、",
   "en": "Her great spirit power brings forth lovely",
-  "text": "Her great spirit power brings forth lovely flowers and a healing tile that recovers HP and cures status ailments."
+  "text": "Her great spirit power brings forth lovely flowers and a healing area that recovers HP and cures status ailments."
  },
  {
   "id": "citr:00498",
   "jp": "癒しの空間を作り出して、",
-  "en": "flowers and a healing tile that recovers"
+  "en": "flowers and a healing area that recovers"
  },
  {
   "id": "citr:00499",
@@ -2825,7 +2825,7 @@
   "id": "citr:00551",
   "jp": "刀による隣接１マス攻撃。",
   "en": "Attacks 1 adjacent tile with a katana. As",
-  "text": "Attacks 1 adjacent tile with a katana. As Moon Division captain, he fought Kouma weapons in the flesh. His cursed sword Kuniku cuts monsters in two."
+  "text": "Attacks 1 adjacent tile with a katana. As Moon Division captain, he fought Kouma weapons unarmored. His cursed sword Kuniku cuts monsters in two."
  },
  {
   "id": "citr:00552",
@@ -2835,7 +2835,7 @@
  {
   "id": "citr:00553",
   "jp": "斬り合ったその腕前を活かし、愛刀・",
-  "en": "weapons in the flesh. His cursed sword"
+  "en": "weapons unarmored. His cursed sword"
  },
  {
   "id": "citr:00554",
@@ -3573,18 +3573,18 @@
  {
   "id": "citr:00697",
   "jp": "パティシエを目指した腕前を活かし、",
-  "en": "She once aimed to be a pastry chef.",
-  "text": "She once aimed to be a pastry chef. Throws pies specially made for attacking that set monsters dancing."
+  "en": "Using skills from her pastry-chef days,",
+  "text": "Using skills from her pastry-chef days, she throws special attack pies that set monsters dancing."
  },
  {
   "id": "citr:00698",
   "jp": "攻撃用に特注したパイを投げつけ、",
-  "en": "Throws pies specially made for attacking"
+  "en": "she throws special attack pies that set"
  },
  {
   "id": "citr:00699",
   "jp": "魔物を思わず踊らせてしまう。",
-  "en": "that set monsters dancing."
+  "en": "monsters dancing."
  },
  {
   "id": "citr:00700",
@@ -4280,7 +4280,7 @@
  {
   "id": "citr:00835",
   "jp": "属性　　：　ROMANDO出張所店主代理",
-  "en": "Element: Acting Manager, ROMANDO Branch"
+  "en": "Type: Acting Manager, ROMANDO Branch"
  },
  {
   "id": "citr:00836",
@@ -4291,27 +4291,27 @@
   "id": "citr:00837",
   "jp": "人型汎用系諜報特化量産型兵器。",
   "en": "A mass-produced, general-purpose",
-  "text": "A mass-produced, general-purpose humanoid weapon specialized in espionage. A test model, deployed to spy more efficiently. Perhaps due to its test subject, it can act in unimaginable ways."
+  "text": "A mass-produced, general-purpose humanoid espionage weapon. A test model deployed for efficient spying. Perhaps due to the subject it was modeled on, it can act in unimaginable ways."
  },
  {
   "id": "citr:00838",
   "jp": "元々は諜報活動を効率的に行うために",
-  "en": "humanoid weapon specialized in espionage."
+  "en": "humanoid espionage weapon. A test model"
  },
  {
   "id": "citr:00839",
   "jp": "配備された試験運用機。",
-  "en": "A test model, deployed to spy more"
+  "en": "deployed for efficient spying. Perhaps"
  },
  {
   "id": "citr:00840",
   "jp": "モデルにした被験者の影響のためか、",
-  "en": "efficiently. Perhaps due to its test"
+  "en": "due to the subject it was modeled on, it"
  },
  {
   "id": "citr:00841",
   "jp": "想像を超えた行動を取ることがある。",
-  "en": "subject, it can act in unimaginable ways."
+  "en": "can act in unimaginable ways."
  },
  {
   "id": "citr:00842",
@@ -4352,18 +4352,18 @@
  {
   "id": "citr:00849",
   "jp": "被験者の影響なのか、その顔を覚えて",
-  "en": "Perhaps due to its test subject, it hurls",
-  "text": "Perhaps due to its test subject, it hurls its face at you so that you remember it. Can it really spy...?"
+  "en": "Perhaps due to its model, it hurls its face",
+  "text": "Perhaps due to its model, it hurls its face at you so that you remember it. Can it really spy...?"
  },
  {
   "id": "citr:00850",
   "jp": "もらうために、ぶん投げてくる。",
-  "en": "its face at you so that you remember it."
+  "en": "at you so that you remember it. Can it"
  },
  {
   "id": "citr:00851",
   "jp": "諜報活動できるのか……？",
-  "en": "Can it really spy...?"
+  "en": "really spy...?"
  },
  {
   "id": "citr:00852",
@@ -4414,7 +4414,7 @@
  {
   "id": "citr:00861",
   "jp": "属性　　：　ROMANDO出張所店主代理",
-  "en": "Element: Acting Manager, ROMANDO Branch"
+  "en": "Type: Acting Manager, ROMANDO Branch"
  },
  {
   "id": "citr:00862",
@@ -4455,13 +4455,13 @@
  {
   "id": "citr:00869",
   "jp": "蒸気式ギターによる隣接攻撃。",
-  "en": "Attacks adjacent tiles with a steam",
-  "text": "Attacks adjacent tiles with a steam guitar. Its taste in music differs from its model's: it smashes the guitar even more wildly. Never mind the song..."
+  "en": "Attacks an adjacent tile with a steam",
+  "text": "Attacks an adjacent tile with a steam guitar. Its music taste differs from its model's: it smashes the guitar even more wildly. Never mind the song..."
  },
  {
   "id": "citr:00870",
   "jp": "モデルの被験者とは曲の好みが異なり、",
-  "en": "guitar. Its taste in music differs from its"
+  "en": "guitar. Its music taste differs from its"
  },
  {
   "id": "citr:00871",
@@ -4486,18 +4486,18 @@
  {
   "id": "citr:00875",
   "jp": "被験者の影響なのか、その顔を覚えて",
-  "en": "Perhaps due to its test subject, it hurls",
-  "text": "Perhaps due to its test subject, it hurls its face at you so that you remember it. Is that step one...?"
+  "en": "Perhaps due to its model, it hurls its face",
+  "text": "Perhaps due to its model, it hurls its face at you so that you remember it. Is that step one...?"
  },
  {
   "id": "citr:00876",
   "jp": "もらうために、ぶん投げてくる。",
-  "en": "its face at you so that you remember it."
+  "en": "at you so that you remember it. Is that"
  },
  {
   "id": "citr:00877",
   "jp": "まずは覚えてもらうのか……？",
-  "en": "Is that step one...?"
+  "en": "step one...?"
  },
  {
   "id": "citr:00878",
@@ -4548,7 +4548,7 @@
  {
   "id": "citr:00887",
   "jp": "属性　　：　ROMANDO出張所店主代理",
-  "en": "Element: Acting Manager, ROMANDO Branch"
+  "en": "Type: Acting Manager, ROMANDO Branch"
  },
  {
   "id": "citr:00888",
@@ -4589,13 +4589,13 @@
  {
   "id": "citr:00895",
   "jp": "蒸気式ギターによる隣接攻撃。",
-  "en": "Attacks adjacent tiles with a steam",
-  "text": "Attacks adjacent tiles with a steam guitar. Its taste in music differs from its model's: it smashes the guitar explosively. Does it just want to smash?"
+  "en": "Attacks an adjacent tile with a steam",
+  "text": "Attacks an adjacent tile with a steam guitar. Its music taste differs from its model's: it smashes the guitar explosively. Does it just want to smash?"
  },
  {
   "id": "citr:00896",
   "jp": "モデルの被験者とは曲の好みが異なり、",
-  "en": "guitar. Its taste in music differs from its"
+  "en": "guitar. Its music taste differs from its"
  },
  {
   "id": "citr:00897",
@@ -4620,18 +4620,18 @@
  {
   "id": "citr:00901",
   "jp": "被験者の影響なのか、その顔を覚えて",
-  "en": "Perhaps due to its test subject, it hurls",
-  "text": "Perhaps due to its test subject, it hurls its face at you so that you remember it. Does it want that so badly?"
+  "en": "Perhaps due to its model, it hurls its face",
+  "text": "Perhaps due to its model, it hurls its face at you so that you remember it. Does it want that so badly?"
  },
  {
   "id": "citr:00902",
   "jp": "もらうために、ぶん投げてくる。",
-  "en": "its face at you so that you remember it."
+  "en": "at you so that you remember it. Does it"
  },
  {
   "id": "citr:00903",
   "jp": "どうしても覚えてもらいたいのか？",
-  "en": "Does it want that so badly?"
+  "en": "want that so badly?"
  },
  {
   "id": "citr:00904",
@@ -4682,7 +4682,7 @@
  {
   "id": "citr:00913",
   "jp": "属性　　：　ROMANDO出張所店主代理",
-  "en": "Element: Acting Manager, ROMANDO Branch"
+  "en": "Type: Acting Manager, ROMANDO Branch"
  },
  {
   "id": "citr:00914",
@@ -4723,13 +4723,13 @@
  {
   "id": "citr:00921",
   "jp": "蒸気式ギターによる隣接攻撃。",
-  "en": "Attacks adjacent tiles with a steam",
-  "text": "Attacks adjacent tiles with a steam guitar. Its taste in music differs from its model's: it wonders why it needs a guitar at all, yet smashes it with all its might."
+  "en": "Attacks an adjacent tile with a steam",
+  "text": "Attacks an adjacent tile with a steam guitar. Its music taste differs from its model's: it wonders why it needs a guitar at all, yet smashes it with all its might."
  },
  {
   "id": "citr:00922",
   "jp": "モデルの被験者とは曲の好みが異なり、",
-  "en": "guitar. Its taste in music differs from its"
+  "en": "guitar. Its music taste differs from its"
  },
  {
   "id": "citr:00923",
@@ -4754,18 +4754,18 @@
  {
   "id": "citr:00927",
   "jp": "被験者の影響なのか、その顔を覚えて",
-  "en": "Perhaps due to its test subject, it hurls",
-  "text": "Perhaps due to its test subject, it hurls its face at you so that you remember it. Face throwing seems to be fun..."
+  "en": "Perhaps due to its model, it hurls its face",
+  "text": "Perhaps due to its model, it hurls its face at you so that you remember it. Face throwing seems to be fun..."
  },
  {
   "id": "citr:00928",
   "jp": "もらうために、ぶん投げてくる。",
-  "en": "its face at you so that you remember it."
+  "en": "at you so that you remember it. Face"
  },
  {
   "id": "citr:00929",
   "jp": "顔投げは楽しいらしい……",
-  "en": "Face throwing seems to be fun..."
+  "en": "throwing seems to be fun..."
  },
  {
   "id": "citr:00930",
@@ -4816,7 +4816,7 @@
  {
   "id": "citr:00939",
   "jp": "属性　　：　ROMANDO出張所代理代行",
-  "en": "Element: Deputy Manager, ROMANDO Branch"
+  "en": "Type: Deputy Manager, ROMANDO Branch"
  },
  {
   "id": "citr:00940",
@@ -4889,17 +4889,17 @@
   "id": "citr:00953",
   "jp": "高まる感情を受け止めてもらうため、",
   "en": "To make you accept its rising passion, it",
-  "text": "To make you accept its rising passion, it fires all of its eye-love-yous as a beam from its eyes."
+  "text": "To make you accept its rising passion, it fires all of its eye-love as a beam from its eyes."
  },
  {
   "id": "citr:00954",
   "jp": "自らのアイのすべてを",
-  "en": "fires all of its eye-love-yous as a beam"
+  "en": "fires all of its eye-love as a beam from"
  },
  {
   "id": "citr:00955",
   "jp": "目からビームとして撃ち放つ。",
-  "en": "from its eyes."
+  "en": "its eyes."
  },
  {
   "id": "citr:00956",
@@ -5340,7 +5340,7 @@
  {
   "id": "citr:01043",
   "jp": "属性　　：　ROMANDO出張所警備補佐",
-  "en": "Element: Assistant Guard, ROMANDO Branch"
+  "en": "Type: Assistant Guard, ROMANDO Branch"
  },
  {
   "id": "citr:01044",
@@ -5864,7 +5864,7 @@
  {
   "id": "citr:01147",
   "jp": "属性　　：　ROMANDO出張所特殊警備",
-  "en": "Element: Special Guard, ROMANDO Branch"
+  "en": "Type: Special Guard, ROMANDO Branch"
  },
  {
   "id": "citr:01148",
@@ -6388,7 +6388,7 @@
  {
   "id": "citr:01251",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:01252",
@@ -6455,7 +6455,7 @@
  {
   "id": "citr:01264",
   "jp": "『ピュアブラッシング修行中』",
-  "en": "\"Pure Brushing in Training\""
+  "en": "\"Pure Blushing in Training\""
  },
  {
   "id": "citr:01265",
@@ -6522,7 +6522,7 @@
  {
   "id": "citr:01277",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:01278",
@@ -6589,7 +6589,7 @@
  {
   "id": "citr:01290",
   "jp": "『ピュアブラッシング』",
-  "en": "\"Pure Brushing\""
+  "en": "\"Pure Blushing\""
  },
  {
   "id": "citr:01291",
@@ -6656,7 +6656,7 @@
  {
   "id": "citr:01303",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:01304",
@@ -6723,7 +6723,7 @@
  {
   "id": "citr:01316",
   "jp": "『ピュアブラッシング』",
-  "en": "\"Pure Brushing\""
+  "en": "\"Pure Blushing\""
  },
  {
   "id": "citr:01317",
@@ -6790,7 +6790,7 @@
  {
   "id": "citr:01329",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:01330",
@@ -6857,7 +6857,7 @@
  {
   "id": "citr:01342",
   "jp": "『大人向けピュアブラッシング』",
-  "en": "\"Pure Brushing for Adults\""
+  "en": "\"Pure Blushing for Adults\""
  },
  {
   "id": "citr:01343",
@@ -6924,7 +6924,7 @@
  {
   "id": "citr:01355",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:01356",
@@ -7058,7 +7058,7 @@
  {
   "id": "citr:01381",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:01382",
@@ -7192,7 +7192,7 @@
  {
   "id": "citr:01407",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:01408",
@@ -7326,7 +7326,7 @@
  {
   "id": "citr:01433",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:01434",
@@ -7460,7 +7460,7 @@
  {
   "id": "citr:01459",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:01460",
@@ -7594,7 +7594,7 @@
  {
   "id": "citr:01485",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:01486",
@@ -7728,7 +7728,7 @@
  {
   "id": "citr:01511",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:01512",
@@ -7862,7 +7862,7 @@
  {
   "id": "citr:01537",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:01538",
@@ -7996,7 +7996,7 @@
  {
   "id": "citr:01563",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:01564",
@@ -8130,7 +8130,7 @@
  {
   "id": "citr:01589",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:01590",
@@ -8141,7 +8141,7 @@
   "id": "citr:01591",
   "jp": "討伐され、肉の塊と化した降魔の死体",
   "en": "What became of an ox that ate the flesh",
-  "text": "What became of an ox that ate the flesh of slain Kouma. Its body is armor too tough for any ox. It has taken in many more corpses, and gained mighty strength and Defense."
+  "text": "What became of an ox that ate the flesh of slain Kouma. Its body is armor too tough for any ox. It has taken in many more corpses, and gained mighty strength and defense."
  },
  {
   "id": "citr:01592",
@@ -8161,7 +8161,7 @@
  {
   "id": "citr:01595",
   "jp": "強力な力と防御力を手に入れた。",
-  "en": "and Defense."
+  "en": "and defense."
  },
  {
   "id": "citr:01596",
@@ -8264,7 +8264,7 @@
  {
   "id": "citr:01615",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:01616",
@@ -8398,7 +8398,7 @@
  {
   "id": "citr:01641",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:01642",
@@ -8532,7 +8532,7 @@
  {
   "id": "citr:01667",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:01668",
@@ -8574,22 +8574,22 @@
   "id": "citr:01675",
   "jp": "ビンによる隣接１マス攻撃。",
   "en": "Attacks 1 adjacent tile with a bottle.",
-  "text": "Attacks 1 adjacent tile with a bottle. Doesn't care if it hurts or not, and hits you just hard enough that the bottle doesn't break."
+  "text": "Attacks 1 adjacent tile with a bottle. Doesn't care if it hurts or not; hits you just short of breaking the bottle."
  },
  {
   "id": "citr:01676",
   "jp": "痛かろうが痛くなかろうがかまわず、",
-  "en": "Doesn't care if it hurts or not, and hits"
+  "en": "Doesn't care if it hurts or not; hits you"
  },
  {
   "id": "citr:01677",
   "jp": "手持ちのビンでビンが割れない程度に",
-  "en": "you just hard enough that the bottle"
+  "en": "just short of breaking the bottle."
  },
  {
   "id": "citr:01678",
   "jp": "殴ってくる。",
-  "en": "doesn't break."
+  "en": " "
  },
  {
   "id": "citr:01679",
@@ -8666,7 +8666,7 @@
  {
   "id": "citr:01693",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:01694",
@@ -8708,22 +8708,22 @@
   "id": "citr:01701",
   "jp": "ビンによる隣接１マス攻撃。",
   "en": "Attacks 1 adjacent tile with a bottle.",
-  "text": "Attacks 1 adjacent tile with a bottle. Doesn't care if it hurts or not, and hits you just hard enough that the bottle doesn't break."
+  "text": "Attacks 1 adjacent tile with a bottle. Doesn't care if it hurts or not; hits you just short of breaking the bottle."
  },
  {
   "id": "citr:01702",
   "jp": "痛かろうが痛くなかろうがかまわず、",
-  "en": "Doesn't care if it hurts or not, and hits"
+  "en": "Doesn't care if it hurts or not; hits you"
  },
  {
   "id": "citr:01703",
   "jp": "手持ちのビンでビンが割れない程度に",
-  "en": "you just hard enough that the bottle"
+  "en": "just short of breaking the bottle."
  },
  {
   "id": "citr:01704",
   "jp": "殴ってくる。",
-  "en": "doesn't break."
+  "en": " "
  },
  {
   "id": "citr:01705",
@@ -8800,7 +8800,7 @@
  {
   "id": "citr:01719",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:01720",
@@ -8842,22 +8842,22 @@
   "id": "citr:01727",
   "jp": "ビンによる隣接１マス攻撃。",
   "en": "Attacks 1 adjacent tile with a bottle.",
-  "text": "Attacks 1 adjacent tile with a bottle. Doesn't care if it hurts or not, and hits you just hard enough that the bottle doesn't break."
+  "text": "Attacks 1 adjacent tile with a bottle. Doesn't care if it hurts or not; hits you just short of breaking the bottle."
  },
  {
   "id": "citr:01728",
   "jp": "痛かろうが痛くなかろうがかまわず、",
-  "en": "Doesn't care if it hurts or not, and hits"
+  "en": "Doesn't care if it hurts or not; hits you"
  },
  {
   "id": "citr:01729",
   "jp": "手持ちのビンでビンが割れない程度に",
-  "en": "you just hard enough that the bottle"
+  "en": "just short of breaking the bottle."
  },
  {
   "id": "citr:01730",
   "jp": "殴ってくる。",
-  "en": "doesn't break."
+  "en": " "
  },
  {
   "id": "citr:01731",
@@ -8934,7 +8934,7 @@
  {
   "id": "citr:01745",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:01746",
@@ -8976,22 +8976,22 @@
   "id": "citr:01753",
   "jp": "ビンによる隣接１マス攻撃。",
   "en": "Attacks 1 adjacent tile with a bottle.",
-  "text": "Attacks 1 adjacent tile with a bottle. Doesn't care if it hurts or not, and hits you just hard enough that the bottle doesn't break."
+  "text": "Attacks 1 adjacent tile with a bottle. Doesn't care if it hurts or not; hits you just short of breaking the bottle."
  },
  {
   "id": "citr:01754",
   "jp": "痛かろうが痛くなかろうがかまわず、",
-  "en": "Doesn't care if it hurts or not, and hits"
+  "en": "Doesn't care if it hurts or not; hits you"
  },
  {
   "id": "citr:01755",
   "jp": "手持ちのビンでビンが割れない程度に",
-  "en": "you just hard enough that the bottle"
+  "en": "just short of breaking the bottle."
  },
  {
   "id": "citr:01756",
   "jp": "殴ってくる。",
-  "en": "doesn't break."
+  "en": " "
  },
  {
   "id": "citr:01757",
@@ -9068,7 +9068,7 @@
  {
   "id": "citr:01771",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:01772",
@@ -9141,17 +9141,17 @@
   "id": "citr:01785",
   "jp": "体内で妖力を活性化させ、",
   "en": "Stirs up the demonic power in its body,",
-  "text": "Stirs up the demonic power in its body, breathes searing fire and burns all in its line of fire to ashes."
+  "text": "Stirs up the demonic power in its body, breathes searing flames and burns all in its path to ashes."
  },
  {
   "id": "citr:01786",
   "jp": "口から高熱の炎を吐き出し、",
-  "en": "breathes searing fire and burns all in its"
+  "en": "breathes searing flames and burns all in"
  },
  {
   "id": "citr:01787",
   "jp": "射線上の相手を燃やし尽くす。",
-  "en": "line of fire to ashes."
+  "en": "its path to ashes."
  },
  {
   "id": "citr:01788",
@@ -9202,7 +9202,7 @@
  {
   "id": "citr:01797",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:01798",
@@ -9336,7 +9336,7 @@
  {
   "id": "citr:01823",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:01824",
@@ -9409,7 +9409,7 @@
   "id": "citr:01837",
   "jp": "体内で妖力を活性化させ、",
   "en": "Stirs up the demonic power in its body,",
-  "text": "Stirs up the demonic power in its body, breathes searing fire from its mouth and burns everything there is to ashes."
+  "text": "Stirs up the demonic power in its body, breathes searing fire from its mouth and burns everything to ashes."
  },
  {
   "id": "citr:01838",
@@ -9419,7 +9419,7 @@
  {
   "id": "citr:01839",
   "jp": "あらゆるものを燃やし尽くす。",
-  "en": "burns everything there is to ashes."
+  "en": "burns everything to ashes."
  },
  {
   "id": "citr:01840",
@@ -9470,7 +9470,7 @@
  {
   "id": "citr:01849",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:01850",
@@ -9543,7 +9543,7 @@
   "id": "citr:01863",
   "jp": "体内で妖力を活性化させ、",
   "en": "Stirs up the demonic power in its body,",
-  "text": "Stirs up the demonic power in its body, breathes searing fire from its mouth and burns everything there is to ashes."
+  "text": "Stirs up the demonic power in its body, breathes searing fire from its mouth and burns everything to ashes."
  },
  {
   "id": "citr:01864",
@@ -9553,7 +9553,7 @@
  {
   "id": "citr:01865",
   "jp": "あらゆるものを燃やし尽くす。",
-  "en": "burns everything there is to ashes."
+  "en": "burns everything to ashes."
  },
  {
   "id": "citr:01866",
@@ -9604,7 +9604,7 @@
  {
   "id": "citr:01875",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:01876",
@@ -9738,7 +9738,7 @@
  {
   "id": "citr:01901",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:01902",
@@ -9810,18 +9810,18 @@
  {
   "id": "citr:01915",
   "jp": "狙いを定めた相手の周囲をグルグルと",
-  "en": "Runs circles around its chosen target",
-  "text": "Runs circles around its chosen target and, once it gets the treasure, just manages a nervous es-ape."
+  "en": "Runs circles around its chosen target,",
+  "text": "Runs circles around its chosen target, gets the treasure, and just manages a nervous esc-ape."
  },
  {
   "id": "citr:01916",
   "jp": "回り、お宝をゲットしたら、",
-  "en": "and, once it gets the treasure, just"
+  "en": "gets the treasure, and just manages a"
  },
  {
   "id": "citr:01917",
   "jp": "緊張しながら何とか逃げサル。",
-  "en": "manages a nervous es-ape."
+  "en": "nervous esc-ape."
  },
  {
   "id": "citr:01918",
@@ -9872,7 +9872,7 @@
  {
   "id": "citr:01927",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:01928",
@@ -9944,18 +9944,18 @@
  {
   "id": "citr:01941",
   "jp": "狙いを定めた相手の周囲をグルグルと",
-  "en": "Runs circles around its chosen target",
-  "text": "Runs circles around its chosen target and, once it gets a weapon or other valuables, makes an easy es-ape."
+  "en": "Runs circles around its chosen target,",
+  "text": "Runs circles around its chosen target, gets a weapon or other valuables, and makes an easy esc-ape."
  },
  {
   "id": "citr:01942",
   "jp": "回り、武器などの金目のモノを",
-  "en": "and, once it gets a weapon or other"
+  "en": "gets a weapon or other valuables, and"
  },
  {
   "id": "citr:01943",
   "jp": "ゲットしたら、余裕で逃げサル。",
-  "en": "valuables, makes an easy es-ape."
+  "en": "makes an easy esc-ape."
  },
  {
   "id": "citr:01944",
@@ -10006,7 +10006,7 @@
  {
   "id": "citr:01953",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:01954",
@@ -10079,17 +10079,17 @@
   "id": "citr:01967",
   "jp": "狙いを定めた相手の周囲をグルグルと",
   "en": "Runs circles around its chosen target",
-  "text": "Runs circles around its chosen target and gets anything of value. Then it calmly evapeorates. Can you tell where it is?"
+  "text": "Runs circles around its chosen target and gets anything of value. It calmly ev-ape-orates. Can you tell where it is?"
  },
  {
   "id": "citr:01968",
   "jp": "回り、金目のモノなら何でもゲット。",
-  "en": "and gets anything of value. Then it calmly"
+  "en": "and gets anything of value. It calmly"
  },
  {
   "id": "citr:01969",
   "jp": "余裕で消えサル。どこだかわかる？",
-  "en": "evapeorates. Can you tell where it is?"
+  "en": "ev-ape-orates. Can you tell where it is?"
  },
  {
   "id": "citr:01970",
@@ -10140,7 +10140,7 @@
  {
   "id": "citr:01979",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:01980",
@@ -10274,7 +10274,7 @@
  {
   "id": "citr:02005",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02006",
@@ -10408,7 +10408,7 @@
  {
   "id": "citr:02031",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02032",
@@ -10542,7 +10542,7 @@
  {
   "id": "citr:02057",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02058",
@@ -10676,7 +10676,7 @@
  {
   "id": "citr:02083",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02084",
@@ -10686,18 +10686,18 @@
  {
   "id": "citr:02085",
   "jp": "蒸気併用怨霊子機関を内部に搭載する",
-  "en": "A self-thinking steam weapon with a",
-  "text": "A self-thinking steam weapon with a hybrid steam and vengeful spirit engine inside. It is called \"demon armor.\" Built for long-range combat, it is equipped with a steam matchlock."
+  "en": "An autonomous steam weapon with a hybrid",
+  "text": "An autonomous steam weapon with a hybrid steam and vengeful spirit engine inside. It is called \"demon armor.\" Built for long-range combat, it is equipped with a steam matchlock."
  },
  {
   "id": "citr:02086",
   "jp": "自立思考型蒸気兵器。",
-  "en": "hybrid steam and vengeful spirit engine"
+  "en": "steam and vengeful spirit engine inside. It"
  },
  {
   "id": "citr:02087",
   "jp": "「魔操機兵」と呼ばれる。",
-  "en": "inside. It is called \"demon armor.\" Built for"
+  "en": "is called \"demon armor.\" Built for"
  },
  {
   "id": "citr:02088",
@@ -10810,7 +10810,7 @@
  {
   "id": "citr:02109",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02110",
@@ -10820,18 +10820,18 @@
  {
   "id": "citr:02111",
   "jp": "蒸気併用怨霊子機関を内部に搭載する",
-  "en": "A self-thinking steam weapon with a",
-  "text": "A self-thinking steam weapon with a hybrid steam and vengeful spirit engine inside. It is called \"demon armor.\" Built for long-range combat, it is equipped with an improved steam matchlock."
+  "en": "An autonomous steam weapon with a hybrid",
+  "text": "An autonomous steam weapon with a hybrid steam and vengeful spirit engine inside. It is called \"demon armor.\" Built for long-range combat, it is equipped with an improved steam matchlock."
  },
  {
   "id": "citr:02112",
   "jp": "自立思考型蒸気兵器。",
-  "en": "hybrid steam and vengeful spirit engine"
+  "en": "steam and vengeful spirit engine inside. It"
  },
  {
   "id": "citr:02113",
   "jp": "「魔操機兵」と呼ばれる。",
-  "en": "inside. It is called \"demon armor.\" Built for"
+  "en": "is called \"demon armor.\" Built for"
  },
  {
   "id": "citr:02114",
@@ -10944,7 +10944,7 @@
  {
   "id": "citr:02135",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02136",
@@ -11078,7 +11078,7 @@
  {
   "id": "citr:02161",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02162",
@@ -11212,7 +11212,7 @@
  {
   "id": "citr:02187",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02188",
@@ -11346,7 +11346,7 @@
  {
   "id": "citr:02213",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02214",
@@ -11357,7 +11357,7 @@
   "id": "citr:02215",
   "jp": "改良型脇侍ガンナー。",
   "en": "An improved Wakiji Gunner. Built for",
-  "text": "An improved Wakiji Gunner. Built for long-range combat, it has an improved steam rifle to make it stronger in real battle. Its thinking has been improved, and its durability has been revised too."
+  "text": "An improved Wakiji Gunner. Built for long-range combat, it has an improved steam rifle to make it stronger in real battle. Its thinking has been improved, and its durability was reworked too."
  },
  {
   "id": "citr:02216",
@@ -11377,7 +11377,7 @@
  {
   "id": "citr:02219",
   "jp": "耐久性の見直しも図られている。",
-  "en": "its durability has been revised too."
+  "en": "its durability was reworked too."
  },
  {
   "id": "citr:02220",
@@ -11480,7 +11480,7 @@
  {
   "id": "citr:02239",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02240",
@@ -11491,7 +11491,7 @@
   "id": "citr:02241",
   "jp": "改良型脇侍ガンナー。",
   "en": "An improved Wakiji Gunner. Built for",
-  "text": "An improved Wakiji Gunner. Built for long-range combat, it has a reinforced steam rifle to make it even stronger in real battle. Its thinking has been improved and its durability revised too."
+  "text": "An improved Wakiji Gunner. Built for long-range combat, it has a reinforced steam rifle to make it even stronger in real battle. Its thinking was improved and its durability reworked too."
  },
  {
   "id": "citr:02242",
@@ -11506,12 +11506,12 @@
  {
   "id": "citr:02244",
   "jp": "思考も改良されている。さらには、",
-  "en": "real battle. Its thinking has been improved"
+  "en": "real battle. Its thinking was improved and"
  },
  {
   "id": "citr:02245",
   "jp": "耐久性の見直しも図られている。",
-  "en": "and its durability revised too."
+  "en": "its durability reworked too."
  },
  {
   "id": "citr:02246",
@@ -11614,7 +11614,7 @@
  {
   "id": "citr:02265",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02266",
@@ -11748,7 +11748,7 @@
  {
   "id": "citr:02291",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02292",
@@ -11821,17 +11821,17 @@
   "id": "citr:02305",
   "jp": "手持ちのバズーカを構え、狙いを定め、",
   "en": "Readies its bazooka, takes aim, slowly",
-  "text": "Readies its bazooka, takes aim, slowly gains distance and fires. Be careful, for it attacks from far away."
+  "text": "Readies its bazooka, takes aim, slowly backs away and fires. Be careful, for it attacks from far away."
  },
  {
   "id": "citr:02306",
   "jp": "ゆっくりと距離をとり、砲撃してくる。",
-  "en": "gains distance and fires. Be careful, for"
+  "en": "backs away and fires. Be careful, for it"
  },
  {
   "id": "citr:02307",
   "jp": "遠距離から攻撃してくるので注意。",
-  "en": "it attacks from far away."
+  "en": "attacks from far away."
  },
  {
   "id": "citr:02308",
@@ -11882,7 +11882,7 @@
  {
   "id": "citr:02317",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02318",
@@ -12016,7 +12016,7 @@
  {
   "id": "citr:02343",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02344",
@@ -12150,7 +12150,7 @@
  {
   "id": "citr:02369",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:02370",
@@ -12284,7 +12284,7 @@
  {
   "id": "citr:02395",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:02396",
@@ -12418,7 +12418,7 @@
  {
   "id": "citr:02421",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:02422",
@@ -12552,7 +12552,7 @@
  {
   "id": "citr:02447",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:02448",
@@ -12686,7 +12686,7 @@
  {
   "id": "citr:02473",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:02474",
@@ -12820,7 +12820,7 @@
  {
   "id": "citr:02499",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:02500",
@@ -12831,27 +12831,27 @@
   "id": "citr:02501",
   "jp": "ぷるぷるしてかわいらしい魔物。",
   "en": "A cute, wobbly monster. It wobbles, yet",
-  "text": "A cute, wobbly monster. It wobbles, yet for some reason it goes clonk when you hit it. It isn't aware of it, but the industrial waste in it has fused and created a new chemical substance."
+  "text": "A cute, wobbly monster. It wobbles, yet for some reason it feels rock-hard when hit. It isn't aware of it, but the industrial waste in it has fused and created a new chemical substance."
  },
  {
   "id": "citr:02502",
   "jp": "ぷるぷるしているのに、なぜか叩くと",
-  "en": "for some reason it goes clonk when you"
+  "en": "for some reason it feels rock-hard when"
  },
  {
   "id": "citr:02503",
   "jp": "カチンコチン。本人は認識してないが、",
-  "en": "hit it. It isn't aware of it, but the"
+  "en": "hit. It isn't aware of it, but the industrial"
  },
  {
   "id": "citr:02504",
   "jp": "産業廃棄物が融合していき、あらたな",
-  "en": "industrial waste in it has fused and"
+  "en": "waste in it has fused and created a new"
  },
  {
   "id": "citr:02505",
   "jp": "化学物質を誕生させたためである。",
-  "en": "created a new chemical substance."
+  "en": "chemical substance."
  },
  {
   "id": "citr:02506",
@@ -12954,7 +12954,7 @@
  {
   "id": "citr:02525",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:02526",
@@ -12964,13 +12964,13 @@
  {
   "id": "citr:02527",
   "jp": "ぷるぷるしてかわいらしい魔物。",
-  "en": "A cute, wobbly monster. It wobbles, and it",
-  "text": "A cute, wobbly monster. It wobbles, and it goes clonk when you hit it. Rumor has it that the new chemical born of fused industrial waste can be recycled for an eco-friendly life."
+  "en": "A cute, wobbly monster. It wobbles, yet it",
+  "text": "A cute, wobbly monster. It wobbles, yet it feels rock-hard when hit. Rumor has it that the new chemical born of fused industrial waste can be recycled for an eco-friendly life."
  },
  {
   "id": "citr:02528",
   "jp": "ぷるぷるし、叩くとカチンコチン。",
-  "en": "goes clonk when you hit it. Rumor has it"
+  "en": "feels rock-hard when hit. Rumor has it"
  },
  {
   "id": "citr:02529",
@@ -13088,7 +13088,7 @@
  {
   "id": "citr:02551",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:02552",
@@ -13098,13 +13098,13 @@
  {
   "id": "citr:02553",
   "jp": "ぷるぷるしてかわいらしい魔物。",
-  "en": "A cute, wobbly monster. It wobbles, and it",
-  "text": "A cute, wobbly monster. It wobbles, and it goes clonk when you hit it. The new chemical is very pure and glitters a dazzling silver. It is harmless and kind to the Earth."
+  "en": "A cute, wobbly monster. It wobbles, yet it",
+  "text": "A cute, wobbly monster. It wobbles, yet it feels rock-hard when hit. The new chemical is very pure and glitters a dazzling silver. It is harmless and kind to the Earth."
  },
  {
   "id": "citr:02554",
   "jp": "ぷるぷるし、叩くとカチンコチン。",
-  "en": "goes clonk when you hit it. The new"
+  "en": "feels rock-hard when hit. The new"
  },
  {
   "id": "citr:02555",
@@ -13222,7 +13222,7 @@
  {
   "id": "citr:02577",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:02578",
@@ -13232,13 +13232,13 @@
  {
   "id": "citr:02579",
   "jp": "ぷるぷるしてかわいらしい魔物。",
-  "en": "A cute, wobbly monster. It wobbles, and it",
-  "text": "A cute, wobbly monster. It wobbles, and it goes clonk when you hit it. Before anyone knew it, a golden luster covered it and even gave it rarity value... It is kind to the Earth, but still a monster."
+  "en": "A cute, wobbly monster. It wobbles, yet it",
+  "text": "A cute, wobbly monster. It wobbles, yet it feels rock-hard when hit. Before anyone knew it, a golden luster covered it and even gave it rarity value... It is kind to the Earth, but still a monster."
  },
  {
   "id": "citr:02580",
   "jp": "ぷるぷるし、叩くとカチンコチン。",
-  "en": "goes clonk when you hit it. Before anyone"
+  "en": "feels rock-hard when hit. Before anyone"
  },
  {
   "id": "citr:02581",
@@ -13356,7 +13356,7 @@
  {
   "id": "citr:02603",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:02604",
@@ -13490,7 +13490,7 @@
  {
   "id": "citr:02629",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:02630",
@@ -13563,17 +13563,17 @@
   "id": "citr:02643",
   "jp": "料理は日々の修行の積み重ね。",
   "en": "Cooking is daily training. Turning bullets,",
-  "text": "Cooking is daily training. Turning bullets, medicine and seals into bento is child's play. To cook is to talk with the food."
+  "text": "Cooking is daily training. Turning bullets, medicine and seals into bento is easy. To cook is to talk with the ingredients."
  },
  {
   "id": "citr:02644",
   "jp": "弾、薬、封紙の弁当化は、お手の物。",
-  "en": "medicine and seals into bento is child's"
+  "en": "medicine and seals into bento is easy. To"
  },
  {
   "id": "citr:02645",
   "jp": "料理は、食材と語り合うものなり。",
-  "en": "play. To cook is to talk with the food."
+  "en": "cook is to talk with the ingredients."
  },
  {
   "id": "citr:02646",
@@ -13624,7 +13624,7 @@
  {
   "id": "citr:02655",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:02656",
@@ -13758,7 +13758,7 @@
  {
   "id": "citr:02681",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:02682",
@@ -13768,18 +13768,18 @@
  {
   "id": "citr:02683",
   "jp": "料理に魂をささげた人情人型降魔。",
-  "en": "A warm, humanoid Kouma that has devoted",
-  "text": "A warm, humanoid Kouma that has devoted its soul to cooking. It turns anything at all into gorgeous, dazzling dishes. With such skill, who cares if it's a Kouma? But... its blood boils and it attacks."
+  "en": "A warm-hearted humanoid Kouma that",
+  "text": "A warm-hearted humanoid Kouma that devoted its soul to cooking. It turns anything into lavish, dazzling dishes. With such skill, who cares if it's a Kouma? But... maybe its blood stirs; it attacks."
  },
  {
   "id": "citr:02684",
   "jp": "どんなモノでも食材として、",
-  "en": "its soul to cooking. It turns anything at"
+  "en": "devoted its soul to cooking. It turns"
  },
  {
   "id": "citr:02685",
   "jp": "絢爛豪華な料理にしてしまう。",
-  "en": "all into gorgeous, dazzling dishes. With"
+  "en": "anything into lavish, dazzling dishes. With"
  },
  {
   "id": "citr:02686",
@@ -13789,7 +13789,7 @@
  {
   "id": "citr:02687",
   "jp": "ただ……血が騒ぐのか、襲ってくる。",
-  "en": "But... its blood boils and it attacks."
+  "en": "But... maybe its blood stirs; it attacks."
  },
  {
   "id": "citr:02688",
@@ -13831,12 +13831,12 @@
   "id": "citr:02695",
   "jp": "料理は日々鍛錬。いかなる食材をも、",
   "en": "Cooking is daily discipline. To turn any",
-  "text": "Cooking is daily discipline. To turn any food at all into a splendid, delicate, delicious bento is the soul of a chef."
+  "text": "Cooking is daily discipline. To turn any ingredient into a splendid, delicate, delicious bento is the soul of a chef."
  },
  {
   "id": "citr:02696",
   "jp": "華麗に繊細に味わいよく弁当に",
-  "en": "food at all into a splendid, delicate,"
+  "en": "ingredient into a splendid, delicate,"
  },
  {
   "id": "citr:02697",
@@ -13892,7 +13892,7 @@
  {
   "id": "citr:02707",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02708",
@@ -13933,23 +13933,23 @@
  {
   "id": "citr:02715",
   "jp": "パンチによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a punch. A",
-  "text": "Attacks 1 adjacent tile with a punch. A punch is a punch, but the punch it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
+  "en": "Attacks 1 adjacent tile with a punch. It",
+  "text": "Attacks 1 adjacent tile with a punch. It may be a punch, but the one it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
  },
  {
   "id": "citr:02716",
   "jp": "パンチはパンチでも、繰り出してくる",
-  "en": "punch is a punch, but the punch it throws"
+  "en": "may be a punch, but the one it throws is a"
  },
  {
   "id": "citr:02717",
   "jp": "パンチは百烈パンチである。",
-  "en": "is a Hundred-Fist Punch. It attacks too"
+  "en": "Hundred-Fist Punch. It attacks too fast"
  },
  {
   "id": "citr:02718",
   "jp": "目にをも留まらぬ速さで攻撃する。",
-  "en": "fast for the eye to see."
+  "en": "for the eye to see."
  },
  {
   "id": "citr:02719",
@@ -13964,13 +13964,13 @@
  {
   "id": "citr:02721",
   "jp": "あ、アイテムだ……いただ……えっ?!",
-  "en": "Oh, an item... I'll just take... Huh!? Tooooo",
-  "text": "Oh, an item... I'll just take... Huh!? Tooooo bad!! It longs for just that sort of irresistible scene."
+  "en": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo",
+  "text": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo bad!!\" It longs for just that sort of irresistible scene."
  },
  {
   "id": "citr:02722",
   "jp": "ざーんねんでしたー!!というような",
-  "en": "bad!! It longs for just that sort of"
+  "en": "bad!!\" It longs for just that sort of"
  },
  {
   "id": "citr:02723",
@@ -14026,7 +14026,7 @@
  {
   "id": "citr:02733",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02734",
@@ -14067,23 +14067,23 @@
  {
   "id": "citr:02741",
   "jp": "パンチによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a punch. A",
-  "text": "Attacks 1 adjacent tile with a punch. A punch is a punch, but the punch it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
+  "en": "Attacks 1 adjacent tile with a punch. It",
+  "text": "Attacks 1 adjacent tile with a punch. It may be a punch, but the one it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
  },
  {
   "id": "citr:02742",
   "jp": "パンチはパンチでも、繰り出してくる",
-  "en": "punch is a punch, but the punch it throws"
+  "en": "may be a punch, but the one it throws is a"
  },
  {
   "id": "citr:02743",
   "jp": "パンチは百烈パンチである。",
-  "en": "is a Hundred-Fist Punch. It attacks too"
+  "en": "Hundred-Fist Punch. It attacks too fast"
  },
  {
   "id": "citr:02744",
   "jp": "目にをも留まらぬ速さで攻撃する。",
-  "en": "fast for the eye to see."
+  "en": "for the eye to see."
  },
  {
   "id": "citr:02745",
@@ -14098,13 +14098,13 @@
  {
   "id": "citr:02747",
   "jp": "あ、アイテムだ……いただ……えっ?!",
-  "en": "Oh, an item... I'll just take... Huh!? Tooooo",
-  "text": "Oh, an item... I'll just take... Huh!? Tooooo bad!! It longs for just that sort of irresistible scene."
+  "en": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo",
+  "text": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo bad!!\" It longs for just that sort of irresistible scene."
  },
  {
   "id": "citr:02748",
   "jp": "ざーんねんでしたー!!というような",
-  "en": "bad!! It longs for just that sort of"
+  "en": "bad!!\" It longs for just that sort of"
  },
  {
   "id": "citr:02749",
@@ -14160,7 +14160,7 @@
  {
   "id": "citr:02759",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02760",
@@ -14201,23 +14201,23 @@
  {
   "id": "citr:02767",
   "jp": "パンチによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a punch. A",
-  "text": "Attacks 1 adjacent tile with a punch. A punch is a punch, but the punch it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
+  "en": "Attacks 1 adjacent tile with a punch. It",
+  "text": "Attacks 1 adjacent tile with a punch. It may be a punch, but the one it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
  },
  {
   "id": "citr:02768",
   "jp": "パンチはパンチでも、繰り出してくる",
-  "en": "punch is a punch, but the punch it throws"
+  "en": "may be a punch, but the one it throws is a"
  },
  {
   "id": "citr:02769",
   "jp": "パンチは百烈パンチである。",
-  "en": "is a Hundred-Fist Punch. It attacks too"
+  "en": "Hundred-Fist Punch. It attacks too fast"
  },
  {
   "id": "citr:02770",
   "jp": "目にをも留まらぬ速さで攻撃する。",
-  "en": "fast for the eye to see."
+  "en": "for the eye to see."
  },
  {
   "id": "citr:02771",
@@ -14232,13 +14232,13 @@
  {
   "id": "citr:02773",
   "jp": "あ、アイテムだ……いただ……えっ?!",
-  "en": "Oh, an item... I'll just take... Huh!? Tooooo",
-  "text": "Oh, an item... I'll just take... Huh!? Tooooo bad!! It longs for just that sort of irresistible scene."
+  "en": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo",
+  "text": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo bad!!\" It longs for just that sort of irresistible scene."
  },
  {
   "id": "citr:02774",
   "jp": "ざーんねんでしたー!!というような",
-  "en": "bad!! It longs for just that sort of"
+  "en": "bad!!\" It longs for just that sort of"
  },
  {
   "id": "citr:02775",
@@ -14294,7 +14294,7 @@
  {
   "id": "citr:02785",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02786",
@@ -14335,23 +14335,23 @@
  {
   "id": "citr:02793",
   "jp": "パンチによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a punch. A",
-  "text": "Attacks 1 adjacent tile with a punch. A punch is a punch, but the punch it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
+  "en": "Attacks 1 adjacent tile with a punch. It",
+  "text": "Attacks 1 adjacent tile with a punch. It may be a punch, but the one it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
  },
  {
   "id": "citr:02794",
   "jp": "パンチはパンチでも、繰り出してくる",
-  "en": "punch is a punch, but the punch it throws"
+  "en": "may be a punch, but the one it throws is a"
  },
  {
   "id": "citr:02795",
   "jp": "パンチは百烈パンチである。",
-  "en": "is a Hundred-Fist Punch. It attacks too"
+  "en": "Hundred-Fist Punch. It attacks too fast"
  },
  {
   "id": "citr:02796",
   "jp": "目にをも留まらぬ速さで攻撃する。",
-  "en": "fast for the eye to see."
+  "en": "for the eye to see."
  },
  {
   "id": "citr:02797",
@@ -14366,13 +14366,13 @@
  {
   "id": "citr:02799",
   "jp": "あ、アイテムだ……いただ……えっ?!",
-  "en": "Oh, an item... I'll just take... Huh!? Tooooo",
-  "text": "Oh, an item... I'll just take... Huh!? Tooooo bad!! It longs for just that sort of irresistible scene."
+  "en": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo",
+  "text": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo bad!!\" It longs for just that sort of irresistible scene."
  },
  {
   "id": "citr:02800",
   "jp": "ざーんねんでしたー!!というような",
-  "en": "bad!! It longs for just that sort of"
+  "en": "bad!!\" It longs for just that sort of"
  },
  {
   "id": "citr:02801",
@@ -14428,7 +14428,7 @@
  {
   "id": "citr:02811",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02812",
@@ -14469,23 +14469,23 @@
  {
   "id": "citr:02819",
   "jp": "パンチによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a punch. A",
-  "text": "Attacks 1 adjacent tile with a punch. A punch is a punch, but the punch it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
+  "en": "Attacks 1 adjacent tile with a punch. It",
+  "text": "Attacks 1 adjacent tile with a punch. It may be a punch, but the one it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
  },
  {
   "id": "citr:02820",
   "jp": "パンチはパンチでも、繰り出してくる",
-  "en": "punch is a punch, but the punch it throws"
+  "en": "may be a punch, but the one it throws is a"
  },
  {
   "id": "citr:02821",
   "jp": "パンチは百烈パンチである。",
-  "en": "is a Hundred-Fist Punch. It attacks too"
+  "en": "Hundred-Fist Punch. It attacks too fast"
  },
  {
   "id": "citr:02822",
   "jp": "目にをも留まらぬ速さで攻撃する。",
-  "en": "fast for the eye to see."
+  "en": "for the eye to see."
  },
  {
   "id": "citr:02823",
@@ -14500,13 +14500,13 @@
  {
   "id": "citr:02825",
   "jp": "あ、アイテムだ……いただ……えっ?!",
-  "en": "Oh, an item... I'll just take... Huh!? Tooooo",
-  "text": "Oh, an item... I'll just take... Huh!? Tooooo bad!! It longs for just that sort of irresistible scene."
+  "en": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo",
+  "text": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo bad!!\" It longs for just that sort of irresistible scene."
  },
  {
   "id": "citr:02826",
   "jp": "ざーんねんでしたー!!というような",
-  "en": "bad!! It longs for just that sort of"
+  "en": "bad!!\" It longs for just that sort of"
  },
  {
   "id": "citr:02827",
@@ -14562,7 +14562,7 @@
  {
   "id": "citr:02837",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02838",
@@ -14603,23 +14603,23 @@
  {
   "id": "citr:02845",
   "jp": "パンチによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a punch. A",
-  "text": "Attacks 1 adjacent tile with a punch. A punch is a punch, but the punch it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
+  "en": "Attacks 1 adjacent tile with a punch. It",
+  "text": "Attacks 1 adjacent tile with a punch. It may be a punch, but the one it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
  },
  {
   "id": "citr:02846",
   "jp": "パンチはパンチでも、繰り出してくる",
-  "en": "punch is a punch, but the punch it throws"
+  "en": "may be a punch, but the one it throws is a"
  },
  {
   "id": "citr:02847",
   "jp": "パンチは百烈パンチである。",
-  "en": "is a Hundred-Fist Punch. It attacks too"
+  "en": "Hundred-Fist Punch. It attacks too fast"
  },
  {
   "id": "citr:02848",
   "jp": "目にをも留まらぬ速さで攻撃する。",
-  "en": "fast for the eye to see."
+  "en": "for the eye to see."
  },
  {
   "id": "citr:02849",
@@ -14634,13 +14634,13 @@
  {
   "id": "citr:02851",
   "jp": "あ、アイテムだ……いただ……えっ?!",
-  "en": "Oh, an item... I'll just take... Huh!? Tooooo",
-  "text": "Oh, an item... I'll just take... Huh!? Tooooo bad!! It longs for just that sort of irresistible scene."
+  "en": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo",
+  "text": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo bad!!\" It longs for just that sort of irresistible scene."
  },
  {
   "id": "citr:02852",
   "jp": "ざーんねんでしたー!!というような",
-  "en": "bad!! It longs for just that sort of"
+  "en": "bad!!\" It longs for just that sort of"
  },
  {
   "id": "citr:02853",
@@ -14696,7 +14696,7 @@
  {
   "id": "citr:02863",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02864",
@@ -14737,23 +14737,23 @@
  {
   "id": "citr:02871",
   "jp": "パンチによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a punch. A",
-  "text": "Attacks 1 adjacent tile with a punch. A punch is a punch, but the punch it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
+  "en": "Attacks 1 adjacent tile with a punch. It",
+  "text": "Attacks 1 adjacent tile with a punch. It may be a punch, but the one it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
  },
  {
   "id": "citr:02872",
   "jp": "パンチはパンチでも、繰り出してくる",
-  "en": "punch is a punch, but the punch it throws"
+  "en": "may be a punch, but the one it throws is a"
  },
  {
   "id": "citr:02873",
   "jp": "パンチは百烈パンチである。",
-  "en": "is a Hundred-Fist Punch. It attacks too"
+  "en": "Hundred-Fist Punch. It attacks too fast"
  },
  {
   "id": "citr:02874",
   "jp": "目にをも留まらぬ速さで攻撃する。",
-  "en": "fast for the eye to see."
+  "en": "for the eye to see."
  },
  {
   "id": "citr:02875",
@@ -14768,13 +14768,13 @@
  {
   "id": "citr:02877",
   "jp": "あ、アイテムだ……いただ……えっ?!",
-  "en": "Oh, an item... I'll just take... Huh!? Tooooo",
-  "text": "Oh, an item... I'll just take... Huh!? Tooooo bad!! It longs for just that sort of irresistible scene."
+  "en": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo",
+  "text": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo bad!!\" It longs for just that sort of irresistible scene."
  },
  {
   "id": "citr:02878",
   "jp": "ざーんねんでしたー!!というような",
-  "en": "bad!! It longs for just that sort of"
+  "en": "bad!!\" It longs for just that sort of"
  },
  {
   "id": "citr:02879",
@@ -14830,7 +14830,7 @@
  {
   "id": "citr:02889",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02890",
@@ -14871,23 +14871,23 @@
  {
   "id": "citr:02897",
   "jp": "パンチによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a punch. A",
-  "text": "Attacks 1 adjacent tile with a punch. A punch is a punch, but the punch it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
+  "en": "Attacks 1 adjacent tile with a punch. It",
+  "text": "Attacks 1 adjacent tile with a punch. It may be a punch, but the one it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
  },
  {
   "id": "citr:02898",
   "jp": "パンチはパンチでも、繰り出してくる",
-  "en": "punch is a punch, but the punch it throws"
+  "en": "may be a punch, but the one it throws is a"
  },
  {
   "id": "citr:02899",
   "jp": "パンチは百烈パンチである。",
-  "en": "is a Hundred-Fist Punch. It attacks too"
+  "en": "Hundred-Fist Punch. It attacks too fast"
  },
  {
   "id": "citr:02900",
   "jp": "目にをも留まらぬ速さで攻撃する。",
-  "en": "fast for the eye to see."
+  "en": "for the eye to see."
  },
  {
   "id": "citr:02901",
@@ -14902,13 +14902,13 @@
  {
   "id": "citr:02903",
   "jp": "あ、アイテムだ……いただ……えっ?!",
-  "en": "Oh, an item... I'll just take... Huh!? Tooooo",
-  "text": "Oh, an item... I'll just take... Huh!? Tooooo bad!! It longs for just that sort of irresistible scene."
+  "en": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo",
+  "text": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo bad!!\" It longs for just that sort of irresistible scene."
  },
  {
   "id": "citr:02904",
   "jp": "ざーんねんでしたー!!というような",
-  "en": "bad!! It longs for just that sort of"
+  "en": "bad!!\" It longs for just that sort of"
  },
  {
   "id": "citr:02905",
@@ -14964,7 +14964,7 @@
  {
   "id": "citr:02915",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02916",
@@ -15005,23 +15005,23 @@
  {
   "id": "citr:02923",
   "jp": "パンチによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a punch. A",
-  "text": "Attacks 1 adjacent tile with a punch. A punch is a punch, but the punch it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
+  "en": "Attacks 1 adjacent tile with a punch. It",
+  "text": "Attacks 1 adjacent tile with a punch. It may be a punch, but the one it throws is a Hundred-Fist Punch. It attacks too fast for the eye to see."
  },
  {
   "id": "citr:02924",
   "jp": "パンチはパンチでも、繰り出してくる",
-  "en": "punch is a punch, but the punch it throws"
+  "en": "may be a punch, but the one it throws is a"
  },
  {
   "id": "citr:02925",
   "jp": "パンチは百烈パンチである。",
-  "en": "is a Hundred-Fist Punch. It attacks too"
+  "en": "Hundred-Fist Punch. It attacks too fast"
  },
  {
   "id": "citr:02926",
   "jp": "目にをも留まらぬ速さで攻撃する。",
-  "en": "fast for the eye to see."
+  "en": "for the eye to see."
  },
  {
   "id": "citr:02927",
@@ -15036,13 +15036,13 @@
  {
   "id": "citr:02929",
   "jp": "あ、アイテムだ……いただ……えっ?!",
-  "en": "Oh, an item... I'll just take... Huh!? Tooooo",
-  "text": "Oh, an item... I'll just take... Huh!? Tooooo bad!! It longs for just that sort of irresistible scene."
+  "en": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo",
+  "text": "\"Oh, an item... I'll take... Huh!?\" \"Tooooo bad!!\" It longs for just that sort of irresistible scene."
  },
  {
   "id": "citr:02930",
   "jp": "ざーんねんでしたー!!というような",
-  "en": "bad!! It longs for just that sort of"
+  "en": "bad!!\" It longs for just that sort of"
  },
  {
   "id": "citr:02931",
@@ -15098,7 +15098,7 @@
  {
   "id": "citr:02941",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02942",
@@ -15232,7 +15232,7 @@
  {
   "id": "citr:02967",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02968",
@@ -15243,7 +15243,7 @@
   "id": "citr:02969",
   "jp": "静電気の凝縮体に怨念が入り混じった",
   "en": "A monster of condensed static mixed with",
-  "text": "A monster of condensed static mixed with grudges. It got the knack of inner friction and makes 1000 times the power (vs. our previous monster), but uses more energy too. It should be a hard worker."
+  "text": "A monster of condensed static mixed with grudges. It got the knack of inner friction and makes 1000 times the power (vs. our previous monster), but uses more energy too. It must be a hard worker."
  },
  {
   "id": "citr:02970",
@@ -15263,7 +15263,7 @@
  {
   "id": "citr:02973",
   "jp": "努力家のはずである。",
-  "en": "energy too. It should be a hard worker."
+  "en": "energy too. It must be a hard worker."
  },
  {
   "id": "citr:02974",
@@ -15366,7 +15366,7 @@
  {
   "id": "citr:02993",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:02994",
@@ -15500,7 +15500,7 @@
  {
   "id": "citr:03019",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:03020",
@@ -15634,7 +15634,7 @@
  {
   "id": "citr:03045",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:03046",
@@ -15675,23 +15675,23 @@
  {
   "id": "citr:03053",
   "jp": "噛みつきによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a bite. Like",
-  "text": "Attacks 1 adjacent tile with a bite. Like the spider it is, it opens its eerie mouth wide and bites its target. Take care that it doesn't tear your flesh off."
+  "en": "Attacks 1 adjacent tile with a bite. Using",
+  "text": "Attacks 1 adjacent tile with a bite. Using its spider traits, it opens its eerie mouth wide and bites its target. Be careful it doesn't tear your flesh off."
  },
  {
   "id": "citr:03054",
   "jp": "クモの特徴を活かして、不気味な口を",
-  "en": "the spider it is, it opens its eerie mouth"
+  "en": "its spider traits, it opens its eerie mouth"
  },
  {
   "id": "citr:03055",
   "jp": "広げ、相手に噛みついてくる。",
-  "en": "wide and bites its target. Take care that"
+  "en": "wide and bites its target. Be careful it"
  },
  {
   "id": "citr:03056",
   "jp": "肉を引きちぎられないように注意。",
-  "en": "it doesn't tear your flesh off."
+  "en": "doesn't tear your flesh off."
  },
  {
   "id": "citr:03057",
@@ -15768,7 +15768,7 @@
  {
   "id": "citr:03071",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:03072",
@@ -15809,23 +15809,23 @@
  {
   "id": "citr:03079",
   "jp": "噛みつきによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a bite. Like",
-  "text": "Attacks 1 adjacent tile with a bite. Like the spider it is, it opens its eerie mouth wide and bites its target. Take care that it doesn't tear your flesh off."
+  "en": "Attacks 1 adjacent tile with a bite. Using",
+  "text": "Attacks 1 adjacent tile with a bite. Using its spider traits, it opens its eerie mouth wide and bites its target. Be careful it doesn't tear your flesh off."
  },
  {
   "id": "citr:03080",
   "jp": "クモの特徴を活かして、不気味な口を",
-  "en": "the spider it is, it opens its eerie mouth"
+  "en": "its spider traits, it opens its eerie mouth"
  },
  {
   "id": "citr:03081",
   "jp": "広げ、相手に噛みついてくる。",
-  "en": "wide and bites its target. Take care that"
+  "en": "wide and bites its target. Be careful it"
  },
  {
   "id": "citr:03082",
   "jp": "肉を引きちぎられないように注意。",
-  "en": "it doesn't tear your flesh off."
+  "en": "doesn't tear your flesh off."
  },
  {
   "id": "citr:03083",
@@ -15902,7 +15902,7 @@
  {
   "id": "citr:03097",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:03098",
@@ -15943,23 +15943,23 @@
  {
   "id": "citr:03105",
   "jp": "噛みつきによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a bite. Like",
-  "text": "Attacks 1 adjacent tile with a bite. Like the spider it is, it opens its eerie mouth wide and bites its target. Take care that it doesn't tear your flesh off."
+  "en": "Attacks 1 adjacent tile with a bite. Using",
+  "text": "Attacks 1 adjacent tile with a bite. Using its spider traits, it opens its eerie mouth wide and bites its target. Be careful it doesn't tear your flesh off."
  },
  {
   "id": "citr:03106",
   "jp": "クモの特徴を活かして、不気味な口を",
-  "en": "the spider it is, it opens its eerie mouth"
+  "en": "its spider traits, it opens its eerie mouth"
  },
  {
   "id": "citr:03107",
   "jp": "広げ、相手に噛みついてくる。",
-  "en": "wide and bites its target. Take care that"
+  "en": "wide and bites its target. Be careful it"
  },
  {
   "id": "citr:03108",
   "jp": "肉を引きちぎられないように注意。",
-  "en": "it doesn't tear your flesh off."
+  "en": "doesn't tear your flesh off."
  },
  {
   "id": "citr:03109",
@@ -16036,7 +16036,7 @@
  {
   "id": "citr:03123",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:03124",
@@ -16077,23 +16077,23 @@
  {
   "id": "citr:03131",
   "jp": "噛みつきによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a bite. Like",
-  "text": "Attacks 1 adjacent tile with a bite. Like the spider it is, it opens its eerie mouth wide and bites its target. Take care that it doesn't tear your flesh off."
+  "en": "Attacks 1 adjacent tile with a bite. Using",
+  "text": "Attacks 1 adjacent tile with a bite. Using its spider traits, it opens its eerie mouth wide and bites its target. Be careful it doesn't tear your flesh off."
  },
  {
   "id": "citr:03132",
   "jp": "クモの特徴を活かして、不気味な口を",
-  "en": "the spider it is, it opens its eerie mouth"
+  "en": "its spider traits, it opens its eerie mouth"
  },
  {
   "id": "citr:03133",
   "jp": "広げ、相手に噛みついてくる。",
-  "en": "wide and bites its target. Take care that"
+  "en": "wide and bites its target. Be careful it"
  },
  {
   "id": "citr:03134",
   "jp": "肉を引きちぎられないように注意。",
-  "en": "it doesn't tear your flesh off."
+  "en": "doesn't tear your flesh off."
  },
  {
   "id": "citr:03135",
@@ -16170,7 +16170,7 @@
  {
   "id": "citr:03149",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:03150",
@@ -16304,7 +16304,7 @@
  {
   "id": "citr:03175",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:03176",
@@ -16438,7 +16438,7 @@
  {
   "id": "citr:03201",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:03202",
@@ -16572,7 +16572,7 @@
  {
   "id": "citr:03227",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:03228",
@@ -16706,7 +16706,7 @@
  {
   "id": "citr:03253",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:03254",
@@ -16840,7 +16840,7 @@
  {
   "id": "citr:03279",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:03280",
@@ -16974,7 +16974,7 @@
  {
   "id": "citr:03305",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:03306",
@@ -17108,7 +17108,7 @@
  {
   "id": "citr:03331",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:03332",
@@ -17242,7 +17242,7 @@
  {
   "id": "citr:03357",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:03358",
@@ -17376,7 +17376,7 @@
  {
   "id": "citr:03383",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:03384",
@@ -17510,7 +17510,7 @@
  {
   "id": "citr:03409",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:03410",
@@ -17644,7 +17644,7 @@
  {
   "id": "citr:03435",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:03436",
@@ -17778,7 +17778,7 @@
  {
   "id": "citr:03461",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:03462",
@@ -17912,7 +17912,7 @@
  {
   "id": "citr:03487",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:03488",
@@ -18046,7 +18046,7 @@
  {
   "id": "citr:03513",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:03514",
@@ -18180,7 +18180,7 @@
  {
   "id": "citr:03539",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:03540",
@@ -18314,7 +18314,7 @@
  {
   "id": "citr:03565",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:03566",
@@ -18448,7 +18448,7 @@
  {
   "id": "citr:03591",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:03592",
@@ -18582,7 +18582,7 @@
  {
   "id": "citr:03617",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:03618",
@@ -18716,7 +18716,7 @@
  {
   "id": "citr:03643",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:03644",
@@ -18850,7 +18850,7 @@
  {
   "id": "citr:03669",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:03670",
@@ -18984,7 +18984,7 @@
  {
   "id": "citr:03695",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:03696",
@@ -19118,7 +19118,7 @@
  {
   "id": "citr:03721",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:03722",
@@ -19252,7 +19252,7 @@
  {
   "id": "citr:03747",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:03748",
@@ -19386,7 +19386,7 @@
  {
   "id": "citr:03773",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:03774",
@@ -19520,7 +19520,7 @@
  {
   "id": "citr:03799",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:03800",
@@ -19654,7 +19654,7 @@
  {
   "id": "citr:03825",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:03826",
@@ -19788,7 +19788,7 @@
  {
   "id": "citr:03851",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:03852",
@@ -19922,7 +19922,7 @@
  {
   "id": "citr:03877",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:03878",
@@ -19933,22 +19933,22 @@
   "id": "citr:03879",
   "jp": "美しい人間に恋をした人形のお姫様。",
   "en": "A doll princess in love with a beautiful",
-  "text": "A doll princess in love with a beautiful human. Every human she sees begins to look like the prince who left her. And I loved you so much... But all of it is only in her fantasies."
+  "text": "A doll princess in love with a beautiful human. Every human she sees starts to look like the prince who left her. \"And I loved you so much...\" But it is all only in her fantasies."
  },
  {
   "id": "citr:03880",
   "jp": "視界に入るすべての人間が、自分を",
-  "en": "human. Every human she sees begins to"
+  "en": "human. Every human she sees starts to"
  },
  {
   "id": "citr:03881",
   "jp": "捨てた王子のように見えてくる。",
-  "en": "look like the prince who left her. And I"
+  "en": "look like the prince who left her. \"And I"
  },
  {
   "id": "citr:03882",
   "jp": "あれほどあなたを想っていたのに……",
-  "en": "loved you so much... But all of it is only in"
+  "en": "loved you so much...\" But it is all only in"
  },
  {
   "id": "citr:03883",
@@ -20056,7 +20056,7 @@
  {
   "id": "citr:03903",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:03904",
@@ -20067,7 +20067,7 @@
   "id": "citr:03905",
   "jp": "恋をした妄想狂の人形のお姫様。",
   "en": "A doll princess in love and lost in",
-  "text": "A doll princess in love and lost in fantasy. She can't forgive the prince who left her lonely and drove her to despair... What was my love for you...? Her fantasies have begun to run wild."
+  "text": "A doll princess in love and lost in fantasy. She can't forgive the prince who left her lonely, driving her to despair... \"What was my love for you...?\" Her fantasies have begun to run wild."
  },
  {
   "id": "citr:03906",
@@ -20077,12 +20077,12 @@
  {
   "id": "citr:03907",
   "jp": "追いやった王子が許せない……",
-  "en": "left her lonely and drove her to despair..."
+  "en": "left her lonely, driving her to despair..."
  },
  {
   "id": "citr:03908",
   "jp": "あなたへの想いは何だったの……",
-  "en": "What was my love for you...? Her"
+  "en": "\"What was my love for you...?\" Her"
  },
  {
   "id": "citr:03909",
@@ -20190,7 +20190,7 @@
  {
   "id": "citr:03929",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:03930",
@@ -20324,7 +20324,7 @@
  {
   "id": "citr:03955",
   "jp": "本製品概要　　：　蒸気属性",
-  "en": "Product Outline: Steam Element"
+  "en": "Product Outline: Steam Type"
  },
  {
   "id": "citr:03956",
@@ -20457,7 +20457,7 @@
  {
   "id": "citr:03981",
   "jp": "本製品概要　　：　蒸気属性",
-  "en": "Product Outline: Steam Element"
+  "en": "Product Outline: Steam Type"
  },
  {
   "id": "citr:03982",
@@ -20590,7 +20590,7 @@
  {
   "id": "citr:04007",
   "jp": "本製品概要　　：　蒸気属性",
-  "en": "Product Outline: Steam Element"
+  "en": "Product Outline: Steam Type"
  },
  {
   "id": "citr:04008",
@@ -20601,7 +20601,7 @@
   "id": "citr:04009",
   "jp": "本日ご紹介する兵器は、こちらです。",
   "en": "Today we present this weapon! Here at",
-  "text": "Today we present this weapon! Here at last, with a drill adjuster! Once raised, the output can't be lowered. You'll forget you ever adjusted it! But it thinks for itself, so you can rest easy!"
+  "text": "Today we present this weapon! Here at last, with a drill adjuster! Once raised, output can't be lowered. You'll forget you're even adjusting it! Still, it thinks for itself, so rest easy!"
  },
  {
   "id": "citr:04010",
@@ -20611,17 +20611,17 @@
  {
   "id": "citr:04011",
   "jp": "一度上げた出力は戻せません。まるで",
-  "en": "the output can't be lowered. You'll forget"
+  "en": "output can't be lowered. You'll forget"
  },
  {
   "id": "citr:04012",
   "jp": "調整していることも忘れてしまいます。",
-  "en": "you ever adjusted it! But it thinks for"
+  "en": "you're even adjusting it! Still, it thinks"
  },
  {
   "id": "citr:04013",
   "jp": "でも、自立思考型なので安心ですね。",
-  "en": "itself, so you can rest easy!"
+  "en": "for itself, so rest easy!"
  },
  {
   "id": "citr:04014",
@@ -20723,7 +20723,7 @@
  {
   "id": "citr:04033",
   "jp": "本製品概要　　：　蒸気属性",
-  "en": "Product Outline: Steam Element"
+  "en": "Product Outline: Steam Type"
  },
  {
   "id": "citr:04034",
@@ -20856,7 +20856,7 @@
  {
   "id": "citr:04059",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:04060",
@@ -20929,17 +20929,17 @@
   "id": "citr:04073",
   "jp": "極上の香りを放つ果実を相手の目の前",
   "en": "Stuffs its face with heavenly-smelling",
-  "text": "Stuffs its face with heavenly-smelling fruit right before its target's eyes to make them hungry. How hateful..."
+  "text": "Stuffs its face with heavenly-smelling fruit before its target's eyes to make them hungry. So infuriating..."
  },
  {
   "id": "citr:04074",
   "jp": "でほおばることで、相手の空腹感を",
-  "en": "fruit right before its target's eyes to"
+  "en": "fruit before its target's eyes to make"
  },
  {
   "id": "citr:04075",
   "jp": "誘おうとする。憎すぎる……",
-  "en": "make them hungry. How hateful..."
+  "en": "them hungry. So infuriating..."
  },
  {
   "id": "citr:04076",
@@ -20990,7 +20990,7 @@
  {
   "id": "citr:04085",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:04086",
@@ -21063,17 +21063,17 @@
   "id": "citr:04099",
   "jp": "極上の香りを放つ果実を相手の目の前",
   "en": "Stuffs its face with heavenly-smelling",
-  "text": "Stuffs its face with heavenly-smelling fruit right before its target's eyes to make them hungry. How hateful..."
+  "text": "Stuffs its face with heavenly-smelling fruit before its target's eyes to make them hungry. So infuriating..."
  },
  {
   "id": "citr:04100",
   "jp": "でほおばることで、相手の空腹感を",
-  "en": "fruit right before its target's eyes to"
+  "en": "fruit before its target's eyes to make"
  },
  {
   "id": "citr:04101",
   "jp": "誘おうとする。憎すぎる……",
-  "en": "make them hungry. How hateful..."
+  "en": "them hungry. So infuriating..."
  },
  {
   "id": "citr:04102",
@@ -21124,7 +21124,7 @@
  {
   "id": "citr:04111",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:04112",
@@ -21197,17 +21197,17 @@
   "id": "citr:04125",
   "jp": "極上の香りを放つ果実を相手の目の前",
   "en": "Stuffs its face with heavenly-smelling",
-  "text": "Stuffs its face with heavenly-smelling fruit right before its target's eyes to make them hungry. How hateful..."
+  "text": "Stuffs its face with heavenly-smelling fruit before its target's eyes to make them hungry. So infuriating..."
  },
  {
   "id": "citr:04126",
   "jp": "でほおばることで、相手の空腹感を",
-  "en": "fruit right before its target's eyes to"
+  "en": "fruit before its target's eyes to make"
  },
  {
   "id": "citr:04127",
   "jp": "誘おうとする。憎すぎる……",
-  "en": "make them hungry. How hateful..."
+  "en": "them hungry. So infuriating..."
  },
  {
   "id": "citr:04128",
@@ -21258,7 +21258,7 @@
  {
   "id": "citr:04137",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:04138",
@@ -21331,17 +21331,17 @@
   "id": "citr:04151",
   "jp": "極上の香りを放つ果実を相手の目の前",
   "en": "Stuffs its face with heavenly-smelling",
-  "text": "Stuffs its face with heavenly-smelling fruit right before its target's eyes. This even lowers their Max Fullness!"
+  "text": "Stuffs its face with heavenly-smelling fruit before its target to make them hungry, even lowering Max Fullness!"
  },
  {
   "id": "citr:04152",
   "jp": "でほおばって、相手の空腹感を誘い、",
-  "en": "fruit right before its target's eyes. This"
+  "en": "fruit before its target to make them"
  },
  {
   "id": "citr:04153",
   "jp": "なんと最大満腹度を下げてしまう。",
-  "en": "even lowers their Max Fullness!"
+  "en": "hungry, even lowering Max Fullness!"
  },
  {
   "id": "citr:04154",
@@ -21392,7 +21392,7 @@
  {
   "id": "citr:04163",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04164",
@@ -21433,23 +21433,23 @@
  {
   "id": "citr:04171",
   "jp": "タックルによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a tackle. It is",
-  "text": "Attacks 1 adjacent tile with a tackle. It is soft to begin with, so the force is doubtful... Its body wobbles and jiggles, but its face never loses its cool."
+  "en": "Attacks 1 adjacent tile with a tackle.",
+  "text": "Attacks 1 adjacent tile with a tackle. Soft to begin with, its power is underwhelming... Its body wobbles and jiggles, but its face never loses its cool."
  },
  {
   "id": "citr:04172",
   "jp": "元がやわらかいため威力は微妙……",
-  "en": "soft to begin with, so the force is"
+  "en": "Soft to begin with, its power is"
  },
  {
   "id": "citr:04173",
   "jp": "体はぷるんぷるんしてるくせに、",
-  "en": "doubtful... Its body wobbles and jiggles,"
+  "en": "underwhelming... Its body wobbles and"
  },
  {
   "id": "citr:04174",
   "jp": "顔のクールさを崩すことはない。",
-  "en": "but its face never loses its cool."
+  "en": "jiggles, but its face never loses its cool."
  },
  {
   "id": "citr:04175",
@@ -21526,7 +21526,7 @@
  {
   "id": "citr:04189",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04190",
@@ -21567,23 +21567,23 @@
  {
   "id": "citr:04197",
   "jp": "タックルによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a tackle. It is",
-  "text": "Attacks 1 adjacent tile with a tackle. It is soft to begin with, so the force is doubtful... Its body wobbles and jiggles, but its face never loses its cool."
+  "en": "Attacks 1 adjacent tile with a tackle.",
+  "text": "Attacks 1 adjacent tile with a tackle. Soft to begin with, its power is underwhelming... Its body wobbles and jiggles, but its face never loses its cool."
  },
  {
   "id": "citr:04198",
   "jp": "元がやわらかいため威力は微妙……",
-  "en": "soft to begin with, so the force is"
+  "en": "Soft to begin with, its power is"
  },
  {
   "id": "citr:04199",
   "jp": "体はぷるんぷるんしてるくせに、",
-  "en": "doubtful... Its body wobbles and jiggles,"
+  "en": "underwhelming... Its body wobbles and"
  },
  {
   "id": "citr:04200",
   "jp": "顔のクールさを崩すことはない。",
-  "en": "but its face never loses its cool."
+  "en": "jiggles, but its face never loses its cool."
  },
  {
   "id": "citr:04201",
@@ -21660,7 +21660,7 @@
  {
   "id": "citr:04215",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04216",
@@ -21701,23 +21701,23 @@
  {
   "id": "citr:04223",
   "jp": "タックルによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a tackle. It is",
-  "text": "Attacks 1 adjacent tile with a tackle. It is soft to begin with, so the force is doubtful... Its body wobbles and jiggles, but its face never loses its cool."
+  "en": "Attacks 1 adjacent tile with a tackle.",
+  "text": "Attacks 1 adjacent tile with a tackle. Soft to begin with, its power is underwhelming... Its body wobbles and jiggles, but its face never loses its cool."
  },
  {
   "id": "citr:04224",
   "jp": "元がやわらかいため威力は微妙……",
-  "en": "soft to begin with, so the force is"
+  "en": "Soft to begin with, its power is"
  },
  {
   "id": "citr:04225",
   "jp": "体はぷるんぷるんしてるくせに、",
-  "en": "doubtful... Its body wobbles and jiggles,"
+  "en": "underwhelming... Its body wobbles and"
  },
  {
   "id": "citr:04226",
   "jp": "顔のクールさを崩すことはない。",
-  "en": "but its face never loses its cool."
+  "en": "jiggles, but its face never loses its cool."
  },
  {
   "id": "citr:04227",
@@ -21794,7 +21794,7 @@
  {
   "id": "citr:04241",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04242",
@@ -21835,23 +21835,23 @@
  {
   "id": "citr:04249",
   "jp": "タックルによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a tackle. It is",
-  "text": "Attacks 1 adjacent tile with a tackle. It is soft to begin with, so the force is doubtful... Its body wobbles and jiggles, but its face never loses its cool."
+  "en": "Attacks 1 adjacent tile with a tackle.",
+  "text": "Attacks 1 adjacent tile with a tackle. Soft to begin with, its power is underwhelming... Its body wobbles and jiggles, but its face never loses its cool."
  },
  {
   "id": "citr:04250",
   "jp": "元がやわらかいため威力は微妙……",
-  "en": "soft to begin with, so the force is"
+  "en": "Soft to begin with, its power is"
  },
  {
   "id": "citr:04251",
   "jp": "体はぷるんぷるんしてるくせに、",
-  "en": "doubtful... Its body wobbles and jiggles,"
+  "en": "underwhelming... Its body wobbles and"
  },
  {
   "id": "citr:04252",
   "jp": "顔のクールさを崩すことはない。",
-  "en": "but its face never loses its cool."
+  "en": "jiggles, but its face never loses its cool."
  },
  {
   "id": "citr:04253",
@@ -21928,7 +21928,7 @@
  {
   "id": "citr:04267",
   "jp": "属性　　：　魔植物属性",
-  "en": "Element: Demon Plant"
+  "en": "Type: Demon Plant"
  },
  {
   "id": "citr:04268",
@@ -21939,7 +21939,7 @@
   "id": "citr:04269",
   "jp": "甘い樹液があふれ、体の芯が出ている",
   "en": "A tree fairy that looks like hotcakes at",
-  "text": "A tree fairy that looks like hotcakes at first glance, for it drips sweet sap and its core is bare. Evil power has taken its reason. For some reason, it gains more cakes as its level goes up."
+  "text": "A tree fairy that looks like hotcakes at first glance, for it drips sweet sap and its core is bare. Evil power has taken its mind. For some reason, it gains more cakes as its level goes up."
  },
  {
   "id": "citr:04270",
@@ -21954,12 +21954,12 @@
  {
   "id": "citr:04272",
   "jp": "思考を失っている。レベルが上がると",
-  "en": "reason. For some reason, it gains more"
+  "en": "mind. For some reason, it gains more cakes"
  },
  {
   "id": "citr:04273",
   "jp": "なぜか枚数が増えていく。",
-  "en": "cakes as its level goes up."
+  "en": "as its level goes up."
  },
  {
   "id": "citr:04274",
@@ -22062,7 +22062,7 @@
  {
   "id": "citr:04293",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:04294",
@@ -22196,7 +22196,7 @@
  {
   "id": "citr:04319",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:04320",
@@ -22330,7 +22330,7 @@
  {
   "id": "citr:04345",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:04346",
@@ -22464,7 +22464,7 @@
  {
   "id": "citr:04371",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:04372",
@@ -22598,7 +22598,7 @@
  {
   "id": "citr:04397",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:04398",
@@ -22732,7 +22732,7 @@
  {
   "id": "citr:04423",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:04424",
@@ -22866,7 +22866,7 @@
  {
   "id": "citr:04449",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:04450",
@@ -23000,7 +23000,7 @@
  {
   "id": "citr:04475",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:04476",
@@ -23134,7 +23134,7 @@
  {
   "id": "citr:04501",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:04502",
@@ -23268,7 +23268,7 @@
  {
   "id": "citr:04527",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:04528",
@@ -23402,7 +23402,7 @@
  {
   "id": "citr:04553",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:04554",
@@ -23536,7 +23536,7 @@
  {
   "id": "citr:04579",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:04580",
@@ -23670,7 +23670,7 @@
  {
   "id": "citr:04605",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04606",
@@ -23804,7 +23804,7 @@
  {
   "id": "citr:04631",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04632",
@@ -23877,7 +23877,7 @@
   "id": "citr:04645",
   "jp": "落ちているモノを拾っては、水中から",
   "en": "Picks up things from the ground and",
-  "text": "Picks up things from the ground and throws them, even from in the water. They do hit, so please stop if you can."
+  "text": "Picks up things from the ground and throws them, even from in the water. They do hit, so I wish it would stop."
  },
  {
   "id": "citr:04646",
@@ -23887,7 +23887,7 @@
  {
   "id": "citr:04647",
   "jp": "当たるので、できればやめてほしい。",
-  "en": "do hit, so please stop if you can."
+  "en": "do hit, so I wish it would stop."
  },
  {
   "id": "citr:04648",
@@ -23938,7 +23938,7 @@
  {
   "id": "citr:04657",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04658",
@@ -23949,27 +23949,27 @@
   "id": "citr:04659",
   "jp": "相手を怒らせる気はない……が、人の",
   "en": "It doesn't mean to make anyone angry...",
-  "text": "It doesn't mean to make anyone angry... but this monster can't take people's kindness and attacks to hide its blushes. To it, evil is good. Its nature shows in the way it attacks, too."
+  "text": "It doesn't mean to make anyone angry... but this monster can't accept kindness and attacks to hide its blushes. To it, evil is good. Its nature shows in the way it attacks, too."
  },
  {
   "id": "citr:04660",
   "jp": "やさしさを受け止める手段を知らず、",
-  "en": "but this monster can't take people's"
+  "en": "but this monster can't accept kindness"
  },
  {
   "id": "citr:04661",
   "jp": "照れ隠し的に攻撃してしまう魔物。",
-  "en": "kindness and attacks to hide its blushes."
+  "en": "and attacks to hide its blushes. To it, evil"
  },
  {
   "id": "citr:04662",
   "jp": "彼には、悪こそが善なのだ。",
-  "en": "To it, evil is good. Its nature shows in the"
+  "en": "is good. Its nature shows in the way it"
  },
  {
   "id": "citr:04663",
   "jp": "その本質は攻撃手段にも表れている。",
-  "en": "way it attacks, too."
+  "en": "attacks, too."
  },
  {
   "id": "citr:04664",
@@ -24072,7 +24072,7 @@
  {
   "id": "citr:04683",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04684",
@@ -24083,12 +24083,12 @@
   "id": "citr:04685",
   "jp": "相手を不幸にさせる気はない……",
   "en": "It doesn't mean to make anyone unhappy...",
-  "text": "It doesn't mean to make anyone unhappy... is not true at all. This monster loves misery with all its heart and attacks out of malice. To it, evil is good. Its nature shows in the way it attacks, too."
+  "text": "It doesn't mean to make anyone unhappy... Actually, it does! This monster loves misery with all its heart and attacks out of malice. To it, evil is good. Its nature shows in the way it attacks, too."
  },
  {
   "id": "citr:04686",
   "jp": "わけではなく、不幸を心から喜び、",
-  "en": "is not true at all. This monster loves"
+  "en": "Actually, it does! This monster loves"
  },
  {
   "id": "citr:04687",
@@ -24206,7 +24206,7 @@
  {
   "id": "citr:04709",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:04710",
@@ -24340,7 +24340,7 @@
  {
   "id": "citr:04735",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:04736",
@@ -24474,7 +24474,7 @@
  {
   "id": "citr:04761",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:04762",
@@ -24608,7 +24608,7 @@
  {
   "id": "citr:04787",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:04788",
@@ -24742,7 +24742,7 @@
  {
   "id": "citr:04813",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04814",
@@ -24876,7 +24876,7 @@
  {
   "id": "citr:04839",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04840",
@@ -25010,7 +25010,7 @@
  {
   "id": "citr:04865",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04866",
@@ -25021,27 +25021,27 @@
   "id": "citr:04867",
   "jp": "困惑が怒りの表情へとなった魔物。",
   "en": "A monster whose troubled look turned to",
-  "text": "A monster whose troubled look turned to anger. What is left of an alchemist who still hates himself for his obsession with alchemy, and the institute that left him alone. He misuses his skills."
+  "text": "A monster whose troubled look turned to anger. What became of an alchemist who hates himself for his alchemy obsession and the institute that drove him into solitude. He misuses his skills."
  },
  {
   "id": "citr:04868",
   "jp": "錬金術にのめり込んだ自分への怒り、",
-  "en": "anger. What is left of an alchemist who"
+  "en": "anger. What became of an alchemist who"
  },
  {
   "id": "citr:04869",
   "jp": "孤独へ追いやった研究機関への怨みを",
-  "en": "still hates himself for his obsession with"
+  "en": "hates himself for his alchemy obsession"
  },
  {
   "id": "citr:04870",
   "jp": "抱き続ける錬金術師の成れの果て。",
-  "en": "alchemy, and the institute that left him"
+  "en": "and the institute that drove him into"
  },
  {
   "id": "citr:04871",
   "jp": "手にした技術は悪用している。",
-  "en": "alone. He misuses his skills."
+  "en": "solitude. He misuses his skills."
  },
  {
   "id": "citr:04872",
@@ -25144,7 +25144,7 @@
  {
   "id": "citr:04891",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:04892",
@@ -25155,27 +25155,27 @@
   "id": "citr:04893",
   "jp": "怒りから微笑みの表情となった魔物。",
   "en": "A monster whose anger turned to a smile.",
-  "text": "A monster whose anger turned to a smile. Rage, bitterness, then emptiness: his research ended as a root of demonic power. The alchemist lost everything, and his last expression was a \"smile\"."
+  "text": "A monster whose anger turned to a smile. Rage at people, bitterness, emptiness: his research became a source of demonic power. The alchemist lost all; his last expression was a \"smile\"."
  },
  {
   "id": "citr:04894",
   "jp": "人々への怒り、怨み、そして虚しさ。",
-  "en": "Rage, bitterness, then emptiness: his"
+  "en": "Rage at people, bitterness, emptiness: his"
  },
  {
   "id": "citr:04895",
   "jp": "研究の果ては、妖力と根源となった。",
-  "en": "research ended as a root of demonic"
+  "en": "research became a source of demonic"
  },
  {
   "id": "citr:04896",
   "jp": "すべてを失った錬金術師の",
-  "en": "power. The alchemist lost everything, and"
+  "en": "power. The alchemist lost all; his last"
  },
  {
   "id": "citr:04897",
   "jp": "最後の表情は「微笑み」であった。",
-  "en": "his last expression was a \"smile\"."
+  "en": "expression was a \"smile\"."
  },
  {
   "id": "citr:04898",
@@ -25278,7 +25278,7 @@
  {
   "id": "citr:04917",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:04918",
@@ -25412,7 +25412,7 @@
  {
   "id": "citr:04943",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:04944",
@@ -25546,7 +25546,7 @@
  {
   "id": "citr:04969",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:04970",
@@ -25680,7 +25680,7 @@
  {
   "id": "citr:04995",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:04996",
@@ -25814,7 +25814,7 @@
  {
   "id": "citr:05021",
   "jp": "本製品概要　　：　蒸気属性",
-  "en": "Product Outline: Steam Element"
+  "en": "Product Outline: Steam Type"
  },
  {
   "id": "citr:05022",
@@ -25855,18 +25855,18 @@
  {
   "id": "citr:05029",
   "jp": "シャベルによる隣接１マス攻撃です。",
-  "en": "Attacks 1 adjacent tile with its shovel. It",
-  "text": "Attacks 1 adjacent tile with its shovel. It can raise the shovel high and let gravity slam it down on the target."
+  "en": "A 1-tile shovel attack. It is capable of",
+  "text": "A 1-tile shovel attack. It is capable of raising the shovel high and letting gravity slam it onto the target."
  },
  {
   "id": "citr:05030",
   "jp": "大きくシャベルを振りかぶり、重力に",
-  "en": "can raise the shovel high and let gravity"
+  "en": "raising the shovel high and letting gravity"
  },
  {
   "id": "citr:05031",
   "jp": "まかせて標的に叩きつけることが可能",
-  "en": "slam it down on the target."
+  "en": "slam it onto the target."
  },
  {
   "id": "citr:05032",
@@ -25948,7 +25948,7 @@
  {
   "id": "citr:05047",
   "jp": "本製品概要　　：　蒸気属性",
-  "en": "Product Outline: Steam Element"
+  "en": "Product Outline: Steam Type"
  },
  {
   "id": "citr:05048",
@@ -25989,18 +25989,18 @@
  {
   "id": "citr:05055",
   "jp": "シャベルによる隣接１マス攻撃です。",
-  "en": "Attacks 1 adjacent tile with its shovel. It",
-  "text": "Attacks 1 adjacent tile with its shovel. It can raise the shovel high and let gravity slam it down on the target."
+  "en": "A 1-tile shovel attack. It is capable of",
+  "text": "A 1-tile shovel attack. It is capable of raising the shovel high and letting gravity slam it onto the target."
  },
  {
   "id": "citr:05056",
   "jp": "大きくシャベルを振りかぶり、重力に",
-  "en": "can raise the shovel high and let gravity"
+  "en": "raising the shovel high and letting gravity"
  },
  {
   "id": "citr:05057",
   "jp": "まかせて標的に叩きつけることが可能",
-  "en": "slam it down on the target."
+  "en": "slam it onto the target."
  },
  {
   "id": "citr:05058",
@@ -26082,7 +26082,7 @@
  {
   "id": "citr:05073",
   "jp": "本製品概要　　：　蒸気属性",
-  "en": "Product Outline: Steam Element"
+  "en": "Product Outline: Steam Type"
  },
  {
   "id": "citr:05074",
@@ -26093,27 +26093,27 @@
   "id": "citr:05075",
   "jp": "あなたも敵機を投げ飛ばしたいと、",
   "en": "Have you ever dreamed of throwing enemy",
-  "text": "Have you ever dreamed of throwing enemy units yourself? With this weapon, the enemy throw of your dreams and their destruction are yours. Come and feel the difference real care makes."
+  "text": "Have you ever dreamed of throwing enemy units yourself? With this weapon, your dream of throwing and destroying enemies is yours. Feel the difference true craftsmanship makes."
  },
  {
   "id": "citr:05076",
   "jp": "あこがれたことはありませんか？",
-  "en": "units yourself? With this weapon, the"
+  "en": "units yourself? With this weapon, your"
  },
  {
   "id": "citr:05077",
   "jp": "この兵器を使えば、夢の敵機投げ、",
-  "en": "enemy throw of your dreams and their"
+  "en": "dream of throwing and destroying enemies"
  },
  {
   "id": "citr:05078",
   "jp": "敵機破壊があなたのモノに。",
-  "en": "destruction are yours. Come and feel the"
+  "en": "is yours. Feel the difference true"
  },
  {
   "id": "citr:05079",
   "jp": "一味違うこだわりを感じてください。",
-  "en": "difference real care makes."
+  "en": "craftsmanship makes."
  },
  {
   "id": "citr:05080",
@@ -26123,18 +26123,18 @@
  {
   "id": "citr:05081",
   "jp": "シャベルによる隣接１マス攻撃です。",
-  "en": "Attacks 1 adjacent tile with its shovel. It",
-  "text": "Attacks 1 adjacent tile with its shovel. It can raise the shovel high and let gravity slam it down on the target."
+  "en": "A 1-tile shovel attack. It is capable of",
+  "text": "A 1-tile shovel attack. It is capable of raising the shovel high and letting gravity slam it onto the target."
  },
  {
   "id": "citr:05082",
   "jp": "大きくシャベルを振りかぶり、重力に",
-  "en": "can raise the shovel high and let gravity"
+  "en": "raising the shovel high and letting gravity"
  },
  {
   "id": "citr:05083",
   "jp": "まかせて標的に叩きつけることが可能",
-  "en": "slam it down on the target."
+  "en": "slam it onto the target."
  },
  {
   "id": "citr:05084",
@@ -26216,7 +26216,7 @@
  {
   "id": "citr:05099",
   "jp": "本製品概要　　：　蒸気属性",
-  "en": "Product Outline: Steam Element"
+  "en": "Product Outline: Steam Type"
  },
  {
   "id": "citr:05100",
@@ -26257,18 +26257,18 @@
  {
   "id": "citr:05107",
   "jp": "シャベルによる隣接１マス攻撃です。",
-  "en": "Attacks 1 adjacent tile with its shovel. It",
-  "text": "Attacks 1 adjacent tile with its shovel. It can raise the shovel high and let gravity slam it down on the target."
+  "en": "A 1-tile shovel attack. It is capable of",
+  "text": "A 1-tile shovel attack. It is capable of raising the shovel high and letting gravity slam it onto the target."
  },
  {
   "id": "citr:05108",
   "jp": "大きくシャベルを振りかぶり、重力に",
-  "en": "can raise the shovel high and let gravity"
+  "en": "raising the shovel high and letting gravity"
  },
  {
   "id": "citr:05109",
   "jp": "まかせて標的に叩きつけることが可能",
-  "en": "slam it down on the target."
+  "en": "slam it onto the target."
  },
  {
   "id": "citr:05110",
@@ -26350,7 +26350,7 @@
  {
   "id": "citr:05125",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:05126",
@@ -26392,7 +26392,7 @@
   "id": "citr:05133",
   "jp": "シッポによる隣接１マス攻撃。",
   "en": "Attacks 1 adjacent tile with its tail. It",
-  "text": "Attacks 1 adjacent tile with its tail. It whips the tail around at high speed as if to send you flying. That tail is very well trained."
+  "text": "Attacks 1 adjacent tile with its tail. It whips the tail around at high speed as if to send you flying. That tail is well honed."
  },
  {
   "id": "citr:05134",
@@ -26402,12 +26402,12 @@
  {
   "id": "citr:05135",
   "jp": "はね飛ばすかのように攻撃してくる。",
-  "en": "to send you flying. That tail is very well"
+  "en": "to send you flying. That tail is well honed."
  },
  {
   "id": "citr:05136",
   "jp": "かなりシッポは鍛え上げられている。",
-  "en": "trained."
+  "en": " "
  },
  {
   "id": "citr:05137",
@@ -26422,18 +26422,18 @@
  {
   "id": "citr:05139",
   "jp": "毒のあるキバで噛みつき、ＨＰの自動",
-  "en": "Bites with poisonous fangs, stopping HP",
-  "text": "Bites with poisonous fangs, stopping HP recovery and weakening your arms. If bitten again, you start to lose HP."
+  "en": "Bites with poisonous fangs, halting",
+  "text": "Bites with poisonous fangs, halting natural HP recovery and weakening your arms. Further bites drain your HP."
  },
  {
   "id": "citr:05140",
   "jp": "回復を止め、腕の力を抜けさせる。",
-  "en": "recovery and weakening your arms. If"
+  "en": "natural HP recovery and weakening your"
  },
  {
   "id": "citr:05141",
   "jp": "さらに噛まれるとＨＰが減っていく。",
-  "en": "bitten again, you start to lose HP."
+  "en": "arms. Further bites drain your HP."
  },
  {
   "id": "citr:05142",
@@ -26484,7 +26484,7 @@
  {
   "id": "citr:05151",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:05152",
@@ -26526,7 +26526,7 @@
   "id": "citr:05159",
   "jp": "シッポによる隣接１マス攻撃。",
   "en": "Attacks 1 adjacent tile with its tail. It",
-  "text": "Attacks 1 adjacent tile with its tail. It whips the tail around at high speed as if to send you flying. That tail is very well trained."
+  "text": "Attacks 1 adjacent tile with its tail. It whips the tail around at high speed as if to send you flying. That tail is well honed."
  },
  {
   "id": "citr:05160",
@@ -26536,12 +26536,12 @@
  {
   "id": "citr:05161",
   "jp": "はね飛ばすかのように攻撃してくる。",
-  "en": "to send you flying. That tail is very well"
+  "en": "to send you flying. That tail is well honed."
  },
  {
   "id": "citr:05162",
   "jp": "かなりシッポは鍛え上げられている。",
-  "en": "trained."
+  "en": " "
  },
  {
   "id": "citr:05163",
@@ -26556,18 +26556,18 @@
  {
   "id": "citr:05165",
   "jp": "毒のあるキバで噛みつき、ＨＰの自動",
-  "en": "Bites with poisonous fangs, stopping HP",
-  "text": "Bites with poisonous fangs, stopping HP recovery and weakening your arms. If bitten again, you start to lose HP."
+  "en": "Bites with poisonous fangs, halting",
+  "text": "Bites with poisonous fangs, halting natural HP recovery and weakening your arms. Further bites drain your HP."
  },
  {
   "id": "citr:05166",
   "jp": "回復を止め、腕の力を抜けさせる。",
-  "en": "recovery and weakening your arms. If"
+  "en": "natural HP recovery and weakening your"
  },
  {
   "id": "citr:05167",
   "jp": "さらに噛まれるとＨＰが減っていく。",
-  "en": "bitten again, you start to lose HP."
+  "en": "arms. Further bites drain your HP."
  },
  {
   "id": "citr:05168",
@@ -26618,7 +26618,7 @@
  {
   "id": "citr:05177",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:05178",
@@ -26660,7 +26660,7 @@
   "id": "citr:05185",
   "jp": "シッポによる隣接１マス攻撃。",
   "en": "Attacks 1 adjacent tile with its tail. It",
-  "text": "Attacks 1 adjacent tile with its tail. It whips the tail around at high speed as if to send you flying. That tail is very well trained."
+  "text": "Attacks 1 adjacent tile with its tail. It whips the tail around at high speed as if to send you flying. That tail is well honed."
  },
  {
   "id": "citr:05186",
@@ -26670,12 +26670,12 @@
  {
   "id": "citr:05187",
   "jp": "はね飛ばすかのように攻撃してくる。",
-  "en": "to send you flying. That tail is very well"
+  "en": "to send you flying. That tail is well honed."
  },
  {
   "id": "citr:05188",
   "jp": "かなりシッポは鍛え上げられている。",
-  "en": "trained."
+  "en": " "
  },
  {
   "id": "citr:05189",
@@ -26690,18 +26690,18 @@
  {
   "id": "citr:05191",
   "jp": "毒のあるキバで噛みつき、ＨＰの自動",
-  "en": "Bites with poisonous fangs, stopping HP",
-  "text": "Bites with poisonous fangs, stopping HP recovery and weakening your arms. If bitten again, you start to lose HP."
+  "en": "Bites with poisonous fangs, halting",
+  "text": "Bites with poisonous fangs, halting natural HP recovery and weakening your arms. Further bites drain your HP."
  },
  {
   "id": "citr:05192",
   "jp": "回復を止め、腕の力を抜けさせる。",
-  "en": "recovery and weakening your arms. If"
+  "en": "natural HP recovery and weakening your"
  },
  {
   "id": "citr:05193",
   "jp": "さらに噛まれるとＨＰが減っていく。",
-  "en": "bitten again, you start to lose HP."
+  "en": "arms. Further bites drain your HP."
  },
  {
   "id": "citr:05194",
@@ -26752,7 +26752,7 @@
  {
   "id": "citr:05203",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:05204",
@@ -26794,7 +26794,7 @@
   "id": "citr:05211",
   "jp": "シッポによる隣接１マス攻撃。",
   "en": "Attacks 1 adjacent tile with its tail. It",
-  "text": "Attacks 1 adjacent tile with its tail. It whips the tail around at high speed as if to send you flying. That tail is very well trained."
+  "text": "Attacks 1 adjacent tile with its tail. It whips the tail around at high speed as if to send you flying. That tail is well honed."
  },
  {
   "id": "citr:05212",
@@ -26804,12 +26804,12 @@
  {
   "id": "citr:05213",
   "jp": "はね飛ばすかのように攻撃してくる。",
-  "en": "to send you flying. That tail is very well"
+  "en": "to send you flying. That tail is well honed."
  },
  {
   "id": "citr:05214",
   "jp": "かなりシッポは鍛え上げられている。",
-  "en": "trained."
+  "en": " "
  },
  {
   "id": "citr:05215",
@@ -26824,18 +26824,18 @@
  {
   "id": "citr:05217",
   "jp": "毒のあるキバで噛みつき、ＨＰの自動",
-  "en": "Bites with poisonous fangs, stopping HP",
-  "text": "Bites with poisonous fangs, stopping HP recovery and weakening your arms. If bitten again, you start to lose HP."
+  "en": "Bites with poisonous fangs, halting",
+  "text": "Bites with poisonous fangs, halting natural HP recovery and weakening your arms. Further bites drain your HP."
  },
  {
   "id": "citr:05218",
   "jp": "回復を止め、腕の力を抜けさせる。",
-  "en": "recovery and weakening your arms. If"
+  "en": "natural HP recovery and weakening your"
  },
  {
   "id": "citr:05219",
   "jp": "さらに噛まれるとＨＰが減っていく。",
-  "en": "bitten again, you start to lose HP."
+  "en": "arms. Further bites drain your HP."
  },
  {
   "id": "citr:05220",
@@ -26886,7 +26886,7 @@
  {
   "id": "citr:05229",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:05230",
@@ -27020,7 +27020,7 @@
  {
   "id": "citr:05255",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:05256",
@@ -27154,7 +27154,7 @@
  {
   "id": "citr:05281",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:05282",
@@ -27165,7 +27165,7 @@
   "id": "citr:05283",
   "jp": "上位改良型ポーン。",
   "en": "A high-grade improved Pawn. More than a",
-  "text": "A high-grade improved Pawn. More than a mere sacrifice, it also thinks for itself as a knight. It forces a close fight with its sword and battles hand to hand."
+  "text": "A high-grade improved Pawn. More than a mere sacrifice, it also thinks for itself as a knight. It forces close-quarters swordplay and fights in melee combat."
  },
  {
   "id": "citr:05284",
@@ -27175,12 +27175,12 @@
  {
   "id": "citr:05285",
   "jp": "騎士として自立思考を兼ね備える。",
-  "en": "a knight. It forces a close fight with its"
+  "en": "a knight. It forces close-quarters"
  },
  {
   "id": "citr:05286",
   "jp": "剣による近接戦闘へと持ち込む",
-  "en": "sword and battles hand to hand."
+  "en": "swordplay and fights in melee combat."
  },
  {
   "id": "citr:05287",
@@ -27227,7 +27227,7 @@
   "id": "citr:05295",
   "jp": "渾身の力を剣に込めることで、",
   "en": "Puts all its strength into its sword,",
-  "text": "Puts all its strength into its sword, knocks you upward and sends your equipped weapon and shield flying."
+  "text": "Puts all its strength into its sword, knocks you upward and sends your equipped weapon or shield flying."
  },
  {
   "id": "citr:05296",
@@ -27237,7 +27237,7 @@
  {
   "id": "citr:05297",
   "jp": "弾き飛ばすほどの威力で攻撃をする。",
-  "en": "equipped weapon and shield flying."
+  "en": "equipped weapon or shield flying."
  },
  {
   "id": "citr:05298",
@@ -27288,7 +27288,7 @@
  {
   "id": "citr:05307",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:05308",
@@ -27298,23 +27298,23 @@
  {
   "id": "citr:05309",
   "jp": "最上位強化型ポーン。",
-  "en": "The highest-grade enhanced Pawn. It is no",
-  "text": "The highest-grade enhanced Pawn. It is no longer a mere sacrifice. It fights as a knight's pastime, shows off great demonic power, and attacks the weak instead of protecting them."
+  "en": "The highest-grade enhanced Pawn. No",
+  "text": "The highest-grade enhanced Pawn. No longer a mere sacrifice, it fights as a knight's duty, unleashing great demonic power and attacking the weak instead of protecting them."
  },
  {
   "id": "citr:05310",
   "jp": "捨て駒として役目ではもはやない。",
-  "en": "longer a mere sacrifice. It fights as a"
+  "en": "longer a mere sacrifice, it fights as a"
  },
  {
   "id": "citr:05311",
   "jp": "騎士のたしなみとして戦闘を行い、",
-  "en": "knight's pastime, shows off great demonic"
+  "en": "knight's duty, unleashing great demonic"
  },
  {
   "id": "citr:05312",
   "jp": "多くの妖力を発揮させながら",
-  "en": "power, and attacks the weak instead of"
+  "en": "power and attacking the weak instead of"
  },
  {
   "id": "citr:05313",
@@ -27361,7 +27361,7 @@
   "id": "citr:05321",
   "jp": "渾身の力を剣に込めることで、相手を",
   "en": "Puts all its strength into its sword,",
-  "text": "Puts all its strength into its sword, knocks you upward and sends your equipped weapon, shield and ring flying."
+  "text": "Puts all its strength into its sword, knocks you upward and sends your equipped weapon, shield or ring flying."
  },
  {
   "id": "citr:05322",
@@ -27371,7 +27371,7 @@
  {
   "id": "citr:05323",
   "jp": "弾き飛ばすほどの威力で攻撃をする。",
-  "en": "equipped weapon, shield and ring flying."
+  "en": "equipped weapon, shield or ring flying."
  },
  {
   "id": "citr:05324",
@@ -27422,7 +27422,7 @@
  {
   "id": "citr:05333",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:05334",
@@ -27556,7 +27556,7 @@
  {
   "id": "citr:05359",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:05360",
@@ -27690,7 +27690,7 @@
  {
   "id": "citr:05385",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:05386",
@@ -27701,7 +27701,7 @@
   "id": "citr:05387",
   "jp": "蒸気併用型妖力機関搭載の実験兵器。",
   "en": "An experimental weapon with a",
-  "text": "An experimental weapon with a steam-hybrid demonic power engine. Made for mass slaughter, and it seems, to test its maximum output. Its maker's sick obsession and cruelty know no bounds."
+  "text": "An experimental weapon with a steam-hybrid demonic power engine. Made for mass slaughter and, it seems, to test its maximum output. Its maker's sick obsession and cruelty know no bounds."
  },
  {
   "id": "citr:05388",
@@ -27711,7 +27711,7 @@
  {
   "id": "citr:05389",
   "jp": "調査するために設計されたようだ。",
-  "en": "for mass slaughter, and it seems, to test"
+  "en": "for mass slaughter and, it seems, to test"
  },
  {
   "id": "citr:05390",
@@ -27824,7 +27824,7 @@
  {
   "id": "citr:05411",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:05412",
@@ -27958,7 +27958,7 @@
  {
   "id": "citr:05437",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:05438",
@@ -28092,7 +28092,7 @@
  {
   "id": "citr:05463",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:05464",
@@ -28226,7 +28226,7 @@
  {
   "id": "citr:05489",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:05490",
@@ -28360,7 +28360,7 @@
  {
   "id": "citr:05515",
   "jp": "属性　　：　蒸気属性",
-  "en": "Element: Steam"
+  "en": "Type: Steam"
  },
  {
   "id": "citr:05516",
@@ -28494,7 +28494,7 @@
  {
   "id": "citr:05541",
   "jp": "属性　　：　魔物？属性",
-  "en": "Element: Monster?"
+  "en": "Type: Monster?"
  },
  {
   "id": "citr:05542",
@@ -28628,7 +28628,7 @@
  {
   "id": "citr:05567",
   "jp": "属性　　：　魔物？属性",
-  "en": "Element: Monster?"
+  "en": "Type: Monster?"
  },
  {
   "id": "citr:05568",
@@ -28762,7 +28762,7 @@
  {
   "id": "citr:05593",
   "jp": "属性　　：　魔物？属性",
-  "en": "Element: Monster?"
+  "en": "Type: Monster?"
  },
  {
   "id": "citr:05594",
@@ -28896,7 +28896,7 @@
  {
   "id": "citr:05619",
   "jp": "属性　　：　魔物？属性",
-  "en": "Element: Monster?"
+  "en": "Type: Monster?"
  },
  {
   "id": "citr:05620",
@@ -29030,7 +29030,7 @@
  {
   "id": "citr:05645",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:05646",
@@ -29097,7 +29097,7 @@
  {
   "id": "citr:05658",
   "jp": "通常攻撃の強力さが特殊と言えよう。",
-  "en": "Its normal attack is special: it's strong."
+  "en": "Its strong normal attack is its own trick."
  },
  {
   "id": "citr:05659",
@@ -29163,7 +29163,7 @@
  {
   "id": "citr:05671",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:05672",
@@ -29230,7 +29230,7 @@
  {
   "id": "citr:05684",
   "jp": "通常攻撃の強力さが特殊と言えよう。",
-  "en": "Its normal attack is special: it's strong."
+  "en": "Its strong normal attack is its own trick."
  },
  {
   "id": "citr:05685",
@@ -29296,7 +29296,7 @@
  {
   "id": "citr:05697",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:05698",
@@ -29363,7 +29363,7 @@
  {
   "id": "citr:05710",
   "jp": "通常攻撃の強力さが特殊と言えよう。",
-  "en": "Its normal attack is special: it's strong."
+  "en": "Its strong normal attack is its own trick."
  },
  {
   "id": "citr:05711",
@@ -29429,7 +29429,7 @@
  {
   "id": "citr:05723",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:05724",
@@ -29496,7 +29496,7 @@
  {
   "id": "citr:05736",
   "jp": "通常攻撃の強力さが特殊と言えよう。",
-  "en": "Its normal attack is special: it's strong."
+  "en": "Its strong normal attack is its own trick."
  },
  {
   "id": "citr:05737",
@@ -29562,7 +29562,7 @@
  {
   "id": "citr:05749",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:05750",
@@ -29573,7 +29573,7 @@
   "id": "citr:05751",
   "jp": "打撃での攻撃力を活かしたまま遠距離",
   "en": "A demon armor improved to use its striking",
-  "text": "A demon armor improved to use its striking attack power at long range. Based on a Wakiji, but with arms 3 times stronger than normal. With such special arms, its balance is not very good."
+  "text": "A demon armor improved to use its striking attack power at long range. Based on a Wakiji, with arms 3 times stronger than normal. With specialized arms, its balance is not very good."
  },
  {
   "id": "citr:05752",
@@ -29583,12 +29583,12 @@
  {
   "id": "citr:05753",
   "jp": "脇侍をベースとし、腕のみ通常の３倍",
-  "en": "Wakiji, but with arms 3 times stronger than"
+  "en": "Wakiji, with arms 3 times stronger than"
  },
  {
   "id": "citr:05754",
   "jp": "強度に改良している。腕を特化させた",
-  "en": "normal. With such special arms, its balance"
+  "en": "normal. With specialized arms, its balance"
  },
  {
   "id": "citr:05755",
@@ -29696,7 +29696,7 @@
  {
   "id": "citr:05775",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:05776",
@@ -29830,7 +29830,7 @@
  {
   "id": "citr:05801",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:05802",
@@ -29964,7 +29964,7 @@
  {
   "id": "citr:05827",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:05828",
@@ -29975,27 +29975,27 @@
   "id": "citr:05829",
   "jp": "打撃力を遠距離攻撃に活かした脇侍。",
   "en": "A Wakiji that strikes at long range.",
-  "text": "A Wakiji that strikes at long range. Vengeful spirit engines in its arms make them as strong as they can be without falling apart. With better legs too, it is a finished demon armor."
+  "text": "A Wakiji that strikes at long range. Vengeful spirit engines sit in its arms, reinforced enough not to collapse. With better legs too, it is a perfected form of demon armor."
  },
  {
   "id": "citr:05830",
   "jp": "腕パーツ自体に怨霊子機関を搭載し、",
-  "en": "Vengeful spirit engines in its arms make"
+  "en": "Vengeful spirit engines sit in its arms,"
  },
  {
   "id": "citr:05831",
   "jp": "腕全体が崩壊しない程度に強化した。",
-  "en": "them as strong as they can be without"
+  "en": "reinforced enough not to collapse. With"
  },
  {
   "id": "citr:05832",
   "jp": "足パーツも改良が加えられ、魔操機兵",
-  "en": "falling apart. With better legs too, it is a"
+  "en": "better legs too, it is a perfected form of"
  },
  {
   "id": "citr:05833",
   "jp": "としてのひとつの完成形となった。",
-  "en": "finished demon armor."
+  "en": "demon armor."
  },
  {
   "id": "citr:05834",
@@ -30098,7 +30098,7 @@
  {
   "id": "citr:05853",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:05854",
@@ -30232,7 +30232,7 @@
  {
   "id": "citr:05879",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:05880",
@@ -30366,7 +30366,7 @@
  {
   "id": "citr:05905",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:05906",
@@ -30500,7 +30500,7 @@
  {
   "id": "citr:05931",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:05932",
@@ -30573,7 +30573,7 @@
   "id": "citr:05945",
   "jp": "手に持った大きなバショウセンの力で",
   "en": "Uses the power of the big Plantain Fan in",
-  "text": "Uses the power of the big Plantain Fan in its hand to make a giant tornado, throw it and blow you back without end."
+  "text": "Uses the power of the big Plantain Fan in its hand to make a giant tornado, throw it and blow you far, far away."
  },
  {
   "id": "citr:05946",
@@ -30583,7 +30583,7 @@
  {
   "id": "citr:05947",
   "jp": "相手をどこまでも吹き飛ばす。",
-  "en": "and blow you back without end."
+  "en": "and blow you far, far away."
  },
  {
   "id": "citr:05948",
@@ -30634,7 +30634,7 @@
  {
   "id": "citr:05957",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:05958",
@@ -30768,7 +30768,7 @@
  {
   "id": "citr:05983",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:05984",
@@ -30841,7 +30841,7 @@
   "id": "citr:05997",
   "jp": "あまりに特殊攻撃名が長いので省略。",
   "en": "The name is far too long, so we cut it. In",
-  "text": "The name is far too long, so we cut it. In short, it sets its prized explosives on the ground and soon blows them up."
+  "text": "The name is far too long, so we cut it. In short, it sets its prized explosives on the ground and blows them up fast."
  },
  {
   "id": "citr:05998",
@@ -30851,7 +30851,7 @@
  {
   "id": "citr:05999",
   "jp": "あっという間に爆発させるという攻撃。",
-  "en": "ground and soon blows them up."
+  "en": "ground and blows them up fast."
  },
  {
   "id": "citr:06000",
@@ -30902,7 +30902,7 @@
  {
   "id": "citr:06009",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:06010",
@@ -31036,7 +31036,7 @@
  {
   "id": "citr:06035",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:06036",
@@ -31170,7 +31170,7 @@
  {
   "id": "citr:06061",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:06062",
@@ -31304,7 +31304,7 @@
  {
   "id": "citr:06087",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:06088",
@@ -31438,7 +31438,7 @@
  {
   "id": "citr:06113",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:06114",
@@ -31572,7 +31572,7 @@
  {
   "id": "citr:06139",
   "jp": "属性　　：　脇侍属性",
-  "en": "Element: Wakiji"
+  "en": "Type: Wakiji"
  },
  {
   "id": "citr:06140",
@@ -31706,7 +31706,7 @@
  {
   "id": "citr:06165",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:06166",
@@ -31840,7 +31840,7 @@
  {
   "id": "citr:06191",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:06192",
@@ -31974,7 +31974,7 @@
  {
   "id": "citr:06217",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:06218",
@@ -32108,7 +32108,7 @@
  {
   "id": "citr:06243",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:06244",
@@ -32242,7 +32242,7 @@
  {
   "id": "citr:06269",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:06270",
@@ -32376,7 +32376,7 @@
  {
   "id": "citr:06295",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:06296",
@@ -32387,27 +32387,27 @@
   "id": "citr:06297",
   "jp": "密かに出世をたくらんでいる魔物。",
   "en": "A monster with secret plans to rise in the",
-  "text": "A monster with secret plans to rise in the world. Now a doctor, it is rather pleased with itself. Where it works is a mystery. To rise even higher, it is out seeking ideas for papers today as well."
+  "text": "A monster with secret plans to rise in the world. Promoted to Doctor, it is rather pleased with itself. Where it works is a mystery. To rise even higher, it seeks ideas for papers today as well."
  },
  {
   "id": "citr:06298",
   "jp": "博士に昇格したためちょっとご満悦。",
-  "en": "world. Now a doctor, it is rather pleased"
+  "en": "world. Promoted to Doctor, it is rather"
  },
  {
   "id": "citr:06299",
   "jp": "だが、どこに所属しているのかは謎。",
-  "en": "with itself. Where it works is a mystery. To"
+  "en": "pleased with itself. Where it works is a"
  },
  {
   "id": "citr:06300",
   "jp": "さらなる出世をめざすために、今日も",
-  "en": "rise even higher, it is out seeking ideas"
+  "en": "mystery. To rise even higher, it seeks"
  },
  {
   "id": "citr:06301",
   "jp": "やっぱり論文のネタ探しをしている。",
-  "en": "for papers today as well."
+  "en": "ideas for papers today as well."
  },
  {
   "id": "citr:06302",
@@ -32510,7 +32510,7 @@
  {
   "id": "citr:06321",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:06322",
@@ -32583,7 +32583,7 @@
   "id": "citr:06335",
   "jp": "ヒャァッヒャッヒャ……と、上機嫌に",
   "en": "Hya-ha-hya-ha... In high spirits, it puts",
-  "text": "Hya-ha-hya-ha... In high spirits, it puts items in the machine on its back and mixes them with incredible force."
+  "text": "Hya-ha-hya-ha... In high spirits, it puts items in the machine on its back and mixes them at blinding speed."
  },
  {
   "id": "citr:06336",
@@ -32593,7 +32593,7 @@
  {
   "id": "citr:06337",
   "jp": "ものすごい勢いで合成してしまう。",
-  "en": "them with incredible force."
+  "en": "them at blinding speed."
  },
  {
   "id": "citr:06338",
@@ -32644,7 +32644,7 @@
  {
   "id": "citr:06347",
   "jp": "属性　　：　魔人属性",
-  "en": "Element: Fiend"
+  "en": "Type: Fiend"
  },
  {
   "id": "citr:06348",
@@ -32717,7 +32717,7 @@
   "id": "citr:06361",
   "jp": "ヒャァッヒャッヒャ……と、上機嫌に",
   "en": "Hya-ha-hya-ha... In high spirits, it puts",
-  "text": "Hya-ha-hya-ha... In high spirits, it puts items in the machine on its back and mixes them with incredible force."
+  "text": "Hya-ha-hya-ha... In high spirits, it puts items in the machine on its back and mixes them at blinding speed."
  },
  {
   "id": "citr:06362",
@@ -32727,7 +32727,7 @@
  {
   "id": "citr:06363",
   "jp": "ものすごい勢いで合成してしまう。",
-  "en": "them with incredible force."
+  "en": "them at blinding speed."
  },
  {
   "id": "citr:06364",
@@ -32778,7 +32778,7 @@
  {
   "id": "citr:06373",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:06374",
@@ -32912,7 +32912,7 @@
  {
   "id": "citr:06399",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:06400",
@@ -33046,7 +33046,7 @@
  {
   "id": "citr:06425",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:06426",
@@ -33180,7 +33180,7 @@
  {
   "id": "citr:06451",
   "jp": "属性　　：　人形属性",
-  "en": "Element: Doll"
+  "en": "Type: Doll"
  },
  {
   "id": "citr:06452",
@@ -33314,7 +33314,7 @@
  {
   "id": "citr:06477",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:06478",
@@ -33448,7 +33448,7 @@
  {
   "id": "citr:06503",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:06504",
@@ -33582,7 +33582,7 @@
  {
   "id": "citr:06529",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:06530",
@@ -33716,7 +33716,7 @@
  {
   "id": "citr:06555",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:06556",
@@ -33727,7 +33727,7 @@
   "id": "citr:06557",
   "jp": "主に水中に棲む、タコ型降魔。",
   "en": "An octopus-shaped Kouma that lives",
-  "text": "An octopus-shaped Kouma that lives mainly in water. It ate fishermen, grew its stomach and became more toxic and vicious. It even learned from a dreaded Nordic octopus: a true water monster."
+  "text": "An octopus-shaped Kouma that lives mainly in water. It ate fishermen, grew its stomach and got more toxic and vicious. It even copied a dreaded Nordic octopus's powers: a true water monster."
  },
  {
   "id": "citr:06558",
@@ -33737,17 +33737,17 @@
  {
   "id": "citr:06559",
   "jp": "さらに毒性を増して凶暴化した。",
-  "en": "stomach and became more toxic and"
+  "en": "stomach and got more toxic and vicious. It"
  },
  {
   "id": "citr:06560",
   "jp": "北欧で恐れられているタコの能力をも",
-  "en": "vicious. It even learned from a dreaded"
+  "en": "even copied a dreaded Nordic octopus's"
  },
  {
   "id": "citr:06561",
   "jp": "学習し、まさに水中の魔物と化した。",
-  "en": "Nordic octopus: a true water monster."
+  "en": "powers: a true water monster."
  },
  {
   "id": "citr:06562",
@@ -33850,7 +33850,7 @@
  {
   "id": "citr:06581",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:06582",
@@ -33861,27 +33861,27 @@
   "id": "citr:06583",
   "jp": "その呪われた指輪のあまりの美しさに",
   "en": "The owner of a cursed ring so lovely that",
-  "text": "The owner of a cursed ring so lovely that many envied it was killed and robbed. That grudge became this monster. It remembers its life, and attacks to take back any ring it sees."
+  "text": "The owner of a cursed ring so lovely that many coveted it was killed and robbed. That grudge became this monster. It remembers its life, and attacks to take back any ring it sees."
  },
  {
   "id": "citr:06584",
   "jp": "大勢の人間に妬まれ、ついには殺され、",
-  "en": "many envied it was killed and robbed. That"
+  "en": "many coveted it was killed and robbed."
  },
  {
   "id": "citr:06585",
   "jp": "指輪を奪われた持ち主の怨念が魔物と",
-  "en": "grudge became this monster. It remembers"
+  "en": "That grudge became this monster. It"
  },
  {
   "id": "citr:06586",
   "jp": "なった。生前の記憶から指輪を見ると、",
-  "en": "its life, and attacks to take back any"
+  "en": "remembers its life, and attacks to take"
  },
  {
   "id": "citr:06587",
   "jp": "取り戻そうと襲ってくる。",
-  "en": "ring it sees."
+  "en": "back any ring it sees."
  },
  {
   "id": "citr:06588",
@@ -33984,7 +33984,7 @@
  {
   "id": "citr:06607",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:06608",
@@ -33995,27 +33995,27 @@
   "id": "citr:06609",
   "jp": "その呪われた指輪のあまりの美しさに",
   "en": "The owner of a cursed ring so lovely that",
-  "text": "The owner of a cursed ring so lovely that many envied it was killed and robbed. That grudge became this monster. It remembers its life, and greedily attacks to steal any ring it sees."
+  "text": "The owner of a cursed ring so lovely that many coveted it was killed and robbed. That grudge became this monster. It remembers its life, and greedily attacks to steal any ring it sees."
  },
  {
   "id": "citr:06610",
   "jp": "大勢の人間に妬まれ、ついには殺され、",
-  "en": "many envied it was killed and robbed. That"
+  "en": "many coveted it was killed and robbed."
  },
  {
   "id": "citr:06611",
   "jp": "指輪を奪われた持ち主の怨念が魔物と",
-  "en": "grudge became this monster. It remembers"
+  "en": "That grudge became this monster. It"
  },
  {
   "id": "citr:06612",
   "jp": "なった。生前の記憶から指輪を見ると、",
-  "en": "its life, and greedily attacks to steal any"
+  "en": "remembers its life, and greedily attacks"
  },
  {
   "id": "citr:06613",
   "jp": "強欲にも奪おうと襲ってくる。",
-  "en": "ring it sees."
+  "en": "to steal any ring it sees."
  },
  {
   "id": "citr:06614",
@@ -34118,7 +34118,7 @@
  {
   "id": "citr:06633",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:06634",
@@ -34190,8 +34190,8 @@
  {
   "id": "citr:06647",
   "jp": "地面、持ちモノ、袋内の指輪を奪う。",
-  "en": "Steals ground, held and bagged rings.",
-  "text": "Steals ground, held and bagged rings.[n]\"Mirage Magic\"[n]Its lid's mirror reflects demonic power."
+  "en": "Steals rings from ground, you or bags.",
+  "text": "Steals rings from ground, you or bags.[n]\"Mirage Magic\"[n]Its lid's mirror reflects demonic power."
  },
  {
   "id": "citr:06648",
@@ -34252,7 +34252,7 @@
  {
   "id": "citr:06659",
   "jp": "属性　　：　霊体属性",
-  "en": "Element: Ghost"
+  "en": "Type: Ghost"
  },
  {
   "id": "citr:06660",
@@ -34263,7 +34263,7 @@
   "id": "citr:06661",
   "jp": "指輪を奪われた持ち主の怨念と指輪の",
   "en": "The grudge of an owner robbed of a ring",
-  "text": "The grudge of an owner robbed of a ring and the curse of the ring, fused by demonic force. It does not only steal rings: to avenge its murder, it attacks the living with no care for appearances."
+  "text": "The grudge of an owner robbed of a ring and the curse of the ring, fused by demonic force. It does not only steal rings: to avenge its murder, it attacks the living indiscriminately."
  },
  {
   "id": "citr:06662",
@@ -34283,7 +34283,7 @@
  {
   "id": "citr:06665",
   "jp": "見栄いなしに襲ってくる。",
-  "en": "the living with no care for appearances."
+  "en": "the living indiscriminately."
  },
  {
   "id": "citr:06666",
@@ -34386,7 +34386,7 @@
  {
   "id": "citr:06685",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:06686",
@@ -34520,7 +34520,7 @@
  {
   "id": "citr:06711",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:06712",
@@ -34654,7 +34654,7 @@
  {
   "id": "citr:06737",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:06738",
@@ -34788,7 +34788,7 @@
  {
   "id": "citr:06763",
   "jp": "属性　　：　魔物属性",
-  "en": "Element: Monster"
+  "en": "Type: Monster"
  },
  {
   "id": "citr:06764",
@@ -34922,7 +34922,7 @@
  {
   "id": "citr:06789",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:06790",
@@ -35056,7 +35056,7 @@
  {
   "id": "citr:06815",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:06816",
@@ -35190,7 +35190,7 @@
  {
   "id": "citr:06841",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:06842",
@@ -35324,7 +35324,7 @@
  {
   "id": "citr:06867",
   "jp": "属性　　：　降魔属性",
-  "en": "Element: Kouma"
+  "en": "Type: Kouma"
  },
  {
   "id": "citr:06868",
@@ -35335,7 +35335,7 @@
   "id": "citr:06869",
   "jp": "内部動力源に降魔細胞を使用している",
   "en": "An enhanced automated humanoid spirit",
-  "text": "An enhanced automated humanoid spirit armor powered by Kouma cells. The cells, now as able as the Flower Division, long to awaken and are slowly beginning to eat away at the machine."
+  "text": "An enhanced automated humanoid spirit armor powered by Kouma cells. The cells, now rivaling the Flower Division, long to awaken and are slowly beginning to eat away at the machine."
  },
  {
   "id": "citr:06870",
@@ -35345,7 +35345,7 @@
  {
   "id": "citr:06871",
   "jp": "花組と同等の能力を得た降魔細胞は、",
-  "en": "now as able as the Flower Division, long to"
+  "en": "now rivaling the Flower Division, long to"
  },
  {
   "id": "citr:06872",
@@ -38090,7 +38090,7 @@
  {
   "id": "citr:07413",
   "jp": "使用され、利便性と希少性から",
-  "en": "fine ornaments and money. Handy, rare,"
+  "en": "fine ornaments and coins. Useful, rare,"
  },
  {
   "id": "citr:07414",

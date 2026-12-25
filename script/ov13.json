@@ -583,8 +583,8 @@
   "jp": "いいといったらいいのでーす！",
   "page": 63,
   "speaker": "c14",
-  "en": "When I say it is good, it is gooood! Now,",
-  "text": "When I say it is good, it is gooood! Now, back to the Imperial Theater!"
+  "en": "When I say it is fine, it is fiiine! Now,",
+  "text": "When I say it is fine, it is fiiine! Now, back to the Imperial Theater!"
  },
  {
   "id": "ov13:002bec",
@@ -1122,15 +1122,15 @@
   "jp": "ごめんね、新次郎……",
   "page": 113,
   "speaker": "c21",
-  "en": "Sorry, Shinjiro... Larry was sulking in",
-  "text": "Sorry, Shinjiro... Larry was sulking in bed at home the whole time."
+  "en": "Sorry, Shinjiro... Larry was just",
+  "text": "Sorry, Shinjiro... Larry was just sulking and napping at home."
  },
  {
   "id": "ov13:0032cc",
   "jp": "ラリー、ウチでふて寝してたよ。",
   "page": 113,
   "speaker": "c21",
-  "en": "bed at home the whole time."
+  "en": "sulking and napping at home."
  },
  {
   "id": "ov13:0032ec",
@@ -1296,15 +1296,15 @@
   "jp": "ふーっ、うまかった！",
   "page": 126,
   "speaker": "c23",
-  "en": "Phew, that was yummy! Rika's tummy is",
-  "text": "Phew, that was yummy! Rika's tummy is full!"
+  "en": "Phew, that was tasty! Rika's stuffed!",
+  "text": "Phew, that was tasty! Rika's stuffed!"
  },
  {
   "id": "ov13:00351c",
   "jp": "リカ、おなかいっぱいだぞ！",
   "page": 126,
   "speaker": "c23",
-  "en": "full!"
+  "en": " "
  },
  {
   "id": "ov13:003538",
@@ -1649,7 +1649,7 @@
   "speaker": "c27",
   "row": 2,
   "with": "そうそう、さっき拾った武器は",
-  "en": "it's all yours, Ogami."
+  "en": "It's all yours, Ogami."
  },
  {
   "id": "ov13:003970",
@@ -1878,8 +1878,8 @@
   "jp": "モンストルさんって……",
   "page": 176,
   "speaker": "c31",
-  "en": "That Monstre-san... Kind of inhuman,",
-  "text": "That Monstre-san... Kind of inhuman, don't you think?"
+  "en": "That Monstre-san... Not quite human,",
+  "text": "That Monstre-san... Not quite human, don't you think?"
  },
  {
   "id": "ov13:003c4c",
@@ -2260,14 +2260,14 @@
   "page": 212,
   "speaker": "c35",
   "en": "That ring we picked up earlier... It's",
-  "text": "That ring we picked up earlier... It's yours, Tiger honey."
+  "text": "That ring we picked up earlier... It's yours, Tiger, honey."
  },
  {
   "id": "ov13:0040e4",
   "jp": "タイガーにあげるわねん。",
   "page": 212,
   "speaker": "c35",
-  "en": "yours, Tiger honey."
+  "en": "yours, Tiger, honey."
  },
  {
   "id": "ov13:004100",

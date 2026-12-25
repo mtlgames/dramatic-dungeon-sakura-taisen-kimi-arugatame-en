@@ -208,8 +208,8 @@
   "jp": "ひぐっ、大神さん……",
   "page": 21,
   "speaker": "c16",
-  "en": "Hic, Ogami-san... Please help me!",
-  "text": "Hic, Ogami-san... Please help me!"
+  "en": "Sniff, Ogami-san... Please help me!",
+  "text": "Sniff, Ogami-san... Please help me!"
  },
  {
   "id": "ov10:001bd0",
@@ -485,15 +485,15 @@
   "jp": "ダンジョン探索でダイエットも",
   "page": 42,
   "speaker": "c34",
-  "en": "Exploring a dungeon's a diet too, so",
-  "text": "Exploring a dungeon's a diet too, so it's two birds with one stooone!"
+  "en": "Exploring a dungeon's a workout",
+  "text": "Exploring a dungeon's a workout too--two birds with one stooone!"
  },
  {
   "id": "ov10:001f70",
   "jp": "できて、一石二鳥ですぅ！",
   "page": 42,
   "speaker": "c34",
-  "en": "it's two birds with one stooone!"
+  "en": "too--two birds with one stooone!"
  },
  {
   "id": "ov10:001f8c",
@@ -530,8 +530,8 @@
   "jp": "あっ、大神さんだぁ。",
   "page": 47,
   "speaker": "c34",
-  "en": "Ohhh, it's Ogami-san! Are you on",
-  "text": "Ohhh, it's Ogami-san! Are you on patrooool?"
+  "en": "Oh, it's Ogami-san! Are you on",
+  "text": "Oh, it's Ogami-san! Are you on patrooool?"
  },
  {
   "id": "ov10:002014",
@@ -1070,15 +1070,15 @@
   "jp": "シャワー室に異常は……ん？",
   "page": 92,
   "speaker": "c1",
-  "en": "Nothing wrong in the shower r... Hm?",
-  "text": "Nothing wrong in the shower r... Hm? Sounds like someone's in there."
+  "en": "Nothing wrong in the shower room...",
+  "text": "Nothing wrong in the shower room... Hm? Someone's in there."
  },
  {
   "id": "ov10:0026b4",
   "jp": "誰か、入ってるみたいだな。",
   "page": 92,
   "speaker": "c1",
-  "en": "Sounds like someone's in there."
+  "en": "Hm? Someone's in there."
  },
  {
   "id": "ov10:0026e8",
@@ -1548,14 +1548,14 @@
   "page": 127,
   "speaker": "c16",
   "en": "Ogami-san, I never thought you were",
-  "text": "Ogami-san, I never thought you were that kind of man... *sniffle*"
+  "text": "Ogami-san, I never thought you were that kind of man... Sniff..."
  },
  {
   "id": "ov10:002cc0",
   "jp": "なんて……ひぐっ……",
   "page": 127,
   "speaker": "c16",
-  "en": "that kind of man... *sniffle*"
+  "en": "that kind of man... Sniff..."
  },
  {
   "id": "ov10:002cd8",
@@ -1845,15 +1845,15 @@
   "jp": "……オーナーに言いつけて、",
   "page": 154,
   "speaker": "c34",
-  "en": "...I'm telling the Owner, and she's",
-  "text": "...I'm telling the Owner, and she's gonna cut your paaay."
+  "en": "...I'm telling the Owner to dock your",
+  "text": "...I'm telling the Owner to dock your paaay."
  },
  {
   "id": "ov10:003038",
   "jp": "お給料減らしてもらいますぅ。",
   "page": 154,
   "speaker": "c34",
-  "en": "gonna cut your paaay."
+  "en": "paaay."
  },
  {
   "id": "ov10:003058",
@@ -1989,7 +1989,7 @@
  {
   "id": "ov10:0031d0",
   "jp": "%sだな。",
-  "en": "%s, right."
+  "en": "%s, is it?"
  },
  {
   "id": "ov10:0031dc",
@@ -1999,7 +1999,7 @@
  {
   "id": "ov10:003200",
   "jp": "%s を",
-  "en": "As for %s,"
+  "en": "%s, then."
  },
  {
   "id": "ov10:003208",
@@ -2014,7 +2014,7 @@
  {
   "id": "ov10:003234",
   "jp": "%sの言霊を消せばいいんだな？",
-  "en": "Erase the Kotodama on %s?"
+  "en": "erase the %s Kotodama?"
  },
  {
   "id": "ov10:003254",
@@ -2083,15 +2083,15 @@
   "jp": "よし、待ってな。現場で",
   "page": 174,
   "speaker": "c124",
-  "en": "Right, you wait. I'll show you what an",
-  "text": "Right, you wait. I'll show you what an arm trained on the job can do!"
+  "en": "Right, just wait. I'll show you the skill I",
+  "text": "Right, just wait. I'll show you the skill I honed on the job!"
  },
  {
   "id": "ov10:003334",
   "jp": "鍛えたこの腕、見せてやる！",
   "page": 174,
   "speaker": "c124",
-  "en": "arm trained on the job can do!"
+  "en": "honed on the job!"
  },
  {
   "id": "ov10:003350",

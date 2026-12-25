@@ -56,15 +56,15 @@
   "jp": "うむ……帝国華撃団・花組",
   "page": 5,
   "speaker": "c121",
-  "en": "Right... That's the whole Flower",
-  "text": "Right... That's the whole Flower Division of the Imperial Combat Revue!"
+  "en": "Right... The Imperial Combat Revue's",
+  "text": "Right... The Imperial Combat Revue's Flower Division is all here!"
  },
  {
   "id": "ov17:00272c",
   "jp": "これで全員集合だな！",
   "page": 5,
   "speaker": "c121",
-  "en": "Division of the Imperial Combat Revue!"
+  "en": "Flower Division is all here!"
  },
  {
   "id": "ov17:002744",
@@ -311,15 +311,15 @@
   "jp": "そういえば、『賢者の石』",
   "page": 22,
   "speaker": "c13",
-  "en": "Come to think of it, what about that",
-  "text": "Come to think of it, what about that Philosopher's Stone thing?"
+  "en": "Say, what happened to that",
+  "text": "Say, what happened to that Philosopher's Stone, d'ya reckon?"
  },
  {
   "id": "ov17:002acc",
   "jp": "とやらはどうなったんや？",
   "page": 22,
   "speaker": "c13",
-  "en": "Philosopher's Stone thing?"
+  "en": "Philosopher's Stone, d'ya reckon?"
  },
  {
   "id": "ov17:002ae8",
@@ -453,14 +453,14 @@
   "page": 33,
   "speaker": "c1",
   "en": "Are you interested too, Sakura-kun?",
-  "text": "Are you interested too, Sakura-kun? In a drug for immortality..."
+  "text": "Are you interested too, Sakura-kun? In an immortality elixir..."
  },
  {
   "id": "ov17:002cf8",
   "jp": "不老不死の薬……",
   "page": 33,
   "speaker": "c1",
-  "en": "In a drug for immortality..."
+  "en": "In an immortality elixir..."
  },
  {
   "id": "ov17:002d0c",
@@ -1420,8 +1420,8 @@
   "jp": "……お前は、なぜ……",
   "page": 110,
   "speaker": "c99",
-  "en": "...Why are you... so straightforward?",
-  "text": "...Why are you... so straightforward?"
+  "en": "...Why are you... so unwavering?",
+  "text": "...Why are you... so unwavering?"
  },
  {
   "id": "ov17:0038f0",
@@ -1516,7 +1516,7 @@
   "jp": "……自分でもわからないか。",
   "page": 119,
   "speaker": "c99",
-  "en": "...You do not know yourself, then."
+  "en": "...So even you do not know."
  },
  {
   "id": "ov17:003a10",
@@ -1530,15 +1530,15 @@
   "jp": "そこをどくんだ！",
   "page": 121,
   "speaker": "c1",
-  "en": "Out of my way! I'll get through, even",
-  "text": "Out of my way! I'll get through, even if I have to force you!"
+  "en": "Out of my way! I'll force my way past",
+  "text": "Out of my way! I'll force my way past you if I have to!"
  },
  {
   "id": "ov17:003a4c",
   "jp": "無理にでも通してもらうぞ！",
   "page": 121,
   "speaker": "c1",
-  "en": "if I have to force you!"
+  "en": "you if I have to!"
  },
  {
   "id": "ov17:003a68",
@@ -1669,7 +1669,7 @@
   "jp": "うおおぉぉぉぉっっ……!!",
   "page": 137,
   "speaker": "c99",
-  "en": "Uoooooohhh...!!"
+  "en": "Graaaagh...!!"
  },
  {
   "id": "ov17:003bb8",
@@ -1894,15 +1894,15 @@
   "jp": "良いのですか？　私は神に誓い",
   "page": 156,
   "speaker": "c28",
-  "en": "Are you certain? I swear to God, I do",
-  "text": "Are you certain? I swear to God, I do as I say."
+  "en": "Are you certain? Before God, I do as I",
+  "text": "Are you certain? Before God, I do as I say."
  },
  {
   "id": "ov17:003e90",
   "jp": "言ったことは実行します。",
   "page": 156,
   "speaker": "c28",
-  "en": "as I say."
+  "en": "say."
  },
  {
   "id": "ov17:003eac",
@@ -1993,15 +1993,15 @@
   "jp": "私も神に仕える身、",
   "page": 163,
   "speaker": "c28",
-  "en": "I, too, am a servant of God. I do not",
-  "text": "I, too, am a servant of God. I do not break my promises."
+  "en": "As a servant of God, I do not break",
+  "text": "As a servant of God, I do not break my promises."
  },
  {
   "id": "ov17:003fc0",
   "jp": "約束は違えません。",
   "page": 163,
   "speaker": "c28",
-  "en": "break my promises."
+  "en": "my promises."
  },
  {
   "id": "ov17:003fd4",

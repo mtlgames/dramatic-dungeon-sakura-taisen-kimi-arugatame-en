@@ -193,15 +193,15 @@
   "jp": "……お会いできて光栄です、",
   "page": 18,
   "speaker": "c8",
-  "en": "...It is an honor to meet you, most",
-  "text": "...It is an honor to meet you, most noble Majesty."
+  "en": "...It is an honor to meet you, Your",
+  "text": "...It is an honor to meet you, Your Gracious Majesty."
  },
  {
   "id": "ov14:003ff4",
   "jp": "うるわしき国王陛下。",
   "page": 18,
   "speaker": "c8",
-  "en": "noble Majesty."
+  "en": "Gracious Majesty."
  },
  {
   "id": "ov14:00400c",
@@ -449,14 +449,14 @@
   "page": 35,
   "speaker": "c29",
   "en": "Hehe... When it comes to the stage,",
-  "text": "Hehe... When it comes to the stage, those girls are your seniors."
+  "text": "Hehe... When it comes to the stage, those girls are the veterans."
  },
  {
   "id": "ov14:00437c",
   "jp": "あの子たちが先輩ですものね。",
   "page": 35,
   "speaker": "c29",
-  "en": "those girls are your seniors."
+  "en": "those girls are the veterans."
  },
  {
   "id": "ov14:00439c",
@@ -1145,7 +1145,7 @@
   "jp": "おう、来たか、大神。",
   "page": 96,
   "speaker": "c121",
-  "en": "Yeah, there you are, Ogami."
+  "en": "Hey, there you are, Ogami."
  },
  {
   "id": "ov14:004cb0",
@@ -1297,15 +1297,15 @@
   "jp": "原因と言えるかは不明だけど、",
   "page": 107,
   "speaker": "c29",
-  "en": "It may not be the cause, but around",
-  "text": "It may not be the cause, but around the time of the earthquake..."
+  "en": "We don't know if it's the cause, but",
+  "text": "We don't know if it's the cause, but around the earthquake..."
  },
  {
   "id": "ov14:004ee8",
   "jp": "地震の発生と前後して……",
   "page": 107,
   "speaker": "c29",
-  "en": "the time of the earthquake..."
+  "en": "around the earthquake..."
  },
  {
   "id": "ov14:004f04",
@@ -1425,14 +1425,14 @@
   "page": 116,
   "speaker": "c13",
   "en": "The spirit crystals that turn spirit",
-  "text": "The spirit crystals that turn spirit power into drive have gone haywire."
+  "text": "The spirit crystals that turn spirit power into motion went haywire."
  },
  {
   "id": "ov14:0050b4",
   "jp": "霊子水晶がいかれてもうた。",
   "page": 116,
   "speaker": "c13",
-  "en": "power into drive have gone haywire."
+  "en": "power into motion went haywire."
  },
  {
   "id": "ov14:0050d0",
@@ -1663,15 +1663,15 @@
   "jp": "ただし、作戦指令室としか",
   "page": 133,
   "speaker": "c13",
-  "en": "Mind you, it can only talk to the",
-  "text": "Mind you, it can only talk to the Command Room, so keep that in mind."
+  "en": "Just be careful--it can only talk to",
+  "text": "Just be careful--it can only talk to the Command Room, y'see."
  },
  {
   "id": "ov14:0053ec",
   "jp": "通信できへんから注意してな。",
   "page": 133,
   "speaker": "c13",
-  "en": "Command Room, so keep that in mind."
+  "en": "the Command Room, y'see."
  },
  {
   "id": "ov14:00540c",
@@ -3241,15 +3241,15 @@
   "jp": "マリアさんったら、",
   "page": 255,
   "speaker": "c8",
-  "en": "Oh, Maria-san, you're really selling",
-  "text": "Oh, Maria-san, you're really selling yourself there, aren't you?"
+  "en": "Oh, Maria-san, you're really showing",
+  "text": "Oh, Maria-san, you're really showing off there, aren't you?"
  },
  {
   "id": "ov14:006910",
   "jp": "しっかりアピールしてますね。",
   "page": 255,
   "speaker": "c8",
-  "en": "yourself there, aren't you?"
+  "en": "off there, aren't you?"
  },
  {
   "id": "ov14:006930",
@@ -3460,7 +3460,7 @@
   "jp": "お、お前は……",
   "page": 272,
   "speaker": "c1",
-  "en": "Y-You're the one who..."
+  "en": "Y-You're..."
  },
  {
   "id": "ov14:006bc4",
@@ -3608,15 +3608,15 @@
   "jp": "お兄ちゃん、サイテー！",
   "page": 284,
   "speaker": "c12",
-  "en": "Big Brother, you're the worst! She's",
-  "text": "Big Brother, you're the worst! She's the enemy and you're all gooey!"
+  "en": "Big Brother, you're the worst! Going all",
+  "text": "Big Brother, you're the worst! Going all lovey-dovey on the enemy!"
  },
  {
   "id": "ov14:006db8",
   "jp": "敵なのにデレデレしちゃって！",
   "page": 284,
   "speaker": "c12",
-  "en": "the enemy and you're all gooey!"
+  "en": "lovey-dovey on the enemy!"
  },
  {
   "id": "ov14:006dd8",
@@ -3891,15 +3891,15 @@
   "jp": "『生命の霊薬（れいやく）』を",
   "page": 306,
   "speaker": "c28",
-  "en": "I shall obtain the \"Elixir of Life\"",
-  "text": "I shall obtain the \"Elixir of Life\" without fail..."
+  "en": "I shall obtain the Elixir of Life without",
+  "text": "I shall obtain the Elixir of Life without fail..."
  },
  {
   "id": "ov14:007128",
   "jp": "必ず手に入れ……",
   "page": 306,
   "speaker": "c28",
-  "en": "without fail..."
+  "en": "fail..."
  },
  {
   "id": "ov14:00713c",
@@ -3936,8 +3936,8 @@
   "jp": "『生命の霊薬』と言ったな……",
   "page": 309,
   "speaker": "c1",
-  "en": "She said \"Elixir of Life\"... What could",
-  "text": "She said \"Elixir of Life\"... What could that be...?"
+  "en": "She said Elixir of Life... What could",
+  "text": "She said Elixir of Life... What could that be...?"
  },
  {
   "id": "ov14:0071b4",
@@ -4026,15 +4026,15 @@
   "jp": "じゃあ、もし生きてたら……",
   "page": 315,
   "speaker": "c12",
-  "en": "Then if she was alive... maybe she",
-  "text": "Then if she was alive... maybe she really is a \"witch\"..."
+  "en": "Then if she's alive... maybe she really",
+  "text": "Then if she's alive... maybe she really is a \"witch\"..."
  },
  {
   "id": "ov14:007300",
   "jp": "本物の「魔女」なのかも……",
   "page": 315,
   "speaker": "c12",
-  "en": "really is a \"witch\"..."
+  "en": "is a \"witch\"..."
  },
  {
   "id": "ov14:00731c",

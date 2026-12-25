@@ -12,6 +12,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Scenes:   `python -X utf8 tools/debug/regen.py` (every scene from a cold boot -> `work/states/`, ~10 min)
 - Strings:  warp with `--var "SCENE='s050'" --var "VIEW='citr:100,ov14:22801c8'" --mash 40` (ids: warp.lua header; English: `tools/debug/view.py`); `--var BOOK=1` fills the three books
 - Boxes:    `python -X utf8 tools/boxgate.py` (width gate: `docs/boxes.tsv`; `--groups` lists them). Marker build: `tools/build.py --marker`, `tools/debug/tour.py`, then `tools/boxlog.py LOGDIR... --check` and `tools/debug/marker_left.py LOGDIR...` (`docs/re/text.md` §Boxes)
+- Text:     `python -X utf8 tools/batches.py lint` (all English against every rule), `fix FILE` (id<TAB>English rows), `chapters` (story-pass files); `--help`
+- Graphics: `python -X utf8 tools/gfx.py GROUP` draws one group's English into `work/gfx/` (the build does all; words in `gfx/*.tsv`)
+- Review:   `python -X utf8 tools/review.py FILE... [--story]`, then `tools/findings.py REPORT... --minor --out FIX.tsv` and `batches.py fix`
 - Release:  `python -X utf8 tools/release.py` (from phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

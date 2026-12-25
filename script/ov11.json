@@ -420,8 +420,8 @@
   "jp": "はい、ごきげんようざます。",
   "page": 33,
   "speaker": "c137",
-  "en": "Yes, a good day to you, I must say. Do",
-  "text": "Yes, a good day to you, I must say. Do take your time, I must say."
+  "en": "Yes, a good day to you, indeed. Do",
+  "text": "Yes, a good day to you, indeed. Do take your time, I must say."
  },
  {
   "id": "ov11:0016c4",
@@ -643,15 +643,15 @@
   "jp": "まあ、そんな……",
   "page": 51,
   "speaker": "c20",
-  "en": "Oh, my goodness... You make me",
-  "text": "Oh, my goodness... You make me blush... Oh, my..."
+  "en": "Oh, dear... You make me blush... Oh,",
+  "text": "Oh, dear... You make me blush... Oh, my..."
  },
  {
   "id": "ov11:0019a4",
   "jp": "はずかしい……ぽっ。",
   "page": 51,
   "speaker": "c20",
-  "en": "blush... Oh, my..."
+  "en": "my..."
  },
  {
   "id": "ov11:0019bc",
@@ -1083,15 +1083,15 @@
   "jp": "ん……？　あの後ろ姿は、",
   "page": 85,
   "speaker": "c1",
-  "en": "Hm...? I know that back... Could it",
-  "text": "Hm...? I know that back... Could it be...?"
+  "en": "Hm...? That silhouette... Could it be...?",
+  "text": "Hm...? That silhouette... Could it be...?"
  },
  {
   "id": "ov11:001f0c",
   "jp": "もしかして……",
   "page": 85,
   "speaker": "c1",
-  "en": "be...?"
+  "en": " "
  },
  {
   "id": "ov11:001f1c",
@@ -1129,14 +1129,14 @@
   "page": 88,
   "speaker": "c16",
   "en": "What are you doing in the square?",
-  "text": "What are you doing in the square? Ooh... Are you a street performer?"
+  "text": "What are you doing in the square? Ooh... Doing a street performance?"
  },
  {
   "id": "ov11:001f84",
   "jp": "もしかして……大道芸ですね？",
   "page": 88,
   "speaker": "c16",
-  "en": "Ooh... Are you a street performer?"
+  "en": "Ooh... Doing a street performance?"
  },
  {
   "id": "ov11:001fa4",

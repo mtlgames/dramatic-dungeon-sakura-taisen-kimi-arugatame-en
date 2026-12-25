@@ -991,15 +991,15 @@
   "jp": "神父さまが、この部屋を",
   "page": 79,
   "speaker": "c16",
-  "en": "...the Father has been keeping this",
-  "text": "...the Father has been keeping this room free for me."
+  "en": "...Father has been keeping this room",
+  "text": "...Father has been keeping this room free for me."
  },
  {
   "id": "ov12:002098",
   "jp": "空けてくださってるんです。",
   "page": 79,
   "speaker": "c16",
-  "en": "room free for me."
+  "en": "free for me."
  },
  {
   "id": "ov12:0020b4",
@@ -1224,7 +1224,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "警察署だ……",
-  "en": "There's nobody here in particular."
+  "en": "Doesn't look like anyone's here."
  },
  {
   "id": "ov12:002360",
@@ -1670,15 +1670,15 @@
   "jp": "えへへ……ちょっと",
   "page": 136,
   "speaker": "c34",
-  "en": "Teehee... I was only having a teeny",
-  "text": "Teehee... I was only having a teeny little snack..."
+  "en": "Teehee... I was just sneaking a little",
+  "text": "Teehee... I was just sneaking a little bite..."
  },
  {
   "id": "ov12:002900",
   "jp": "つまみ食いしちゃって……",
   "page": 136,
   "speaker": "c34",
-  "en": "little snack..."
+  "en": "bite..."
  },
  {
   "id": "ov12:00291c",

@@ -42,14 +42,14 @@
   "page": 4,
   "speaker": "c11",
   "en": "Heh, why don't ya just sit tight and",
-  "text": "Heh, why don't ya just sit tight and be a bored director or whatever."
+  "text": "Heh, why don't ya just sit tight and be a dictator or whatever."
  },
  {
   "id": "ov16:0024c4",
   "jp": "何だかをやってろってんだ。",
   "page": 4,
   "speaker": "c11",
-  "en": "be a bored director or whatever."
+  "en": "be a dictator or whatever."
  },
  {
   "id": "ov16:0024e0",
@@ -205,14 +205,14 @@
   "page": 17,
   "speaker": "c27",
   "en": "Several alchemists are known to have",
-  "text": "Several alchemists are known to have made the \"Elixir of Life\" in the past."
+  "text": "Several alchemists are known to have made the Elixir of Life in the past."
  },
  {
   "id": "ov16:0026dc",
   "jp": "錬金術師は数名存在します。",
   "page": 17,
   "speaker": "c27",
-  "en": "made the \"Elixir of Life\" in the past."
+  "en": "made the Elixir of Life in the past."
  },
  {
   "id": "ov16:0026f8",
@@ -279,23 +279,23 @@
   "jp": "さらに……『生命の霊薬』は",
   "page": 22,
   "speaker": "c27",
-  "en": "Also... the \"Elixir of Life\" is needed",
-  "text": "Also... the \"Elixir of Life\" is needed for alchemy's ultimate secret:"
+  "en": "Also... the Elixir of Life is needed for",
+  "text": "Also... the Elixir of Life is needed for alchemy's ultimate secret:"
  },
  {
   "id": "ov16:0027fc",
   "jp": "錬金術の最終奥義……",
   "page": 22,
   "speaker": "c27",
-  "en": "for alchemy's ultimate secret:"
+  "en": "alchemy's ultimate secret:"
  },
  {
   "id": "ov16:002814",
   "jp": "『賢者の石』の生成に",
   "page": 23,
   "speaker": "c27",
-  "en": "Creating the \"Philosopher's Stone\". Or",
-  "text": "Creating the \"Philosopher's Stone\". Or so one theory goes."
+  "en": "Creating the Philosopher's Stone. Or",
+  "text": "Creating the Philosopher's Stone. Or so one theory goes."
  },
  {
   "id": "ov16:00282c",
@@ -317,14 +317,14 @@
   "page": 25,
   "speaker": "c27",
   "en": "Yeah. It's an even more powerful form",
-  "text": "Yeah. It's an even more powerful form of the \"Elixir of Life\"..."
+  "text": "Yeah. It's an even more powerful form of the Elixir of Life..."
  },
  {
   "id": "ov16:002878",
   "jp": "強力にしたもので……",
   "page": 25,
   "speaker": "c27",
-  "en": "of the \"Elixir of Life\"..."
+  "en": "of the Elixir of Life..."
  },
  {
   "id": "ov16:002890",
@@ -1631,7 +1631,7 @@
   "speaker": "c88",
   "row": 1,
   "with": "……おいてけ～っ……",
-  "en": "Leave iiit..."
+  "en": "Leave it behiiind..."
  },
  {
   "id": "ov16:003980",
@@ -1640,7 +1640,7 @@
   "speaker": "c88",
   "row": 2,
   "with": "おいてけ～っ……",
-  "en": "...Leave iiit..."
+  "en": "...Leave it behiiind..."
  },
  {
   "id": "ov16:003998",
@@ -2082,8 +2082,8 @@
   "jp": "……ん～？",
   "page": 172,
   "speaker": "c14",
-  "en": "...Hmmm? They dropped something.",
-  "text": "...Hmmm? They dropped something."
+  "en": "...Hmm? They dropped somethiiing.",
+  "text": "...Hmm? They dropped somethiiing."
  },
  {
   "id": "ov16:003f2c",

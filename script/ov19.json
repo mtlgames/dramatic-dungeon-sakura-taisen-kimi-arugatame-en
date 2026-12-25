@@ -1103,8 +1103,8 @@
   "jp": "リカたちには、紐育市警の",
   "page": 93,
   "speaker": "c26",
-  "en": "Rika, I'd like the rest of you to go and",
-  "text": "Rika, I'd like the rest of you to go and help the New York police."
+  "en": "Rika, I'd like you and the others to go",
+  "text": "Rika, I'd like you and the others to go help the New York police."
  },
  {
   "id": "ov19:003fa8",
@@ -1118,15 +1118,15 @@
   "jp": "大規模な災害だから、人手が",
   "page": 94,
   "speaker": "c26",
-  "en": "It's a major disaster, so they're short",
-  "text": "It's a major disaster, so they're short of hands. I'm counting on you."
+  "en": "It's a major disaster, so they're",
+  "text": "It's a major disaster, so they're short-handed. I'm counting on you."
  },
  {
   "id": "ov19:003fdc",
   "jp": "足りないらしいの。頼むわね。",
   "page": 94,
   "speaker": "c26",
-  "en": "of hands. I'm counting on you."
+  "en": "short-handed. I'm counting on you."
  },
  {
   "id": "ov19:003ffc",
@@ -1220,14 +1220,14 @@
   "page": 103,
   "speaker": "c22",
   "en": "Yeah, let's hurry up and go catch",
-  "text": "Yeah, let's hurry up and go catch that Sunnyside!"
+  "text": "Yeah, let's hurry up and go catch Sunnyside!"
  },
  {
   "id": "ov19:004124",
   "jp": "ヤツを捕まえに行こうぜ！",
   "page": 103,
   "speaker": "c22",
-  "en": "that Sunnyside!"
+  "en": "Sunnyside!"
  },
  {
   "id": "ov19:004140",
@@ -2063,8 +2063,8 @@
   "jp": "はい……",
   "page": 171,
   "speaker": "c2",
-  "en": "Yes, sir... Thank you very much!",
-  "text": "Yes, sir... Thank you very much!"
+  "en": "Yes... Thank you very much!",
+  "text": "Yes... Thank you very much!"
  },
  {
   "id": "ov19:004b90",

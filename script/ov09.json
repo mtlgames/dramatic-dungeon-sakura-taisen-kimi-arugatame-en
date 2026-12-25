@@ -224,15 +224,15 @@
   "jp": "よいしょっ……あれ？",
   "page": 17,
   "speaker": "c2",
-  "en": "Heave-ho... Huh? There was something",
-  "text": "Heave-ho... Huh? There was something tucked inside."
+  "en": "There we go... Huh? There was",
+  "text": "There we go... Huh? There was something tucked inside."
  },
  {
   "id": "ov09:0019ac",
   "jp": "なにか、はさまってたぞ。",
   "page": 17,
   "speaker": "c2",
-  "en": "tucked inside."
+  "en": "something tucked inside."
  },
  {
   "id": "ov09:0019c8",
@@ -1035,7 +1035,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "出発の準備をしましょう。",
-  "en": "Then let's go to the Command Room"
+  "en": "Let's go back to the Command Room"
  },
  {
   "id": "ov09:002338",
@@ -1655,7 +1655,7 @@
  {
   "id": "ov09:002b9c",
   "jp": "%sだな。",
-  "en": "%s, right."
+  "en": "%s, is it?"
  },
  {
   "id": "ov09:002ba8",
@@ -1665,12 +1665,12 @@
  {
   "id": "ov09:002bcc",
   "jp": "%s を",
-  "en": "As for %s,"
+  "en": "%s..."
  },
  {
   "id": "ov09:002bd4",
   "jp": "金 [13] 0,4;%d[13] 0,0; で強化なさるか？",
-  "en": "strengthen it for [13] 0,4;%d[13] 0,0; gold, sir?"
+  "en": "Strengthen it for [13] 0,4;%d[13] 0,0; gold, sir?"
  },
  {
   "id": "ov09:002bf8",
@@ -1680,7 +1680,7 @@
  {
   "id": "ov09:002c00",
   "jp": "%sの言霊を消せばよろしいか？",
-  "en": "shall I erase the Kotodama %s?"
+  "en": "erase the %s Kotodama, sir?"
  },
  {
   "id": "ov09:002c20",
