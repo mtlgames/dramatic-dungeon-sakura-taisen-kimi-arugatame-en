@@ -5,6 +5,8 @@
     python -X utf8 tools/build.py --out F.nds --text T  T = "id<TAB>text" lines laid over script/ (box measuring)
 """
 import argparse
+import functools
+import io
 import json
 import sys
 from pathlib import Path
@@ -14,20 +16,27 @@ import ndspy.rom
 
 import cpk
 import engine
+import gfx
 import insert
 import ndsrom
 from check_rom import ROOT, check
-from textfmt import ARM9_BASE, load_rom
+from crilayla import decompress
+from textfmt import ARM9_BASE, item_readings, load_rom
 
 ROM = ROOT / "rom" / "Dramatic Dungeon Sakura Taisen - Kimi Arugatame.nds"
 OUT = ROOT / "build" / "sakura-kimi-arugatame_en.nds"
 CPK = "cpk/faCpkData.cpk"
+FULL_WIDTH = {0x20: 0x3000, **{c: c + 0xFEE0 for c in range(0x21, 0x7F)}}
 
 
 def script_text():
-    """{id: English} for every translated line of script/."""
-    return {e["id"]: e["en"] for f in sorted((ROOT / "script").glob("*.json"))
-            for e in json.loads(f.read_text(encoding="utf-8")) if e["en"]}
+    """{id: English} for every translated line of script/, and the item readings in the keyboard's full-width letters."""
+    en = {e["id"]: e["en"] for f in sorted((ROOT / "script").glob("*.json"))
+          for e in json.loads(f.read_text(encoding="utf-8")) if e["en"]}
+    for reading, name in item_readings().items():
+        if name := en.get(f"arm9:{name:06x}"):
+            en[f"arm9:{reading:06x}"] = name.translate(FULL_WIDTH)
+    return en
 
 
 def build(text=None):
@@ -35,10 +44,27 @@ def build(text=None):
     check()
     orig = ROM.read_bytes()
     rom = ndspy.rom.NintendoDSRom(orig)
-    rom.setFileByName(CPK, cpk.rebuild(rom.getFileByName(CPK), {}))
+    art = {} if text is None else gfx.edits(lambda f: cpk_file(rom, f) if isinstance(f, int) else bytes(rom.getFileByName(f)))
+    rom.setFileByName(CPK, cpk.rebuild(rom.getFileByName(CPK), {f: b for f, b in art.items() if isinstance(f, int)}))
+    for f, b in art.items():
+        if not isinstance(f, int):
+            rom.setFileByName(f, b)
     if text is not None:
         put_text(rom, {i: insert.to_game(t) for i, t in text.items()})
     return ndsrom.save(rom, orig)
+
+
+@functools.lru_cache(maxsize=1)
+def cpk_entries(data):
+    return {e.id: e for e in cpk.parse(data[:0x800], io.BytesIO(data))[2]}
+
+
+def cpk_file(rom, id_):
+    """One file of the CPK, unpacked."""
+    data = bytes(rom.getFileByName(CPK))
+    e = cpk_entries(data)[id_]
+    d = data[e.off:e.off + e.csize]
+    return decompress(d) if e.size != e.csize else d
 
 
 def put_text(rom, en):

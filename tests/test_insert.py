@@ -14,7 +14,8 @@ import build  # noqa: E402
 import engine  # noqa: E402
 import insert  # noqa: E402
 import markers  # noqa: E402
-from textfmt import ARM9_BASE, OVL_BASE, ROM, cstr, entries, load_rom, offset_table, pointers  # noqa: E402
+from textfmt import (ARM9_BASE, MIC_LISTS, OVL_BASE, ROM, cstr, entries, load_rom, mic_words, offset_table,  # noqa: E402
+                     pointers)
 
 pytestmark = pytest.mark.skipif(not ROM.exists(), reason="no dump")
 
@@ -47,7 +48,8 @@ def test_every_pointer(built):
             for r in refs[e["off"]]:
                 addr = struct.unpack_from("<I", d, r)[0]
                 got = cstr(block, addr - engine.RES_BASE) if name == "arm9" and addr >= engine.RES_BASE else cstr(d, addr - base)
-                assert got == want, f"{e['id']} from {r:#x}"
+                heard = name == "arm9" and e["off"] in mic_words() and MIC_LISTS[0] <= r < MIC_LISTS[1]
+                assert got == (cstr(old[name], e["off"]) if heard else want), f"{e['id']} from {r:#x}"
     for name in ("campdata", "citr"):
         d = bytes(rom.getFileByName(f"text/{name.upper()}.DAT"))
         assert [cstr(d, o) for o in offset_table(d)] == [en.get(e["id"], cstr(old[name], e["off"]))

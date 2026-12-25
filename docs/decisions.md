@@ -17,3 +17,4 @@ D1-D9 come from the owner's standing answers for harness runs.
 | D7 | 2026-12-26 | Saves or savestates from the user | - | None provided; build the debug tool |
 | D8 | 2026-12-26 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high` through the skill's `review_agent.py` (harness setting) |
 | D9 | 2026-12-26 | Publishing | - | Push commits to main, but never run `gh release create` or change the repo's visibility; stop at a verified release zip |
+| D10 | 2026-12-26 | Sagitta / Rikaritta or the US release's Cheiron / Rosarita | in-game English profile names, US names of "So Long, My Love" | The game's own profile names (typos fixed: Sagitta, Reni Milchstrasse, Subaru Kujo): they match the Japanese voices. 王 is Wong: "Oh" reads as an interjection. Not asked; easy to swap later |

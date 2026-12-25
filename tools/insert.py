@@ -3,7 +3,7 @@ leaves free, every pointer to them is rewritten, the rest is appended (overlays:
 import struct
 
 from engine import SPACE
-from textfmt import ARM9_BASE, OVL_BASE, TOKEN, cstr, encode, entries, offset_table, pointers
+from textfmt import ARM9_BASE, MIC_LISTS, OVL_BASE, TOKEN, cstr, encode, entries, mic_words, offset_table, pointers
 
 
 def to_game(en):
@@ -30,6 +30,7 @@ def image(d, base, name, en, spill):
     d, ents = bytearray(d), entries(name, d)
     used, free = bytearray(len(d)), bytearray(len(d))
     todo, refs = {}, pointers(d, base)
+    mic = mic_words() if name == "arm9" else ()
     for e in ents:
         o, n = e["off"], len(cstr(d, e["off"])) + 1
         new = en.get(e["id"])
@@ -42,7 +43,11 @@ def image(d, base, name, en, spill):
             used[o:o + size] = b"\1" * size
         else:
             todo.setdefault(new, []).append(o)
-            free[o:o + n] = b"\1" * n
+            if o in mic:  # the speech recognition still needs the kana; only the other pointers change
+                used[o:o + n] = b"\1" * n
+                refs[o] = [r for r in refs[o] if not MIC_LISTS[0] <= r < MIC_LISTS[1]]
+            else:
+                free[o:o + n] = b"\1" * n
     spans, i = [], 0
     while (i := free.find(1, i)) >= 0:  # runs of free bytes, 4-aligned, with the zero padding behind each string
         j = i

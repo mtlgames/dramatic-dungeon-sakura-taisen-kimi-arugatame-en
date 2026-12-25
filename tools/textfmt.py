@@ -17,8 +17,11 @@ ROM = ROOT / "rom" / "Dramatic Dungeon Sakura Taisen - Kimi Arugatame.nds"
 TOKEN = re.compile(r"\[(?:n|r|c:[0-9A-F]{2}|[0-9A-F]{2})\]")
 ARM9_BASE = 0x2000000
 OVL_BASE = 0x227C3C0  # overlays 1-34 all load here
-SHOW_LINE, SPEAKER, PAGE_WAIT = 0x20E5AC4, 0x20E5B38, 0x20E5B14
+SHOW_LINE, PAGE_WAIT, CLOSE = 0x20E5AC4, 0x20E5B14, 0x20E5B20
+SPEAKERS = 0x20E5B38, 0x20E5B2C  # (character, face); (character) with face 0
+PORTRAIT = 0x20E5B4C  # (portrait number): phone calls
 ARM9_TEXT = (0x150000, 0x1B0000)  # pointer strings outside this range are code bytes
+MIC_LISTS = (0x1AB424, 0x1AB7D0)  # pointers to the words of the speech recognition: mic_words()
 JP = re.compile("[ぁ-ヿ一-龠々！-ｚ　-〿…‥○×△□◎♪～・ー―☆★]")
 # what a real string is made of; anything else at a pointer target is binary data
 VALID = re.compile(r"(?:\x01[\x01-\x0f]|\x13[ 0-9,%d]*;|\r|\n|[^\x00-\x1f\x7f\uff61-\uff9f\ue000-\uf8ff])+")
@@ -163,33 +166,113 @@ def load_rom(path=ROM):
     return src
 
 
+def story_lines(d, base, strings):
+    """Lines passed to show_line: string offset -> (offset of the first call, {page, speaker, row}). Same page = one box.
+    row (1 or 2) marks a line whose box is not a unit: the compiler keeps equal strings once, so one line of that box is
+    also drawn in other boxes, beside other lines. with = the Japanese beside it in its first box."""
+    pages, speaker = [[]], None
+    for at, target, r0, _ in thumb_calls(d, base):
+        if target in SPEAKERS or target == PORTRAIT:
+            speaker = portrait_owner(r0) if target == PORTRAIT and r0 is not None else r0
+            pages.append([])
+        elif target in (PAGE_WAIT, CLOSE):  # what follows CLOSE without a speaker call is narration
+            speaker = None if target == CLOSE else speaker
+            pages.append([])
+        elif target == SHOW_LINE and r0 and r0 - base in strings:
+            last = pages[-1]
+            # a box holds two lines: a longer page is the branches of an if (one text per captain), split at the jumps
+            if len(last) >= 2 and any(d[i + 1] >> 3 == 0x1C for i in range(last[-1][0] + 4, at, 2)):
+                pages.append([])
+            pages[-1].append((at, r0 - base, speaker))
+    boxes = {}
+    for lines in pages:
+        for _, o, _ in lines:
+            boxes.setdefault(o, set()).add(tuple(x[1] for x in lines))
+    out, page = {}, 0
+    for lines in filter(None, pages):
+        shared = any(len(boxes[o]) > 1 for _, o, _ in lines)
+        page += 1
+        for n, (at, o, who) in enumerate(lines):
+            if o not in out:
+                page += shared and n > 0
+                out[o] = at, {"page": page, **({} if who is None else {"speaker": f"c{who}"}),
+                              **({"row": n + 1, "with": decode(cstr(d, lines[n - 1 if n else 1][1]))}
+                                 if shared and len(lines) > 1 else {})}
+    return out
+
+
+@functools.lru_cache(maxsize=None)
+def portrait_owner(n):
+    """Character id a portrait number belongs to: the nearest first portrait below it (table at 0x217B254)."""
+    d = load_rom()["arm9"]
+    first = [struct.unpack_from("<h", d, 0x17B254 + 4 * i)[0] for i in range(1, 0xAB)]
+    return 1 + max((i for i, p in enumerate(first) if 0 < p <= n), key=lambda i: (first[i], -i))
+
+
+def ally_lines(d):
+    """Dungeon lines of the allies: string offset -> character id. One 0x188-byte table per character from id 8 on;
+    a line about the captain has two pointers (Ogami, Shinjiro). The slot at 0x68 is the captain calling the ally."""
+    out = {}
+    for who in range(8, 37):
+        for i in range(0, 0x188, 4):
+            o = struct.unpack_from("<I", d, 0x1917A8 + (who - 8) * 0x188 + i)[0] - ARM9_BASE
+            out.setdefault(o, 1 + (i & 7) // 4 if i & ~7 == 0x68 else who)
+    return out
+
+
+@functools.lru_cache(maxsize=1)
+def item_readings():
+    """ARM9 offset of an item name's kana reading -> offset of the name (first two words of an item record). The
+    reading is what the player types on a blank seal; the build writes it from the English name."""
+    d = load_rom()["arm9"]
+    text = lambda p: ARM9_TEXT[0] <= p - ARM9_BASE < ARM9_TEXT[1]  # noqa: E731
+    out = {}
+    for o, refs in pointed_strings(d, ARM9_BASE, *ARM9_TEXT).items():
+        for r in refs:
+            name, after = struct.unpack_from("<2I", d, r + 4)
+            if 0x19A900 <= r < 0x19F140 and text(name) and not text(after) and re.fullmatch("[ぁ-んーＡ-Ｚａ-ｚ０-９・＆！]+",
+                                                                                              decode(cstr(d, o))):
+                out[o] = name - ARM9_BASE
+    return out
+
+
+@functools.lru_cache(maxsize=1)
+def mic_words():
+    """ARM9 offsets of the names the speech recognition listens for (lists at 0x21AC12C and 0x21AB6B4, 0x20E7540)."""
+    d = load_rom()["arm9"]
+    word = lambda o: struct.unpack_from("<I", d, o)[0]  # noqa: E731
+    out = set()
+    for table, n in ((0x1AC12C, 36), (0x1AB6B4, 6)):
+        for i in range(n):
+            p = word(table + 4 * i)
+            while 0x21AB000 <= p < 0x21AC000 and word(p - ARM9_BASE):
+                out.add(word(p - ARM9_BASE) - ARM9_BASE)
+                p += 4
+    return out
+
+
 def entries(name, d):
     """Script entries of one source in reading order: {id, off, jp} plus speaker / page on story lines, max (bytes)
     on fixed fields."""
     if name in ("campdata", "citr"):
         return [{"id": f"{name}:{i:05}", "off": o, "jp": decode(cstr(d, o))}
                 for i, o in enumerate(offset_table(d))]
-    story, order, found = {}, {}, {}
+    order, found = {}, {}
     if name == "arm9":
         for o in pointed_strings(d, ARM9_BASE, *ARM9_TEXT):
             found[o], order[o] = {}, o
         for o, size in arm9_slots(d):
             if JP.search(cstr(d, o).decode("cp932")):
                 found[o], order[o] = {"max": size - 1}, o
+        for o, who in ally_lines(d).items():
+            if o in found:
+                found[o]["speaker"] = f"c{who}"
+        for o, (_, line) in story_lines(d, ARM9_BASE, found).items():
+            found[o].update(line)
     else:
         for o, refs in pointed_strings(d, OVL_BASE).items():
             found[o], order[o] = {}, min(refs)
-        speaker, page = None, 0
-        for at, target, r0, _ in thumb_calls(d, OVL_BASE):
-            if target == SPEAKER:
-                speaker, page = r0, page + 1
-            elif target == PAGE_WAIT:
-                page += 1
-            elif target == SHOW_LINE and r0 and r0 - OVL_BASE in found:
-                o = r0 - OVL_BASE
-                if o not in story:
-                    story[o] = True
-                    order[o] = at
-                    found[o] = {"page": page, **({} if speaker is None else {"speaker": f"c{speaker}"})}
+        for o, (at, line) in story_lines(d, OVL_BASE, found).items():
+            found[o], order[o] = line, at
     return [{"id": f"{name}:{o:06x}", "off": o, "jp": decode(cstr(d, o)), **found[o]}
             for o in sorted(found, key=order.get)]

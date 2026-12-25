@@ -1,0 +1,152 @@
+# cinema/top_place_<code>.bin	Japanese	English ("|" = second line)
+00	出撃	Sortie
+01	大帝国劇場	Imperial Theater
+02	作戦指令室	Command Room
+03	上野公園	Ueno Park
+04	深川屋敷 地下	Fukagawa Manor|Cellar
+05	銀座 地下道	Ginza Underpass
+06	渋谷 大空洞	Great Shibuya|Cavern
+07	大河のアパート	Taiga's Flat
+08	ビレッジ 地下道	Village|Underpass
+09	リトルリップ・シアター	Littlelip Theater
+10	セントラルパーク	Central Park
+11	サニーサイド邸	Sunnyside Manor
+12	摩天楼タワー	Skyscraper Tower
+13	エイハブ	Ahab
+14	シャンゼリゼ 地下水道	Champs-Elysees|Sewers
+15	シャンゼリゼ 地下洞窟	Champs-Elysees|Caves
+16	テアトル・シャノワール	Theatre|Chattes Noires
+17	ルーブル美術館	The Louvre
+18	ノートルダム寺院	Notre-Dame
+19	南極	South Pole
+20	氷獄	Frozen Hell
+22	帝撃 作戦指令室	Combat Revue|Command Room
+23	帝撃 倉庫	Combat Revue|Storeroom
+24	帝撃 格納庫	Combat Revue|Hangar
+25	大帝国劇場 売店	Imperial Theater|Shop
+26	大帝国劇場 舞台	Imperial Theater|Stage
+27	大帝国劇場 舞台袖	Imperial Theater|Stage Wings
+28	大帝国劇場 楽屋	Imperial Theater|Dressing Room
+29	大帝国劇場 衣裳部屋	Imperial Theater|Costume Room
+30	大帝国劇場 道具部屋	Imperial Theater|Prop Room
+31	大帝国劇場 サロン	Imperial Theater|Salon
+32	大帝国劇場 図書室	Imperial Theater|Library
+33	大帝国劇場 屋根裏部屋	Imperial Theater|Attic
+34	大帝国劇場 シャワー室	Imperial Theater|Shower Room
+35	大帝国劇場 支配人室	Imperial Theater|Manager's Office
+36	大帝国劇場 事務室	Imperial Theater|Office
+37	大帝国劇場 食堂	Imperial Theater|Dining Hall
+38	大帝国劇場 ロビー	Imperial Theater|Lobby
+39	大帝国劇場 中庭	Imperial Theater|Courtyard
+40	大帝国劇場 テラス	Imperial Theater|Terrace
+41	銀座	Ginza
+42	深川屋敷	Fukagawa Manor
+43	新宿	Shinjuku
+44	渋谷	Shibuya
+45	シアター 作戦指令室	Theater|Command Room
+46	シアター 倉庫	Theater|Storeroom
+47	シアター 整備場	Theater|Workshop
+48	シアター 売店	Theater|Shop
+49	シアター ステージ	Theater|Stage
+50	シアター 舞台袖	Theater|Stage Wings
+51	シアター 楽屋	Theater|Dressing Room
+52	シアター 大道具部屋	Theater|Set Room
+53	シアター 屋外サロン	Theater|Open-Air Salon
+54	シアター 露天風呂	Theater|Open-Air Bath
+55	シアター 支配人室	Theater|Manager's Office
+56	シアター 秘書室	Theater|Secretary's Office
+57	シアター ドリンクバー	Theater|Drink Bar
+59	ビレッジ地区	The Village
+60	ミッドタウン地区	Midtown
+61	シャノワール 作戦指令室	Chattes Noires|Command Room
+62	シャノワール 倉庫	Chattes Noires|Storeroom
+63	シャノワール 格納庫	Chattes Noires|Hangar
+64	シャノワール 売店	Chattes Noires|Shop
+65	シャノワール ステージ	Chattes Noires|Stage
+66	シャノワール 舞台裏	Chattes Noires|Backstage
+67	シャノワール 楽屋	Chattes Noires|Dressing Room
+68	シャノワール 道具室	Chattes Noires|Prop Room
+69	シャノワール シャワー室	Chattes Noires|Shower Room
+70	シャノワール 支配人室	Chattes Noires|Manager's Office
+71	シャノワール 秘書室	Chattes Noires|Secretary's Office
+72	シャノワール バー	Chattes Noires|Bar
+73	シャノワール ロビー	Chattes Noires|Lobby
+74	シャノワール ポーチ	Chattes Noires|Porch
+75	シャンゼリゼ	Champs-Elysees
+76	ルーブル美術館 地下	The Louvre|Basement
+77	ノートルダム寺院 地下	Notre-Dame|Undercroft
+78	大帝国劇場 音楽室	Imperial Theater|Music Room
+79	大帝国劇場 2F客席	Imperial Theater|2F Seats
+80	大帝国劇場 遊戯室	Imperial Theater|Game Room
+81	大帝国劇場 隊長室	Imperial Theater|Captain's Room
+82	大帝国劇場 廊下	Imperial Theater|Corridor
+83	大帝国劇場 かえでの部屋	Imperial Theater|Kaede's Room
+84	帝撃 地下廊下	Combat Revue|Basement Corridor
+85	帝撃 薔薇組の部屋	Combat Revue|Rose Division Room
+86	帝撃 蒸気演算器室	Combat Revue|Steam Computer Room
+87	帝撃 医務室	Combat Revue|Infirmary
+88	大帝国劇場 鍛錬室	Imperial Theater|Training Room
+89	大帝国劇場 地下プール	Imperial Theater|Basement Pool
+90	大帝国劇場 更衣室	Imperial Theater|Changing Room
+91	大帝国劇場 浴室	Imperial Theater|Bathroom
+92	シアター ロビー	Theater|Lobby
+93	シアター 客席	Theater|Seats
+94	シアター 屋上エレベーター前	Theater|Rooftop Elevator
+96	ホテル	Hotel
+97	五番街	Fifth Avenue
+98	高級店	Luxury Shop
+99	高級アパート	Luxury Flat
+A0	ROMANDO	ROMANDO
+A1	路地裏	Back Alley
+A2	ジャズバー	Jazz Bar
+A3	法律事務所	Law Office
+A4	教会	Church
+A5	カフェレストラン	Cafe Restaurant
+A6	図書室	Library
+A7	ジェミニのアパート	Gemini's Flat
+A8	マギーの店	Maggie's Shop
+A9	ウォール街	Wall Street
+B0	チャイナタウン	Chinatown
+B1	倉庫街	Warehouse Row
+B2	工事現場	Building Site
+B3	臨海公園	Seaside Park
+B4	シャノワール 貴賓室	Chattes Noires|VIP Room
+B5	シャノワール 厨房	Chattes Noires|Kitchen
+B6	シャノワール 地下倉庫	Chattes Noires|Cellar
+B7	市場	Market
+B8	ブルーメール邸	Bleumer Manor
+B9	ブルーメール邸ロビー	Bleumer Manor|Lobby
+C0	グリシーヌの部屋	Glycine's Room
+C1	花火の部屋	Hanabi's Room
+C2	日本大使館前	Japanese Embassy
+C3	公園	Park
+C4	水辺の橋	Riverside Bridge
+C5	サーカス	Circus
+C6	テルトル広場	Place du Tertre
+C7	カフェ	Cafe
+C8	大神のアパート	Ogami's Flat
+C9	花屋	Flower Shop
+D0	バー	Bar
+D1	リストランテ	Ristorante
+D3	エリカの部屋	Erica's Room
+D4	警察署	Police Station
+D5	図書館	Public Library
+D6	シャノワール前ポーチ	Chattes Noires|Front Porch
+D7	コクリコの部屋	Coquelicot's|Room
+E0	巴里クエスト	Paris Quest
+E1	ソロクエスト	Solo Quest
+E2	究極クエスト	Ultimate Quest
+E3	大江戸大空洞	Great Edo|Cavern
+E4	氷獄深層	Frozen Hell|Depths
+E5	マルチプレイ対戦1	Multiplayer|Battle 1
+E6	マルチプレイ対戦2	Multiplayer|Battle 2
+E7	マルチプレイ対戦3	Multiplayer|Battle 3
+E8	マルチプレイ中級1	Multiplayer|Medium 1
+E9	マルチプレイ中級2	Multiplayer|Medium 2
+F0	マルチプレイ中級3	Multiplayer|Medium 3
+F1	マルチプレイ上級1	Multiplayer|Hard 1
+F2	マルチプレイ上級2	Multiplayer|Hard 2
+F3	マルチプレイ上級3	Multiplayer|Hard 3
+F4	マルチプレイ特級	Multiplayer|Expert
+F5	演目	Program
+F6	地下倉庫	Cellar
