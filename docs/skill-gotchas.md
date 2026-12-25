@@ -17,3 +17,5 @@
 - translation.md (review): `batches.py fix` copies a fix to every line with the same Japanese and speaker. In late review rounds that broke five replies in other scenes ("Yes, ma'am!" to a man, "You're right" after a question): it now prints each copied line; read them.
 - translation.md (story pass): the controller's own look at lines edited after the last review isn't a verdict; the phase review failed 34 chapters for it. Make the gate compare each chapter with the text its report was written for (`tools/review.py` `reviewed()`).
 - graphics.md: small pixel fonts at double height: double only the capitals' rows, or dots and tails cost 2 rows each and lose their outline on a 16-row strip (`gfx.tall_mask`).
+- platform-nds.md: `ndsrom.save` left header 0x14 (device capacity) alone when a build outgrew the cart; `tools/ndsrom.py` now raises it and pads (belongs in the skill's `scripts/ndsrom.py`).
+- pipeline.md (checks): each game line is printf'd on its own, so a unit's wrapped English must keep every line's `%s`/`%d`; an emptied line (`""`) left the Japanese in the build. `jp_left.slot_reach` takes (target, slot).
