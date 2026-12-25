@@ -34,7 +34,7 @@
   "jp": "そうですね……",
   "page": 3,
   "speaker": "c2",
-  "en": "Um, let's see..."
+  "en": "Yes, you're right..."
  },
  {
   "id": "ov25:0022c8",
@@ -534,7 +534,7 @@
   "jp": "了解です!!",
   "page": 41,
   "speaker": "c2",
-  "en": "Yes, ma'am!!"
+  "en": "Understood!!"
  },
  {
   "id": "ov25:002a2c",
@@ -631,7 +631,7 @@
   "id": "ov25:002b30",
   "jp": "はい……！",
   "page": 47,
-  "en": "Yes, ma'am...!"
+  "en": "Yes...!"
  },
  {
   "id": "ov25:002b3c",
@@ -712,7 +712,7 @@
   "id": "ov25:002c4c",
   "jp": "はい……！",
   "page": 53,
-  "en": "Yes, ma'am...!"
+  "en": "Yes...!"
  },
  {
   "id": "ov25:002c58",
@@ -790,7 +790,7 @@
   "id": "ov25:002d5c",
   "jp": "はい……！",
   "page": 60,
-  "en": "Yes, ma'am...!"
+  "en": "Yes...!"
  },
  {
   "id": "ov25:002d68",
@@ -1287,14 +1287,14 @@
   "id": "ov25:0033e0",
   "jp": "なんや……",
   "page": 99,
-  "en": "What's this...? I'm sensin' a whole heap",
-  "text": "What's this...? I'm sensin' a whole heap of spirit power..."
+  "en": "What's this...? I'm sensing a ton of",
+  "text": "What's this...? I'm sensing a ton of spirit power..."
  },
  {
   "id": "ov25:0033ec",
   "jp": "えらい霊力を感じるで……",
   "page": 99,
-  "en": "of spirit power..."
+  "en": "spirit power..."
  },
  {
   "id": "ov25:003408",
@@ -1458,7 +1458,7 @@
   "page": 113,
   "row": 1,
   "with": "何とかしなければ……",
-  "en": "The Philosopher's Stone's nearly done,"
+  "en": "The Philosopher's Stone is close..."
  },
  {
   "id": "ov25:003658",
@@ -2177,8 +2177,8 @@
   "jp": "言われずとも……俺の身体は、",
   "page": 182,
   "speaker": "c99",
-  "en": "You need not tell me... My body... has",
-  "text": "You need not tell me... My body... has long since... rotted away..."
+  "en": "No need to tell me... My body... has",
+  "text": "No need to tell me... My body... has long since... rotted away..."
  },
  {
   "id": "ov25:003f68",

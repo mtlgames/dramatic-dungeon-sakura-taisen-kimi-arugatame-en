@@ -9828,7 +9828,7 @@
  {
   "id": "arm9:1871ec",
   "jp": "なんともなかった！",
-  "en": "was unaffected!"
+  "en": "nothing happened!"
  },
  {
   "id": "arm9:187200",
@@ -9908,7 +9908,7 @@
  {
   "id": "arm9:187334",
   "jp": "%sは 匂いにつられて 満腹度が",
-  "en": "%s fell for the scent; fullness"
+  "en": "%s fell for the scent; Fullness"
  },
  {
   "id": "arm9:187354",
@@ -9918,7 +9918,7 @@
  {
   "id": "arm9:187374",
   "jp": "%sは 匂いにつられて 最大満腹度が",
-  "en": "%s smelled it; maximum fullness"
+  "en": "%s smelled it; maximum Fullness"
  },
  {
   "id": "arm9:187398",
@@ -16270,8 +16270,8 @@
   "id": "arm9:1950c4",
   "jp": "……隊長は、引き際を[n]考えたほうがいい。",
   "speaker": "c25",
-  "en": "...The Captain ought to consider when[n]to withdraw.",
-  "text": "...The Captain ought to consider when to withdraw."
+  "en": "...Captain, you should consider when[n]to withdraw.",
+  "text": "...Captain, you should consider when to withdraw."
  },
  {
   "id": "arm9:1950ec",
@@ -17447,8 +17447,8 @@
   "id": "arm9:197094",
   "jp": "大河さぁん、大神さんみたいな[n]さえない顔ですよぅ……！",
   "speaker": "c34",
-  "en": "Taiga-saaan, you look just as gloomy[n]as Ogami-san...!",
-  "text": "Taiga-saaan, you look just as gloomy as Ogami-san...!"
+  "en": "Taiga-saaan, you look just as dreary[n]as Ogami-san...!",
+  "text": "Taiga-saaan, you look just as dreary as Ogami-san...!"
  },
  {
   "id": "arm9:1970cc",
@@ -17612,7 +17612,7 @@
  {
   "id": "arm9:197844",
   "jp": "朝",
-  "en": "Dawn"
+  "en": "Morning"
  },
  {
   "id": "arm9:197848",
@@ -20848,7 +20848,7 @@
  {
   "id": "arm9:199948",
   "jp": "ニャンニャンの盾",
-  "en": "Meow-Meow Shield"
+  "en": "Nyan-Nyan Shield"
  },
  {
   "id": "arm9:19995c",
@@ -23030,8 +23030,8 @@
  {
   "id": "arm9:1a4574",
   "jp": "ニャンニャンがかたどられた盾。[n]装備する者に直接攻撃してきた[n]魔物に対してマジックを披露し、[n]レベルの低い魔物に変身させる。[n]",
-  "en": "A shield in the shape of a meow-meow.[n]When a monster attacks its bearer[n]directly, it performs magic and turns the[n]monster into one of a lower level.[n]",
-  "text": "A shield in the shape of a meow-meow. When a monster attacks its bearer directly, it performs magic and turns the monster into one of a lower level."
+  "en": "A shield in the shape of Nyan-Nyan.[n]When a monster attacks its bearer[n]directly, it performs magic and turns the[n]monster into one of a lower level.[n]",
+  "text": "A shield in the shape of Nyan-Nyan. When a monster attacks its bearer directly, it performs magic and turns the monster into one of a lower level."
  },
  {
   "id": "arm9:1a4764",
@@ -23192,8 +23192,8 @@
  {
   "id": "arm9:1a5464",
   "jp": "劇場でキップのモギリをするため[n]のハサミ。Ｂボタンを押しながら[n]魔物の方向に移動すれば、お客を[n]さばくかのように場所を交代可能。[n]",
-  "en": "Scissors for the ticket taker at the[n]theater. Hold the B Button and move[n]toward a monster to swap places with it,[n]as if you were ushering a guest.[n]",
-  "text": "Scissors for the ticket taker at the theater. Hold the B Button and move toward a monster to swap places with it, as if you were ushering a guest."
+  "en": "A punch for the ticket taker at the[n]theater. Hold the B Button and move[n]toward a monster to swap places with it,[n]as if you were ushering a guest.[n]",
+  "text": "A punch for the ticket taker at the theater. Hold the B Button and move toward a monster to swap places with it, as if you were ushering a guest."
  },
  {
   "id": "arm9:1a54e4",

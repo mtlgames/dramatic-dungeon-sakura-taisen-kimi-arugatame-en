@@ -650,15 +650,15 @@
   "jp": "はあ……今日は",
   "page": 50,
   "speaker": "c2",
-  "en": "Haah... It looks like luck isn't on my",
-  "text": "Haah... It looks like luck isn't on my side today..."
+  "en": "Aw... It looks like luck isn't on my side",
+  "text": "Aw... It looks like luck isn't on my side today..."
  },
  {
   "id": "ov08:0019f0",
   "jp": "ツイていないみたいだな……",
   "page": 50,
   "speaker": "c2",
-  "en": "side today..."
+  "en": "today..."
  },
  {
   "id": "ov08:001a0c",
@@ -1165,8 +1165,8 @@
   "jp": "そっか……！",
   "page": 91,
   "speaker": "c23",
-  "en": "Oh yeah...! The church is so pretty!",
-  "text": "Oh yeah...! The church is so pretty! It's nice, huh!!"
+  "en": "Oh, okay...! The church is so pretty!",
+  "text": "Oh, okay...! The church is so pretty! It's nice, huh!!"
  },
  {
   "id": "ov08:002058",

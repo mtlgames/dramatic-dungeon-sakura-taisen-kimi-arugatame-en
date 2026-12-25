@@ -936,7 +936,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "はい……",
-  "en": "Understood!"
+  "en": "Yes, ma'am!"
  },
  {
   "id": "ov04:002914",
@@ -1578,8 +1578,8 @@
   "jp": "いえ、なんでもありませんわ。",
   "page": 143,
   "speaker": "c9",
-  "en": "No, it is nothing at all. Pray do not",
-  "text": "No, it is nothing at all. Pray do not trouble yourself..."
+  "en": "No, it is nothing at all. Please do not",
+  "text": "No, it is nothing at all. Please do not trouble yourself..."
  },
  {
   "id": "ov04:003174",
@@ -1641,7 +1641,7 @@
   "speaker": "c10",
   "row": 1,
   "with": "ありがとうございます。",
-  "en": "Heh, Captain..."
+  "en": "Hehe, Captain..."
  },
  {
   "id": "ov04:003218",
@@ -2107,8 +2107,8 @@
   "jp": "ジャンヌはなぜ生きていたか。",
   "page": 185,
   "speaker": "c15",
-  "en": "Why Jeanne was alive. And what her",
-  "text": "Why Jeanne was alive. And what her goal is..."
+  "en": "Why Jeanne is still alive. And what her",
+  "text": "Why Jeanne is still alive. And what her goal is..."
  },
  {
   "id": "ov04:0037e4",

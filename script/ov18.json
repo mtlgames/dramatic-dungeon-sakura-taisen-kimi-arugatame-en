@@ -718,15 +718,15 @@
   "jp": "うーん、いいにおいだ。",
   "page": 59,
   "speaker": "c2",
-  "en": "Mmm, it smells good. Well then, if you",
-  "text": "Mmm, it smells good. Well then, if you don't mind..."
+  "en": "Mmm, smells good. Well then, don't mind",
+  "text": "Mmm, smells good. Well then, don't mind if I do..."
  },
  {
   "id": "ov18:003790",
   "jp": "それじゃ、遠慮なく……",
   "page": 59,
   "speaker": "c2",
-  "en": "don't mind..."
+  "en": "if I do..."
  },
  {
   "id": "ov18:0037a8",
@@ -1907,7 +1907,7 @@
   "speaker": "c24",
   "row": 2,
   "with": "ダメですよ！　ダメですよ!!",
-  "en": "Taiga-san, you mustn't take it."
+  "en": "Taiga-san, you mustn't take them."
  },
  {
   "id": "ov18:004620",
@@ -2016,7 +2016,7 @@
   "speaker": "c24",
   "row": 2,
   "with": "ダメですよ！　ダメですよ!!",
-  "en": "Gemini-san, you mustn't take it!"
+  "en": "Gemini-san, you mustn't take them!"
  },
  {
   "id": "ov18:00478c",

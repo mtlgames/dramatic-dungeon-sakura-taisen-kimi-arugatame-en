@@ -569,7 +569,7 @@
   "jp": "は、はい……！",
   "page": 45,
   "speaker": "c2",
-  "en": "Y-Yes, ma'am...!"
+  "en": "Y-Yes...!"
  },
  {
   "id": "ov02:002634",
@@ -631,7 +631,7 @@
   "jp": "はい……！",
   "page": 51,
   "speaker": "c2",
-  "en": "Yes, ma'am...!"
+  "en": "Yes...!"
  },
  {
   "id": "ov02:0026d8",
@@ -1690,14 +1690,14 @@
   "jp": "そうだな……",
   "page": 142,
   "speaker": "c1",
-  "en": "Let's see..."
+  "en": "You're right..."
  },
  {
   "id": "ov02:003490",
   "jp": "そうですね……",
   "page": 143,
   "speaker": "c2",
-  "en": "Um, let's see..."
+  "en": "Yes, you're right..."
  },
  {
   "id": "ov02:0034a0",
@@ -2477,7 +2477,7 @@
   "jp": "オオガミの話では、ルーブルの",
   "page": 215,
   "speaker": "c1",
-  "en": "From what Ogami says, at the Louvre"
+  "en": "From what Ogami says, at the Louvre,"
  },
  {
   "id": "ov02:003ec4",
@@ -2894,8 +2894,8 @@
   "jp": "えーっ、大河さんだけずるい!!",
   "page": 260,
   "speaker": "c36",
-  "en": "Whaaat!? That's so unfair, Taiga-san!! I",
-  "text": "Whaaat!? That's so unfair, Taiga-san!! I want to go, too!"
+  "en": "Aww, that's so unfair, Taiga-san! I",
+  "text": "Aww, that's so unfair, Taiga-san! I want to go, too!"
  },
  {
   "id": "ov02:0044a0",

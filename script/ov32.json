@@ -10,15 +10,15 @@
   "jp": "ヒッヒッヒッ……",
   "page": 2,
   "speaker": "c101",
-  "en": "Hee hee hee... You shall not escape",
-  "text": "Hee hee hee... You shall not escape me, Ichiro Ogami."
+  "en": "Hee hee hee...",
+  "text": "Hee hee hee...[n]You shall not escape me, Ichiro Ogami."
  },
  {
   "id": "ov32:000a84",
   "jp": "逃がさぬぞ、大神一郎。",
   "page": 2,
   "speaker": "c101",
-  "en": "me, Ichiro Ogami."
+  "en": "You shall not escape me, Ichiro Ogami."
  },
  {
   "id": "ov32:000a9c",
@@ -425,7 +425,7 @@
   "page": 60,
   "row": 1,
   "with": "ジャンヌは、星組たちの",
-  "en": "The Flower Division reached Jeanne."
+  "en": "Jeanne felt the Flower Division's love."
  },
  {
   "id": "ov32:000ffc",
@@ -433,7 +433,7 @@
   "page": 61,
   "row": 2,
   "with": "ジャンヌは、花組たちの",
-  "en": "The Star Division reached Jeanne."
+  "en": "Jeanne felt the Star Division's love."
  },
  {
   "id": "ov32:001014",
@@ -691,7 +691,7 @@
   "page": 108,
   "row": 1,
   "with": "最初から利用するつもりで……",
-  "en": "Surely not... You meant to use Jeanne"
+  "en": "No way... You meant to use Jeanne"
  },
  {
   "id": "ov32:0013f4",
@@ -707,7 +707,7 @@
   "page": 113,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": "How low... You meant to use Jeanne"
+  "en": "That's low... You meant to use Jeanne"
  },
  {
   "id": "ov32:001430",

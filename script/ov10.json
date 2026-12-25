@@ -338,15 +338,15 @@
   "jp": "そ、そうですか……",
   "page": 31,
   "speaker": "c16",
-  "en": "O-Oh, I see... Then I'll leave it for",
-  "text": "O-Oh, I see... Then I'll leave it for another time."
+  "en": "O-Oh, I see... Maybe another time,",
+  "text": "O-Oh, I see... Maybe another time, then."
  },
  {
   "id": "ov10:001d7c",
   "jp": "じゃ、また今度にします。",
   "page": 31,
   "speaker": "c16",
-  "en": "another time."
+  "en": "then."
  },
  {
   "id": "ov10:001d98",
@@ -881,7 +881,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "はい……",
-  "en": "Understood!"
+  "en": "Understood, ma'am!"
  },
  {
   "id": "ov10:002438",
@@ -1122,8 +1122,8 @@
   "jp": "（エリカくん……",
   "page": 97,
   "speaker": "c1",
-  "en": "(Erica-kun... Don't turn this way like",
-  "text": "(Erica-kun... Don't turn this way like that...)"
+  "en": "(Erica-kun... Facing this way like",
+  "text": "(Erica-kun... Facing this way like that...)"
  },
  {
   "id": "ov10:002780",
@@ -1137,8 +1137,8 @@
   "jp": "（……って、それじゃ",
   "page": 98,
   "speaker": "c1",
-  "en": "(...Wait, if she does that, our eyes are",
-  "text": "(...Wait, if she does that, our eyes are going to meet...!!)"
+  "en": "(...Wait, at this rate, our eyes are",
+  "text": "(...Wait, at this rate, our eyes are going to meet...!!)"
  },
  {
   "id": "ov10:0027b8",
@@ -1398,8 +1398,8 @@
   "jp": "洗っても泡が全然消えないの。",
   "page": 115,
   "speaker": "c33",
-  "en": "However much I rinse, the suds simply[n]will not go away.",
-  "text": "However much I rinse, the suds simply will not go away."
+  "en": "Even when I rinse, the suds just won't[n]go away.",
+  "text": "Even when I rinse, the suds just won't go away."
  },
  {
   "id": "ov10:002ad4",

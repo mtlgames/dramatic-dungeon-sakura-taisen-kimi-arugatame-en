@@ -234,6 +234,8 @@ Item, monster and skill names live in `script/arm9.json`; `batches.py split` cop
 | おにぎり | rice ball | |  | |
 
 ## Decisions from earlier batches
+- Lines shared by the Ogami and Taiga routes name neither hero, and never "sir" or "ma'am" when the superior differs by route: a neutral word ("Understood!!") or the name on its own row after [n].
+- "Yes, ma'am" to Grand Mere, Ratchet and Sagitta; "Yes, sir" to Yoneda, Sunnyside, Sakomizu.
 - Noko the ferret (きゅー) squeaks: "Squeak...", "Squeeeak!!". 魔操機兵 is "demon armor", ランブリング・ホイール "Rambling Wheel".
 - 当たって砕けろ jokes in episode 5 keep the pair "go for broke" / "end up broken". ヒューヒュー is "Woo-woo".
 - Yoneda, Kanna and Lobelia-type rough talk keeps its dropped letters ("ain't", "outta"): not an error.

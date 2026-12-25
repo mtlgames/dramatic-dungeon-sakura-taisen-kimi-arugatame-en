@@ -26,15 +26,15 @@
   "jp": "このままだと、いつ崩れるか",
   "page": 3,
   "speaker": "c22",
-  "en": "Look, at this rate there's no telling",
-  "text": "Look, at this rate there's no telling when it'll come down on us..."
+  "en": "At this rate, there's no telling when",
+  "text": "At this rate, there's no telling when it'll come down on us..."
  },
  {
   "id": "ov30:001cac",
   "jp": "わかったもんじゃないね……",
   "page": 3,
   "speaker": "c22",
-  "en": "when it'll come down on us..."
+  "en": "it'll come down on us..."
  },
  {
   "id": "ov30:001cc8",
@@ -542,15 +542,15 @@
   "jp": "大河さん……もう結構です。",
   "page": 52,
   "speaker": "c24",
-  "en": "Taiga-san... That is enough. Please",
-  "text": "Taiga-san... That is enough. Please leave me here and go..."
+  "en": "Taiga-san... Please, no more. Leave me",
+  "text": "Taiga-san... Please, no more. Leave me here and go..."
  },
  {
   "id": "ov30:002308",
   "jp": "私を置いていってください……",
   "page": 52,
   "speaker": "c24",
-  "en": "leave me here and go..."
+  "en": "here and go..."
  },
  {
   "id": "ov30:002328",
@@ -1097,8 +1097,8 @@
   "jp": "それじゃあ……",
   "page": 134,
   "speaker": "c23",
-  "en": "Well, then... Bye-bye... Shinjiro.",
-  "text": "Well, then... Bye-bye... Shinjiro."
+  "en": "Well, then... Goodbye... Shinjiro.",
+  "text": "Well, then... Goodbye... Shinjiro."
  },
  {
   "id": "ov30:0029f8",
@@ -1656,7 +1656,7 @@
   "speaker": "c22",
   "row": 1,
   "with": "絶対、生きて一緒に帰るよ！",
-  "en": "I'm coming home with you too, Shinjiro..."
+  "en": "I'm going home with you too, Shinjiro..."
  },
  {
   "id": "ov30:002ffc",

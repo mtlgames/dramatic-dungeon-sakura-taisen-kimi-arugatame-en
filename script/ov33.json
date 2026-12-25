@@ -1924,14 +1924,14 @@
   "id": "ov33:006378",
   "jp": "……大河。",
   "page": 499,
-  "en": "...Taiga. There is no need for",
-  "text": "...Taiga. There is no need for concern..."
+  "en": "...Taiga.",
+  "text": "...Taiga.[n]There is no need for concern..."
  },
  {
   "id": "ov33:006384",
   "jp": "心配にはおよばない……",
   "page": 499,
-  "en": "concern..."
+  "en": "There is no need for concern..."
  },
  {
   "id": "ov33:00639c",
@@ -2048,7 +2048,7 @@
   "page": 560,
   "row": 2,
   "with": "どんなに絶望的な状態だって、",
-  "en": "Ogami-san, you'd be sure to save us."
+  "en": "Ogami-san, you'd save everyone."
  },
  {
   "id": "ov33:006520",
@@ -2272,7 +2272,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、隊長が絶対に",
-  "en": "you're gonna protect us, for sure."
+  "en": "you will protect us, no doubt."
  },
  {
   "id": "ov33:0067c0",
@@ -2568,7 +2568,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": "it is \"because of you\", yesss."
+  "en": "it is \"because of you\", yeees."
  },
  {
   "id": "ov33:006b74",
@@ -2945,7 +2945,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そう思えるから、私たちは",
-  "en": "can give it our all..."
+  "en": "we can give it our all..."
  },
  {
   "id": "ov33:00705c",
@@ -3344,7 +3344,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "がんばることができる……",
-  "en": "Because you are here, Taiga, we"
+  "en": "Because you are here, Taiga..."
  },
  {
   "id": "ov33:007534",
@@ -4020,14 +4020,14 @@
   "id": "ov33:007d18",
   "jp": "さあ、早くいこっ！",
   "page": 915,
-  "en": "Come on, let's hurry! I bet everybody's",
-  "text": "Come on, let's hurry! I bet everybody's waiting for us!"
+  "en": "Come on, let's hurry! Everybody must",
+  "text": "Come on, let's hurry! Everybody must be waiting for us!"
  },
  {
   "id": "ov33:007d2c",
   "jp": "きっとみんな、待ってるよ！",
   "page": 915,
-  "en": "waiting for us!"
+  "en": "be waiting for us!"
  },
  {
   "id": "ov33:007d48",

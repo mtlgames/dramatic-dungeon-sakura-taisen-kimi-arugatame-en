@@ -296,8 +296,8 @@
   "jp": "５００年の限界が近づき、再び",
   "page": 21,
   "speaker": "c8",
-  "en": "The 500-year limit is close, and she's",
-  "text": "The 500-year limit is close, and she's trying to get it again...?"
+  "en": "the 500-year limit is close, and she's",
+  "text": "the 500-year limit is close, and she's trying to get it again...?"
  },
  {
   "id": "ov17:002a94",
@@ -311,15 +311,15 @@
   "jp": "そういえば、『賢者の石』",
   "page": 22,
   "speaker": "c13",
-  "en": "Say, what do you reckon happened to",
-  "text": "Say, what do you reckon happened to that Philosopher's Stone?"
+  "en": "Say, what about that Philosopher's",
+  "text": "Say, what about that Philosopher's Stone thing, then?"
  },
  {
   "id": "ov17:002acc",
   "jp": "とやらはどうなったんや？",
   "page": 22,
   "speaker": "c13",
-  "en": "that Philosopher's Stone?"
+  "en": "Stone thing, then?"
  },
  {
   "id": "ov17:002ae8",
@@ -707,14 +707,14 @@
   "page": 51,
   "speaker": "c27",
   "en": "This is bad! The boy with the Elixir of",
-  "text": "This is bad! The boy with the Elixir of Life should be in Shibuya, too!"
+  "text": "This is bad! The boy with the Elixir of Life must be in Shibuya, too!"
  },
  {
   "id": "ov17:003058",
   "jp": "持つ少年も渋谷にいるはずだ！",
   "page": 51,
   "speaker": "c27",
-  "en": "Life should be in Shibuya, too!"
+  "en": "Life must be in Shibuya, too!"
  },
  {
   "id": "ov17:003078",
@@ -1190,8 +1190,8 @@
   "jp": "さあ、少年……",
   "page": 90,
   "speaker": "c28",
-  "en": "Now, boy... Hand me... that medicine.",
-  "text": "Now, boy... Hand me... that medicine."
+  "en": "Now, boy... Hand me... that elixir.",
+  "text": "Now, boy... Hand me... that elixir."
  },
  {
   "id": "ov17:003688",
@@ -1295,8 +1295,8 @@
   "jp": "『生命の霊薬』はもらった。",
   "page": 99,
   "speaker": "c99",
-  "en": "We have the Elixir of Life. Will you not",
-  "text": "We have the Elixir of Life. Will you not go home quietly?"
+  "en": "We have the Elixir of Life. Won't you",
+  "text": "We have the Elixir of Life. Won't you go home quietly?"
  },
  {
   "id": "ov17:00377c",
@@ -1339,8 +1339,8 @@
   "jp": "……！",
   "page": 103,
   "speaker": "c99",
-  "en": "...! Th-That is...",
-  "text": "...! Th-That is..."
+  "en": "...! Th-That's...",
+  "text": "...! Th-That's..."
  },
  {
   "id": "ov17:00381c",
@@ -2008,7 +2008,7 @@
   "jp": "……あっ!?",
   "page": 164,
   "speaker": "c1",
-  "en": "...Ah!?"
+  "en": "...Wait!?"
  },
  {
   "id": "ov17:003fe0",
@@ -2132,7 +2132,7 @@
   "jp": "ま……待て……!!",
   "page": 177,
   "speaker": "c1",
-  "en": "W-Wait...!!"
+  "en": "W... Wait...!!"
  },
  {
   "id": "ov17:004140",

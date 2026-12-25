@@ -621,14 +621,14 @@
   "page": 72,
   "speaker": "c10",
   "en": "I will hold out until you return with",
-  "text": "I will hold out until you return with help, Captain. You will see..."
+  "text": "I will hold out until you return with help, Captain... I promise."
  },
  {
   "id": "ov28:002f58",
   "jp": "もちこたえてみせますから……",
   "page": 72,
   "speaker": "c10",
-  "en": "help, Captain. You will see..."
+  "en": "help, Captain... I promise."
  },
  {
   "id": "ov28:002f78",
@@ -748,15 +748,15 @@
   "jp": "アイリス、そんなの絶対いや！",
   "page": 86,
   "speaker": "c12",
-  "en": "Iris doesn't want that at all! You have",
-  "text": "Iris doesn't want that at all! You have to get away, Big Brother!"
+  "en": "No, Iris won't let that happen! At least",
+  "text": "No, Iris won't let that happen! At least you have to run, Big Brother!"
  },
  {
   "id": "ov28:0030e0",
   "jp": "お兄ちゃんだけでも逃げて！",
   "page": 86,
   "speaker": "c12",
-  "en": "to get away, Big Brother!"
+  "en": "you have to run, Big Brother!"
  },
  {
   "id": "ov28:0030fc",
@@ -1085,22 +1085,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Sakura-kun and I..."
+  "en": "You and I, Sakura-kun..."
  },
  {
   "id": "ov28:003510",
   "jp": "かならず、ふたりで……",
   "page": 117,
   "speaker": "c1",
-  "en": "The two of us, no matter what... We're",
-  "text": "The two of us, no matter what... We're going home alive!"
+  "en": "no matter what... we're going home",
+  "text": "no matter what... we're going home alive, together!"
  },
  {
   "id": "ov28:003528",
   "jp": "生きて、帰るんだ！",
   "page": 117,
   "speaker": "c1",
-  "en": "going home alive!"
+  "en": "alive, together!"
  },
  {
   "id": "ov28:00353c",
@@ -1133,7 +1133,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Sumire-kun and I..."
+  "en": "You and I, Sumire-kun..."
  },
  {
   "id": "ov28:0035a8",
@@ -1166,7 +1166,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Maria and I..."
+  "en": "You and I, Maria..."
  },
  {
   "id": "ov28:003610",
@@ -1199,7 +1199,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Kanna and I..."
+  "en": "You and I, Kanna..."
  },
  {
   "id": "ov28:003678",
@@ -1232,7 +1232,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Iris and I..."
+  "en": "You and I, Iris..."
  },
  {
   "id": "ov28:0036d0",
@@ -1265,7 +1265,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Kohran and I..."
+  "en": "You and I, Kohran..."
  },
  {
   "id": "ov28:00372c",
@@ -1298,7 +1298,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Orihime-kun and I..."
+  "en": "You and I, Orihime-kun..."
  },
  {
   "id": "ov28:003794",
@@ -1338,7 +1338,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": "Reni and I..."
+  "en": "You and I, Reni..."
  },
  {
   "id": "ov28:0033e0",
@@ -1608,8 +1608,8 @@
   "jp": "うっ……ううっ……",
   "page": 240,
   "speaker": "c14",
-  "en": "Sob... sniff... I feel so... so",
-  "text": "Sob... sniff... I feel so... so relieeeved..."
+  "en": "Hic... sniff... I feel so... so",
+  "text": "Hic... sniff... I feel so... so relieeeved..."
  },
  {
   "id": "ov28:003b54",
@@ -1721,7 +1721,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Sakura-kun."
+  "en": "want to live on with you, Sakura-kun."
  },
  {
   "id": "ov28:003408",
@@ -1739,7 +1739,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Sumire-kun."
+  "en": "want to live on with you, Sumire-kun."
  },
  {
   "id": "ov28:003ccc",
@@ -1748,7 +1748,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Maria."
+  "en": "want to live on with you, Maria."
  },
  {
   "id": "ov28:003ce8",
@@ -1757,7 +1757,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Kanna."
+  "en": "want to live on with you, Kanna."
  },
  {
   "id": "ov28:003d04",
@@ -1766,7 +1766,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Iris."
+  "en": "want to live on with you, Iris."
  },
  {
   "id": "ov28:003d20",
@@ -1775,7 +1775,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Kohran."
+  "en": "want to live on with you, Kohran."
  },
  {
   "id": "ov28:003d38",
@@ -1784,7 +1784,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Orihime-kun."
+  "en": "want to live on with you, Orihime-kun."
  },
  {
   "id": "ov28:003d54",
@@ -1793,7 +1793,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Reni."
+  "en": "want to live on with you, Reni."
  },
  {
   "id": "ov28:003d6c",
@@ -1823,7 +1823,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Sakura-kun..."
+  "en": "In a world without you, Sakura-kun..."
  },
  {
   "id": "ov28:003dc8",
@@ -1848,7 +1848,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Sumire-kun..."
+  "en": "In a world without you, Sumire-kun..."
  },
  {
   "id": "ov28:003e14",
@@ -1857,7 +1857,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Maria..."
+  "en": "In a world without you, Maria..."
  },
  {
   "id": "ov28:003e30",
@@ -1866,7 +1866,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Kanna..."
+  "en": "In a world without you, Kanna..."
  },
  {
   "id": "ov28:003e4c",
@@ -1882,7 +1882,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Iris..."
+  "en": "In a world without you, Iris..."
  },
  {
   "id": "ov28:003e7c",
@@ -1898,7 +1898,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Kohran..."
+  "en": "In a world without you, Kohran..."
  },
  {
   "id": "ov28:003ea4",
@@ -1914,7 +1914,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Orihime-kun..."
+  "en": "In a world without you, Orihime-kun..."
  },
  {
   "id": "ov28:003ed0",
@@ -1923,7 +1923,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": "In a world without Reni..."
+  "en": "In a world without you, Reni..."
  },
  {
   "id": "ov28:003ee8",
@@ -2016,8 +2016,8 @@
   "jp": "あ、あのさ……",
   "page": 370,
   "speaker": "c11",
-  "en": "H-Hey, uh... Thanks, Captain.",
-  "text": "H-Hey, uh... Thanks, Captain."
+  "en": "H-Hey, uh... Thanks.",
+  "text": "H-Hey, uh... Thanks."
  },
  {
   "id": "ov28:003fec",

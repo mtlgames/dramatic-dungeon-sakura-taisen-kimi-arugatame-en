@@ -506,7 +506,7 @@
   "jp": "うきゅ！",
   "page": 35,
   "speaker": "c133",
-  "en": "Ukyu!"
+  "en": "Squeak!"
  },
  {
   "id": "ov24:003570",
@@ -1372,8 +1372,8 @@
   "jp": "ふふっ……悪く思わないでね、",
   "page": 100,
   "speaker": "c10",
-  "en": "Heh... No hard feelings, Lobelia.",
-  "text": "Heh... No hard feelings, Lobelia."
+  "en": "Hehe... No hard feelings, Lobelia.",
+  "text": "Hehe... No hard feelings, Lobelia."
  },
  {
   "id": "ov24:004104",
@@ -1647,7 +1647,7 @@
   "jp": "そうだな……",
   "page": 121,
   "speaker": "c1",
-  "en": "Let's see..."
+  "en": "You're right..."
  },
  {
   "id": "ov24:004490",
@@ -2258,7 +2258,7 @@
   "jp": "了解です!!",
   "page": 167,
   "speaker": "c2",
-  "en": "Yes, ma'am!!"
+  "en": "Understood!!"
  },
  {
   "id": "ov24:004c94",
@@ -2529,15 +2529,15 @@
   "jp": "諸君らには、もう少し",
   "page": 208,
   "speaker": "c101",
-  "en": "I shall have you gentlemen stay and",
-  "text": "I shall have you gentlemen stay and play here a little longer..."
+  "en": "I shall have all of you stay and play",
+  "text": "I shall have all of you stay and play here a little longer..."
  },
  {
   "id": "ov24:004fa8",
   "jp": "ここで遊んでいてもらおう……",
   "page": 208,
   "speaker": "c101",
-  "en": "play here a little longer..."
+  "en": "here a little longer..."
  },
  {
   "id": "ov24:004fc8",
@@ -2566,7 +2566,7 @@
   "page": 211,
   "speaker": "c28",
   "en": "So you have come, as I expected...",
-  "text": "So you have come, as I expected... Ichiro Ogami."
+  "text": "So you have come, as I expected...[n]Ichiro Ogami."
  },
  {
   "id": "ov24:005010",
@@ -2906,15 +2906,15 @@
   "jp": "あなたの相手は私です、",
   "page": 244,
   "speaker": "c28",
-  "en": "I am your opponent, Ichiro Ogami...!",
-  "text": "I am your opponent, Ichiro Ogami...!"
+  "en": "I am your opponent,",
+  "text": "I am your opponent,[n]Ichiro Ogami...!"
  },
  {
   "id": "ov24:005484",
   "jp": "大神一郎……！",
   "page": 244,
   "speaker": "c28",
-  "en": " "
+  "en": "Ichiro Ogami...!"
  },
  {
   "id": "ov24:005494",
@@ -3119,7 +3119,7 @@
   "jp": "死ぬわけにはゆきません……",
   "page": 259,
   "speaker": "c28",
-  "en": "...cannot afford to die..."
+  "en": "cannot afford to die..."
  },
  {
   "id": "ov24:00574c",

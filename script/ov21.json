@@ -94,30 +94,30 @@
   "jp": "次は、決着をつけるぜ！",
   "page": 7,
   "speaker": "c100",
-  "en": "Next time we settle this! Shinjiro",
-  "text": "Next time we settle this! Shinjiro Taiga...!!"
+  "en": "Next time we settle this!",
+  "text": "Next time we settle this![n]Shinjiro Taiga...!!"
  },
  {
   "id": "ov21:002a88",
   "jp": "大河新次郎……!!",
   "page": 7,
   "speaker": "c100",
-  "en": "Taiga...!!"
+  "en": "Shinjiro Taiga...!!"
  },
  {
   "id": "ov21:002a9c",
   "jp": "サニーサイド……!!",
   "page": 8,
   "speaker": "c100",
-  "en": "We'll settle this, Sunnyside...!! You'll",
-  "text": "We'll settle this, Sunnyside...!! You'll pay...!!"
+  "en": "Sunnyside...!!",
+  "text": "Sunnyside...!![n]You'll pay for this...!!"
  },
  {
   "id": "ov21:002ab0",
   "jp": "覚えてろよ……!!",
   "page": 8,
   "speaker": "c100",
-  "en": "pay...!!"
+  "en": "You'll pay for this...!!"
  },
  {
   "id": "ov21:002ac4",
@@ -1813,15 +1813,15 @@
   "jp": "はぁ、それじゃ７人集めないと",
   "page": 137,
   "speaker": "c14",
-  "en": "Haaah, then you must be gathering",
-  "text": "Haaah, then you must be gathering seven peopleee."
+  "en": "Haaah, then you must gather seeeven",
+  "text": "Haaah, then you must gather seeeven people."
  },
  {
   "id": "ov21:0040f0",
   "jp": "いけませんね～。",
   "page": 137,
   "speaker": "c14",
-  "en": "seven peopleee."
+  "en": "people."
  },
  {
   "id": "ov21:004104",
@@ -2480,8 +2480,8 @@
   "jp": "リカリッタ・アリエス！",
   "page": 191,
   "speaker": "c23",
-  "en": "Rikaritta Aries! Call me Rika. Good to",
-  "text": "Rikaritta Aries! Call me Rika. Good to meet you!"
+  "en": "Rikaritta Aries! Rika's fine. Good to",
+  "text": "Rikaritta Aries! Rika's fine. Good to meet you!"
  },
  {
   "id": "ov21:004960",

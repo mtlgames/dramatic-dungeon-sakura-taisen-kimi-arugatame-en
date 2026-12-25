@@ -2460,15 +2460,15 @@
   "jp": "なんだと!?　そりゃ",
   "page": 186,
   "speaker": "c11",
-  "en": "What!? You're the one doing that,",
-  "text": "What!? You're the one doing that, Sumire!"
+  "en": "What!? You're the one talking",
+  "text": "What!? You're the one talking nonsense, Sumire!"
  },
  {
   "id": "ov15:005194",
   "jp": "すみれ、お前のほうだろ！",
   "page": 186,
   "speaker": "c11",
-  "en": "Sumire!"
+  "en": "nonsense, Sumire!"
  },
  {
   "id": "ov15:0051b0",
@@ -2703,7 +2703,7 @@
   "jp": "な、なんですの？",
   "page": 203,
   "speaker": "c9",
-  "en": "Wh-What is it?"
+  "en": "Wh-What was that?"
  },
  {
   "id": "ov15:00549c",

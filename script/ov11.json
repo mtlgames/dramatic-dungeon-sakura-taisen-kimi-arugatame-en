@@ -1098,15 +1098,15 @@
   "jp": "よし……",
   "page": 86,
   "speaker": "c1",
-  "en": "All right... I'll try calling out in a loud",
-  "text": "All right... I'll try calling out in a loud voice."
+  "en": "All right... I'll try calling out loudly.",
+  "text": "All right... I'll try calling out loudly."
  },
  {
   "id": "ov11:001f28",
   "jp": "大声で呼んでみよう。",
   "page": 86,
   "speaker": "c1",
-  "en": "voice."
+  "en": " "
  },
  {
   "id": "ov11:001f40",
@@ -1158,8 +1158,8 @@
   "jp": "なーんだ、そうでしたか。",
   "page": 90,
   "speaker": "c16",
-  "en": "Ohh, so that's all it was. In that case,",
-  "text": "Ohh, so that's all it was. In that case, please excuse me!"
+  "en": "Aww, is that all it was? In that case,",
+  "text": "Aww, is that all it was? In that case, please excuse me!"
  },
  {
   "id": "ov11:001ff0",
@@ -1309,8 +1309,8 @@
   "jp": "まったく、",
   "page": 102,
   "speaker": "c19",
-  "en": "Honestly... You're such a kid.",
-  "text": "Honestly... You're such a kid."
+  "en": "Sheesh... You're such a kid.",
+  "text": "Sheesh... You're such a kid."
  },
  {
   "id": "ov11:0021f4",
@@ -1599,7 +1599,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "はい……",
-  "en": "Understood!"
+  "en": "Yes, ma'am!"
  },
  {
   "id": "ov11:002588",

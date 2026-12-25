@@ -666,14 +666,14 @@
   "page": 83,
   "speaker": "c12",
   "en": "Oh, no... What's going to happen to Iris",
-  "text": "Oh, no... What's going to happen to Iris and you?"
+  "text": "Oh, no... What's going to happen to Iris and Big Brother?"
  },
  {
   "id": "ov27:001f80",
   "jp": "どうなっちゃうの？",
   "page": 83,
   "speaker": "c12",
-  "en": "and you?"
+  "en": "and Big Brother?"
  },
  {
   "id": "ov27:001f94",
@@ -1007,8 +1007,8 @@
   "jp": "くそっ、ここまで来て……",
   "page": 148,
   "speaker": "c27",
-  "en": "Damn, we come this far... and now",
-  "text": "Damn, we come this far... and now we've got trouble on our hands."
+  "en": "Damn, we came this far... and now",
+  "text": "Damn, we came this far... and now we've got trouble on our hands."
  },
  {
   "id": "ov27:00238c",
@@ -1237,7 +1237,7 @@
   "jp": "そうだな……",
   "page": 190,
   "speaker": "c1",
-  "en": "Let's see..."
+  "en": "You're right..."
  },
  {
   "id": "ov27:002650",
@@ -1251,8 +1251,8 @@
   "jp": "えーっ、このままじゃ",
   "page": 195,
   "speaker": "c34",
-  "en": "What? We'll freeze to death at this",
-  "text": "What? We'll freeze to death at this raaate!"
+  "en": "No way! We'll freeze to death at this",
+  "text": "No way! We'll freeze to death at this raaate!"
  },
  {
   "id": "ov27:00267c",

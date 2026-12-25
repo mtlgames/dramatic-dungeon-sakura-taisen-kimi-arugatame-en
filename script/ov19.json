@@ -845,14 +845,14 @@
   "page": 68,
   "speaker": "c2",
   "en": "NO MA'AM!",
-  "text": "NO MA'AM![n]Why should I go with Sagitta-san...?"
+  "text": "NO MA'AM![n]Why with you, Sagitta-san...?"
  },
  {
   "id": "ov19:003cd0",
   "jp": "どうして、サジータさんと……",
   "page": 68,
   "speaker": "c2",
-  "en": "Why should I go with Sagitta-san...?"
+  "en": "Why with you, Sagitta-san...?"
  },
  {
   "id": "ov19:003cf0",
@@ -1052,14 +1052,14 @@
   "page": 85,
   "speaker": "c2",
   "en": "NO!",
-  "text": "NO![n]As if I'd go with Sagitta-san..."
+  "text": "NO![n]Not with you, Sagitta-san..."
  },
  {
   "id": "ov19:003f0c",
   "jp": "サジータさんとなんて……",
   "page": 85,
   "speaker": "c2",
-  "en": "As if I'd go with Sagitta-san..."
+  "en": "Not with you, Sagitta-san..."
  },
  {
   "id": "ov19:003f2c",
@@ -1370,7 +1370,7 @@
   "jp": "はい！",
   "page": 115,
   "speaker": "c2",
-  "en": "Yes, sir!"
+  "en": "Yes, ma'am!"
  },
  {
   "id": "ov19:0042f8",

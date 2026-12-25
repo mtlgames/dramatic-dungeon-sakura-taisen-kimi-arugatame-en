@@ -1246,18 +1246,18 @@
  {
   "id": "citr:00245",
   "jp": "本名はイリス・シャトーブリアン。",
-  "en": "Real name Iris Chateaubriand. The",
-  "text": "Real name Iris Chateaubriand. The daughter of a French millionaire, brought up sheltered because of her strong spirit power. Innocent and kind, she's always with Jean-Paul, her teddy bear."
+  "en": "Full name Iris Chateaubriand. The daughter",
+  "text": "Full name Iris Chateaubriand. The daughter of a French millionaire, brought up sheltered because of her strong spirit power. Innocent and kind, she's always with Jean-Paul, her teddy bear."
  },
  {
   "id": "citr:00246",
   "jp": "フランスの大富豪の令嬢。霊力が高く",
-  "en": "daughter of a French millionaire, brought"
+  "en": "of a French millionaire, brought up"
  },
  {
   "id": "citr:00247",
   "jp": "箱入り娘として育てられてきた。",
-  "en": "up sheltered because of her strong spirit"
+  "en": "sheltered because of her strong spirit"
  },
  {
   "id": "citr:00248",
@@ -2747,7 +2747,7 @@
  {
   "id": "citr:00536",
   "jp": "『イッツ・ショータイム！』",
-  "en": "\"It's showtime!!\""
+  "en": "\"It's showtime!\""
  },
  {
   "id": "citr:00537",
@@ -25021,7 +25021,7 @@
   "id": "citr:04867",
   "jp": "困惑が怒りの表情へとなった魔物。",
   "en": "A monster whose troubled look turned to",
-  "text": "A monster whose troubled look turned to anger. What became of an alchemist who hates himself for his alchemy obsession and the institute that drove him into solitude. He misuses his skills."
+  "text": "A monster whose troubled look turned to anger. What became of an alchemist who hates himself for his alchemy obsession and the institute that drove him into solitude. It misuses its skills."
  },
  {
   "id": "citr:04868",
@@ -25041,7 +25041,7 @@
  {
   "id": "citr:04871",
   "jp": "手にした技術は悪用している。",
-  "en": "solitude. He misuses his skills."
+  "en": "solitude. It misuses its skills."
  },
  {
   "id": "citr:04872",
@@ -30139,18 +30139,18 @@
  {
   "id": "citr:05861",
   "jp": "蹴りによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a kick. It",
-  "text": "Attacks 1 adjacent tile with a kick. It always floats, so it attacks with the \"feet\" it seldom uses. For feet that get so little use, they hurt."
+  "en": "Attacks 1 adjacent tile with a kick.",
+  "text": "Attacks 1 adjacent tile with a kick. Always floating, he attacks with the \"feet\" he seldom uses. For feet that get so little use, they hurt."
  },
  {
   "id": "citr:05862",
   "jp": "常に浮遊しているため、使うことが",
-  "en": "always floats, so it attacks with the"
+  "en": "Always floating, he attacks with the"
  },
  {
   "id": "citr:05863",
   "jp": "あまりない「足」で襲ってくる。",
-  "en": "\"feet\" it seldom uses. For feet that get"
+  "en": "\"feet\" he seldom uses. For feet that get"
  },
  {
   "id": "citr:05864",
@@ -30171,12 +30171,12 @@
   "id": "citr:05867",
   "jp": "手に持った大きなバショウセンの力で",
   "en": "Uses the power of the big Plantain Fan in",
-  "text": "Uses the power of the big Plantain Fan in its hand to make a giant tornado, throw it and blow you back a little."
+  "text": "Uses the power of the big Plantain Fan in his hand to make a giant tornado, throw it and blow you back a little."
  },
  {
   "id": "citr:05868",
   "jp": "巨大な竜巻を発生させて投げつけ、",
-  "en": "its hand to make a giant tornado, throw it"
+  "en": "his hand to make a giant tornado, throw it"
  },
  {
   "id": "citr:05869",
@@ -30273,18 +30273,18 @@
  {
   "id": "citr:05887",
   "jp": "蹴りによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a kick. It",
-  "text": "Attacks 1 adjacent tile with a kick. It always floats, so it attacks with the \"feet\" it seldom uses. For feet that get so little use, they hurt."
+  "en": "Attacks 1 adjacent tile with a kick.",
+  "text": "Attacks 1 adjacent tile with a kick. Always floating, he attacks with the \"feet\" he seldom uses. For feet that get so little use, they hurt."
  },
  {
   "id": "citr:05888",
   "jp": "常に浮遊しているため、使うことが",
-  "en": "always floats, so it attacks with the"
+  "en": "Always floating, he attacks with the"
  },
  {
   "id": "citr:05889",
   "jp": "あまりない「足」で襲ってくる。",
-  "en": "\"feet\" it seldom uses. For feet that get"
+  "en": "\"feet\" he seldom uses. For feet that get"
  },
  {
   "id": "citr:05890",
@@ -30305,12 +30305,12 @@
   "id": "citr:05893",
   "jp": "手に持った大きなバショウセンの力で",
   "en": "Uses the power of the big Plantain Fan in",
-  "text": "Uses the power of the big Plantain Fan in its hand to make a giant tornado, throw it and blow you back quite a bit."
+  "text": "Uses the power of the big Plantain Fan in his hand to make a giant tornado, throw it and blow you back quite a bit."
  },
  {
   "id": "citr:05894",
   "jp": "巨大な竜巻を発生させて投げつけ、",
-  "en": "its hand to make a giant tornado, throw it"
+  "en": "his hand to make a giant tornado, throw it"
  },
  {
   "id": "citr:05895",
@@ -30407,18 +30407,18 @@
  {
   "id": "citr:05913",
   "jp": "蹴りによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a kick. It",
-  "text": "Attacks 1 adjacent tile with a kick. It always floats, so it attacks with the \"feet\" it seldom uses. For feet that get so little use, they hurt."
+  "en": "Attacks 1 adjacent tile with a kick.",
+  "text": "Attacks 1 adjacent tile with a kick. Always floating, he attacks with the \"feet\" he seldom uses. For feet that get so little use, they hurt."
  },
  {
   "id": "citr:05914",
   "jp": "常に浮遊しているため、使うことが",
-  "en": "always floats, so it attacks with the"
+  "en": "Always floating, he attacks with the"
  },
  {
   "id": "citr:05915",
   "jp": "あまりない「足」で襲ってくる。",
-  "en": "\"feet\" it seldom uses. For feet that get"
+  "en": "\"feet\" he seldom uses. For feet that get"
  },
  {
   "id": "citr:05916",
@@ -30439,12 +30439,12 @@
   "id": "citr:05919",
   "jp": "手に持った大きなバショウセンの力で",
   "en": "Uses the power of the big Plantain Fan in",
-  "text": "Uses the power of the big Plantain Fan in its hand to make a giant tornado, throw it and blow you far back."
+  "text": "Uses the power of the big Plantain Fan in his hand to make a giant tornado, throw it and blow you far back."
  },
  {
   "id": "citr:05920",
   "jp": "巨大な竜巻を発生させて投げつけ、",
-  "en": "its hand to make a giant tornado, throw it"
+  "en": "his hand to make a giant tornado, throw it"
  },
  {
   "id": "citr:05921",
@@ -30541,18 +30541,18 @@
  {
   "id": "citr:05939",
   "jp": "蹴りによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a kick. It",
-  "text": "Attacks 1 adjacent tile with a kick. It always floats, so it attacks with the \"feet\" it seldom uses. For feet that get so little use, they hurt."
+  "en": "Attacks 1 adjacent tile with a kick.",
+  "text": "Attacks 1 adjacent tile with a kick. Always floating, he attacks with the \"feet\" he seldom uses. For feet that get so little use, they hurt."
  },
  {
   "id": "citr:05940",
   "jp": "常に浮遊しているため、使うことが",
-  "en": "always floats, so it attacks with the"
+  "en": "Always floating, he attacks with the"
  },
  {
   "id": "citr:05941",
   "jp": "あまりない「足」で襲ってくる。",
-  "en": "\"feet\" it seldom uses. For feet that get"
+  "en": "\"feet\" he seldom uses. For feet that get"
  },
  {
   "id": "citr:05942",
@@ -30573,12 +30573,12 @@
   "id": "citr:05945",
   "jp": "手に持った大きなバショウセンの力で",
   "en": "Uses the power of the big Plantain Fan in",
-  "text": "Uses the power of the big Plantain Fan in its hand to make a giant tornado, throw it and blow you far, far away."
+  "text": "Uses the power of the big Plantain Fan in his hand to make a giant tornado, throw it and blow you far, far away."
  },
  {
   "id": "citr:05946",
   "jp": "巨大な竜巻を発生させて投げつけ、",
-  "en": "its hand to make a giant tornado, throw it"
+  "en": "his hand to make a giant tornado, throw it"
  },
  {
   "id": "citr:05947",
