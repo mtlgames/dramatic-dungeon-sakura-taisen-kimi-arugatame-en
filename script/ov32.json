@@ -61,15 +61,15 @@
   "jp": "ワシの最高傑作でもある",
   "page": 6,
   "speaker": "c101",
-  "en": "you destroyed my masterpiece, the",
-  "text": "you destroyed my masterpiece, the Philosopher's Stone. For that crime..."
+  "en": "my greatest masterpiece... For",
+  "text": "my greatest masterpiece... For destroying the Philosopher's Stone..."
  },
  {
   "id": "ov32:000b20",
   "jp": "『賢者の石』を破壊した罪……",
   "page": 6,
   "speaker": "c101",
-  "en": "Philosopher's Stone. For that crime..."
+  "en": "destroying the Philosopher's Stone..."
  },
  {
   "id": "ov32:000b40",
@@ -164,7 +164,7 @@
   "page": 20,
   "row": 1,
   "with": "わからねぇんだ……!!",
-  "en": "Then why the heck is it that you"
+  "en": "Then why is it that you"
  },
  {
   "id": "ov32:000c6c",
@@ -215,14 +215,14 @@
   "id": "ov32:000d08",
   "jp": "なぜ、あんたにはそれが",
   "page": 26,
-  "en": "So how come it is you can't get it",
-  "text": "So how come it is you can't get it through your head...!?"
+  "en": "So how come you can't get it through",
+  "text": "So how come you can't get it through your head...!?"
  },
  {
   "id": "ov32:000d20",
   "jp": "わからへんのや……!?",
   "page": 26,
-  "en": "through your head...!?"
+  "en": "your head...!?"
  },
  {
   "id": "ov32:000d38",
@@ -510,8 +510,8 @@
   "jp": "ヤツを神に仕立てあげ、ワシの",
   "page": 84,
   "speaker": "c101",
-  "en": "I set her up as a god, meaning to move",
-  "text": "I set her up as a god, meaning to move her just as I pleased..."
+  "en": "I set her up as a god, meaning to use",
+  "text": "I set her up as a god, meaning to use her just as I pleased..."
  },
  {
   "id": "ov32:001130",
@@ -731,7 +731,7 @@
   "page": 120,
   "row": 2,
   "with": "ジル・ド・レイ……",
-  "en": "You are the one man I'll never forgive!"
+  "en": "You, I will never forgive!"
  },
  {
   "id": "ov32:001480",

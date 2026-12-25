@@ -10,3 +10,7 @@
 - emulator-qa.md §Debug tool: a string viewer that reads the unpacked dump can't show a build's text; let it take raw bytes too.
 - platform-nds.md: a CRI CPK in a DS game may take entries stored uncompressed (seen here for all 508), so no CRILAYLA compressor.
 - SKILL.md ground rules: private-use characters (U+E000..) typed into a Write/Edit body are silently dropped, leaving e.g. a regex range as a bare `-`; write them as `\ue000` escapes and check with `ascii()`.
+- assets/batches.py: a percent sign in English is a printf code in most games' item text; add a `%` rule to the ADAPTER before the first batch (4 lines had to be redone).
+- references/translation.md §Batches: give one agent the encyclopedia's label forms (Entry No., Type, Family) before the others start; four agents made three variants.
+- scripts/review_agent.py: reports sometimes give the fix as plain text after the last " - ", not as a code span; a parser must take both.
+- platform-nds.md: hand-assembled Thumb with `ldr rX,[pc,#n]` literals: recompute every offset after the code grows; a wrong one crashes the emulator (0xC0000005) with no message.

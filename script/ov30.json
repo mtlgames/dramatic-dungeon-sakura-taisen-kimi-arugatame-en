@@ -460,23 +460,23 @@
   "jp": "しんじろー、もうダメなのか？",
   "page": 46,
   "speaker": "c23",
-  "en": "Shinjiro, is it no good anymore? Is",
-  "text": "Shinjiro, is it no good anymore? Is Rika... gonna die?"
+  "en": "Shinjiro, is it hopeless? Is Rika...",
+  "text": "Shinjiro, is it hopeless? Is Rika... gonna die?"
  },
  {
   "id": "ov30:0021f0",
   "jp": "リカ……死んじゃうのか？",
   "page": 46,
   "speaker": "c23",
-  "en": "Rika... gonna die?"
+  "en": "gonna die?"
  },
  {
   "id": "ov30:00220c",
   "jp": "バカなこと言うなよ、リカ！",
   "page": 47,
   "speaker": "c2",
-  "en": "Don't say silly things, Rika! I'll get you",
-  "text": "Don't say silly things, Rika! I'll get you out right now..."
+  "en": "Don't talk like that, Rika! I'll get you",
+  "text": "Don't talk like that, Rika! I'll get you out right now..."
  },
  {
   "id": "ov30:002228",
@@ -645,15 +645,15 @@
   "jp": "昴は思った……",
   "page": 61,
   "speaker": "c25",
-  "en": "Subaru thought: This has surely been",
-  "text": "Subaru thought: This has surely been said before."
+  "en": "Subaru thought: I believe I told you",
+  "text": "Subaru thought: I believe I told you this before."
  },
  {
   "id": "ov30:002444",
   "jp": "前にも言ったはずだ、と。",
   "page": 61,
   "speaker": "c25",
-  "en": "said before."
+  "en": "this before."
  },
  {
   "id": "ov30:002460",
@@ -661,14 +661,14 @@
   "page": 62,
   "speaker": "c25",
   "en": "There is no need for a second person",
-  "text": "There is no need for a second person to die for one who can no longer act."
+  "text": "There is no need for a second person to die for one who is incapacitated."
  },
  {
   "id": "ov30:002480",
   "jp": "もう一人まで死ぬ必要はない。",
   "page": 62,
   "speaker": "c25",
-  "en": "to die for one who can no longer act."
+  "en": "to die for one who is incapacitated."
  },
  {
   "id": "ov30:0024a0",
@@ -1693,15 +1693,15 @@
   "jp": "私も、大河さんと……",
   "page": 260,
   "speaker": "c24",
-  "en": "As do I... Taiga-san, I want to go home",
-  "text": "As do I... Taiga-san, I want to go home alive with you!"
+  "en": "Taiga-san... I want to go home alive",
+  "text": "Taiga-san... I want to go home alive with you, too!"
  },
  {
   "id": "ov30:003080",
   "jp": "生きて一緒に帰りたいです！",
   "page": 260,
   "speaker": "c24",
-  "en": "alive with you!"
+  "en": "with you, too!"
  },
  {
   "id": "ov30:00309c",

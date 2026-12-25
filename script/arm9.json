@@ -2227,13 +2227,13 @@
  {
   "id": "arm9:162e70",
   "jp": "倒した魔物たちが %s へ",
-  "en": "The defeated monsters turned on[n]%s",
-  "text": "The defeated monsters turned on %s"
+  "en": "The defeated monsters headed to[n]%s",
+  "text": "The defeated monsters headed to %s"
  },
  {
   "id": "arm9:162e88",
   "jp": "押しよせていった。",
-  "en": "and went surging in."
+  "en": "in a surging wave."
  },
  {
   "id": "arm9:162e9c",
@@ -4003,7 +4003,7 @@
  {
   "id": "arm9:17857c",
   "jp": "呪われていて かけることができない！",
-  "en": "is cursed and can't be splashed!"
+  "en": "It's cursed! Can't be splashed!"
  },
  {
   "id": "arm9:1785a0",
@@ -4013,7 +4013,7 @@
  {
   "id": "arm9:1785b0",
   "jp": "%sに",
-  "en": "opened %s"
+  "en": "On %s,"
  },
  {
   "id": "arm9:1785b8",
@@ -4213,12 +4213,12 @@
  {
   "id": "arm9:1788f8",
   "jp": "呪われていて 書き込むことができない！",
-  "en": "Cursed! It can't be written on!"
+  "en": "It's cursed! Can't write on it!"
  },
  {
   "id": "arm9:178920",
   "jp": "なにを書くか思い浮かばなかった。",
-  "en": "nothing came to mind to write."
+  "en": "Nothing came to mind to write."
  },
  {
   "id": "arm9:178944",
@@ -4309,12 +4309,12 @@
  {
   "id": "arm9:178a70",
   "jp": "ＯＮ",
-  "en": ""
+  "en": "ON"
  },
  {
   "id": "arm9:178a78",
   "jp": "ＯＦＦ",
-  "en": ""
+  "en": "OFF"
  },
  {
   "id": "arm9:178a80",
@@ -4741,7 +4741,7 @@
  {
   "id": "arm9:1795d8",
   "jp": "どうぞ。[n]わたしの気持ちです。",
-  "en": "Here you are. It comes with my feelings."
+  "en": "Here you are. It comes with my heart."
  },
  {
   "id": "arm9:1795f8",
@@ -4762,8 +4762,7 @@
  {
   "id": "arm9:179678",
   "jp": "あら？[n]何も持ってないみたいよ？",
-  "en": "Oh? Looks like you've got nothing on you,[n]honey?",
-  "text": "Oh? Looks like you've got nothing on you, honey?"
+  "en": "Oh? Looks like you've got nothing on you."
  },
  {
   "id": "arm9:179698",
@@ -4814,7 +4813,7 @@
  {
   "id": "arm9:1797ec",
   "jp": "ごめんなさいね～[n]倉庫がいっぱいなのよ。",
-  "en": "I'm so sorryyy. The storeroom is full, honey."
+  "en": "I'm so sorryyy. The storeroom is full."
  },
  {
   "id": "arm9:179814",
@@ -4839,7 +4838,7 @@
  {
   "id": "arm9:1798b4",
   "jp": "ごめんなさいねぇ。[n]倉庫がいっぱいなのよ。",
-  "en": "So sorry, honey. The storeroom is full."
+  "en": "Do forgive me. The storeroom is full."
  },
  {
   "id": "arm9:1798e0",
@@ -4850,8 +4849,7 @@
  {
   "id": "arm9:17990c",
   "jp": "じゃあ、これと、[n]私の気持ちをお渡しするわ。",
-  "en": "Then I shall give you this, along with my[n]feelings.",
-  "text": "Then I shall give you this, along with my feelings."
+  "en": "Then I shall give you this, along with my heart."
  },
  {
   "id": "arm9:179938",
@@ -4920,8 +4918,8 @@
  {
   "id": "arm9:179b38",
   "jp": "倉庫は空っぽよ。[n]代わりにアタシの愛をあげるわ。",
-  "en": "The storeroom is empty. I'll give you my love[n]instead, honey.",
-  "text": "The storeroom is empty. I'll give you my love instead, honey."
+  "en": "The storeroom is empty. I'll give you my love[n]instead.",
+  "text": "The storeroom is empty. I'll give you my love instead."
  },
  {
   "id": "arm9:179b68",
@@ -4938,8 +4936,8 @@
  {
   "id": "arm9:179bd0",
   "jp": "倉庫がいっぱいで入らなかったの。[n]ごめんなさいねぇ。",
-  "en": "The storeroom was full, so it didn't fit. So[n]sorry, honey.",
-  "text": "The storeroom was full, so it didn't fit. So sorry, honey."
+  "en": "The storeroom was full, so it didn't fit. Do[n]forgive me.",
+  "text": "The storeroom was full, so it didn't fit. Do forgive me."
  },
  {
   "id": "arm9:179c04",
@@ -5279,7 +5277,7 @@
   "speaker": "c27",
   "row": 1,
   "with": "また来てくれよな！",
-  "en": "Leave some items in storage first,"
+  "en": "Put your items in storage first,"
  },
  {
   "id": "arm9:17a198",
@@ -5306,7 +5304,7 @@
   "speaker": "c27",
   "row": 4,
   "with": "%sには、",
-  "en": "is no place to bring your allies."
+  "en": "won't let you bring allies."
  },
  {
   "id": "arm9:17a1d8",
@@ -5487,7 +5485,7 @@
   "speaker": "c27",
   "row": 2,
   "with": "おおっ……やったな！",
-  "en": "That's one splendid quest cleared!!"
+  "en": "You cleared that quest splendidly!!"
  },
  {
   "id": "arm9:17a438",
@@ -6239,7 +6237,7 @@
  {
   "id": "arm9:17af94",
   "jp": "ＳＯＳパスを復元できません",
-  "en": "The SOS Pass could not be restored."
+  "en": "The SOS Pass could not be decoded."
  },
  {
   "id": "arm9:17afbc",
@@ -6290,14 +6288,14 @@
  {
   "id": "arm9:17b560",
   "jp": "近代化が進む街、渋谷。[n]なんだ、この大空洞は!![n]仲間とちからを合わせて突破だ!![n]",
-  "en": "Shibuya, a town growing ever more[n]modern. What is this giant cavern!? Join[n]your allies and break through!![n]",
-  "text": "Shibuya, a town growing ever more modern. What is this giant cavern!? Join your allies and break through!!"
+  "en": "Shibuya, a modernizing town. What is this[n]giant cavern!? Team up with your allies[n]and break through!![n]",
+  "text": "Shibuya, a modernizing town. What is this giant cavern!? Team up with your allies and break through!!"
  },
  {
   "id": "arm9:17b5b0",
   "jp": "ビレッジ地区の主要地下道。[n]地下道にも魔物が!![n]仲間とちからを合わせて突破だ!![n]",
-  "en": "The main underpass of the Village[n]district. Monsters, even down here!! Join[n]your allies and break through!![n]",
-  "text": "The main underpass of the Village district. Monsters, even down here!! Join your allies and break through!!"
+  "en": "The Village district's main underpass.[n]Monsters even here!! Team up with your[n]allies and break through!![n]",
+  "text": "The Village district's main underpass. Monsters even here!! Team up with your allies and break through!!"
  },
  {
   "id": "arm9:17b600",
@@ -6308,32 +6306,32 @@
  {
   "id": "arm9:17b658",
   "jp": "気品あるルーブル美術館。[n]守らなくてならない文化がそこに!![n]仲間とちからを合わせて突破だ!![n]",
-  "en": "The elegant Louvre. It holds culture[n]that must be protected!! Join your allies[n]and break through!![n]",
-  "text": "The elegant Louvre. It holds culture that must be protected!! Join your allies and break through!!"
+  "en": "The elegant Louvre holds culture we[n]must protect!! Team up with your allies[n]and break through!![n]",
+  "text": "The elegant Louvre holds culture we must protect!! Team up with your allies and break through!!"
  },
  {
   "id": "arm9:17b6b4",
   "jp": "憩いの場、セントラルパーク。[n]平穏なこの公園にも魔物が出現!![n]仲間とちからを合わせて突破だ!![n]",
-  "en": "Restful Central Park. Monsters have[n]appeared even in this peaceful park!![n]Join your allies and break through!![n]",
-  "text": "Restful Central Park. Monsters have appeared even in this peaceful park!! Join your allies and break through!!"
+  "en": "Restful Central Park. Monsters even in[n]this peaceful park!! Team up with your[n]allies and break through!![n]",
+  "text": "Restful Central Park. Monsters even in this peaceful park!! Team up with your allies and break through!!"
  },
  {
   "id": "arm9:17b710",
   "jp": "紐育の街を象徴する摩天楼タワー。[n]今や魔物の巣窟と化している。[n]仲間とちからを合わせて突破だ!![n]",
-  "en": "Skyscraper Tower, New York's symbol.[n]Now it is a nest of monsters. Join your[n]allies and break through!![n]",
-  "text": "Skyscraper Tower, New York's symbol. Now it is a nest of monsters. Join your allies and break through!!"
+  "en": "Skyscraper Tower, New York's icon, is[n]now a monster nest. Team up with your[n]allies and break through!![n]",
+  "text": "Skyscraper Tower, New York's icon, is now a monster nest. Team up with your allies and break through!!"
  },
  {
   "id": "arm9:17b770",
   "jp": "シャンゼリゼにある地下水道。[n]地下水道がやられては、街の水が!![n]仲間とちからを合わせて突破だ!![n]",
-  "en": "The sewers of the Champs-Elysees. If[n]they fall, the city's water is done for!![n]Join your allies and break through!![n]",
-  "text": "The sewers of the Champs-Elysees. If they fall, the city's water is done for!! Join your allies and break through!!"
+  "en": "Champs-Elysees underground waterways.[n]If lost, the city's water...! Team up with[n]your allies and break through!![n]",
+  "text": "Champs-Elysees underground waterways. If lost, the city's water...! Team up with your allies and break through!!"
  },
  {
   "id": "arm9:17b7d0",
   "jp": "静かなノートルダム寺院の地下。[n]心安らぐ場所も荒れ狂う魔物が!![n]仲間とちからを合わせて突破だ!![n]",
-  "en": "Beneath quiet Notre-Dame. Monsters[n]rage even in this place of peace!! Join[n]your allies and break through!![n]",
-  "text": "Beneath quiet Notre-Dame. Monsters rage even in this place of peace!! Join your allies and break through!!"
+  "en": "Beneath quiet Notre-Dame. Monsters[n]rage even in this haven!! Team up with[n]your allies and break through!![n]",
+  "text": "Beneath quiet Notre-Dame. Monsters rage even in this haven!! Team up with your allies and break through!!"
  },
  {
   "id": "arm9:17b830",
@@ -6344,14 +6342,14 @@
  {
   "id": "arm9:17b890",
   "jp": "いつもは人でにぎわう街、銀座。[n]銀座の地下がこんなになるなんて!![n]仲間とちからを合わせて突破だ!![n]",
-  "en": "Ginza, always bustling with people. To[n]think its underground is like this!! Join[n]your allies and break through!![n]",
-  "text": "Ginza, always bustling with people. To think its underground is like this!! Join your allies and break through!!"
+  "en": "Always-bustling Ginza. To think its[n]underground is like this!! Team up with[n]your allies and break through!![n]",
+  "text": "Always-bustling Ginza. To think its underground is like this!! Team up with your allies and break through!!"
  },
  {
   "id": "arm9:17b8f0",
   "jp": "すべての宿命が待ち受ける氷獄。[n]果たして、そこに未来はあるのか!?[n]仲間とちからを合わせて突破だ!![n]",
-  "en": "The Frozen Hell, where every destiny[n]awaits. Does a future really lie there!?[n]Join your allies and break through!![n]",
-  "text": "The Frozen Hell, where every destiny awaits. Does a future really lie there!? Join your allies and break through!!"
+  "en": "Frozen Hell, where every destiny awaits.[n]Does a future lie there!? Team up with[n]your allies and break through!![n]",
+  "text": "Frozen Hell, where every destiny awaits. Does a future lie there!? Team up with your allies and break through!!"
  },
  {
   "id": "arm9:17b950",
@@ -6374,14 +6372,14 @@
  {
   "id": "arm9:17ba84",
   "jp": "・体に気合を込め、その場から[n]　一歩も動かず防御に徹する。[n]　攻撃力は低下するが防御力と[n]　ＨＰの自然回復量が上昇する。",
-  "en": "- Fill your body with fighting spirit and[n]devote yourself to defense without[n]moving a step. Attack drops, but[n]Defense and natural HP recovery rise.",
-  "text": "- Fill your body with fighting spirit and devote yourself to defense without moving a step. Attack drops, but Defense and natural HP recovery rise."
+  "en": "- Allies build fighting spirit and focus on[n]defense without moving a step. Attack[n]drops, but Defense and natural HP[n]recovery rise.",
+  "text": "- Allies build fighting spirit and focus on defense without moving a step. Attack drops, but Defense and natural HP recovery rise."
  },
  {
   "id": "arm9:17bafc",
   "jp": "・大神隊長の平常時の作戦。[n]　周囲に注意を払うようになり、[n]　協力攻撃が成功しやすくなる。[n]　林のように心静かに戦う作戦。",
-  "en": "- Captain Ogami's usual tactic. Allies[n]watch their surroundings, so team[n]attacks succeed more easily. Fight with[n]a heart as calm as a forest.",
-  "text": "- Captain Ogami's usual tactic. Allies watch their surroundings, so team attacks succeed more easily. Fight with a heart as calm as a forest."
+  "en": "- Captain Ogami's usual tactic. Allies[n]watch their surroundings, so Team[n]Attacks succeed more easily. Fight with[n]a heart as calm as a forest.",
+  "text": "- Captain Ogami's usual tactic. Allies watch their surroundings, so Team Attacks succeed more easily. Fight with a heart as calm as a forest."
  },
  {
   "id": "arm9:17bb74",
@@ -6398,8 +6396,8 @@
  {
   "id": "arm9:17bc68",
   "jp": "・心を強くもち、攻勢をかける[n]　ことで攻撃力が上昇する反面、[n]　防御力は低下してしまう。また[n]　協力攻撃が成功しやすくなる。",
-  "en": "- Keep a strong heart and go on the[n]offensive: Attack rises, but Defense[n]drops in return. Team attacks also[n]succeed more easily.",
-  "text": "- Keep a strong heart and go on the offensive: Attack rises, but Defense drops in return. Team attacks also succeed more easily."
+  "en": "- Keep a strong heart and go on the[n]offensive: Attack rises, but Defense[n]drops in return. Team Attacks also[n]succeed more easily.",
+  "text": "- Keep a strong heart and go on the offensive: Attack rises, but Defense drops in return. Team Attacks also succeed more easily."
  },
  {
   "id": "arm9:17bce4",
@@ -6805,12 +6803,12 @@
  {
   "id": "arm9:17c6bc",
   "jp": "%sの武器を破壊し",
-  "en": "Broke the weapon of %s"
+  "en": "Broke %s's weapon"
  },
  {
   "id": "arm9:17c6d0",
   "jp": "攻撃力を低下させた！",
-  "en": "and lowered its Attack!"
+  "en": "and lowered their Attack!"
  },
  {
   "id": "arm9:17c6e8",
@@ -7070,7 +7068,7 @@
  {
   "id": "arm9:17cd34",
   "jp": "%sから",
-  "en": "From %s,"
+  "en": "was hit by %s and"
  },
  {
   "id": "arm9:17cd3c",
@@ -8059,8 +8057,8 @@
  {
   "id": "arm9:17e03c",
   "jp": "他の参加者がいなくなったため[n]ゲームは解散になりました。",
-  "en": "There are no other participants left, so the[n]game was disbanded.",
-  "text": "There are no other participants left, so the game was disbanded."
+  "en": "There are no other participants left, so the[n]session was closed.",
+  "text": "There are no other participants left, so the session was closed."
  },
  {
   "id": "arm9:17e074",
@@ -8144,7 +8142,7 @@
  {
   "id": "arm9:18362c",
   "jp": "ＳＥ",
-  "en": ""
+  "en": "Sound"
  },
  {
   "id": "arm9:183634",
@@ -8154,7 +8152,7 @@
  {
   "id": "arm9:18363c",
   "jp": "ＢＧＭ",
-  "en": ""
+  "en": "Music"
  },
  {
   "id": "arm9:183644",
@@ -8357,8 +8355,8 @@
  {
   "id": "arm9:184070",
   "jp": "[n]消費ＳＰ：絶大[n]装備した武器が秘める霊力と同調し、[n]巨大な霊力として炸裂させて[n]魔物をせん滅させる超必殺攻撃。",
-  "en": "[n]SP Cost: Extreme[n]A super Special Attack: attune to your[n]weapon's spirit power and let it burst[n]out hugely to wipe out monsters.",
-  "text": "[n]SP Cost: Extreme[n]A super Special Attack: attune to your weapon's spirit power and let it burst out hugely to wipe out monsters."
+  "en": "[n]SP Cost: Extreme[n]A super Special Attack: attune to your[n]weapon's spirit power and unleash it in a[n]huge blast to wipe out monsters.",
+  "text": "[n]SP Cost: Extreme[n]A super Special Attack: attune to your weapon's spirit power and unleash it in a huge blast to wipe out monsters."
  },
  {
   "id": "arm9:1840e0",
@@ -8752,8 +8750,8 @@
  {
   "id": "arm9:1856e8",
   "jp": "板前降魔種のお弁当化攻撃を[n]よけやすくなります。",
-  "en": "Makes it easier to dodge the Chef[n]Fiends' attack that turns you into a[n]bento.",
-  "text": "Makes it easier to dodge the Chef Fiends' attack that turns you into a bento."
+  "en": "Makes it easier to dodge the Chef Kouma[n]family's bento-making attack.",
+  "text": "Makes it easier to dodge the Chef Kouma family's bento-making attack."
  },
  {
   "id": "arm9:185718",
@@ -9028,8 +9026,8 @@
  {
   "id": "arm9:1862f0",
   "jp": "持っている回復アイテムを[n]ＨＰがピンチ状態になった[n]自分や仲間に使うことが[n]できます。",
-  "en": "Lets you use the healing items you[n]carry on yourself or on allies whose HP[n]is in a pinch.",
-  "text": "Lets you use the healing items you carry on yourself or on allies whose HP is in a pinch."
+  "en": "Lets you use the healing items you[n]carry on yourself or allies whose HP is[n]critically low.",
+  "text": "Lets you use the healing items you carry on yourself or allies whose HP is critically low."
  },
  {
   "id": "arm9:186344",
@@ -9415,7 +9413,7 @@
  {
   "id": "arm9:186ac0",
   "jp": "%s でーす！",
-  "en": "%s, ta-da!"
+  "en": "%s, yeees!"
  },
  {
   "id": "arm9:186acc",
@@ -9710,12 +9708,12 @@
  {
   "id": "arm9:186fc0",
   "jp": "大丈夫だった！",
-  "en": "came out all right!"
+  "en": "was all right!"
  },
  {
   "id": "arm9:186fd0",
   "jp": "%sは 操られてしまった！",
-  "en": "%s fell under control!"
+  "en": "%s was mind-controlled!"
  },
  {
   "id": "arm9:186fe8",
@@ -9780,7 +9778,7 @@
  {
   "id": "arm9:1870fc",
   "jp": "しかし 何も 盗めなかった。",
-  "en": "But there was nothing to steal."
+  "en": "But nothing could be stolen."
  },
  {
   "id": "arm9:187118",
@@ -9885,7 +9883,7 @@
  {
   "id": "arm9:1872b4",
   "jp": "%sは 呪いの呪文を 唱えた！",
-  "en": "%s chanted a cursed spell!"
+  "en": "%s chanted a curse spell!"
  },
  {
   "id": "arm9:1872d0",
@@ -9910,7 +9908,7 @@
  {
   "id": "arm9:187334",
   "jp": "%sは 匂いにつられて 満腹度が",
-  "en": "Lured by the scent, %s's fullness"
+  "en": "%s fell for the scent; fullness"
  },
  {
   "id": "arm9:187354",
@@ -9920,8 +9918,7 @@
  {
   "id": "arm9:187374",
   "jp": "%sは 匂いにつられて 最大満腹度が",
-  "en": "Lured by the scent, %s's max[n]fullness",
-  "text": "Lured by the scent, %s's max fullness"
+  "en": "%s fell for the scent; max fullness"
  },
  {
   "id": "arm9:187398",
@@ -10146,7 +10143,7 @@
  {
   "id": "arm9:187778",
   "jp": "%sは かみついてきた！",
-  "en": "%s came biting!"
+  "en": "%s lunged in and bit!"
  },
  {
   "id": "arm9:187790",
@@ -10236,7 +10233,7 @@
  {
   "id": "arm9:1878fc",
   "jp": "%sを 足で引きよせた！",
-  "en": "Pulled %s closer with its leg!"
+  "en": "Pulled %s in with a tentacle!"
  },
  {
   "id": "arm9:187914",
@@ -10251,7 +10248,7 @@
  {
   "id": "arm9:187944",
   "jp": "%sは めつぶしをくらった！",
-  "en": "%s got hit right in the eyes!"
+  "en": "%s was blinded!"
  },
  {
   "id": "arm9:187960",
@@ -10321,7 +10318,7 @@
  {
   "id": "arm9:187a80",
   "jp": "行くぞ！　護り手の障壁!!",
-  "en": "Here I come! Barrier of the Guardian!!"
+  "en": "Here goes! Barrier of the Guardian!!"
  },
  {
   "id": "arm9:187a9c",
@@ -10331,7 +10328,7 @@
  {
   "id": "arm9:187ab8",
   "jp": "くらえ！　非情なる裁きを!!",
-  "en": "Eat this! My merciless judgment!!"
+  "en": "Taste my merciless judgment!!"
  },
  {
   "id": "arm9:187ad4",
@@ -10351,7 +10348,7 @@
  {
   "id": "arm9:187b20",
   "jp": "%sに ふきとばされた！",
-  "en": "Was blown away by %s!"
+  "en": "was blown away by %s!"
  },
  {
   "id": "arm9:187b38",
@@ -13578,7 +13575,7 @@
   "id": "arm9:18988c",
   "jp": "まいどありー！",
   "speaker": "c32",
-  "en": "Thank you for your business!"
+  "en": "Thanks for your business!"
  },
  {
   "id": "arm9:18989c",
@@ -14094,7 +14091,7 @@
   "id": "arm9:189f80",
   "jp": "残業お願いします！",
   "speaker": "c30",
-  "en": "Overtime, if you please!"
+  "en": "Overtime pay, please!"
  },
  {
   "id": "arm9:189f94",
@@ -14178,7 +14175,7 @@
   "id": "arm9:18a098",
   "jp": "早すぎってかんじ！",
   "speaker": "c14",
-  "en": "It feels like too, too faaast!"
+  "en": "That's, like, way too faaast!"
  },
  {
   "id": "arm9:18a0ac",
@@ -14238,7 +14235,7 @@
   "id": "arm9:18a160",
   "jp": "了解……待機する。",
   "speaker": "c22",
-  "en": "Got it... I'll stand by."
+  "en": "Roger... Standing by."
  },
  {
   "id": "arm9:18a174",
@@ -14478,7 +14475,7 @@
   "id": "arm9:18a510",
   "jp": "怒りますよ、もうーっ！",
   "speaker": "c34",
-  "en": "I'm gonna get maaad, you know!"
+  "en": "Honestly, I will get maaad!"
  },
  {
   "id": "arm9:18a528",
@@ -14496,7 +14493,7 @@
   "id": "arm9:18a558",
   "jp": "怒りますよ、もうーっ！",
   "speaker": "c34",
-  "en": "I'm gonna get maaad, you know!"
+  "en": "Honestly, I will get maaad!"
  },
  {
   "id": "arm9:18a570",
@@ -14520,7 +14517,7 @@
   "id": "arm9:18a5b8",
   "jp": "ふむ、当然の結果だな。",
   "speaker": "c17",
-  "en": "Hmph. The natural outcome."
+  "en": "Hmm. The natural outcome."
  },
  {
   "id": "arm9:18a5d0",
@@ -14677,7 +14674,7 @@
   "id": "arm9:18a854",
   "jp": "はうっ……！　ごめんね！",
   "speaker": "c21",
-  "en": "Hauuu...! Sorry!"
+  "en": "Aah...! Sorry!"
  },
  {
   "id": "arm9:18a870",
@@ -14701,7 +14698,7 @@
   "id": "arm9:18a8c4",
   "jp": "くっ、俺としたことが……！",
   "speaker": "c27",
-  "en": "Kuh, how could I slip up like that...!"
+  "en": "Ngh, how could I slip up like that...!"
  },
  {
   "id": "arm9:18a8e0",
@@ -14931,7 +14928,7 @@
   "id": "arm9:18acec",
   "jp": "あっ……！[n]と、飛んでる……",
   "speaker": "c36",
-  "en": "Ah...! H-He's flying..."
+  "en": "Ah...! You're flying..."
  },
  {
   "id": "arm9:18ad08",
@@ -15144,8 +15141,8 @@
   "id": "arm9:18b144",
   "jp": "くっ……[n]少し油断したようです。",
   "speaker": "c10",
-  "en": "Kuh... It seems I let my guard down a[n]little.",
-  "text": "Kuh... It seems I let my guard down a little."
+  "en": "Ngh... It seems I let my guard down a[n]little.",
+  "text": "Ngh... It seems I let my guard down a little."
  },
  {
   "id": "arm9:18b164",
@@ -15367,22 +15364,22 @@
   "id": "arm9:18b5c8",
   "jp": "ウチの発明品の威力、[n]見せたるで！",
   "speaker": "c13",
-  "en": "I'll show you what my inventions can[n]do!",
-  "text": "I'll show you what my inventions can do!"
+  "en": "I'll show ya the power of my[n]inventions!",
+  "text": "I'll show ya the power of my inventions!"
  },
  {
   "id": "arm9:18b5ec",
   "jp": "神様……[n]大神さんに救いの手を……",
   "speaker": "c16",
-  "en": "Dear God... Please send Ogami-san a[n]helping hand...",
-  "text": "Dear God... Please send Ogami-san a helping hand..."
+  "en": "O Lord... Please lend Ogami-san a[n]helping hand...",
+  "text": "O Lord... Please lend Ogami-san a helping hand..."
  },
  {
   "id": "arm9:18b610",
   "jp": "神様……[n]大河さんに救いの手を……",
   "speaker": "c16",
-  "en": "Dear God... Please send Taiga-san a[n]helping hand...",
-  "text": "Dear God... Please send Taiga-san a helping hand..."
+  "en": "O Lord... Please lend Taiga-san a[n]helping hand...",
+  "text": "O Lord... Please lend Taiga-san a helping hand..."
  },
  {
   "id": "arm9:18b634",
@@ -15441,8 +15438,7 @@
   "id": "arm9:18b754",
   "jp": "昴は……寝言など……[n]言わない……",
   "speaker": "c25",
-  "en": "Subaru... never talks... in the middle[n]of sleep...",
-  "text": "Subaru... never talks... in the middle of sleep..."
+  "en": "Subaru... never... talks while asleep..."
  },
  {
   "id": "arm9:18b778",
@@ -15781,7 +15777,7 @@
   "id": "arm9:19453c",
   "jp": "アイリスといっしょに[n]がんばろうね！",
   "speaker": "c12",
-  "en": "Let's do our best together with Iris!"
+  "en": "Do your best together with Iris, okay!"
  },
  {
   "id": "arm9:194560",
@@ -16407,8 +16403,8 @@
   "id": "arm9:195420",
   "jp": "大神さん、神様はいつも[n]見守っています……",
   "speaker": "c16",
-  "en": "Ogami-san, God is always watching[n]over you...",
-  "text": "Ogami-san, God is always watching over you..."
+  "en": "Ogami-san, the Lord is always[n]watching over you...",
+  "text": "Ogami-san, the Lord is always watching over you..."
  },
  {
   "id": "arm9:19544c",
@@ -16599,8 +16595,8 @@
   "id": "arm9:19591c",
   "jp": "はぅぅぅ……テキサスの[n]思い出が次々とぉ……",
   "speaker": "c21",
-  "en": "Hauuu... My Texas memories, one after[n]another...",
-  "text": "Hauuu... My Texas memories, one after another..."
+  "en": "Ughhh... My Texas memories, one after[n]another...",
+  "text": "Ughhh... My Texas memories, one after another..."
  },
  {
   "id": "arm9:195948",
@@ -16668,8 +16664,8 @@
   "id": "arm9:195ad4",
   "jp": "昴は言った……[n]足元には気をつけるべきだと。",
   "speaker": "c25",
-  "en": "Subaru said... that you ought to[n]watch your step.",
-  "text": "Subaru said... that you ought to watch your step."
+  "en": "Subaru said: You ought to watch your[n]step.",
+  "text": "Subaru said: You ought to watch your step."
  },
  {
   "id": "arm9:195b00",
@@ -16703,8 +16699,8 @@
   "id": "arm9:195bb8",
   "jp": "大神さん、しっかり守って[n]あげてくださいね……",
   "speaker": "c8",
-  "en": "Ogami-san, please take good care of[n]them, all right...?",
-  "text": "Ogami-san, please take good care of them, all right...?"
+  "en": "Ogami-san, please keep them safe, all[n]right...?",
+  "text": "Ogami-san, please keep them safe, all right...?"
  },
  {
   "id": "arm9:195be8",
@@ -16862,12 +16858,13 @@
   "id": "arm9:196008",
   "jp": "さあ、行くよ……[n]あたしの裁き方を見せてやる！",
   "speaker": "c22",
-  "en": "Here we go... I'll show you how I judge!"
+  "en": "Here we go... I'll show you how I pass[n]judgment!",
+  "text": "Here we go... I'll show you how I pass judgment!"
  },
  {
   "id": "arm9:196021",
   "jp": "裁き方を見せてやる！",
-  "en": "I'll show you how I judge!"
+  "en": "I'll show you how I pass judgment!"
  },
  {
   "id": "arm9:196038",
@@ -16985,8 +16982,8 @@
   "id": "arm9:196338",
   "jp": "ふっふっふ……ついに……[n]ついに完成したでぇ……",
   "speaker": "c13",
-  "en": "Heh heh heh... At last... It's finished[n]at last...",
-  "text": "Heh heh heh... At last... It's finished at last..."
+  "en": "Heh heh heh... At last... Done at last,[n]y'see...",
+  "text": "Heh heh heh... At last... Done at last, y'see..."
  },
  {
   "id": "arm9:196368",
@@ -17061,8 +17058,8 @@
   "id": "arm9:196548",
   "jp": "し、新次郎……飛ばすのは[n]バイクだけにしときな！",
   "speaker": "c22",
-  "en": "Sh-Shinjiro... The only thing you[n]should send flying is a bike!",
-  "text": "Sh-Shinjiro... The only thing you should send flying is a bike!"
+  "en": "Sh-Shinjiro... The only flying you[n]should do is on a bike!",
+  "text": "Sh-Shinjiro... The only flying you should do is on a bike!"
  },
  {
   "id": "arm9:196578",
@@ -17366,15 +17363,15 @@
   "id": "arm9:196e14",
   "jp": "これしきでへこたれるようじゃ[n]悪党はつとまらないよ。",
   "speaker": "c19",
-  "en": "If this is all it takes to break you,[n]you'll never make it as a villain.",
-  "text": "If this is all it takes to break you, you'll never make it as a villain."
+  "en": "If this is all it takes to break me, I'd[n]never cut it as a villain.",
+  "text": "If this is all it takes to break me, I'd never cut it as a villain."
  },
  {
   "id": "arm9:196e48",
   "jp": "アイツ、軽そうだからな……[n]上の階まで飛んでったか？",
   "speaker": "c19",
-  "en": "That one looked like a lightweight...[n]Blown clear up to the next floor?",
-  "text": "That one looked like a lightweight... Blown clear up to the next floor?"
+  "en": "That one looked pretty light... Blown[n]clear up to the floor above?",
+  "text": "That one looked pretty light... Blown clear up to the floor above?"
  },
  {
   "id": "arm9:196e7c",
@@ -17450,8 +17447,8 @@
   "id": "arm9:197094",
   "jp": "大河さぁん、大神さんみたいな[n]さえない顔ですよぅ……！",
   "speaker": "c34",
-  "en": "Taiga-saaan, you've got a drab face,[n]just like Ogami-san...!",
-  "text": "Taiga-saaan, you've got a drab face, just like Ogami-san...!"
+  "en": "Taiga-saaan, you look just as gloomy[n]as Ogami-san...!",
+  "text": "Taiga-saaan, you look just as gloomy as Ogami-san...!"
  },
  {
   "id": "arm9:1970cc",
@@ -22127,14 +22124,14 @@
  {
   "id": "arm9:1a030c",
   "jp": "アイテムを入れてみると、[n]お店での買い取り価格のお金に[n]換金される。[n]今日も大入り、換金御礼。[n]",
-  "en": "Put an item in and it is turned into money[n]at the price a shop would pay. Another[n]full house today, with cash in thanks.[n]",
-  "text": "Put an item in and it is turned into money at the price a shop would pay. Another full house today, with cash in thanks."
+  "en": "Put an item in and it is turned into money[n]at the price a shop would pay. Another[n]full house today -- all cashed out![n]",
+  "text": "Put an item in and it is turned into money at the price a shop would pay. Another full house today -- all cashed out!"
  },
  {
   "id": "arm9:1a036c",
   "jp": "単なる水たまりの水。[n]特に効果もなく、本当に水たまりの水。[n]飲むとおなかが[c:0B] ５％ [c:01]回復する。[n]",
-  "en": "Nothing but water from a puddle. No[n]special effect; it really is puddle water.[n]Drink it and you recover [c:0B]5 percent[c:01] of[n]Fullness.[n]",
-  "text": "Nothing but water from a puddle. No special effect; it really is puddle water. Drink it and you recover [c:0B]5 percent[c:01] of Fullness."
+  "en": "Nothing but puddle water. No special[n]effect; it really is puddle water. Drink it[n]to recover [c:0B]5 percent[c:01] of your Fullness.[n]",
+  "text": "Nothing but puddle water. No special effect; it really is puddle water. Drink it to recover [c:0B]5 percent[c:01] of your Fullness."
  },
  {
   "id": "arm9:1a03cc",
@@ -22199,8 +22196,8 @@
  {
   "id": "arm9:1a079c",
   "jp": "このワナにかかると、[n]上からタライが落ちてきて、[n]ダメージを受ける。[n]かつて帝劇を守った……かも。[n]",
-  "en": "Step on this trap and a washtub falls[n]from above and deals damage. It may[n]once have protected the Imperial[n]Theater... perhaps.[n]",
-  "text": "Step on this trap and a washtub falls from above and deals damage. It may once have protected the Imperial Theater... perhaps."
+  "en": "Step on this trap and a washtub falls[n]from above and deals damage. It once[n]protected the Imperial Theater... maybe.[n]",
+  "text": "Step on this trap and a washtub falls from above and deals damage. It once protected the Imperial Theater... maybe."
  },
  {
   "id": "arm9:1a0800",
@@ -22301,8 +22298,8 @@
  {
   "id": "arm9:1a0e54",
   "jp": "「投げる」コマンドで[n]近くにいる魔物に向かって、[n]コントロール良く飛んでいく。[n]どこかで見たような……？[n]",
-  "en": "Use the \"Throw\" command and it flies[n]with good control toward a nearby[n]monster. Haven't you seen this[n]somewhere before...?[n]",
-  "text": "Use the \"Throw\" command and it flies with good control toward a nearby monster. Haven't you seen this somewhere before...?"
+  "en": "Use the \"Throw\" command and it flies[n]accurately toward a nearby monster.[n]Haven't you seen this somewhere[n]before...?[n]",
+  "text": "Use the \"Throw\" command and it flies accurately toward a nearby monster. Haven't you seen this somewhere before...?"
  },
  {
   "id": "arm9:1a0ebc",
@@ -22937,8 +22934,8 @@
  {
   "id": "arm9:1a3db4",
   "jp": "清流の中で長年鍛えられた盾。[n]毒を清らかに受け流す効果があり、[n]装備する者を魔物が吐く毒やワナ[n]による毒から守ってくれる。[n]",
-  "en": "A shield tempered for many years in a[n]clear stream. It purely lets poison flow[n]by, protecting its bearer from poison[n]spat by monsters or caused by traps.[n]",
-  "text": "A shield tempered for many years in a clear stream. It purely lets poison flow by, protecting its bearer from poison spat by monsters or caused by traps."
+  "en": "A shield tempered for many years in a[n]clear stream. It cleanly turns poison[n]aside, protecting its bearer from poison[n]spat by monsters or caused by traps.[n]",
+  "text": "A shield tempered for many years in a clear stream. It cleanly turns poison aside, protecting its bearer from poison spat by monsters or caused by traps."
  },
  {
   "id": "arm9:1a3e30",
@@ -23291,20 +23288,20 @@
  {
   "id": "arm9:1a5c90",
   "jp": "撃つと、当たった相手の通常攻撃[n]以外の「特技」を封印してくれる。[n]自分に当たると口が使えなくなり、[n]食べたり読んだりできなくなる。[n]",
-  "en": "Shoot it and it seals every \"skill\" but[n]the normal attack of whoever it hits. If[n]it hits you, you can't use your mouth, so[n]you can't eat or read.[n]",
-  "text": "Shoot it and it seals every \"skill\" but the normal attack of whoever it hits. If it hits you, you can't use your mouth, so you can't eat or read."
+  "en": "Shoot it and it seals all of the target's[n]\"skills\" other than normal attacks. If it[n]hits you, you can't use your mouth, so[n]you can't eat or read.[n]",
+  "text": "Shoot it and it seals all of the target's \"skills\" other than normal attacks. If it hits you, you can't use your mouth, so you can't eat or read."
  },
  {
   "id": "arm9:1a5d14",
   "jp": "撃つと、当たった魔物のＨＰを[n]大幅に減らし、ピンチにしてくれる。[n]仲間に当たってもＨＰが大幅に減り[n]ピンチになってしまうので注意。[n]",
-  "en": "Shoot it and the HP of the monster it[n]hits drops sharply, leaving it in a pinch.[n]Be careful, as the HP of any ally it hits[n]drops sharply, too.[n]",
-  "text": "Shoot it and the HP of the monster it hits drops sharply, leaving it in a pinch. Be careful, as the HP of any ally it hits drops sharply, too."
+  "en": "Shoot it and the HP of the monster it[n]hits drops sharply, leaving it in trouble.[n]Be careful, as the HP of any ally it hits[n]drops sharply, too.[n]",
+  "text": "Shoot it and the HP of the monster it hits drops sharply, leaving it in trouble. Be careful, as the HP of any ally it hits drops sharply, too."
  },
  {
   "id": "arm9:1a5d98",
   "jp": "大帝国劇場を霊的・物理的に守る[n]シルスウス鋼製の防御壁で、通称[n]「帝防」をコンパクトにしたもの。[n]最強の防御力を持つ。まさに鉄壁。[n]",
-  "en": "A compact \"Imperial Bulwark\", the Silsus[n]steel wall that guards the Imperial[n]Theater in spirit and body. It has the[n]highest Defense. A true iron wall.[n]",
-  "text": "A compact \"Imperial Bulwark\", the Silsus steel wall that guards the Imperial Theater in spirit and body. It has the highest Defense. A true iron wall."
+  "en": "A compact \"Imperial Bulwark\", the Silsus[n]steel wall guarding the Imperial Theater[n]spiritually and physically. It has the[n]highest Defense. A true iron wall.[n]",
+  "text": "A compact \"Imperial Bulwark\", the Silsus steel wall guarding the Imperial Theater spiritually and physically. It has the highest Defense. A true iron wall."
  },
  {
   "id": "arm9:1a5e1c",
@@ -23393,8 +23390,8 @@
  {
   "id": "arm9:1a65dc",
   "jp": "この封紙を魔物に「投げる」と、[n]同種の魔物が全て第六天に飛ばされ、[n]次の探索まで出現しなくなる。効果[n]は最新の１種族に対してのみ有効。[n]",
-  "en": "\"Throw\" this seal at a monster and all of[n]its kind are sent to the Sixth Heaven[n]until your next exploration. It only[n]works on the latest kind.[n]",
-  "text": "\"Throw\" this seal at a monster and all of its kind are sent to the Sixth Heaven until your next exploration. It only works on the latest kind."
+  "en": "\"Throw\" this seal at a monster to send[n]its kind to the Sixth Heaven; they won't[n]appear until your next run. Works only[n]on the latest kind.[n]",
+  "text": "\"Throw\" this seal at a monster to send its kind to the Sixth Heaven; they won't appear until your next run. Works only on the latest kind."
  },
  {
   "id": "arm9:1a6664",
@@ -23405,8 +23402,8 @@
  {
   "id": "arm9:1a66ec",
   "jp": "読むと、足に粘着質の何かがからみ[n]同じ部屋にいる自分以外のすべての[n]魔物や仲間が移動できなくなる。[n]移動できないだけで、攻撃はできる。[n]",
-  "en": "Read it and something sticky tangles[n]around the feet of all monsters and[n]allies in the same room but you. They[n]can't move, but they can still attack.[n]",
-  "text": "Read it and something sticky tangles around the feet of all monsters and allies in the same room but you. They can't move, but they can still attack."
+  "en": "Read it and something sticky tangles[n]around the feet of every monster and[n]ally in the room besides you. They can't[n]move, but they can still attack.[n]",
+  "text": "Read it and something sticky tangles around the feet of every monster and ally in the room besides you. They can't move, but they can still attack."
  },
  {
   "id": "arm9:1a6774",
@@ -23657,7 +23654,7 @@
  {
   "id": "arm9:1a7470",
   "jp": "読むと「",
-  "en": "Read it and \""
+  "en": "Read it to learn \""
  },
  {
   "id": "arm9:1a747c",
@@ -23668,14 +23665,14 @@
  {
   "id": "arm9:1a7488",
   "jp": "」を覚える。[n]",
-  "en": "\" will be learned.[n]",
-  "text": "\" will be learned."
+  "en": "\".[n]",
+  "text": "\"."
  },
  {
   "id": "arm9:1a7498",
   "jp": "識別する必要がありそうだ。[n]",
-  "en": "you probably need to identify it.[n]",
-  "text": "you probably need to identify it."
+  "en": "You probably need to identify it.[n]",
+  "text": "You probably need to identify it."
  },
  {
   "id": "arm9:1a74b4",
@@ -23861,12 +23858,12 @@
  {
   "id": "arm9:1a7b00",
   "jp": "不思議な力が働いて",
-  "en": "A Mysterious Power was at work..."
+  "en": "A mysterious power was at work..."
  },
  {
   "id": "arm9:1a7b14",
   "jp": "しかし、不思議な力に かき消された。",
-  "en": "But a Mysterious Power snuffed it out."
+  "en": "But a mysterious power snuffed it out."
  },
  {
   "id": "arm9:1a7b38",
@@ -24266,7 +24263,7 @@
  {
   "id": "arm9:1a82d4",
   "jp": "しかし 不思議な力で",
-  "en": "But by a Mysterious Power,"
+  "en": "But by a mysterious power,"
  },
  {
   "id": "arm9:1a82e8",
@@ -24321,7 +24318,7 @@
  {
   "id": "arm9:1a83f8",
   "jp": "%sの治療がはやくなった。",
-  "en": "%s will now heal faster."
+  "en": "%s recovers faster now."
  },
  {
   "id": "arm9:1a8414",
@@ -24404,12 +24401,12 @@
  {
   "id": "arm9:1a8574",
   "jp": "おなかを壊してしまった……",
-  "en": "Got a stomachache..."
+  "en": "got a stomachache..."
  },
  {
   "id": "arm9:1a8590",
   "jp": "おなかを壊してして倒れた！",
-  "en": "Collapsed from a stomachache!"
+  "en": "collapsed from a stomachache!"
  },
  {
   "id": "arm9:1a85ac",
@@ -24484,7 +24481,7 @@
  {
   "id": "arm9:1a86dc",
   "jp": "%sを 使った。",
-  "en": "Used %s."
+  "en": "used %s."
  },
  {
   "id": "arm9:1a86ec",
@@ -24544,7 +24541,7 @@
  {
   "id": "arm9:1a8808",
   "jp": "持っていたアイテムの呪いが解けた!!",
-  "en": "The curses on the items you held were lifted!!"
+  "en": "The curses on your held items were lifted!!"
  },
  {
   "id": "arm9:1a882c",
@@ -24624,7 +24621,7 @@
  {
   "id": "arm9:1a892c",
   "jp": "言霊が ひとつきえてしまった！",
-  "en": "One Kotodama disappeared!"
+  "en": "Kotodama dropped by one!"
  },
  {
   "id": "arm9:1a894c",
@@ -24700,7 +24697,7 @@
  {
   "id": "arm9:1a8a74",
   "jp": "スキルを 修得しやすくなった！",
-  "en": "will now learn Skills more easily!"
+  "en": "will now learn skills more easily!"
  },
  {
   "id": "arm9:1a8a94",
@@ -24730,7 +24727,7 @@
  {
   "id": "arm9:1a8b10",
   "jp": "瞬間移動に 成功した！",
-  "en": "Warp successful!"
+  "en": "managed to warp!"
  },
  {
   "id": "arm9:1a8b28",
@@ -24830,7 +24827,7 @@
  {
   "id": "arm9:1a8c9c",
   "jp": "%sを 撃った。",
-  "en": "Shot %s."
+  "en": "shot %s."
  },
  {
   "id": "arm9:1a8cac",
@@ -24865,7 +24862,7 @@
  {
   "id": "arm9:1a8d40",
   "jp": "%sを かけた。",
-  "en": "Splashed %s."
+  "en": "splashed %s."
  },
  {
   "id": "arm9:1a8d50",
@@ -25235,7 +25232,7 @@
  {
   "id": "arm9:1a9ad8",
   "jp": "%sを踏んだ！",
-  "en": "Stepped on %s!"
+  "en": "stepped on %s!"
  },
  {
   "id": "arm9:1a9ae8",
@@ -25280,7 +25277,7 @@
  {
   "id": "arm9:1a9b8c",
   "jp": "上手く回避した！",
-  "en": "skillfully dodged!"
+  "en": "skillfully dodged it!"
  },
  {
   "id": "arm9:1a9ba0",
@@ -25290,7 +25287,7 @@
  {
   "id": "arm9:1a9bb8",
   "jp": "すごくおいしそうなにおいがした。",
-  "en": "There was an incredibly tasty smell."
+  "en": "What an incredibly delicious smell."
  },
  {
   "id": "arm9:1a9bdc",
@@ -25607,14 +25604,14 @@
  {
   "id": "arm9:1aa1d4",
   "jp": "現在所持しているアイテムは[n]この対戦モードでは使用されません。[n]よろしいですか？",
-  "en": "The items you now hold will not be used in[n]this battle mode. Is that all right?",
-  "text": "The items you now hold will not be used in this battle mode. Is that all right?"
+  "en": "Your current items will not be used in this[n]battle mode. Is that all right?",
+  "text": "Your current items will not be used in this battle mode. Is that all right?"
  },
  {
   "id": "arm9:1aa224",
   "jp": "現在所持しているアイテムと仲間は[n]この対戦モードでは使用されません。[n]よろしいですか？",
-  "en": "The items you now hold and your current[n]allies will not be used in this battle mode. Is[n]that all right?",
-  "text": "The items you now hold and your current allies will not be used in this battle mode. Is that all right?"
+  "en": "Your current items and allies cannot be[n]used in this battle mode. Is that all right?",
+  "text": "Your current items and allies cannot be used in this battle mode. Is that all right?"
  },
  {
   "id": "arm9:1aa27c",
@@ -26316,7 +26313,7 @@
   "page": 171,
   "row": 1,
   "with": "新しい「スキル」を……",
-  "en": "Captain, all of us can pick up"
+  "en": "Captain, we can learn"
  },
  {
   "id": "arm9:1ab100",
@@ -26521,7 +26518,7 @@
   "page": 217,
   "row": 2,
   "with": "仲間メニューの「スキル」で",
-  "en": "I'd like you to check it."
+  "en": "I want you to check it."
  },
  {
   "id": "arm9:1ab37c",
@@ -27643,14 +27640,14 @@
   "page": 223,
   "speaker": "c0",
   "en": "Patrolling with my arms this full isn't",
-  "text": "Patrolling with my arms this full isn't great... Do I go as I am?"
+  "text": "Patrolling with my arms this full isn't great... Go like this?"
  },
  {
   "id": "arm9:1ad864",
   "jp": "のもな……このまま行くか？",
   "page": 223,
   "speaker": "c0",
-  "en": "great... Do I go as I am?"
+  "en": "great... Go like this?"
  },
  {
   "id": "arm9:1ad880",
@@ -28031,7 +28028,7 @@
   "speaker": "c36",
   "row": 4,
   "with": "いらっしゃい！",
-  "en": "You'd better buy something."
+  "en": "Please buy something, okay?"
  },
  {
   "id": "arm9:1add98",
@@ -28136,7 +28133,7 @@
   "speaker": "c34",
   "row": 2,
   "with": "あのぉ、すみません……",
-  "en": "you don't have enough mooney."
+  "en": "you're shooort on money."
  },
  {
   "id": "arm9:1adec8",
@@ -28596,15 +28593,15 @@
   "jp": "「除草の荒刀」という武器なら",
   "page": 308,
   "speaker": "c27",
-  "en": "So a \"Weeder Rough Katana\" is one",
-  "text": "So a \"Weeder Rough Katana\" is one that does massive damage to plants."
+  "en": "A \"Weeder Rough Katana\" is a sword",
+  "text": "A \"Weeder Rough Katana\" is a sword dealing massive damage to plants."
  },
  {
   "id": "arm9:1ae540",
   "jp": "植物に大ダメージの荒刀だな。",
   "page": 308,
   "speaker": "c27",
-  "en": "that does massive damage to plants."
+  "en": "dealing massive damage to plants."
  },
  {
   "id": "arm9:1ae560",

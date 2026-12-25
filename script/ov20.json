@@ -216,15 +216,15 @@
   "jp": "ただ、その研究過程で、多くの",
   "page": 17,
   "speaker": "c25",
-  "en": "But in its course, many chemicals and",
-  "text": "But in its course, many chemicals and scientific facts were discovered."
+  "en": "But along the way, it led to many",
+  "text": "But along the way, it led to many chemicals and scientific discoveries."
  },
  {
   "id": "ov20:002bd4",
   "jp": "薬品や科学的な発見があった。",
   "page": 17,
   "speaker": "c25",
-  "en": "scientific facts were discovered."
+  "en": "chemicals and scientific discoveries."
  },
  {
   "id": "ov20:002bf4",
@@ -879,7 +879,7 @@
   "jp": "警察ががんばってくださいよ！",
   "page": 71,
   "speaker": "c2",
-  "en": "The police should try harder, please!"
+  "en": "Please, the police should try harder!"
  },
  {
   "id": "ov20:0034e0",
@@ -1535,14 +1535,14 @@
   "page": 134,
   "speaker": "c99",
   "en": "She did it to take the Elixir of Life.",
-  "text": "She did it to take the Elixir of Life. And now, she is..."
+  "text": "She did it to take the Elixir of Life. And right now..."
  },
  {
   "id": "ov20:003c94",
   "jp": "そして、彼女は今……",
   "page": 134,
   "speaker": "c99",
-  "en": "And now, she is..."
+  "en": "And right now..."
  },
  {
   "id": "ov20:003cac",
@@ -1699,7 +1699,7 @@
   "page": 146,
   "row": 1,
   "with": "本当なのかな……？",
-  "en": "Shinjiro, what that man just said..."
+  "en": "Shinjiro, what that guy just said..."
  },
  {
   "id": "ov20:003f00",
@@ -1831,14 +1831,14 @@
   "page": 160,
   "speaker": "c2",
   "en": "New York Combat Revue Star Division,",
-  "text": "New York Combat Revue Star Division, go! Objective: beat the fiend La Hire!!"
+  "text": "New York Combat Revue Star Division, go! Target: defeat the fiend La Hire!!"
  },
  {
   "id": "ov20:0040b8",
   "jp": "目標、魔人ラ・イールの撃破!!",
   "page": 160,
   "speaker": "c2",
-  "en": "go! Objective: beat the fiend La Hire!!"
+  "en": "go! Target: defeat the fiend La Hire!!"
  },
  {
   "id": "ov20:0040d8",
@@ -2009,15 +2009,15 @@
   "jp": "ジャンヌ・ダルク……！",
   "page": 175,
   "speaker": "c2",
-  "en": "Jeanne d'Arc...! So you're the one who",
-  "text": "Jeanne d'Arc...! So you're the one who hurt Uncle Ichiro...!!"
+  "en": "Jeanne d'Arc...! You're the one who",
+  "text": "Jeanne d'Arc...! You're the one who struck down Uncle Ichiro...!!"
  },
  {
   "id": "ov20:0042d0",
   "jp": "お前が、一郎叔父を……!!",
   "page": 175,
   "speaker": "c2",
-  "en": "hurt Uncle Ichiro...!!"
+  "en": "struck down Uncle Ichiro...!!"
  },
  {
   "id": "ov20:0042ec",
@@ -2054,8 +2054,8 @@
   "jp": "いっ……一郎叔父を、",
   "page": 178,
   "speaker": "c2",
-  "en": "D-Don't you dare... make fun of Uncle",
-  "text": "D-Don't you dare... make fun of Uncle Ichirooo!!"
+  "en": "D-Don't you dare... insult Uncle",
+  "text": "D-Don't you dare... insult Uncle Ichirooo!!"
  },
  {
   "id": "ov20:00437c",
@@ -2399,15 +2399,15 @@
   "jp": "さて……お待たせしました。",
   "page": 207,
   "speaker": "c28",
-  "en": "Now... I have kept you waiting. The",
-  "text": "Now... I have kept you waiting. The ring, if you please."
+  "en": "Now... Apologies for the wait. The ring,",
+  "text": "Now... Apologies for the wait. The ring, if you please."
  },
  {
   "id": "ov20:0047f8",
   "jp": "指輪を、こちらへ。",
   "page": 207,
   "speaker": "c28",
-  "en": "ring, if you please."
+  "en": "if you please."
  },
  {
   "id": "ov20:00480c",

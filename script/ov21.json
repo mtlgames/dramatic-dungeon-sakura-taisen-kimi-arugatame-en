@@ -109,8 +109,8 @@
   "jp": "サニーサイド……!!",
   "page": 8,
   "speaker": "c100",
-  "en": "Sunnyside...!! Don't you forget it...!!",
-  "text": "Sunnyside...!! Don't you forget it...!!"
+  "en": "Sunnyside...!! You'll pay for this...!!",
+  "text": "Sunnyside...!! You'll pay for this...!!"
  },
  {
   "id": "ov21:002ab0",
@@ -214,8 +214,8 @@
   "jp": "ほっほっほっ……",
   "page": 15,
   "speaker": "c126",
-  "en": "Ho ho ho... It is only first aid, I",
-  "text": "Ho ho ho... It is only first aid, I daresay."
+  "en": "Ho ho ho... Only a makeshift fix, I",
+  "text": "Ho ho ho... Only a makeshift fix, I daresay."
  },
  {
   "id": "ov21:002c1c",
@@ -574,14 +574,14 @@
   "page": 40,
   "speaker": "c22",
   "en": "Well, well... So you're Ichiro Ogami. I've",
-  "text": "Well, well... So you're Ichiro Ogami. I've heard plenty of rumors."
+  "text": "Well, well... So you're Ichiro Ogami. I've heard plenty about you."
  },
  {
   "id": "ov21:0030dc",
   "jp": "ウワサはかねがね聞いてるよ。",
   "page": 40,
   "speaker": "c22",
-  "en": "heard plenty of rumors."
+  "en": "heard plenty about you."
  },
  {
   "id": "ov21:0030fc",
@@ -969,8 +969,8 @@
   "jp": "つまり……賢者の石の作り方が",
   "page": 68,
   "speaker": "c25",
-  "en": "In short... that Tablet tells how to",
-  "text": "In short... that Tablet tells how to make the Philosopher's Stone."
+  "en": "In short... that tablet tells how to",
+  "text": "In short... that tablet tells how to make the Philosopher's Stone."
  },
  {
   "id": "ov21:003644",
@@ -1578,15 +1578,15 @@
   "jp": "ウチは、李紅蘭や。",
   "page": 118,
   "speaker": "c13",
-  "en": "I'm Kohran Ri. Pleased to make your",
-  "text": "I'm Kohran Ri. Pleased to make your acquaintance."
+  "en": "I'm Kohran Ri. Great to meet you!",
+  "text": "I'm Kohran Ri. Great to meet you!"
  },
  {
   "id": "ov21:003e0c",
   "jp": "よろしゅうお願いします。",
   "page": 118,
   "speaker": "c13",
-  "en": "acquaintance."
+  "en": " "
  },
  {
   "id": "ov21:003e28",
@@ -1656,15 +1656,15 @@
   "jp": "それでええんや。",
   "page": 124,
   "speaker": "c13",
-  "en": "Now that's more like it. 'Course, the",
-  "text": "Now that's more like it. 'Course, the pleasure's mine!"
+  "en": "Now that's more like it. Well then, nice",
+  "text": "Now that's more like it. Well then, nice to meet you!"
  },
  {
   "id": "ov21:003ed8",
   "jp": "ほな、よろしゅうな！",
   "page": 124,
   "speaker": "c13",
-  "en": "pleasure's mine!"
+  "en": "to meet you!"
  },
  {
   "id": "ov21:003ef0",
@@ -1716,15 +1716,15 @@
   "jp": "へへっ、そりゃ何と言っても",
   "page": 128,
   "speaker": "c11",
-  "en": "Heheh, no matter what anyone says,",
-  "text": "Heheh, no matter what anyone says, it's all about eatin' your grub!"
+  "en": "Heheh, hands down, it's all about",
+  "text": "Heheh, hands down, it's all about eatin' your grub!"
  },
  {
   "id": "ov21:003fa4",
   "jp": "メシを食うことだな！",
   "page": 128,
   "speaker": "c11",
-  "en": "it's all about eatin' your grub!"
+  "en": "eatin' your grub!"
  },
  {
   "id": "ov21:003fbc",
@@ -1912,15 +1912,15 @@
   "jp": "俺も改めて自己紹介するよ。",
   "page": 147,
   "speaker": "c1",
-  "en": "Let me say it again, too: Imperial",
-  "text": "Let me say it again, too: Imperial Combat Revue commander, Ichiro Ogami."
+  "en": "I'll reintroduce myself: Imperial Combat",
+  "text": "I'll reintroduce myself: Imperial Combat Revue commander, Ichiro Ogami."
  },
  {
   "id": "ov21:00422c",
   "jp": "帝国華撃団司令、大神一郎だ。",
   "page": 147,
   "speaker": "c1",
-  "en": "Combat Revue commander, Ichiro Ogami."
+  "en": "Revue commander, Ichiro Ogami."
  },
  {
   "id": "ov21:00424c",
@@ -2480,15 +2480,15 @@
   "jp": "リカリッタ・アリエス！",
   "page": 191,
   "speaker": "c23",
-  "en": "Rikaritta Aries! You can say Rika. Good",
-  "text": "Rikaritta Aries! You can say Rika. Good to meet you!"
+  "en": "Rikaritta Aries! Call me Rika. Good to",
+  "text": "Rikaritta Aries! Call me Rika. Good to meet you!"
  },
  {
   "id": "ov21:004960",
   "jp": "リカでいいぞ。よろしくな！",
   "page": 191,
   "speaker": "c23",
-  "en": "to meet you!"
+  "en": "meet you!"
  },
  {
   "id": "ov21:00497c",
@@ -2745,8 +2745,8 @@
   "jp": "ぼくも改めて自己紹介します。",
   "page": 210,
   "speaker": "c2",
-  "en": "Let me say it again, too: New York",
-  "text": "Let me say it again, too: New York Combat Revue Star Division captain..."
+  "en": "I'll reintroduce myself: New York",
+  "text": "I'll reintroduce myself: New York Combat Revue Star Division captain..."
  },
  {
   "id": "ov21:004cbc",
@@ -2774,14 +2774,14 @@
   "id": "ov21:004d04",
   "jp": "司令のサニーサイドさんと、",
   "page": 212,
-  "en": "This is Commander Sunnyside-san and",
-  "text": "This is Commander Sunnyside-san and Vice Commander Ratchet-san."
+  "en": "Our commander, Sunnyside-san, and",
+  "text": "Our commander, Sunnyside-san, and vice commander, Ratchet-san."
  },
  {
   "id": "ov21:004d20",
   "jp": "副司令のラチェットさんです。",
   "page": 212,
-  "en": "Vice Commander Ratchet-san."
+  "en": "vice commander, Ratchet-san."
  },
  {
   "id": "ov21:004d40",
@@ -3137,8 +3137,8 @@
   "jp": "ま、まあまあ……",
   "page": 242,
   "speaker": "c10",
-  "en": "N-Now, now... Everyone, let us calm",
-  "text": "N-Now, now... Everyone, let us calm down a little..."
+  "en": "N-Now, now... Everyone, please calm",
+  "text": "N-Now, now... Everyone, please calm down a little..."
  },
  {
   "id": "ov21:0051d4",
@@ -3519,7 +3519,7 @@
   "jp": "くっ……どうすれば……",
   "page": 270,
   "speaker": "c2",
-  "en": "Kh... What should I do..."
+  "en": "Ugh... What can I do..."
  },
  {
   "id": "ov21:005718",

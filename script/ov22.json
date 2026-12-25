@@ -49,15 +49,15 @@
   "jp": "完全なる不死の力……神の力。",
   "page": 4,
   "speaker": "c101",
-  "en": "Perfect immortality... The power of",
-  "text": "Perfect immortality... The power of God. The Philosopher's Stone is near..."
+  "en": "Perfect immortality, God's power. The",
+  "text": "Perfect immortality, God's power. The Philosopher's Stone nears completion."
  },
  {
   "id": "ov22:001f88",
   "jp": "『賢者の石』の完成は近い……",
   "page": 4,
   "speaker": "c101",
-  "en": "God. The Philosopher's Stone is near..."
+  "en": "Philosopher's Stone nears completion."
  },
  {
   "id": "ov22:001fa8",
@@ -529,7 +529,7 @@
   "jp": "そ、そう言われてもな……",
   "page": 45,
   "speaker": "c1",
-  "en": "W-Well, when you put it like that..."
+  "en": "Y-You say that, but..."
  },
  {
   "id": "ov22:002584",
@@ -827,8 +827,8 @@
   "jp": "これも神さまのおかげですね。",
   "page": 67,
   "speaker": "c16",
-  "en": "This is the Lord's doing, too. You",
-  "text": "This is the Lord's doing, too. You should thank Him as well, Ogami-san..."
+  "en": "It's thanks to the Lord, too. You",
+  "text": "It's thanks to the Lord, too. You should thank Him as well, Ogami-san..."
  },
  {
   "id": "ov22:002980",
@@ -1404,8 +1404,8 @@
   "jp": "な、なぜバレたです!?",
   "page": 112,
   "speaker": "c56",
-  "en": "Wh-Why am I exposed, is it not!? My",
-  "text": "Wh-Why am I exposed, is it not!? My transformation, it is perfection!!"
+  "en": "H-How am I exposed!? My",
+  "text": "H-How am I exposed!? My transformation, it is perfection!!"
  },
  {
   "id": "ov22:0030dc",
@@ -1434,15 +1434,15 @@
   "jp": "うぬぬ……それなら！",
   "page": 114,
   "speaker": "c56",
-  "en": "Mrrrgh... In that case! How is THIS, is it",
-  "text": "Mrrrgh... In that case! How is THIS, is it not!!"
+  "en": "Mrrrgh... In that case! How do you like",
+  "text": "Mrrrgh... In that case! How do you like THIS!!"
  },
  {
   "id": "ov22:00314c",
   "jp": "コレでどうです!!",
   "page": 114,
   "speaker": "c56",
-  "en": "not!!"
+  "en": "THIS!!"
  },
  {
   "id": "ov22:003160",
@@ -1678,15 +1678,15 @@
   "jp": "ぬぬぬ……",
   "page": 131,
   "speaker": "c56",
-  "en": "Nnngh... Then how is this one, is it",
-  "text": "Nnngh... Then how is this one, is it not?"
+  "en": "Nnngh... Then what do you make of",
+  "text": "Nnngh... Then what do you make of THIS?"
  },
  {
   "id": "ov22:003454",
   "jp": "ならばこれでどうですか？",
   "page": 131,
   "speaker": "c56",
-  "en": "not?"
+  "en": "THIS?"
  },
  {
   "id": "ov22:003470",

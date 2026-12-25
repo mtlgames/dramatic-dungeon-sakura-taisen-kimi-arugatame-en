@@ -748,8 +748,8 @@
   "jp": "アイリス、そんなの絶対いや！",
   "page": 86,
   "speaker": "c12",
-  "en": "Iris really, really hates that! At least",
-  "text": "Iris really, really hates that! At least you run away, Big Brother!"
+  "en": "Iris doesn't want that at all! At least",
+  "text": "Iris doesn't want that at all! At least you run away, Big Brother!"
  },
  {
   "id": "ov28:0030e0",
@@ -1369,7 +1369,7 @@
   "speaker": "c8",
   "row": 1,
   "with": "ありがとうございました。",
-  "en": "Ogami-san... For all this time,"
+  "en": "Ogami-san... For everything,"
  },
  {
   "id": "ov28:00384c",
@@ -1436,7 +1436,7 @@
   "speaker": "c9",
   "row": 1,
   "with": "ありがとうございました。",
-  "en": "...For all this time,"
+  "en": "...For everything,"
  },
  {
   "id": "ov28:003918",
@@ -1530,15 +1530,15 @@
   "jp": "アイリス……ひとりで……",
   "page": 222,
   "speaker": "c12",
-  "en": "Iris will be... all right... all by herself...",
-  "text": "Iris will be... all right... all by herself... *sniff*"
+  "en": "Iris will be... all right... by herself...",
+  "text": "Iris will be... all right... by herself... Sniff..."
  },
  {
   "id": "ov28:003a50",
   "jp": "大丈夫……だから……ぐすっ。",
   "page": 222,
   "speaker": "c12",
-  "en": "*sniff*"
+  "en": "Sniff..."
  },
  {
   "id": "ov28:003a70",
@@ -1608,8 +1608,8 @@
   "jp": "うっ……ううっ……",
   "page": 240,
   "speaker": "c14",
-  "en": "*sob*... *sniff*... I feel so... so",
-  "text": "*sob*... *sniff*... I feel so... so relieeeved..."
+  "en": "Sob... sniff... I feel so... so",
+  "text": "Sob... sniff... I feel so... so relieeeved..."
  },
  {
   "id": "ov28:003b54",
@@ -2046,15 +2046,15 @@
   "jp": "ぐすっ……ありがとう……",
   "page": 373,
   "speaker": "c12",
-  "en": "*sniff*... Thank you... Iris looooves",
-  "text": "*sniff*... Thank you... Iris looooves you, Big Brother!"
+  "en": "Sniff... Thank you... Iris looooves you,",
+  "text": "Sniff... Thank you... Iris looooves you, Big Brother!"
  },
  {
   "id": "ov28:004044",
   "jp": "お兄ちゃん、だ～いすき！",
   "page": 373,
   "speaker": "c12",
-  "en": "you, Big Brother!"
+  "en": "Big Brother!"
  },
  {
   "id": "ov28:004060",
@@ -2075,15 +2075,15 @@
   "jp": "ありがとう……ありがとうな。",
   "page": 376,
   "speaker": "c13",
-  "en": "Thank you... Thanks ever so much.",
-  "text": "Thank you... Thanks ever so much. That made me... real happy, it did."
+  "en": "Thank you... really, thank you. That",
+  "text": "Thank you... really, thank you. That made me... so happy, y'see."
  },
  {
   "id": "ov28:0040a8",
   "jp": "ウチ……うれしかったで。",
   "page": 376,
   "speaker": "c13",
-  "en": "That made me... real happy, it did."
+  "en": "made me... so happy, y'see."
  },
  {
   "id": "ov28:0040c4",

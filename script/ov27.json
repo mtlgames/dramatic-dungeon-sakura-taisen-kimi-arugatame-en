@@ -61,7 +61,7 @@
   "jp": "大丈夫ですか……!?",
   "page": 7,
   "speaker": "c2",
-  "en": "Are you all right...!?"
+  "en": "are you all right...!?"
  },
  {
   "id": "ov27:0018e8",
@@ -322,7 +322,7 @@
   "speaker": "c34",
   "row": 2,
   "with": "大神さん……？",
-  "en": "Yesss, I'm just fiiine."
+  "en": "Yesss, I'm just fine."
  },
  {
   "id": "ov27:001b7c",
@@ -353,15 +353,15 @@
   "jp": "おう……ビックリしたぞっ！",
   "page": 42,
   "speaker": "c23",
-  "en": "Yeah... That surprised Rika! What",
-  "text": "Yeah... That surprised Rika! What happened to what...!?"
+  "en": "Yeah... That surprised Rika! What just",
+  "text": "Yeah... That surprised Rika! What just happened...!?"
  },
  {
   "id": "ov27:001be4",
   "jp": "なにがどうなったんだ……!?",
   "page": 42,
   "speaker": "c23",
-  "en": "happened to what...!?"
+  "en": "happened...!?"
  },
  {
   "id": "ov27:001c00",
@@ -710,14 +710,14 @@
   "page": 91,
   "speaker": "c13",
   "en": "If we just stay put here, we'll freeze",
-  "text": "If we just stay put here, we'll freeze to death, y'know..."
+  "text": "If we just stay put here, we'll freeze to death, y'see..."
  },
  {
   "id": "ov27:001ffc",
   "jp": "凍え死んでしまうで……",
   "page": 91,
   "speaker": "c13",
-  "en": "to death, y'know..."
+  "en": "to death, y'see..."
  },
  {
   "id": "ov27:002014",
@@ -1109,7 +1109,7 @@
   "speaker": "c30",
   "row": 2,
   "with": "そんな……",
-  "en": "Can we never get out of here?"
+  "en": "Can't we get out anymore?"
  },
  {
   "id": "ov27:0024b4",
@@ -1251,8 +1251,8 @@
   "jp": "えーっ、このままじゃ",
   "page": 195,
   "speaker": "c34",
-  "en": "Whaaat? We'll freeze to death at this",
-  "text": "Whaaat? We'll freeze to death at this raaate!"
+  "en": "What? We'll freeze to death at this",
+  "text": "What? We'll freeze to death at this raaate!"
  },
  {
   "id": "ov27:00267c",
@@ -1288,7 +1288,7 @@
   "jp": "はぁい……！",
   "page": 200,
   "speaker": "c34",
-  "en": "Yesss...!"
+  "en": "All right...!"
  },
  {
   "id": "ov27:0026ec",
@@ -1439,14 +1439,14 @@
   "page": 225,
   "speaker": "c24",
   "en": "I'm certain there must be a way to get",
-  "text": "I'm certain there must be a way to get outside somewhere...!"
+  "text": "I'm certain there must be a way to get outside somewhere..."
  },
  {
   "id": "ov27:0028d4",
   "jp": "外に出られるはずです……！",
   "page": 225,
   "speaker": "c24",
-  "en": "outside somewhere...!"
+  "en": "outside somewhere..."
  },
  {
   "id": "ov27:0028f0",
@@ -1607,15 +1607,15 @@
   "jp": "もう、ここから……",
   "page": 262,
   "speaker": "c36",
-  "en": "You mean we'll never get out of here",
-  "text": "You mean we'll never get out of here again!?"
+  "en": "You mean we'll never get out of here!?",
+  "text": "You mean we'll never get out of here!?"
  },
  {
   "id": "ov27:002ac4",
   "jp": "出られないってことですかっ!?",
   "page": 262,
   "speaker": "c36",
-  "en": "again!?"
+  "en": " "
  },
  {
   "id": "ov27:002ae4",

@@ -41,14 +41,14 @@
   "page": 5,
   "speaker": "c2",
   "en": "Is this... the very bottom of the",
-  "text": "Is this... the very bottom of the Frozen Hell!? I never knew there was..."
+  "text": "Is this... the very bottom of the Frozen Hell!? A place like this..."
  },
  {
   "id": "ov26:004468",
   "jp": "こんなところが……",
   "page": 5,
   "speaker": "c2",
-  "en": "Frozen Hell!? I never knew there was..."
+  "en": "Frozen Hell!? A place like this..."
  },
  {
   "id": "ov26:00447c",
@@ -282,30 +282,30 @@
   "jp": "生命の霊薬の毒素に耐え、",
   "page": 27,
   "speaker": "c28",
-  "en": "the Elixir of Life's poison, and may",
-  "text": "the Elixir of Life's poison, and may obtain the Philosopher's Stone..."
+  "en": "the Elixir of Life's poison, and won a",
+  "text": "the Elixir of Life's poison, and won a chance at the Philosopher's Stone..."
  },
  {
   "id": "ov26:0047bc",
   "jp": "賢者の石を得る機会を得た……",
   "page": 27,
   "speaker": "c28",
-  "en": "obtain the Philosopher's Stone..."
+  "en": "chance at the Philosopher's Stone..."
  },
  {
   "id": "ov26:0047dc",
   "jp": "この私……私しか、",
   "page": 28,
   "speaker": "c28",
-  "en": "And that is I... There is no one else",
-  "text": "And that is I... There is no one else but me!"
+  "en": "That is I... There is no one else but",
+  "text": "That is I... There is no one else but me!"
  },
  {
   "id": "ov26:0047f0",
   "jp": "いないではありませんか！",
   "page": 28,
   "speaker": "c28",
-  "en": "but me!"
+  "en": "me!"
  },
  {
   "id": "ov26:00480c",
@@ -687,7 +687,7 @@
   "id": "ov26:004d88",
   "jp": "そ……それは……",
   "page": 89,
-  "en": "Th... That's..."
+  "en": "Th... That is..."
  },
  {
   "id": "ov26:004d9c",
@@ -768,8 +768,8 @@
   "jp": "あなたたちに私は倒せません。",
   "page": 98,
   "speaker": "c28",
-  "en": "You people cannot defeat me. Give up.",
-  "text": "You people cannot defeat me. Give up."
+  "en": "You cannot defeat me. Give up.",
+  "text": "You cannot defeat me. Give up."
  },
  {
   "id": "ov26:004eb0",
@@ -1269,15 +1269,15 @@
   "jp": "米田さん、グラン・マ司令……",
   "page": 140,
   "speaker": "c1",
-  "en": "Yoneda-san, Commander Grand Mere...",
-  "text": "Yoneda-san, Commander Grand Mere... And Commander Sunny, too? Why..."
+  "en": "Yoneda-san, Commander Grand Mere,",
+  "text": "Yoneda-san, Commander Grand Mere, Commander Sunny... How did you know?"
  },
  {
   "id": "ov26:005538",
   "jp": "サニー司令も、なぜここが……",
   "page": 140,
   "speaker": "c1",
-  "en": "And Commander Sunny, too? Why..."
+  "en": "Commander Sunny... How did you know?"
  },
  {
   "id": "ov26:005558",
@@ -1330,14 +1330,14 @@
   "page": 144,
   "speaker": "c2",
   "en": "Sunny-san, Yoneda-san... And",
-  "text": "Sunny-san, Yoneda-san... And Commander Grand Mere! But why!?"
+  "text": "Sunny-san, Yoneda-san... And Commander Grand Mere! But how!?"
  },
  {
   "id": "ov26:005608",
   "jp": "グラン・マ司令も、一体なぜ!?",
   "page": 144,
   "speaker": "c2",
-  "en": "Commander Grand Mere! But why!?"
+  "en": "Commander Grand Mere! But how!?"
  },
  {
   "id": "ov26:005628",
@@ -1425,8 +1425,8 @@
   "jp": "隊長、勝負はこれからですよ。",
   "page": 152,
   "speaker": "c10",
-  "en": "Captain, the battle starts now. Heh...",
-  "text": "Captain, the battle starts now. Heh... We have come to back you up."
+  "en": "Captain, the battle starts now. Hehe...",
+  "text": "Captain, the battle starts now. Hehe... We have come to back you up."
  },
  {
   "id": "ov26:005734",
@@ -1487,8 +1487,8 @@
   "jp": "ウチの手助けがないと",
   "page": 158,
   "speaker": "c13",
-  "en": "Looks like you just can't manage",
-  "text": "Looks like you just can't manage without a hand from me!"
+  "en": "I reckon you just can't manage",
+  "text": "I reckon you just can't manage without a hand from me!"
  },
  {
   "id": "ov26:0057f8",
@@ -1565,8 +1565,8 @@
   "jp": "大神さん、ファイト！",
   "page": 164,
   "speaker": "c16",
-  "en": "Ogami-san, fight! Do your very, very",
-  "text": "Ogami-san, fight! Do your very, very best!"
+  "en": "Go, Ogami-san! Do your very, very",
+  "text": "Go, Ogami-san! Do your very, very best!"
  },
  {
   "id": "ov26:0058ec",
@@ -1580,8 +1580,8 @@
   "jp": "大河さん、ファイト！",
   "page": 165,
   "speaker": "c16",
-  "en": "Taiga-san, fight! You mustn't lose,",
-  "text": "Taiga-san, fight! You mustn't lose, okay!?"
+  "en": "Go, Taiga-san! You mustn't lose,",
+  "text": "Go, Taiga-san! You mustn't lose, okay!?"
  },
  {
   "id": "ov26:00591c",
@@ -1718,8 +1718,8 @@
   "jp": "新次郎、やっちゃえー！",
   "page": 175,
   "speaker": "c21",
-  "en": "Go get 'em, Shinjiro! Send 'em flying!!",
-  "text": "Go get 'em, Shinjiro! Send 'em flying!!"
+  "en": "Go get her, Shinjiro! Send her flying!!",
+  "text": "Go get her, Shinjiro! Send her flying!!"
  },
  {
   "id": "ov26:005ad8",
@@ -1884,15 +1884,15 @@
   "jp": "『賢者の石の破壊方法』……",
   "page": 187,
   "speaker": "c122",
-  "en": "\"How to destroy the Philosopher's",
-  "text": "\"How to destroy the Philosopher's Stone\"... Interesting reading, isn't it?"
+  "en": "'How to Destroy the Philosopher's",
+  "text": "'How to Destroy the Philosopher's Stone'... Interesting reading, isn't it?"
  },
  {
   "id": "ov26:005ce0",
   "jp": "興味深い内容だろ？",
   "page": 187,
   "speaker": "c122",
-  "en": "Stone\"... Interesting reading, isn't it?"
+  "en": "Stone'... Interesting reading, isn't it?"
  },
  {
   "id": "ov26:005cf4",
@@ -1984,15 +1984,15 @@
   "jp": "それは霊子水晶を結晶化させた",
   "page": 195,
   "speaker": "c122",
-  "en": "It's made from crystallized spirit",
-  "text": "It's made from crystallized spirit crystal. The \"Spirit Gem Ring\"."
+  "en": "It's the 'Spirit Gem Ring,' made of",
+  "text": "It's the 'Spirit Gem Ring,' made of crystallized spirit crystal."
  },
  {
   "id": "ov26:005e14",
   "jp": "『霊子結晶の指輪』だよ。",
   "page": 195,
   "speaker": "c122",
-  "en": "crystal. The \"Spirit Gem Ring\"."
+  "en": "crystallized spirit crystal."
  },
  {
   "id": "ov26:005e30",
@@ -2291,7 +2291,7 @@
   "speaker": "c13",
   "row": 3,
   "with": "大河はん、",
-  "en": "I'll lend ya my power, too!"
+  "en": "I'll lend you my power, too!"
  },
  {
   "id": "ov26:0061c0",
@@ -2350,15 +2350,15 @@
   "jp": "ゆくぞ……!!",
   "page": 248,
   "speaker": "c17",
-  "en": "Here I go...!! You shall receive... my",
-  "text": "Here I go...!! You shall receive... my power!!"
+  "en": "Here I go...!! Receive... my power!!",
+  "text": "Here I go...!! Receive... my power!!"
  },
  {
   "id": "ov26:006268",
   "jp": "私の力……受け取るがよい!!",
   "page": 248,
   "speaker": "c17",
-  "en": "power!!"
+  "en": " "
  },
  {
   "id": "ov26:006284",
@@ -2514,8 +2514,8 @@
   "id": "ov26:006480",
   "jp": "うおおおおっ……!!",
   "page": 262,
-  "en": "Uoooooh...!! With this... we can do it!!",
-  "text": "Uoooooh...!! With this... we can do it!!"
+  "en": "Whoa...!! With this... we can do it!!",
+  "text": "Whoa...!! With this... we can do it!!"
  },
  {
   "id": "ov26:006494",
@@ -2576,14 +2576,14 @@
   "id": "ov26:006558",
   "jp": "みなさん……",
   "page": 266,
-  "en": "Everyone, please listen... This is the",
-  "text": "Everyone, please listen... This is the final battle!!"
+  "en": "Everyone... This is the final battle!!",
+  "text": "Everyone... This is the final battle!!"
  },
  {
   "id": "ov26:006568",
   "jp": "これが、最後の戦いです!!",
   "page": 266,
-  "en": "final battle!!"
+  "en": " "
  },
  {
   "id": "ov26:00659c",
@@ -2730,7 +2730,7 @@
   "jp": "きゃああああぁーっ!!",
   "page": 285,
   "speaker": "c28",
-  "en": "Kyaaaaaaah!!"
+  "en": "Aaaaaaah!!"
  },
  {
   "id": "ov26:006734",
@@ -2774,7 +2774,7 @@
   "page": 291,
   "row": 2,
   "with": "ジャンヌ……",
-  "en": "it's all right now..."
+  "en": "It's all right now..."
  },
  {
   "id": "ov26:0067a8",
@@ -3114,8 +3114,8 @@
   "id": "ov26:006c70",
   "jp": "しかし……これも……",
   "page": 320,
-  "en": "But... this, too... is but one part... of",
-  "text": "But... this, too... is but one part... of a great current..."
+  "en": "Yet... this, too... is but one part... of",
+  "text": "Yet... this, too... is but one part... of a great current..."
  },
  {
   "id": "ov26:006c88",
@@ -3163,22 +3163,22 @@
   "jp": "ふふっ……",
   "page": 325,
   "speaker": "c28",
-  "en": "Hehe..."
+  "en": "Haha..."
  },
  {
   "id": "ov26:006d24",
   "jp": "神の言葉が届かなくなったのは",
   "page": 326,
   "speaker": "c28",
-  "en": "The words of God stopped reaching",
-  "text": "The words of God stopped reaching me because of myself..."
+  "en": "It was my own fault God's words",
+  "text": "It was my own fault God's words stopped reaching me..."
  },
  {
   "id": "ov26:006d44",
   "jp": "私のせい……",
   "page": 326,
   "speaker": "c28",
-  "en": "me because of myself..."
+  "en": "stopped reaching me..."
  },
  {
   "id": "ov26:006d54",
@@ -3258,13 +3258,13 @@
   "jp": "ぼくたちと同じ、人間です。",
   "page": 333,
   "en": "You're human, just like us. When",
-  "text": "You're human, just like us. When you're tired... let's rest, all right?"
+  "text": "You're human, just like us. When you're tired... you should rest."
  },
  {
   "id": "ov26:006e90",
   "jp": "疲れたら……休みましょうよ。",
   "page": 333,
-  "en": "you're tired... let's rest, all right?"
+  "en": "you're tired... you should rest."
  },
  {
   "id": "ov26:006eb0",
@@ -3528,8 +3528,8 @@
   "id": "ov26:0071fc",
   "jp": "そのジル・ド・レイは……",
   "page": 353,
-  "en": "So this Gilles de Rais... Where is he?",
-  "text": "So this Gilles de Rais... Where is he?"
+  "en": "And Gilles de Rais... Where is he?",
+  "text": "And Gilles de Rais... Where is he?"
  },
  {
   "id": "ov26:007218",

@@ -874,15 +874,15 @@
   "jp": "まったく、バカは死ななきゃ",
   "page": 97,
   "speaker": "c19",
-  "en": "Good grief. Does an idiot have to die",
-  "text": "Good grief. Does an idiot have to die before he's cured of it?"
+  "en": "Good grief. Is death the only cure for",
+  "text": "Good grief. Is death the only cure for an idiot?"
  },
  {
   "id": "ov29:002728",
   "jp": "直らないのかよ？",
   "page": 97,
   "speaker": "c19",
-  "en": "before he's cured of it?"
+  "en": "an idiot?"
  },
  {
   "id": "ov29:00273c",
@@ -1056,15 +1056,15 @@
   "jp": "マジカルエンジェル・コクリコ",
   "page": 134,
   "speaker": "c18",
-  "en": "The one and only greatest magic trick",
-  "text": "The one and only greatest magic trick of Magical Angel Coquelicot..."
+  "en": "Magical Angel Coquelicot's",
+  "text": "Magical Angel Coquelicot's once-in-a-lifetime grand magic trick..."
  },
  {
   "id": "ov29:002980",
   "jp": "一世一代の大マジックをさ……",
   "page": 134,
   "speaker": "c18",
-  "en": "of Magical Angel Coquelicot..."
+  "en": "once-in-a-lifetime grand magic trick..."
  },
  {
   "id": "ov29:0029a0",
@@ -1644,6 +1644,6 @@
   "speaker": "c20",
   "row": 1,
   "with": "生きて一緒に帰りたいです！",
-  "en": "As do I... Ogami-san, I"
+  "en": "Ogami-san... I, too,"
  }
 ]

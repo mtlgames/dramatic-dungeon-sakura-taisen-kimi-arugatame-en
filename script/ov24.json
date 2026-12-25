@@ -341,15 +341,15 @@
   "jp": "昴は唖然とした……",
   "page": 24,
   "speaker": "c25",
-  "en": "Subaru was dumbfounded... What is",
-  "text": "Subaru was dumbfounded... What is she talking about?"
+  "en": "Subaru was dumbfounded: what is she",
+  "text": "Subaru was dumbfounded: what is she talking about?"
  },
  {
   "id": "ov24:003350",
   "jp": "なにを言っているのか、と。",
   "page": 24,
   "speaker": "c25",
-  "en": "she talking about?"
+  "en": "talking about?"
  },
  {
   "id": "ov24:00336c",
@@ -431,15 +431,15 @@
   "jp": "初対面の貴公にそのような事を",
   "page": 30,
   "speaker": "c17",
-  "en": "I did not expect to hear such a thing",
-  "text": "I did not expect to hear such a thing from one I have only just met..."
+  "en": "It is vexing to be judged so by one I",
+  "text": "It is vexing to be judged so by one I have only just met..."
  },
  {
   "id": "ov24:003480",
   "jp": "言われるとは心外だが……",
   "page": 30,
   "speaker": "c17",
-  "en": "from one I have only just met..."
+  "en": "have only just met..."
  },
  {
   "id": "ov24:00349c",
@@ -760,8 +760,8 @@
   "jp": "そ、そんなことは……",
   "page": 53,
   "speaker": "c20",
-  "en": "N-No, I would never say that... You",
-  "text": "N-No, I would never say that... You embarrass me... Oh, my..."
+  "en": "Oh, no, that is not true... You",
+  "text": "Oh, no, that is not true... You embarrass me... Oh, my..."
  },
  {
   "id": "ov24:003908",
@@ -1193,8 +1193,8 @@
   "jp": "がーん！",
   "page": 85,
   "speaker": "c2",
-  "en": "Whaaam! Th-That one hurts...",
-  "text": "Whaaam! Th-That one hurts..."
+  "en": "Oof! Th-That really hurts...",
+  "text": "Oof! Th-That really hurts..."
  },
  {
   "id": "ov24:003efc",
@@ -1550,8 +1550,8 @@
   "jp": "みなさぁん、お食事の",
   "page": 114,
   "speaker": "c34",
-  "en": "Everyooone, the food is all readyyy!",
-  "text": "Everyooone, the food is all readyyy!"
+  "en": "Everyooone, the food is all ready!",
+  "text": "Everyooone, the food is all ready!"
  },
  {
   "id": "ov24:004344",
@@ -1565,8 +1565,8 @@
   "jp": "はいはいはーい！",
   "page": 115,
   "speaker": "c16",
-  "en": "Me, me, me! Erica will go and get iiit!",
-  "text": "Me, me, me! Erica will go and get iiit!"
+  "en": "Me, me, me! Erica will go and get it!",
+  "text": "Me, me, me! Erica will go and get it!"
  },
  {
   "id": "ov24:004374",
@@ -1881,7 +1881,7 @@
   "speaker": "c21",
   "row": 1,
   "with": "みんなで確認しに行こうよ。",
-  "en": "Hey, while we're at it,"
+  "en": "Hey, since we're all here,"
  },
  {
   "id": "ov24:004768",
@@ -2381,7 +2381,7 @@
   "jp": "いえっさー！",
   "page": 187,
   "speaker": "c23",
-  "en": "Yessiree!"
+  "en": "Yessir!"
  },
  {
   "id": "ov24:004df0",
@@ -2395,14 +2395,14 @@
   "jp": "はぁい……！",
   "page": 197,
   "speaker": "c34",
-  "en": "Yesss...!"
+  "en": "All right...!"
  },
  {
   "id": "ov24:004e0c",
   "jp": "は～い！",
   "page": 198,
   "speaker": "c35",
-  "en": "Yeees, honey!"
+  "en": "All right!"
  },
  {
   "id": "ov24:004e18",
@@ -2499,15 +2499,15 @@
   "jp": "今度は何が目的だ!?",
   "page": 206,
   "speaker": "c2",
-  "en": "What are you after this time!? Uncle",
-  "text": "What are you after this time!? Uncle Ichiro already took the Tablet and..."
+  "en": "What are you after this time!? The",
+  "text": "What are you after this time!? The Tablet... Uncle Ichiro already..."
  },
  {
   "id": "ov24:004f3c",
   "jp": "碑文はもう、一郎叔父が……",
   "page": 206,
   "speaker": "c2",
-  "en": "Ichiro already took the Tablet and..."
+  "en": "Tablet... Uncle Ichiro already..."
  },
  {
   "id": "ov24:004f58",
@@ -2906,15 +2906,15 @@
   "jp": "あなたの相手は私です、",
   "page": 244,
   "speaker": "c28",
-  "en": "I am your opponent,",
-  "text": "I am your opponent,[n]Ichiro Ogami...!"
+  "en": "I am your opponent, Ichiro Ogami...!",
+  "text": "I am your opponent, Ichiro Ogami...!"
  },
  {
   "id": "ov24:005484",
   "jp": "大神一郎……！",
   "page": 244,
   "speaker": "c28",
-  "en": "Ichiro Ogami...!"
+  "en": " "
  },
  {
   "id": "ov24:005494",
@@ -2986,7 +2986,7 @@
   "jp": "なぜ……私が負ける……？",
   "page": 250,
   "speaker": "c28",
-  "en": "Why... do I lose...?"
+  "en": "Why... did I lose...?"
  },
  {
   "id": "ov24:005568",
@@ -3360,6 +3360,6 @@
   "jp": "な……南極だって……!?",
   "page": 278,
   "speaker": "c1",
-  "en": "Th... The South Pole, you say...!?"
+  "en": "Th... The South Pole...!?"
  }
 ]

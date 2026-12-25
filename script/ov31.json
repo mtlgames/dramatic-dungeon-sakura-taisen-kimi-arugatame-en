@@ -345,15 +345,15 @@
   "jp": "うん……イタタ、",
   "page": 40,
   "speaker": "c31",
-  "en": "Yeah... Ow, ow, ow. My foot's gone and",
-  "text": "Yeah... Ow, ow, ow. My foot's gone and got caught in the ice."
+  "en": "Yeah... Ow, ow, ow. My foot's gotten",
+  "text": "Yeah... Ow, ow, ow. My foot's gotten caught in the ice."
  },
  {
   "id": "ov31:003c3c",
   "jp": "氷に足がはさまっちゃった。",
   "page": 40,
   "speaker": "c31",
-  "en": "got caught in the ice."
+  "en": "caught in the ice."
  },
  {
   "id": "ov31:003c58",
@@ -1654,8 +1654,8 @@
   "jp": "大神さん……でも……",
   "page": 186,
   "speaker": "c32",
-  "en": "Ogami-san... But... all that, just for",
-  "text": "Ogami-san... But... all that, just for me...?"
+  "en": "Ogami-san... But... for someone like",
+  "text": "Ogami-san... But... for someone like me...?"
  },
  {
   "id": "ov31:004d50",
@@ -1722,7 +1722,7 @@
   "speaker": "c34",
   "row": 1,
   "with": "このままじゃ大神さんまで……",
-  "en": "But... But stiiill..."
+  "en": "B-But... buuut..."
  },
  {
   "id": "ov31:004e14",
@@ -2095,14 +2095,14 @@
   "page": 273,
   "speaker": "c30",
   "en": "When you're back at the theater,",
-  "text": "When you're back at the theater, please sort the slips in my place."
+  "text": "When you're back at the theater, please sort the receipts for me."
  },
  {
   "id": "ov31:00523c",
   "jp": "伝票整理をお願いしますね。",
   "page": 273,
   "speaker": "c30",
-  "en": "please sort the slips in my place."
+  "en": "please sort the receipts for me."
  },
  {
   "id": "ov31:005258",
@@ -2455,15 +2455,15 @@
   "jp": "それを……こんな氷ひとつに",
   "page": 354,
   "speaker": "c1",
-  "en": "And now... one little block of ice is",
-  "text": "And now... one little block of ice is enough to break it...?"
+  "en": "And yet... to be broken by one little",
+  "text": "And yet... to be broken by one little block of ice..."
  },
  {
   "id": "ov31:0056dc",
   "jp": "壊されてしまうほど……",
   "page": 354,
   "speaker": "c1",
-  "en": "enough to break it...?"
+  "en": "block of ice..."
  },
  {
   "id": "ov31:0056f4",
@@ -2703,7 +2703,7 @@
   "speaker": "c27",
   "row": 2,
   "with": "新次郎……",
-  "en": "You've learned to talk big..."
+  "en": "Listen to you talk now..."
  },
  {
   "id": "ov31:0059d0",
@@ -2758,15 +2758,15 @@
   "jp": "お前という友を亡くし……",
   "page": 436,
   "speaker": "c1",
-  "en": "If I lost a friend like you... do you",
-  "text": "If I lost a friend like you... do you think I could live with a smile?"
+  "en": "losing a friend like you... could I really",
+  "text": "losing a friend like you... could I really live with a smile?"
  },
  {
   "id": "ov31:005a54",
   "jp": "笑顔で暮らせると思うのか？",
   "page": 436,
   "speaker": "c1",
-  "en": "think I could live with a smile?"
+  "en": "live with a smile?"
  },
  {
   "id": "ov31:005a70",
@@ -3147,15 +3147,15 @@
   "jp": "お前、でっかい男になったな。",
   "page": 519,
   "speaker": "c27",
-  "en": "You've grown into one big man. You",
-  "text": "You've grown into one big man. You may even have surpassed me..."
+  "en": "You've grown into quite a man. You may",
+  "text": "You've grown into quite a man. You may even have surpassed me..."
  },
  {
   "id": "ov31:005f50",
   "jp": "俺をこえたかも知れん……",
   "page": 519,
   "speaker": "c27",
-  "en": "may even have surpassed me..."
+  "en": "even have surpassed me..."
  },
  {
   "id": "ov31:005f6c",
@@ -3297,7 +3297,7 @@
   "jp": "……うんっ!!",
   "page": 551,
   "speaker": "c36",
-  "en": "...Okaaay!!"
+  "en": "...Okay!!"
  },
  {
   "id": "ov31:0060d8",

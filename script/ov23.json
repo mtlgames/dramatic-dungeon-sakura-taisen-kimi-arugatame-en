@@ -4,7 +4,7 @@
   "jp": "や、やられたのですー!!",
   "page": 1,
   "speaker": "c56",
-  "en": "I-I am the defeated one, is it nooot!!"
+  "en": "I-I am the defeated oooone!!"
  },
  {
   "id": "ov23:004038",
@@ -12,14 +12,14 @@
   "page": 2,
   "speaker": "c56",
   "en": "P-Pudding, I will give it! So please, you",
-  "text": "P-Pudding, I will give it! So please, you will overlook me!!"
+  "text": "P-Pudding, I will give it! So please, you will spare me!!"
  },
  {
   "id": "ov23:004050",
   "jp": "見のがしてほしいです!!",
   "page": 2,
   "speaker": "c56",
-  "en": "will overlook me!!"
+  "en": "will spare me!!"
  },
  {
   "id": "ov23:004068",
@@ -108,15 +108,15 @@
   "jp": "やれやれ、逃げられたか……",
   "page": 9,
   "speaker": "c1",
-  "en": "Well, well, it got away... Nothing for it.",
-  "text": "Well, well, it got away... Nothing for it. Let's go."
+  "en": "Good grief, it got away... Nothing for",
+  "text": "Good grief, it got away... Nothing for it. Let's go."
  },
  {
   "id": "ov23:004188",
   "jp": "しかたない、行こう。",
   "page": 9,
   "speaker": "c1",
-  "en": "Let's go."
+  "en": "it. Let's go."
  },
  {
   "id": "ov23:0041a0",
@@ -713,15 +713,15 @@
   "jp": "ルーブル美術館の地下に……",
   "page": 52,
   "speaker": "c34",
-  "en": "Below the Louvre... There's a huge",
-  "text": "Below the Louvre... There's a huge reading, it's huuuge!"
+  "en": "Below the Louvre... There's a huuuge",
+  "text": "Below the Louvre... There's a huuuge reading!"
  },
  {
   "id": "ov23:004988",
   "jp": "大きな反応がありますぅ！",
   "page": 52,
   "speaker": "c34",
-  "en": "reading, it's huuuge!"
+  "en": "reading!"
  },
  {
   "id": "ov23:0049a4",
@@ -1102,8 +1102,8 @@
   "jp": "着いたぞ……",
   "page": 83,
   "speaker": "c1",
-  "en": "I'm here... So this is the Louvre.",
-  "text": "I'm here... So this is the Louvre."
+  "en": "I'm here... This is the Louvre.",
+  "text": "I'm here... This is the Louvre."
  },
  {
   "id": "ov23:004eb0",
@@ -1470,15 +1470,15 @@
   "jp": "いいえ、そうは参りません。",
   "page": 114,
   "speaker": "c20",
-  "en": "No, I am afraid I cannot do that.",
-  "text": "No, I am afraid I cannot do that. Hanabi Kitaoji, here I come...!!"
+  "en": "No, I am afraid not. Hanabi Kitaoji,",
+  "text": "No, I am afraid not. Hanabi Kitaoji, stepping forth...!!"
  },
  {
   "id": "ov23:005330",
   "jp": "北大路花火、参ります……!!",
   "page": 114,
   "speaker": "c20",
-  "en": "Hanabi Kitaoji, here I come...!!"
+  "en": "stepping forth...!!"
  },
  {
   "id": "ov23:00534c",
@@ -1868,15 +1868,15 @@
   "jp": "やだぁ、大神さんったらぁ。",
   "page": 147,
   "speaker": "c19",
-  "en": "Ooh, Ogami-san, you! You make me sooo",
-  "text": "Ooh, Ogami-san, you! You make me sooo happyyy..."
+  "en": "Ooh, Ogami-san, stooop! You make me",
+  "text": "Ooh, Ogami-san, stooop! You make me so happy..."
  },
  {
   "id": "ov23:005844",
   "jp": "うれしいですわぁ……",
   "page": 147,
   "speaker": "c19",
-  "en": "happyyy..."
+  "en": "so happy..."
  },
  {
   "id": "ov23:00585c",
@@ -1936,14 +1936,14 @@
   "page": 152,
   "speaker": "c19",
   "en": "Or did you bang your head in the",
-  "text": "Or did you bang your head in the shock of the crash?"
+  "text": "Or did you bang your head in the crash?"
  },
  {
   "id": "ov23:00590c",
   "jp": "アタマ打っちまったのか？",
   "page": 152,
   "speaker": "c19",
-  "en": "shock of the crash?"
+  "en": "crash?"
  },
  {
   "id": "ov23:005928",
@@ -2684,15 +2684,15 @@
   "jp": "この文字が、『賢者の石』の",
   "page": 215,
   "speaker": "c17",
-  "en": "So these letters tell the method of",
-  "text": "So these letters tell the method of making the Philosopher's Stone..."
+  "en": "So this writing records how to create",
+  "text": "So this writing records how to create the Philosopher's Stone..."
  },
  {
   "id": "ov23:0062ac",
   "jp": "錬成方法を記しているのか……",
   "page": 215,
   "speaker": "c17",
-  "en": "making the Philosopher's Stone..."
+  "en": "the Philosopher's Stone..."
  },
  {
   "id": "ov23:0062cc",
@@ -2770,14 +2770,14 @@
   "page": 222,
   "speaker": "c101",
   "en": "I dabble in alchemy, among other",
-  "text": "I dabble in alchemy, among other things. Do remember me from now on..."
+  "text": "I dabble in alchemy, among other things. Do keep me in mind..."
  },
  {
   "id": "ov23:0063c4",
   "jp": "以後、お見知りおきを……",
   "page": 222,
   "speaker": "c101",
-  "en": "things. Do remember me from now on..."
+  "en": "things. Do keep me in mind..."
  },
  {
   "id": "ov23:0063e0",

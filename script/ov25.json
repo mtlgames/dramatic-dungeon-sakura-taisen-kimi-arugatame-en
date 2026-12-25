@@ -56,15 +56,15 @@
   "jp": "彼女は、数百年前に生きていた",
   "page": 5,
   "speaker": "c2",
-  "en": "She should be a French heroine who",
-  "text": "She should be a French heroine who lived hundreds of years ago."
+  "en": "Wasn't she a French heroine who lived",
+  "text": "Wasn't she a French heroine who lived hundreds of years ago?"
  },
  {
   "id": "ov25:002318",
   "jp": "フランスの英雄のはずです。",
   "page": 5,
   "speaker": "c2",
-  "en": "lived hundreds of years ago."
+  "en": "hundreds of years ago?"
  },
  {
   "id": "ov25:002334",
@@ -131,15 +131,15 @@
   "jp": "５００年も生きていられたのは",
   "page": 10,
   "speaker": "c15",
-  "en": "She lived for 500 years because of a",
-  "text": "She lived for 500 years because of a drug made by Gilles, an alchemist..."
+  "en": "She lived 500 years thanks to an",
+  "text": "She lived 500 years thanks to an elixir made by the alchemist Gilles..."
  },
  {
   "id": "ov25:00244c",
   "jp": "錬金術師のジルが作った薬……",
   "page": 10,
   "speaker": "c15",
-  "en": "drug made by Gilles, an alchemist..."
+  "en": "elixir made by the alchemist Gilles..."
  },
  {
   "id": "ov25:00246c",
@@ -161,8 +161,8 @@
   "jp": "５００年の薬の効果が切れて、",
   "page": 12,
   "speaker": "c2",
-  "en": "The drug wore off after 500 years,",
-  "text": "The drug wore off after 500 years, and she awoke in our time... I see."
+  "en": "The elixir wore off after 500 years,",
+  "text": "The elixir wore off after 500 years, and she awoke in our time... I see."
  },
  {
   "id": "ov25:0024c0",
@@ -258,15 +258,15 @@
   "jp": "それは……南極、という所まで",
   "page": 19,
   "speaker": "c24",
-  "en": "And that is... the South Pole. That",
-  "text": "And that is... the South Pole. That much we have learned, haven't we?"
+  "en": "And we figured out it's... the South",
+  "text": "And we figured out it's... the South Pole, didn't we?"
  },
  {
   "id": "ov25:002638",
   "jp": "分かったんですよね。",
   "page": 19,
   "speaker": "c24",
-  "en": "much we have learned, haven't we?"
+  "en": "Pole, didn't we?"
  },
  {
   "id": "ov25:002650",
@@ -408,30 +408,30 @@
   "jp": "何としても、賢者の石の完成を",
   "page": 29,
   "speaker": "c1",
-  "en": "Whatever it takes, we must stop the",
-  "text": "Whatever it takes, we must stop the making of the Philosopher's Stone!"
+  "en": "No matter what, we must stop the",
+  "text": "No matter what, we must stop the Philosopher's Stone from being made!"
  },
  {
   "id": "ov25:00287c",
   "jp": "食い止めなくては……！",
   "page": 29,
   "speaker": "c1",
-  "en": "making of the Philosopher's Stone!"
+  "en": "Philosopher's Stone from being made!"
  },
  {
   "id": "ov25:002894",
   "jp": "よし……これが最後の戦いと",
   "page": 30,
   "speaker": "c121",
-  "en": "All right... I reckon this'll be the last",
-  "text": "All right... I reckon this'll be the last battle."
+  "en": "All right... Looks like this'll be the",
+  "text": "All right... Looks like this'll be the final battle."
  },
  {
   "id": "ov25:0028b0",
   "jp": "なるだろう。",
   "page": 30,
   "speaker": "c121",
-  "en": "battle."
+  "en": "final battle."
  },
  {
   "id": "ov25:0028c0",
@@ -842,8 +842,8 @@
   "jp": "こんな寒い所で……まったく、",
   "page": 64,
   "speaker": "c9",
-  "en": "To such a cold place... Honestly, what",
-  "text": "To such a cold place... Honestly, what a nuisance those people are."
+  "en": "In such a cold place... Honestly, what",
+  "text": "In such a cold place... Honestly, what a nuisance those people are."
  },
  {
   "id": "ov25:002e0c",
@@ -902,15 +902,15 @@
   "jp": "こないな寒い所でウチの発明品",
   "page": 68,
   "speaker": "c13",
-  "en": "Will my inventions even work right in a",
-  "text": "Will my inventions even work right in a place this cold, I wonder...?"
+  "en": "Will my inventions even work right in",
+  "text": "Will my inventions even work right in this cold, d'ya reckon...?"
  },
  {
   "id": "ov25:002eec",
   "jp": "キチンと動くんやろか……",
   "page": 68,
   "speaker": "c13",
-  "en": "place this cold, I wonder...?"
+  "en": "this cold, d'ya reckon...?"
  },
  {
   "id": "ov25:002f08",
@@ -1256,14 +1256,14 @@
   "id": "ov25:00337c",
   "jp": "くっ、こいつは……",
   "page": 97,
-  "en": "Whoa, this stuff... That's some crazy",
-  "text": "Whoa, this stuff... That's some crazy spirit power..."
+  "en": "Ngh, man... That's some crazy spirit",
+  "text": "Ngh, man... That's some crazy spirit power..."
  },
  {
   "id": "ov25:003390",
   "jp": "なんて霊力だ……",
   "page": 97,
-  "en": "spirit power..."
+  "en": "power..."
  },
  {
   "id": "ov25:0033a4",
@@ -1339,8 +1339,8 @@
   "id": "ov25:00349c",
   "jp": "くっ……",
   "page": 104,
-  "en": "Ngh... What powerful spirit power...",
-  "text": "Ngh... What powerful spirit power..."
+  "en": "Ngh... What immense spirit power...",
+  "text": "Ngh... What immense spirit power..."
  },
  {
   "id": "ov25:0034a8",
@@ -1641,7 +1641,7 @@
   "jp": "……行くぞ！",
   "page": 130,
   "speaker": "c1",
-  "en": "...Here I come!"
+  "en": "...Let's go!"
  },
  {
   "id": "ov25:003884",
@@ -1707,7 +1707,7 @@
   "jp": "行きます……！",
   "page": 137,
   "speaker": "c2",
-  "en": "Here I come...!"
+  "en": "Let's go...!"
  },
  {
   "id": "ov25:00396c",
@@ -1798,15 +1798,15 @@
   "jp": "ま……まさか……",
   "page": 144,
   "speaker": "c100",
-  "en": "It... It can't be... Gilles... that",
-  "text": "It... It can't be... Gilles... that bastard..."
+  "en": "It... It can't be... Gilles... damn him...",
+  "text": "It... It can't be... Gilles... damn him..."
  },
  {
   "id": "ov25:003a50",
   "jp": "ジルの……ヤツ……",
   "page": 144,
   "speaker": "c100",
-  "en": "bastard..."
+  "en": " "
  },
  {
   "id": "ov25:003a64",
@@ -1884,7 +1884,7 @@
   "jp": "ジャンヌ……の……",
   "page": 151,
   "speaker": "c99",
-  "en": "Jeanne... is..."
+  "en": "Jeanne's..."
  },
  {
   "id": "ov25:003b88",
@@ -2019,7 +2019,7 @@
   "jp": "うお……おおお……",
   "page": 167,
   "speaker": "c99",
-  "en": "Uoh... Ooooh..."
+  "en": "Agh... Aaagh..."
  },
  {
   "id": "ov25:003d48",
@@ -2041,7 +2041,7 @@
   "jp": "ぐおお……おおおっ……",
   "page": 169,
   "speaker": "c99",
-  "en": "Guoooh... Ooooh..."
+  "en": "Gaaah... Aaagh..."
  },
  {
   "id": "ov25:003d8c",
@@ -2079,8 +2079,8 @@
   "jp": "うおおぉぉぉぉぉっ……",
   "page": 175,
   "speaker": "c99",
-  "en": "Uooooooooh... Ooooooooooh...!!",
-  "text": "Uooooooooh... Ooooooooooh...!!"
+  "en": "Gaaaaaaaah... Aaaaaaaaaah...!!",
+  "text": "Gaaaaaaaah... Aaaaaaaaaah...!!"
  },
  {
   "id": "ov25:003df4",
@@ -2266,7 +2266,7 @@
   "jp": "当然だな……",
   "page": 192,
   "speaker": "c19",
-  "en": "Well, obviously..."
+  "en": "Of course..."
  },
  {
   "id": "ov25:00409c",

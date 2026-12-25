@@ -18,8 +18,8 @@
   "id": "ov33:004ae4",
   "jp": "お前は……",
   "page": 2,
-  "en": "You're...",
-  "text": "You're..."
+  "en": "You... You're...",
+  "text": "You... You're..."
  },
  {
   "id": "ov33:004af0",
@@ -154,7 +154,7 @@
   "page": 16,
   "row": 2,
   "with": "ダメだ……そいつを渡せ！",
-  "en": "I can't let him be forgiven!"
+  "en": "I can't forgive him!"
  },
  {
   "id": "ov33:004cb8",
@@ -886,7 +886,7 @@
   "page": 176,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": "I kind of understand it, honey..."
+  "en": "I think I kind of understand..."
  },
  {
   "id": "ov33:0055f4",
@@ -956,13 +956,13 @@
   "jp": "あなたたちをだまし、自分の",
   "page": 188,
   "en": "was deceiving all of you and using you",
-  "text": "was deceiving all of you and using you for his own sake!!"
+  "text": "was deceiving all of you and using you for his own ends!!"
  },
  {
   "id": "ov33:0056cc",
   "jp": "ために利用していたんだぞ!!",
   "page": 188,
-  "en": "for his own sake!!"
+  "en": "for his own ends!!"
  },
  {
   "id": "ov33:0056e8",
@@ -1187,7 +1187,7 @@
   "page": 317,
   "row": 1,
   "with": "みんなのもとに帰らないと。",
-  "en": "Not yet it isn't, Ogami-san."
+  "en": "It's not over yet, Ogami-san."
  },
  {
   "id": "ov33:0059d4",
@@ -1251,7 +1251,7 @@
   "page": 326,
   "row": 1,
   "with": "お兄ちゃん、まだだよ。",
-  "en": "C'mon, let's get goin'!"
+  "en": "C'mon, let's get going!"
  },
  {
   "id": "ov33:005a98",
@@ -1275,7 +1275,7 @@
   "page": 329,
   "row": 1,
   "with": "大神はん、まだやで。",
-  "en": "C'mon, let's go!"
+  "en": "Come on, let's go!"
  },
  {
   "id": "ov33:005ae0",
@@ -1283,7 +1283,7 @@
   "page": 330,
   "row": 2,
   "with": "さあ、行こうよ！",
-  "en": "Not yet it's not, Ogami-han."
+  "en": "Not over yet, Ogami-han."
  },
  {
   "id": "ov33:005af8",
@@ -1341,7 +1341,7 @@
   "page": 338,
   "row": 1,
   "with": "イチロー、まだだよ。",
-  "en": "Come on, let's go!"
+  "en": "Come, let us go!"
  },
  {
   "id": "ov33:005ba4",
@@ -1433,13 +1433,13 @@
   "id": "ov33:005cb8",
   "jp": "しんじろー、まだだぞっ！",
   "page": 351,
-  "en": "Not yet it's not, Shinjiro!"
+  "en": "It's not over yet, Shinjiro!"
  },
  {
   "id": "ov33:005cd4",
   "jp": "みんなのところに帰るんだっ!!",
   "page": 351,
-  "en": "Rika's going back to everybody!!"
+  "en": "We're going back to everybody!!"
  },
  {
   "id": "ov33:005cf4",
@@ -1499,7 +1499,7 @@
   "page": 358,
   "row": 2,
   "with": "さあ、行きましょう！",
-  "en": "Not yet it isn't, right, Ogami?"
+  "en": "It's not over yet, right, Ogami?"
  },
  {
   "id": "ov33:005dd8",
@@ -1672,7 +1672,7 @@
   "page": 382,
   "row": 2,
   "with": "「異端者」と非難されることが",
-  "en": "Can I say for sure... they won't?"
+  "en": "Can I say for sure... they won't be?"
  },
  {
   "id": "ov33:006064",
@@ -1881,7 +1881,7 @@
   "page": 472,
   "row": 2,
   "with": "「異端者」と非難されることが",
-  "en": "Can I really say... they won't?"
+  "en": "Can I really say... they won't be?"
  },
  {
   "id": "ov33:006304",
@@ -2221,7 +2221,7 @@
   "page": 584,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": "you shall have everyone worried...!"
+  "en": "you will have everyone worried...!"
  },
  {
   "id": "ov33:00673c",
@@ -2627,7 +2627,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "隊長がいるから……",
-  "en": "that's the reason to fight on."
+  "en": "we can keep on fighting."
  },
  {
   "id": "ov33:006c24",
@@ -3019,7 +3019,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "ボクたちは、がんばれるんだ。",
-  "en": "I know you'll come through, so..."
+  "en": "We know you'll protect us, so..."
  },
  {
   "id": "ov33:00714c",
@@ -3222,7 +3222,7 @@
   "page": 751,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": "you'll make everybody worry, dummy!!"
+  "en": "you'll make everybody worry!!"
  },
  {
   "id": "ov33:0073c8",
@@ -3375,7 +3375,7 @@
   "page": 778,
   "row": 2,
   "with": "そんな顔をしていたら、",
-  "en": "will you not worry everyone?"
+  "en": "everyone will worry, right?"
  },
  {
   "id": "ov33:007584",
@@ -3653,7 +3653,7 @@
   "page": 829,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": "you'll have everyone worried, dear...!"
+  "en": "you'll have everyone worried...!"
  },
  {
   "id": "ov33:0078d0",
@@ -3898,14 +3898,14 @@
   "page": 892,
   "speaker": "c2",
   "en": "Because you're here, Taiga-san, they",
-  "text": "Because you're here, Taiga-san, they can do their best... I think."
+  "text": "Because you're here, Taiga-san, they can do their best... I'm sure."
  },
  {
   "id": "ov33:007b9c",
   "jp": "がんばれるんです……きっと。",
   "page": 892,
   "speaker": "c2",
-  "en": "can do their best... I think."
+  "en": "can do their best... I'm sure."
  },
  {
   "id": "ov33:007bbc",
