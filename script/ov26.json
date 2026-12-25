@@ -556,14 +556,14 @@
   "id": "ov26:004bec",
   "jp": "ぼくがどうなろうとも……",
   "page": 48,
-  "en": "No matter what happens to me... I'll",
-  "text": "No matter what happens to me... I'll stop you, I promise!"
+  "en": "No matter what happens to me... I",
+  "text": "No matter what happens to me... I swear I'll stop you!"
  },
  {
   "id": "ov26:004c08",
   "jp": "かならず、お前を止めてやる！",
   "page": 48,
-  "en": "stop you, I promise!"
+  "en": "swear I'll stop you!"
  },
  {
   "id": "ov26:004c28",
@@ -1480,7 +1480,7 @@
   "speaker": "c13",
   "row": 2,
   "with": "大神はん、",
-  "en": "we all came to help y'out!"
+  "en": "we all came to help you out!"
  },
  {
   "id": "ov26:0057e0",
@@ -1543,7 +1543,7 @@
   "speaker": "c15",
   "row": 2,
   "with": "隊長……",
-  "en": "I'm glad. You were unharmed."
+  "en": "I'm glad. You're unharmed."
  },
  {
   "id": "ov26:0058a4",
@@ -1652,8 +1652,8 @@
   "jp": "まあ、なんだ……アンタに",
   "page": 171,
   "speaker": "c19",
-  "en": "Well, y'know... If you went and died, it'd",
-  "text": "Well, y'know... If you went and died, it'd cause me all kinds of trouble."
+  "en": "Well, look... If you went and died, it'd",
+  "text": "Well, look... If you went and died, it'd cause me all kinds of trouble."
  },
  {
   "id": "ov26:0059f0",
@@ -2186,7 +2186,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そうか……莫大なエネルギーが",
-  "en": "will be born from that, won't it...!"
+  "en": "will be born from that...!"
  },
  {
   "id": "ov26:0060b8",
@@ -2514,8 +2514,8 @@
   "id": "ov26:006480",
   "jp": "うおおおおっ……!!",
   "page": 262,
-  "en": "Whoa...!! With this... we can do it!!",
-  "text": "Whoa...!! With this... we can do it!!"
+  "en": "Haaaah...!! With this... we can do it!!",
+  "text": "Haaaah...!! With this... we can do it!!"
  },
  {
   "id": "ov26:006494",
@@ -2617,7 +2617,7 @@
   "page": 270,
   "row": 2,
   "with": "了解……！",
-  "en": "Okaaay!"
+  "en": "Rogeeer!"
  },
  {
   "id": "ov26:0065ec",
@@ -3163,7 +3163,7 @@
   "jp": "ふふっ……",
   "page": 325,
   "speaker": "c28",
-  "en": "Haha..."
+  "en": "Hehe..."
  },
  {
   "id": "ov26:006d24",
@@ -3500,14 +3500,14 @@
   "page": 351,
   "speaker": "c100",
   "en": "But now that I think back on it... he",
-  "text": "But now that I think back on it... he was the fishy one..."
+  "text": "But now that I think back on it... he was the shady one..."
  },
  {
   "id": "ov26:0071a8",
   "jp": "ヤツこそ怪しかった……",
   "page": 351,
   "speaker": "c100",
-  "en": "was the fishy one..."
+  "en": "was the shady one..."
  },
  {
   "id": "ov26:0071c0",

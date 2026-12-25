@@ -60,15 +60,15 @@
   "jp": "大神さんは無事なんですかー、",
   "page": 8,
   "speaker": "c121",
-  "en": "Raising a huge fuss, going \"Is",
-  "text": "Raising a huge fuss, going \"Is Ogami-san all right?\" and all that!"
+  "en": "Everyone raised a fuss, going \"Is",
+  "text": "Everyone raised a fuss, going \"Is Ogami-san all right?\" and all!"
  },
  {
   "id": "ov34:000be0",
   "jp": "なんつって大騒ぎよ。",
   "page": 8,
   "speaker": "c121",
-  "en": "Ogami-san all right?\" and all that!"
+  "en": "Ogami-san all right?\" and all!"
  },
  {
   "id": "ov34:000bf8",
@@ -90,15 +90,15 @@
   "jp": "さすが大神さん！　死んでも",
   "page": 10,
   "speaker": "c16",
-  "en": "That's our Ogami-san! He looks like",
-  "text": "That's our Ogami-san! He looks like he'd be lively even if he died!"
+  "en": "That's our Ogami-san! He'd be alive",
+  "text": "That's our Ogami-san! He'd be alive and kicking even if he died!"
  },
  {
   "id": "ov34:000c40",
   "jp": "ピンピンしてそうですもんね！",
   "page": 10,
   "speaker": "c16",
-  "en": "he'd be lively even if he died!"
+  "en": "and kicking even if he died!"
  },
  {
   "id": "ov34:000c60",
@@ -120,23 +120,23 @@
   "jp": "なんつーか……星組に来たのが",
   "page": 12,
   "speaker": "c22",
-  "en": "How do I put this... I'm really glad it",
-  "text": "How do I put this... I'm really glad it was Shinjiro who joined Star Division."
+  "en": "Honestly... I'm really glad it was",
+  "text": "Honestly... I'm really glad it was Shinjiro who joined the Star Division."
  },
  {
   "id": "ov34:000cbc",
   "jp": "新次郎で本当に良かったよ。",
   "page": 12,
   "speaker": "c22",
-  "en": "was Shinjiro who joined Star Division."
+  "en": "Shinjiro who joined the Star Division."
  },
  {
   "id": "ov34:000cd8",
   "jp": "フッ、たしかに僕らの出番が",
   "page": 13,
   "speaker": "c25",
-  "en": "Heh. Indeed, it seems we'll have no",
-  "text": "Heh. Indeed, it seems we'll have no role left to play."
+  "en": "Heh. Indeed, it seems we'd have no",
+  "text": "Heh. Indeed, it seems we'd have no role left to play."
  },
  {
   "id": "ov34:000cf4",
@@ -317,7 +317,7 @@
   "speaker": "c12",
   "row": 1,
   "with": "いつものアレ、やろうよ！",
-  "en": "Oh... I know, Big Brother!"
+  "en": "Oh... Right, Big Brother!"
  },
  {
   "id": "ov34:000f78",
@@ -348,15 +348,15 @@
   "jp": "ウチらは、いつでもどこでも",
   "page": 28,
   "speaker": "c13",
-  "en": "C'mon, haven't we always done it, any",
-  "text": "C'mon, haven't we always done it, any time, any place...!"
+  "en": "'Course! We've always done it any time,",
+  "text": "'Course! We've always done it any time, any place...!"
  },
  {
   "id": "ov34:000fe8",
   "jp": "やってきたやないか……！",
   "page": 28,
   "speaker": "c13",
-  "en": "time, any place...!"
+  "en": "any place...!"
  },
  {
   "id": "ov34:001004",
@@ -455,15 +455,15 @@
   "jp": "そりゃ、まあ……アバラの",
   "page": 38,
   "speaker": "c11",
-  "en": "Well, y'know... two or three broken ribs",
-  "text": "Well, y'know... two or three broken ribs woulda been gettin' off light."
+  "en": "Well... two or three broken ribs",
+  "text": "Well... two or three broken ribs would've been gettin' off light."
  },
  {
   "id": "ov34:001138",
   "jp": "２～３本は軽いんじゃねぇか？",
   "page": 38,
   "speaker": "c11",
-  "en": "woulda been gettin' off light."
+  "en": "would've been gettin' off light."
  },
  {
   "id": "ov34:001158",
@@ -607,7 +607,7 @@
   "speaker": "c12",
   "row": 1,
   "with": "いつものアレ、やろうよ！",
-  "en": "Oh, that reminds me..."
+  "en": "Oh, come to think of it..."
  },
  {
   "id": "ov34:001364",
@@ -794,15 +794,15 @@
   "jp": "ふふっ……お礼にみんなには、",
   "page": 73,
   "speaker": "c29",
-  "en": "Hehe... To thank you all, I've saved",
-  "text": "Hehe... To thank you all, I've saved you the best seats in the house."
+  "en": "Hehe... As thanks, I saved the best",
+  "text": "Hehe... As thanks, I saved the best seats in the house for everyone."
  },
  {
   "id": "ov34:0015ec",
   "jp": "特等席を用意したわよ。",
   "page": 73,
   "speaker": "c29",
-  "en": "you the best seats in the house."
+  "en": "seats in the house for everyone."
  },
  {
   "id": "ov34:001604",

@@ -19,15 +19,15 @@
   "jp": "かつてジャンヌを死のふちより",
   "page": 2,
   "speaker": "c101",
-  "en": "Once, to save Jeanne from the brink",
-  "text": "Once, to save Jeanne from the brink of death, I made the elixir..."
+  "en": "Once, to save Jeanne from death's",
+  "text": "Once, to save Jeanne from death's edge, I transmuted the elixir..."
  },
  {
   "id": "ov22:001f10",
   "jp": "救うため、霊薬を錬成した……",
   "page": 2,
   "speaker": "c101",
-  "en": "of death, I made the elixir..."
+  "en": "edge, I transmuted the elixir..."
  },
  {
   "id": "ov22:001f30",
@@ -78,7 +78,7 @@
   "jp": "……さん！",
   "page": 7,
   "speaker": "c132",
-  "en": "...san!"
+  "en": "...-san!"
  },
  {
   "id": "ov22:001fe8",
@@ -827,15 +827,15 @@
   "jp": "これも神さまのおかげですね。",
   "page": 67,
   "speaker": "c16",
-  "en": "It's thanks to the Lord, too. You",
-  "text": "It's thanks to the Lord, too. You should thank Him as well, Ogami-san..."
+  "en": "This is thanks to the Lord, too.",
+  "text": "This is thanks to the Lord, too. Please thank Him as well, Ogami-san..."
  },
  {
   "id": "ov22:002980",
   "jp": "大神さんも神さまにお礼を……",
   "page": 67,
   "speaker": "c16",
-  "en": "should thank Him as well, Ogami-san..."
+  "en": "Please thank Him as well, Ogami-san..."
  },
  {
   "id": "ov22:0029a0",
@@ -1434,15 +1434,15 @@
   "jp": "うぬぬ……それなら！",
   "page": 114,
   "speaker": "c56",
-  "en": "Mrrrgh... In that case! How do you like",
-  "text": "Mrrrgh... In that case! How do you like THIS!!"
+  "en": "Mrrrgh... Then behold! How is THIS!!",
+  "text": "Mrrrgh... Then behold! How is THIS!!"
  },
  {
   "id": "ov22:00314c",
   "jp": "コレでどうです!!",
   "page": 114,
   "speaker": "c56",
-  "en": "THIS!!"
+  "en": " "
  },
  {
   "id": "ov22:003160",
@@ -1671,22 +1671,22 @@
  {
   "id": "ov22:0031c0",
   "jp": "たしかに……いったいどれだ!?",
-  "en": "Good question... Which one is it!?"
+  "en": "Good question... Which is real!?"
  },
  {
   "id": "ov22:003448",
   "jp": "ぬぬぬ……",
   "page": 131,
   "speaker": "c56",
-  "en": "Nnngh... Then what do you make of",
-  "text": "Nnngh... Then what do you make of THIS?"
+  "en": "Nnngh... Then what say you to THIS?",
+  "text": "Nnngh... Then what say you to THIS?"
  },
  {
   "id": "ov22:003454",
   "jp": "ならばこれでどうですか？",
   "page": 131,
   "speaker": "c56",
-  "en": "THIS?"
+  "en": " "
  },
  {
   "id": "ov22:003470",

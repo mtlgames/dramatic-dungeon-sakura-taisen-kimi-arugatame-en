@@ -1871,15 +1871,15 @@
   "jp": "あ～ら、いたらぬ隊員が",
   "page": 143,
   "speaker": "c9",
-  "en": "Ohhh, do forgive our inept member for",
-  "text": "Ohhh, do forgive our inept member for causing you such trouble..."
+  "en": "Ohhh, do forgive us unworthy members",
+  "text": "Ohhh, do forgive us unworthy members for causing such trouble..."
  },
  {
   "id": "ov15:004a18",
   "jp": "ご迷惑をおかけしまして……",
   "page": 143,
   "speaker": "c9",
-  "en": "causing you such trouble..."
+  "en": "for causing such trouble..."
  },
  {
   "id": "ov15:004a34",
@@ -3027,15 +3027,15 @@
   "jp": "やれやれ……",
   "page": 235,
   "speaker": "c1",
-  "en": "Good grief... Well, shall we head back",
-  "text": "Good grief... Well, shall we head back to the Imperial Theater?"
+  "en": "Good grief... Well, time to head back to",
+  "text": "Good grief... Well, time to head back to the Imperial Theater."
  },
  {
   "id": "ov15:005878",
   "jp": "さて、帝劇に戻るとするか。",
   "page": 235,
   "speaker": "c1",
-  "en": "to the Imperial Theater?"
+  "en": "the Imperial Theater."
  },
  {
   "id": "ov15:005894",

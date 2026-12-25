@@ -158,8 +158,8 @@
   "jp": "隊長……いえ、気分転換に",
   "page": 13,
   "speaker": "c10",
-  "en": "Captain... Oh, I was thinking of taking",
-  "text": "Captain... Oh, I was thinking of taking a stroll for a change of pace."
+  "en": "Captain... No, I was thinking of taking",
+  "text": "Captain... No, I was thinking of taking a stroll for a change of pace."
  },
  {
   "id": "ov05:001d70",
@@ -336,14 +336,14 @@
   "page": 29,
   "speaker": "c1",
   "en": "Hahaha... Okay, return to the Command",
-  "text": "Hahaha... Okay, return to the Command Room and prepare for blossom viewing!"
+  "text": "Hahaha... Okay, return to the Command Room and prepare for flower viewing!"
  },
  {
   "id": "ov05:001fd4",
   "jp": "もどって、花見の準備をせよ！",
   "page": 29,
   "speaker": "c1",
-  "en": "Room and prepare for blossom viewing!"
+  "en": "Room and prepare for flower viewing!"
  },
  {
   "id": "ov05:001ff4",
@@ -1047,7 +1047,7 @@
   "jp": "りょうかーい！",
   "page": 91,
   "speaker": "c31",
-  "en": "Rogerrr!"
+  "en": "Rogeeer!"
  },
  {
   "id": "ov05:002904",
@@ -1964,14 +1964,14 @@
   "page": 167,
   "speaker": "c13",
   "en": "It's always such hard work, I reckon...",
-  "text": "It's always such hard work, I reckon... I'm grateful to ya."
+  "text": "It's always such hard work, I reckon... I'm really grateful."
  },
  {
   "id": "ov05:003418",
   "jp": "感謝してます。",
   "page": 167,
   "speaker": "c13",
-  "en": "I'm grateful to ya."
+  "en": "I'm really grateful."
  },
  {
   "id": "ov05:003428",
@@ -1987,23 +1987,23 @@
   "jp": "えらい！　なかなか",
   "page": 170,
   "speaker": "c13",
-  "en": "Good on you! There's not many folks",
-  "text": "Good on you! There's not many folks who could keep that up."
+  "en": "Good on you! Not many people could",
+  "text": "Good on you! Not many people could keep that up, y'see."
  },
  {
   "id": "ov05:003454",
   "jp": "できることやあらへんで。",
   "page": 170,
   "speaker": "c13",
-  "en": "who could keep that up."
+  "en": "keep that up, y'see."
  },
  {
   "id": "ov05:003470",
   "jp": "ほな、ウチは行きますわ。",
   "page": 171,
   "speaker": "c13",
-  "en": "Well, I'll be off. See ya later,",
-  "text": "Well, I'll be off. See ya later, Ogami-han!"
+  "en": "Well, I'll be off. See you later,",
+  "text": "Well, I'll be off. See you later, Ogami-han!"
  },
  {
   "id": "ov05:00348c",
@@ -2049,7 +2049,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "そんなこともあったね。",
-  "en": "Ah..."
+  "en": "Yeah..."
  },
  {
   "id": "ov05:003510",
@@ -2238,7 +2238,7 @@
   "speaker": "c29",
   "row": 2,
   "with": "ふふっ……",
-  "en": "And you're the commander. Sorry."
+  "en": "And you're the commander. I'm sorry."
  },
  {
   "id": "ov05:003730",
@@ -2528,8 +2528,8 @@
   "jp": "ボーっと俺の顔を見て……",
   "page": 215,
   "speaker": "c121",
-  "en": "Starin' at my face like a dope... I got",
-  "text": "Starin' at my face like a dope... I got somethin' on it?"
+  "en": "Staring at my face like a dope... I got",
+  "text": "Staring at my face like a dope... I got somethin' on it?"
  },
  {
   "id": "ov05:003ae0",

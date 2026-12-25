@@ -27,14 +27,14 @@
   "page": 3,
   "speaker": "c14",
   "en": "Oh, Sumire-san is heeere. I thought",
-  "text": "Oh, Sumire-san is heeere. I thought she was a company correcteee!"
+  "text": "Oh, Sumire-san is heeere. I thought she was a company directeee!"
  },
  {
   "id": "ov17:0026cc",
   "jp": "取り締まられ役のはずで～す！",
   "page": 3,
   "speaker": "c14",
-  "en": "she was a company correcteee!"
+  "en": "she was a company directeee!"
  },
  {
   "id": "ov17:0026ec",
@@ -206,15 +206,15 @@
   "jp": "体が霊薬の力に負ければ、",
   "page": 15,
   "speaker": "c27",
-  "en": "If the elixir wins, your cells go wrong",
-  "text": "If the elixir wins, your cells go wrong and you turn into a monster..."
+  "en": "If your body loses to it, abnormal",
+  "text": "If your body loses to it, abnormal cells turn you into a monster..."
  },
  {
   "id": "ov17:00293c",
   "jp": "細胞の異常で魔物と化し……",
   "page": 15,
   "speaker": "c27",
-  "en": "and you turn into a monster..."
+  "en": "cells turn you into a monster..."
  },
  {
   "id": "ov17:002958",
@@ -311,15 +311,15 @@
   "jp": "そういえば、『賢者の石』",
   "page": 22,
   "speaker": "c13",
-  "en": "Say, what happened to that",
-  "text": "Say, what happened to that Philosopher's Stone, d'ya reckon?"
+  "en": "Say, what do you reckon happened to",
+  "text": "Say, what do you reckon happened to that Philosopher's Stone?"
  },
  {
   "id": "ov17:002acc",
   "jp": "とやらはどうなったんや？",
   "page": 22,
   "speaker": "c13",
-  "en": "Philosopher's Stone, d'ya reckon?"
+  "en": "that Philosopher's Stone?"
  },
  {
   "id": "ov17:002ae8",
@@ -639,8 +639,8 @@
   "jp": "とにかく『生命の霊薬』を",
   "page": 46,
   "speaker": "c121",
-  "en": "Anyway, never let them get their",
-  "text": "Anyway, never let them get their hands on the Elixir of Life."
+  "en": "Either way, don't let them get their",
+  "text": "Either way, don't let them get their hands on the Elixir of Life."
  },
  {
   "id": "ov17:002f68",
@@ -890,15 +890,15 @@
   "jp": "神のために奉仕できるのです。",
   "page": 66,
   "speaker": "c28",
-  "en": "You are able to be of service to God.",
-  "text": "You are able to be of service to God. Hand that over quietly."
+  "en": "You may be of service to God. Hand",
+  "text": "You may be of service to God. Hand that over quietly."
  },
  {
   "id": "ov17:0032b8",
   "jp": "おとなしくそれを渡しなさい。",
   "page": 66,
   "speaker": "c28",
-  "en": "Hand that over quietly."
+  "en": "that over quietly."
  },
  {
   "id": "ov17:0032d8",
@@ -1547,7 +1547,7 @@
   "speaker": "c99",
   "row": 1,
   "with": "できれば戦いたくないが……",
-  "en": "I can't allow that..."
+  "en": "I cannot allow that..."
  },
  {
   "id": "ov17:003a7c",
@@ -1556,7 +1556,7 @@
   "speaker": "c99",
   "row": 2,
   "with": "そうはいかない……",
-  "en": "I'd rather not fight, but..."
+  "en": "I would rather not fight, but..."
  },
  {
   "id": "ov17:003a98",
@@ -1578,22 +1578,22 @@
   "jp": "何を……迷っている？",
   "page": 125,
   "speaker": "c1",
-  "en": "What are you... unsure about?"
+  "en": "What makes you... hesitate?"
  },
  {
   "id": "ov17:003ab8",
   "jp": "迷っている……俺が？",
   "page": 126,
   "speaker": "c99",
-  "en": "Unsure... Me?"
+  "en": "Hesitate... Me?"
  },
  {
   "id": "ov17:003ad0",
   "jp": "確かに、俺は迷っている……",
   "page": 127,
   "speaker": "c99",
-  "en": "It is true, I am unsure... Your words",
-  "text": "It is true, I am unsure... Your words sound right to me."
+  "en": "It is true, I am hesitating... Your words",
+  "text": "It is true, I am hesitating... Your words sound right to me."
  },
  {
   "id": "ov17:003aec",
@@ -1676,15 +1676,15 @@
   "jp": "バカなことを……",
   "page": 138,
   "speaker": "c99",
-  "en": "Nonsense... I am not... unsure of",
-  "text": "Nonsense... I am not... unsure of anything!"
+  "en": "Nonsense... I am not... hesitating!",
+  "text": "Nonsense... I am not... hesitating!"
  },
  {
   "id": "ov17:003bcc",
   "jp": "俺は迷ってなど……いない！",
   "page": 138,
   "speaker": "c99",
-  "en": "anything!"
+  "en": " "
  },
  {
   "id": "ov17:003be8",
@@ -1715,15 +1715,15 @@
   "jp": "……さすがだな。",
   "page": 143,
   "speaker": "c99",
-  "en": "...Impressive. There is no doubt in your",
-  "text": "...Impressive. There is no doubt in your sword..."
+  "en": "...Impressive. There is no hesitation in",
+  "text": "...Impressive. There is no hesitation in your sword..."
  },
  {
   "id": "ov17:003c58",
   "jp": "お前の剣には迷いが無い……",
   "page": 143,
   "speaker": "c99",
-  "en": "sword..."
+  "en": "your sword..."
  },
  {
   "id": "ov17:003c74",
@@ -1731,22 +1731,22 @@
   "page": 144,
   "speaker": "c99",
   "en": "Compared to that... my sword is... full",
-  "text": "Compared to that... my sword is... full of doubt..."
+  "text": "Compared to that... my sword is... full of hesitation..."
  },
  {
   "id": "ov17:003c90",
   "jp": "迷いだらけ……だ……",
   "page": 144,
   "speaker": "c99",
-  "en": "of doubt..."
+  "en": "of hesitation..."
  },
  {
   "id": "ov17:003ca8",
   "jp": "デュノア……",
   "page": 145,
   "speaker": "c1",
-  "en": "Dunois... Just what are you...?",
-  "text": "Dunois... Just what are you...?"
+  "en": "Dunois... Just who are you...?",
+  "text": "Dunois... Just who are you...?"
  },
  {
   "id": "ov17:003cb8",

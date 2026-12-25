@@ -457,7 +457,7 @@
   "jp": "はい……！",
   "page": 35,
   "speaker": "c24",
-  "en": "Yes...!"
+  "en": "Of course..."
  },
  {
   "id": "ov08:0017a0",
@@ -605,8 +605,8 @@
   "jp": "うう……しかたない、",
   "page": 47,
   "speaker": "c2",
-  "en": "Ohh... Oh, well. I'll go somewhere else...",
-  "text": "Ohh... Oh, well. I'll go somewhere else..."
+  "en": "Ugh... Oh well. I'll go somewhere else...",
+  "text": "Ugh... Oh well. I'll go somewhere else..."
  },
  {
   "id": "ov08:001954",
@@ -991,14 +991,14 @@
   "page": 76,
   "speaker": "c2",
   "en": "Could that have been... Okay, I'll try",
-  "text": "Could that have been... Okay, I'll try calling out loud."
+  "text": "Could that have been... Okay, I'll try calling out."
  },
  {
   "id": "ov08:001e48",
   "jp": "よし、大声で呼んでみよう。",
   "page": 76,
   "speaker": "c2",
-  "en": "calling out loud."
+  "en": "calling out."
  },
  {
   "id": "ov08:001e64",
@@ -1112,7 +1112,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "はい……サジータさんの姿が",
-  "en": "so I tried calling out to you."
+  "en": "so I thought I'd call out to you."
  },
  {
   "id": "ov08:001fac",
@@ -1320,7 +1320,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "見えたから、呼んでみました。",
-  "en": "No... I saw you here, Ratchet-san,"
+  "en": "Oh, I saw you here, Ratchet-san,"
  },
  {
   "id": "ov08:002238",
@@ -1398,7 +1398,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "見えたから、呼んでみました。",
-  "en": "No... I saw you here, Plum-san,"
+  "en": "Oh, I saw you here, Plum-san,"
  },
  {
   "id": "ov08:00233c",
@@ -1482,7 +1482,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "見えたから、呼んでみたんだ。",
-  "en": "No... I just saw you there, Anri-kun,"
+  "en": "Oh, I just saw you there, Anri-kun,"
  },
  {
   "id": "ov08:002450",

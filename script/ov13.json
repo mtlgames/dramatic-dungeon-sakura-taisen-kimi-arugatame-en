@@ -1863,8 +1863,8 @@
   "jp": "ふふふ……さあ、",
   "page": 175,
   "speaker": "c30",
-  "en": "Hehehe... Now, let us go back to the",
-  "text": "Hehehe... Now, let us go back to the Imperial Theater."
+  "en": "Hehehe... Now, let's go back to the",
+  "text": "Hehehe... Now, let's go back to the Imperial Theater."
  },
  {
   "id": "ov13:003c1c",
@@ -1893,15 +1893,15 @@
   "jp": "うーん、たしかに……",
   "page": 177,
   "speaker": "c1",
-  "en": "Hmm, now that you mention it... It felt",
-  "text": "Hmm, now that you mention it... It felt like someone I'd seen before."
+  "en": "Hmm, now that you mention it... I feel",
+  "text": "Hmm, now that you mention it... I feel like I've seen them before."
  },
  {
   "id": "ov13:003c84",
   "jp": "どこかで見た感じだったな。",
   "page": 177,
   "speaker": "c1",
-  "en": "like someone I'd seen before."
+  "en": "like I've seen them before."
  },
  {
   "id": "ov13:003ca0",
@@ -2259,15 +2259,15 @@
   "jp": "さっき拾ったあの指輪……",
   "page": 212,
   "speaker": "c35",
-  "en": "That ring we picked up earlier... It's",
-  "text": "That ring we picked up earlier... It's yours, Tiger, honey."
+  "en": "That ring we picked up earlier... It's all",
+  "text": "That ring we picked up earlier... It's all yooours, Tiger."
  },
  {
   "id": "ov13:0040e4",
   "jp": "タイガーにあげるわねん。",
   "page": 212,
   "speaker": "c35",
-  "en": "yours, Tiger, honey."
+  "en": "yooours, Tiger."
  },
  {
   "id": "ov13:004100",
@@ -2275,14 +2275,14 @@
   "page": 213,
   "speaker": "c35",
   "en": "I'm sure it'll come in handy, Tiger.",
-  "text": "I'm sure it'll come in handy, Tiger. Treasure it, honeyyy!"
+  "text": "I'm sure it'll come in handy, Tiger. Treasure iiit!"
  },
  {
   "id": "ov13:004120",
   "jp": "大切にしてね～ん！",
   "page": 213,
   "speaker": "c35",
-  "en": "Treasure it, honeyyy!"
+  "en": "Treasure iiit!"
  },
  {
   "id": "ov13:004134",
@@ -2304,8 +2304,8 @@
   "jp": "これは、花札って言って",
   "page": 217,
   "speaker": "c2",
-  "en": "These are called hanafuda. It's a",
-  "text": "These are called hanafuda. It's a Japanese card game."
+  "en": "That's called hanafuda. It's a",
+  "text": "That's called hanafuda. It's a Japanese card game."
  },
  {
   "id": "ov13:004180",

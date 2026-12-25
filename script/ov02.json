@@ -631,7 +631,7 @@
   "jp": "はい……！",
   "page": 51,
   "speaker": "c2",
-  "en": "Right...!"
+  "en": "Yes, ma'am...!"
  },
  {
   "id": "ov02:0026d8",
@@ -1143,7 +1143,7 @@
   "jp": "はい……わかりました。",
   "page": 97,
   "speaker": "c2",
-  "en": "Yes... I will."
+  "en": "Yes... I understand."
  },
  {
   "id": "ov02:002d40",
@@ -1203,14 +1203,14 @@
   "page": 102,
   "speaker": "c24",
   "en": "They were like... the eyes of a young",
-  "text": "They were like... the eyes of a young man suffering from love."
+  "text": "They were like... the eyes of a young man troubled by love."
  },
  {
   "id": "ov02:002e10",
   "jp": "ような……そんな目でしたね。",
   "page": 102,
   "speaker": "c24",
-  "en": "man suffering from love."
+  "en": "man troubled by love."
  },
  {
   "id": "ov02:002e30",
@@ -1444,7 +1444,7 @@
   "jp": "九条昴……参る！",
   "page": 121,
   "speaker": "c25",
-  "en": "Subaru Kujo... I shall go!"
+  "en": "Subaru Kujo... stepping forth!"
  },
  {
   "id": "ov02:00315c",
@@ -1675,29 +1675,29 @@
   "jp": "おのれを信じる者にこそ、",
   "page": 141,
   "speaker": "c25",
-  "en": "Victory comes to those who believe in",
-  "text": "Victory comes to those who believe in themselves... So Subaru thinks."
+  "en": "Victory comes only to those who",
+  "text": "Victory comes only to those who believe in themselves..."
  },
  {
   "id": "ov02:003460",
   "jp": "勝利はおとずれるのだ……と。",
   "page": 141,
   "speaker": "c25",
-  "en": "themselves... So Subaru thinks."
+  "en": "believe in themselves..."
  },
  {
   "id": "ov02:003480",
   "jp": "そうだな……",
   "page": 142,
   "speaker": "c1",
-  "en": "That's true..."
+  "en": "Let's see..."
  },
  {
   "id": "ov02:003490",
   "jp": "そうですね……",
   "page": 143,
   "speaker": "c2",
-  "en": "That's true..."
+  "en": "Um, let's see..."
  },
  {
   "id": "ov02:0034a0",
@@ -2344,14 +2344,14 @@
   "page": 205,
   "speaker": "c35",
   "en": "You go through Central Park to the",
-  "text": "You go through Central Park to the Master's private residence, honey."
+  "text": "You go through Central Park to the boss's private residence, honey."
  },
  {
   "id": "ov02:003cb8",
   "jp": "マスターの私邸に行くのよん。",
   "page": 205,
   "speaker": "c35",
-  "en": "Master's private residence, honey."
+  "en": "boss's private residence, honey."
  },
  {
   "id": "ov02:003cd8",
@@ -2396,14 +2396,14 @@
   "page": 209,
   "speaker": "c35",
   "en": "They say the mayor has it, and he ran",
-  "text": "They say the mayor has it, and he ran for cover in the Skyscraper Tower."
+  "text": "They say the mayor has it, and he ran for cover in Skyscraper Tower."
  },
  {
   "id": "ov02:003d80",
   "jp": "市長さんが持ってるそうよん。",
   "page": 209,
   "speaker": "c35",
-  "en": "for cover in the Skyscraper Tower."
+  "en": "for cover in Skyscraper Tower."
  },
  {
   "id": "ov02:003da0",
@@ -2425,15 +2425,15 @@
   "jp": "聞いたわよ、ルーブルの魔物は",
   "page": 212,
   "speaker": "c35",
-  "en": "I heard all about it. That monster in",
-  "text": "I heard all about it. That monster in the Louvre was a real handful, huh?"
+  "en": "I heard all about it. The monsters in",
+  "text": "I heard all about it. The monsters in the Louvre were a handful, huh?"
  },
  {
   "id": "ov02:003dfc",
   "jp": "かなり手強かったんでしょ？",
   "page": 212,
   "speaker": "c35",
-  "en": "the Louvre was a real handful, huh?"
+  "en": "the Louvre were a handful, huh?"
  },
  {
   "id": "ov02:003e18",
@@ -2484,7 +2484,8 @@
   "jp": "魔物もかなり強かったそうよ。",
   "page": 215,
   "speaker": "c1",
-  "en": "the monster was awfully strong, too."
+  "en": "the monsters were awfully strong,[n]too.",
+  "text": "the monsters were awfully strong, too."
  },
  {
   "id": "ov02:003ee4",
@@ -2854,8 +2855,8 @@
   "jp": "にゃうんっ、ステキですねぇ。",
   "page": 257,
   "speaker": "c36",
-  "en": "Ooh, that's wonderful! I'm so jealous...",
-  "text": "Ooh, that's wonderful! I'm so jealous..."
+  "en": "Meow, how wonderful! I'm so jealous...",
+  "text": "Meow, how wonderful! I'm so jealous..."
  },
  {
   "id": "ov02:004418",
@@ -2893,15 +2894,15 @@
   "jp": "えーっ、大河さんだけずるい!!",
   "page": 260,
   "speaker": "c36",
-  "en": "Whaaat!? Only you, Taiga-san? No fair!!",
-  "text": "Whaaat!? Only you, Taiga-san? No fair!! I want to go, too!"
+  "en": "Whaaat!? That's so unfair, Taiga-san!! I",
+  "text": "Whaaat!? That's so unfair, Taiga-san!! I want to go, too!"
  },
  {
   "id": "ov02:0044a0",
   "jp": "わたしも行ってみたいです！",
   "page": 260,
   "speaker": "c36",
-  "en": "I want to go, too!"
+  "en": "want to go, too!"
  },
  {
   "id": "ov02:0044bc",
@@ -2990,6 +2991,6 @@
   "jp": "そ、そんな……",
   "page": 268,
   "speaker": "c2",
-  "en": "Th-That's not fair..."
+  "en": "C-Come on..."
  }
 ]

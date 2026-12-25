@@ -191,15 +191,15 @@
   "jp": "ビレッジの先に、うまーい",
   "page": 14,
   "speaker": "c23",
-  "en": "Past the Village, there's a place with",
-  "text": "Past the Village, there's a place with yuuummy food, they say!"
+  "en": "Rika heard a place past the Village",
+  "text": "Rika heard a place past the Village has suuuper tasty food!"
  },
  {
   "id": "ov07:00192c",
   "jp": "ゴハンの店があるらしいぞ！",
   "page": 14,
   "speaker": "c23",
-  "en": "yuuummy food, they say!"
+  "en": "has suuuper tasty food!"
  },
  {
   "id": "ov07:001948",
@@ -251,8 +251,8 @@
   "jp": "そうか……？",
   "page": 20,
   "speaker": "c23",
-  "en": "Yeah...? Then Rika's off!",
-  "text": "Yeah...? Then Rika's off!"
+  "en": "Really...? Then Rika's off!",
+  "text": "Really...? Then Rika's off!"
  },
  {
   "id": "ov07:0019dc",
@@ -1302,15 +1302,15 @@
   "jp": "（ダイアナさん……",
   "page": 107,
   "speaker": "c2",
-  "en": "(Diana-san... What rotten luck for",
-  "text": "(Diana-san... What rotten luck for you...)"
+  "en": "(Diana-san... That really is bad luck...)",
+  "text": "(Diana-san... That really is bad luck...)"
  },
  {
   "id": "ov07:002720",
   "jp": "　それは、災難でしたね……）",
   "page": 107,
   "speaker": "c2",
-  "en": "you...)"
+  "en": " "
  },
  {
   "id": "ov07:002740",

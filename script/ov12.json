@@ -221,15 +221,15 @@
   "jp": "様々な封紙を集めなくては",
   "page": 16,
   "speaker": "c20",
-  "en": "...and I must gather many different",
-  "text": "...and I must gather many different kinds of Seals."
+  "en": "...and gather many different kinds of",
+  "text": "...and gather many different kinds of Seals."
  },
  {
   "id": "ov12:0016b0",
   "jp": "ならないのです。",
   "page": 16,
   "speaker": "c20",
-  "en": "kinds of Seals."
+  "en": "Seals."
  },
  {
   "id": "ov12:0016c4",
@@ -384,15 +384,15 @@
   "jp": "やっぱり、自分の部屋が。",
   "page": 31,
   "speaker": "c1",
-  "en": "I knew it. My own room... It really is the",
-  "text": "I knew it. My own room... It really is the most relaxing."
+  "en": "Sure enough, my own room really is",
+  "text": "Sure enough, my own room really is the most relaxing..."
  },
  {
   "id": "ov12:0018c0",
   "jp": "一番おちつくなあ……",
   "page": 31,
   "speaker": "c1",
-  "en": "most relaxing."
+  "en": "the most relaxing..."
  },
  {
   "id": "ov12:0018d8",
@@ -504,15 +504,15 @@
   "jp": "まちがえちゃったみたいで……",
   "page": 40,
   "speaker": "c139",
-  "en": "But there must have been a mix-up...",
-  "text": "But there must have been a mix-up... There was other medicine inside."
+  "en": "I must have made a mistake... There",
+  "text": "I must have made a mistake... There was a different medicine inside."
  },
  {
   "id": "ov12:001a5c",
   "jp": "別の薬が入ってたんです。",
   "page": 40,
   "speaker": "c139",
-  "en": "There was other medicine inside."
+  "en": "was a different medicine inside."
  },
  {
   "id": "ov12:001a78",
@@ -916,15 +916,15 @@
   "jp": "教会だ……問題なさそうだな。",
   "page": 74,
   "speaker": "c1",
-  "en": "The church... No problems here. Let's",
-  "text": "The church... No problems here. Let's go somewhere else..."
+  "en": "The church... No problems here. I'll go",
+  "text": "The church... No problems here. I'll go somewhere else..."
  },
  {
   "id": "ov12:001fa8",
   "jp": "他の場所に行こう……",
   "page": 74,
   "speaker": "c1",
-  "en": "go somewhere else..."
+  "en": "somewhere else..."
  },
  {
   "id": "ov12:001fc0",
@@ -1162,15 +1162,15 @@
   "jp": "これは……",
   "page": 92,
   "speaker": "c1",
-  "en": "This is... Why, it's one of Kohran's",
-  "text": "This is... Why, it's one of Kohran's inventions."
+  "en": "This is... Isn't it one of Kohran's",
+  "text": "This is... Isn't it one of Kohran's inventions?"
  },
  {
   "id": "ov12:00228c",
   "jp": "紅蘭の発明品じゃないか。",
   "page": 92,
   "speaker": "c1",
-  "en": "inventions."
+  "en": "inventions?"
  },
  {
   "id": "ov12:0022a8",
@@ -1275,7 +1275,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "さて……",
-  "en": "Let's try going somewhere else."
+  "en": "I'll try going somewhere else."
  },
  {
   "id": "ov12:0023f0",
@@ -1291,15 +1291,15 @@
   "jp": "ん……？　いまシャノワールに",
   "page": 108,
   "speaker": "c1",
-  "en": "Hm...? Who was that just now, going",
-  "text": "Hm...? Who was that just now, going into Chattes Noires...?"
+  "en": "Hm...? Someone just went into Chattes",
+  "text": "Hm...? Someone just went into Chattes Noires..."
  },
  {
   "id": "ov12:002428",
   "jp": "入っていったのは……",
   "page": 108,
   "speaker": "c1",
-  "en": "into Chattes Noires...?"
+  "en": "Noires..."
  },
  {
   "id": "ov12:002440",
@@ -1700,8 +1700,8 @@
   "jp": "ああ、わかったよ。",
   "page": 138,
   "speaker": "c1",
-  "en": "All right, I will. Well, shall we go inside?",
-  "text": "All right, I will. Well, shall we go inside?"
+  "en": "All right, I will. Well, let's head inside.",
+  "text": "All right, I will. Well, let's head inside."
  },
  {
   "id": "ov12:002964",

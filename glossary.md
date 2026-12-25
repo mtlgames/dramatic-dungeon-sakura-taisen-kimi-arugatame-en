@@ -234,4 +234,7 @@ Item, monster and skill names live in `script/arm9.json`; `batches.py split` cop
 | おにぎり | rice ball | |  | |
 
 ## Decisions from earlier batches
+- Noko the ferret (きゅー) squeaks: "Squeak...", "Squeeeak!!". 魔操機兵 is "demon armor", ランブリング・ホイール "Rambling Wheel".
+- 当たって砕けろ jokes in episode 5 keep the pair "go for broke" / "end up broken". ヒューヒュー is "Woo-woo".
+- Yoneda, Kanna and Lobelia-type rough talk keeps its dropped letters ("ain't", "outta"): not an error.
 - Special attack names stay in romaji (Hepburn, no macrons), as shouted by the cast.

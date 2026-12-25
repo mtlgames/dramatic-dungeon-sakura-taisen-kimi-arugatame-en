@@ -146,15 +146,15 @@
   "jp": "はうっ、氷に足をはさまれて",
   "page": 16,
   "speaker": "c21",
-  "en": "Owie... My foot's caught in the ice, and",
-  "text": "Owie... My foot's caught in the ice, and I can't get it out..."
+  "en": "Ow... My foot's caught in the ice, and I",
+  "text": "Ow... My foot's caught in the ice, and I can't get it out..."
  },
  {
   "id": "ov30:001df4",
   "jp": "抜けなくなっちゃった……",
   "page": 16,
   "speaker": "c21",
-  "en": "I can't get it out..."
+  "en": "can't get it out..."
  },
  {
   "id": "ov30:001e10",
@@ -170,8 +170,8 @@
   "jp": "ああ……心配するなよ。",
   "page": 19,
   "speaker": "c22",
-  "en": "Yeah... Look, don't worry. The ice just",
-  "text": "Yeah... Look, don't worry. The ice just caught my foot, that's all."
+  "en": "Yeah... Don't worry. The ice just",
+  "text": "Yeah... Don't worry. The ice just caught my foot, that's all."
  },
  {
   "id": "ov30:001e3c",
@@ -257,22 +257,22 @@
   "jp": "くそっ……こうなったら",
   "page": 29,
   "speaker": "c2",
-  "en": "Blast it... Now there's nothing for it",
-  "text": "Blast it... Now there's nothing for it but to break the ice!"
+  "en": "Darn it... I've got no choice but to",
+  "text": "Darn it... I've got no choice but to break the ice!"
  },
  {
   "id": "ov30:001f44",
   "jp": "氷をくだくしかない！",
   "page": 29,
   "speaker": "c2",
-  "en": "but to break the ice!"
+  "en": "break the ice!"
  },
  {
   "id": "ov30:001f5c",
   "jp": "くそっ！",
   "page": 30,
   "speaker": "c2",
-  "en": "Blast it!"
+  "en": "Darn it!"
  },
  {
   "id": "ov30:001f68",
@@ -723,14 +723,14 @@
   "page": 68,
   "speaker": "c21",
   "en": "Sorry... I didn't want you to die,",
-  "text": "Sorry... I didn't want you to die, Shinjiro, so I told a fib..."
+  "text": "Sorry... I didn't want you to die, Shinjiro, so I lied..."
  },
  {
   "id": "ov30:0025bc",
   "jp": "なくて、ウソついちゃった……",
   "page": 68,
   "speaker": "c21",
-  "en": "Shinjiro, so I told a fib..."
+  "en": "Shinjiro, so I lied..."
  },
  {
   "id": "ov30:0025dc",
@@ -778,7 +778,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": "Gemini and I..."
+  "en": "You and I, Gemini..."
  },
  {
   "id": "ov30:00267c",
@@ -849,7 +849,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": "Sagitta-san and I..."
+  "en": "You and I, Sagitta-san..."
  },
  {
   "id": "ov30:002744",
@@ -885,7 +885,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": "Rika and I..."
+  "en": "You and I, Rika..."
  },
  {
   "id": "ov30:00278c",
@@ -918,7 +918,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": "Diana-san and I..."
+  "en": "You and I, Diana-san..."
  },
  {
   "id": "ov30:0027f0",
@@ -958,7 +958,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": "Subaru-san and I..."
+  "en": "You and I, Subaru-san..."
  },
  {
   "id": "ov30:0024f4",
@@ -1249,7 +1249,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": "want to go on living with Gemini."
+  "en": "want to go on living with you, Gemini."
  },
  {
   "id": "ov30:00254c",
@@ -1267,7 +1267,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": "want to go on living with Sagitta-san."
+  "en": "want to live on with you, Sagitta-san."
  },
  {
   "id": "ov30:002bcc",
@@ -1276,7 +1276,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": "want to go on living with Rika."
+  "en": "want to go on living with you, Rika."
  },
  {
   "id": "ov30:002be4",
@@ -1285,7 +1285,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": "want to go on living with Diana-san."
+  "en": "want to live on with you, Diana-san."
  },
  {
   "id": "ov30:002c00",
@@ -1294,7 +1294,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": "want to go on living with Subaru-san."
+  "en": "want to live on with you, Subaru-san."
  },
  {
   "id": "ov30:002c14",
@@ -1315,8 +1315,8 @@
   "jp": "ぼくが、ひとりで……",
   "page": 198,
   "speaker": "c2",
-  "en": "If I went back up to the surface... all",
-  "text": "If I went back up to the surface... all alone..."
+  "en": "If I go back up to the surface... all",
+  "text": "If I go back up to the surface... all alone..."
  },
  {
   "id": "ov30:002c48",
@@ -1623,7 +1623,7 @@
   "speaker": "c21",
   "row": 1,
   "with": "絶対、生きて一緒に帰るよ！",
-  "en": "Me too, Shinjiro..."
+  "en": "I'm going home with you too, Shinjiro..."
  },
  {
   "id": "ov30:002fa4",
@@ -1632,7 +1632,7 @@
   "speaker": "c21",
   "row": 2,
   "with": "ボクも、新次郎と……",
-  "en": "We're going home alive, together!"
+  "en": "Alive, together... no matter what!"
  },
  {
   "id": "ov30:002fc0",
@@ -1656,22 +1656,22 @@
   "speaker": "c22",
   "row": 1,
   "with": "絶対、生きて一緒に帰るよ！",
-  "en": "Same here, Shinjiro..."
+  "en": "I'm coming home with you too, Shinjiro..."
  },
  {
   "id": "ov30:002ffc",
   "jp": "はい……絶対ですよ。",
   "page": 257,
   "speaker": "c2",
-  "en": "Yes... That's a promise. Now, let's be",
-  "text": "Yes... That's a promise. Now, let's be on our way!"
+  "en": "Yes... That's a promise. Now, let's go!",
+  "text": "Yes... That's a promise. Now, let's go!"
  },
  {
   "id": "ov30:003014",
   "jp": "さあ、行きましょう！",
   "page": 257,
   "speaker": "c2",
-  "en": "on our way!"
+  "en": " "
  },
  {
   "id": "ov30:00302c",
@@ -1708,8 +1708,8 @@
   "jp": "昴は決意した。",
   "page": 262,
   "speaker": "c25",
-  "en": "Subaru resolved: to go home alive,",
-  "text": "Subaru resolved: to go home alive, together with Taiga."
+  "en": "Subaru resolved: I will go home alive,",
+  "text": "Subaru resolved: I will go home alive, together with Taiga."
  },
  {
   "id": "ov30:0030ac",

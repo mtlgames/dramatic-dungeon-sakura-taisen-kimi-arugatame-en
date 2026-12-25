@@ -225,15 +225,15 @@
   "jp": "わかった、一緒に行こう。",
   "page": 18,
   "speaker": "c1",
-  "en": "All right, let's go together. We move",
-  "text": "All right, let's go together. We move out to the Champs-Elysees."
+  "en": "All right, let's go together. Moving",
+  "text": "All right, let's go together. Moving out to the Champs-Elysees!"
  },
  {
   "id": "ov11:001430",
   "jp": "シャンゼリゼに出撃だ。",
   "page": 18,
   "speaker": "c1",
-  "en": "out to the Champs-Elysees."
+  "en": "out to the Champs-Elysees!"
  },
  {
   "id": "ov11:001448",
@@ -643,8 +643,8 @@
   "jp": "まあ、そんな……",
   "page": 51,
   "speaker": "c20",
-  "en": "Oh, dear... You make me blush... Oh,",
-  "text": "Oh, dear... You make me blush... Oh, my..."
+  "en": "Goodness... How embarrassing... Oh,",
+  "text": "Goodness... How embarrassing... Oh, my..."
  },
  {
   "id": "ov11:0019a4",
@@ -732,7 +732,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "はい……",
-  "en": "You look well yourself, Ambassador."
+  "en": "You're looking well, Ambassador."
  },
  {
   "id": "ov11:001a9c",
@@ -1014,15 +1014,15 @@
   "jp": "ハハハ……そうかな？",
   "page": 80,
   "speaker": "c1",
-  "en": "Hahaha... You think so? Well, maybe",
-  "text": "Hahaha... You think so? Well, maybe another time."
+  "en": "Hahaha... You think so? Sure, next",
+  "text": "Hahaha... You think so? Sure, next time then."
  },
  {
   "id": "ov11:001e38",
   "jp": "じゃあ、また今度ね。",
   "page": 80,
   "speaker": "c1",
-  "en": "another time."
+  "en": "time then."
  },
  {
   "id": "ov11:001e50",
@@ -1083,8 +1083,8 @@
   "jp": "ん……？　あの後ろ姿は、",
   "page": 85,
   "speaker": "c1",
-  "en": "Hm...? That silhouette... Could it be...?",
-  "text": "Hm...? That silhouette... Could it be...?"
+  "en": "Hm...? That figure... Could it be...?",
+  "text": "Hm...? That figure... Could it be...?"
  },
  {
   "id": "ov11:001f0c",
@@ -1514,14 +1514,14 @@
   "page": 116,
   "speaker": "c34",
   "en": "Well, I'm in the middle of my shopping,",
-  "text": "Well, I'm in the middle of my shopping, so bye for nowww!"
+  "text": "Well, I'm in the middle of my shopping, so bye for nooow!"
  },
  {
   "id": "ov11:002490",
   "jp": "失礼しますぅ！",
   "page": 116,
   "speaker": "c34",
-  "en": "so bye for nowww!"
+  "en": "so bye for nooow!"
  },
  {
   "id": "ov11:0024a0",

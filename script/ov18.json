@@ -673,15 +673,15 @@
   "jp": "そう……？",
   "page": 55,
   "speaker": "c21",
-  "en": "Really...? Heehee... You're making me",
-  "text": "Really...? Heehee... You're making me blush."
+  "en": "Really...? Heehee... Thanks for the",
+  "text": "Really...? Heehee... Thanks for the compliment!"
  },
  {
   "id": "ov18:003700",
   "jp": "えへへ……ほめられちゃった。",
   "page": 55,
   "speaker": "c21",
-  "en": "blush."
+  "en": "compliment!"
  },
  {
   "id": "ov18:003720",
@@ -1046,14 +1046,14 @@
   "page": 84,
   "speaker": "c21",
   "en": "\"My legs... I can't go on... Shinjiro,",
-  "text": "\"My legs... I can't go on... Shinjiro, leave me here...\""
+  "text": "\"My legs... I can't go on... Shinjiro, leave me behind...\""
  },
  {
   "id": "ov18:003b70",
   "jp": "新次郎、私を置いて行って……",
   "page": 84,
   "speaker": "c21",
-  "en": "leave me here...\""
+  "en": "leave me behind...\""
  },
  {
   "id": "ov18:003b90",
@@ -1651,7 +1651,7 @@
   "jp": "そうだ！",
   "page": 132,
   "speaker": "c23",
-  "en": "Rika knows!"
+  "en": "Rika's got an idea!"
  },
  {
   "id": "ov18:0042a4",
@@ -2255,8 +2255,8 @@
   "jp": "すごいぞっ、ダイアナ！",
   "page": 196,
   "speaker": "c23",
-  "en": "Wow, Diana! Rika praises you!!",
-  "text": "Wow, Diana! Rika praises you!!"
+  "en": "Awesome, Diana! Rika approves!!",
+  "text": "Awesome, Diana! Rika approves!!"
  },
  {
   "id": "ov18:004a4c",

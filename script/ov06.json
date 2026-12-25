@@ -335,15 +335,15 @@
   "jp": "よし、今日も鍛錬室で",
   "page": 31,
   "speaker": "c1",
-  "en": "All right, I'll do some training in the",
-  "text": "All right, I'll do some training in the training room today too."
+  "en": "All right, I'll work out in the training",
+  "text": "All right, I'll work out in the training room today too."
  },
  {
   "id": "ov06:0017a8",
   "jp": "トレーニングしていくか。",
   "page": 31,
   "speaker": "c1",
-  "en": "training room today too."
+  "en": "room today too."
  },
  {
   "id": "ov06:0017c4",
@@ -596,8 +596,8 @@
   "jp": "……はっ！",
   "page": 52,
   "speaker": "c10",
-  "en": "...Ah! There...!!",
-  "text": "...Ah! There...!!"
+  "en": "...Ah! Right there...!!",
+  "text": "...Ah! Right there...!!"
  },
  {
   "id": "ov06:001ae8",
@@ -716,8 +716,8 @@
   "jp": "（紅蘭……",
   "page": 60,
   "speaker": "c1",
-  "en": "(Kohran... Can't she see me over",
-  "text": "(Kohran... Can't she see me over here?)"
+  "en": "(Kohran... Can't you see me over",
+  "text": "(Kohran... Can't you see me over here?)"
  },
  {
   "id": "ov06:001c28",
@@ -993,15 +993,15 @@
   "jp": "い……いかん！",
   "page": 79,
   "speaker": "c1",
-  "en": "Oh, no! I'd better run before they",
-  "text": "Oh, no! I'd better run before they spot me...!!"
+  "en": "Oh, no! I'd better run before I'm",
+  "text": "Oh, no! I'd better run before I'm spotted...!!"
  },
  {
   "id": "ov06:001fd0",
   "jp": "見つかる前に逃げるぞ……!!",
   "page": 79,
   "speaker": "c1",
-  "en": "spot me...!!"
+  "en": "spotted...!!"
  },
  {
   "id": "ov06:001914",
@@ -1438,8 +1438,8 @@
   "jp": "もう、いいから。",
   "page": 118,
   "speaker": "c15",
-  "en": "That's enough. Bye.",
-  "text": "That's enough. Bye."
+  "en": "Never mind. Bye.",
+  "text": "Never mind. Bye."
  },
  {
   "id": "ov06:0024fc",

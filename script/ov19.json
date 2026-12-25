@@ -329,14 +329,14 @@
   "page": 27,
   "speaker": "c26",
   "en": "is very likely the same phenomenon",
-  "text": "is very likely the same phenomenon that's happening in Tokyo, I think."
+  "text": "is very likely the same phenomenon happening in Tokyo."
  },
  {
   "id": "ov19:0035c0",
   "jp": "同じ可能性が高いと思うの。",
   "page": 27,
   "speaker": "c26",
-  "en": "that's happening in Tokyo, I think."
+  "en": "happening in Tokyo."
  },
  {
   "id": "ov19:0035dc",
@@ -448,8 +448,8 @@
   "jp": "一郎叔父がやられるなんて……",
   "page": 35,
   "speaker": "c2",
-  "en": "To think Uncle Ichiro could lose... Who",
-  "text": "To think Uncle Ichiro could lose... Who is that swordswoman!?"
+  "en": "Someone took down Uncle Ichiro... Who",
+  "text": "Someone took down Uncle Ichiro... Who is that swordswoman!?"
  },
  {
   "id": "ov19:003774",
@@ -815,14 +815,14 @@
   "page": 66,
   "speaker": "c2",
   "en": "YES WAY!",
-  "text": "YES WAY![n]Let's go, Sagitta-san."
+  "text": "YES WAY![n]Let's roll, Sagitta-san."
  },
  {
   "id": "ov19:003c60",
   "jp": "行こう、サジータさん。",
   "page": 66,
   "speaker": "c2",
-  "en": "Let's go, Sagitta-san."
+  "en": "Let's roll, Sagitta-san."
  },
  {
   "id": "ov19:003c78",
@@ -910,14 +910,14 @@
   "page": 71,
   "speaker": "c2",
   "en": "NO WAY!",
-  "text": "NO WAY![n]Never, ever!!"
+  "text": "NO WAY![n]Like, never, ever!!"
  },
  {
   "id": "ov19:003d6c",
   "jp": "ぜったい、いやっ!!",
   "page": 71,
   "speaker": "c2",
-  "en": "Never, ever!!"
+  "en": "Like, never, ever!!"
  },
  {
   "id": "ov19:003d80",
@@ -1341,14 +1341,14 @@
   "page": 113,
   "speaker": "c22",
   "en": "Well, knowing Subaru, we're bound to",
-  "text": "Well, knowing Subaru, we're bound to run into each other somewhere."
+  "text": "Well, knowing Subaru, we're bound to cross paths somewhere."
  },
  {
   "id": "ov19:004298",
   "jp": "どっかで出くわすだろうよ。",
   "page": 113,
   "speaker": "c22",
-  "en": "run into each other somewhere."
+  "en": "cross paths somewhere."
  },
  {
   "id": "ov19:0042b4",
@@ -1370,7 +1370,7 @@
   "jp": "はい！",
   "page": 115,
   "speaker": "c2",
-  "en": "Right!"
+  "en": "Yes, sir!"
  },
  {
   "id": "ov19:0042f8",
@@ -1587,8 +1587,8 @@
   "jp": "大丈夫です！　昔は母さんに",
   "page": 134,
   "speaker": "c2",
-  "en": "I'll be fine! Mother used to drill me",
-  "text": "I'll be fine! Mother used to drill me hard every day!"
+  "en": "I'll be fine! Mother used to train me",
+  "text": "I'll be fine! Mother used to train me hard every day!"
  },
  {
   "id": "ov19:0045b8",

@@ -5,7 +5,7 @@
   "page": 1,
   "row": 1,
   "with": "揺れは収まったようだな……",
-  "en": "...Somehow or other,"
+  "en": "...Somehow,"
  },
  {
   "id": "ov27:001850",
@@ -128,8 +128,8 @@
   "jp": "大神はん……",
   "page": 16,
   "speaker": "c13",
-  "en": "Ogami-han... Where in blazes... are we?",
-  "text": "Ogami-han... Where in blazes... are we?"
+  "en": "Ogami-han... Where... are we?",
+  "text": "Ogami-han... Where... are we?"
  },
  {
   "id": "ov27:001974",
@@ -564,7 +564,7 @@
   "jp": "ええ……！",
   "page": 65,
   "speaker": "c9",
-  "en": "Of course...!"
+  "en": "Yes...!"
  },
  {
   "id": "ov27:001e4c",
@@ -1086,7 +1086,7 @@
   "speaker": "c29",
   "row": 2,
   "with": "どこかに出口がないか、",
-  "en": "Let's try and look for it."
+  "en": "Let's look for one."
  },
  {
   "id": "ov27:00246c",
@@ -1109,7 +1109,7 @@
   "speaker": "c30",
   "row": 2,
   "with": "そんな……",
-  "en": "Can't we get out anymore?"
+  "en": "Can't we get out at all?"
  },
  {
   "id": "ov27:0024b4",
@@ -1222,8 +1222,8 @@
   "jp": "大神さん……どうにかして",
   "page": 189,
   "speaker": "c33",
-  "en": "Ogami-san... Is there no way for us to",
-  "text": "Ogami-san... Is there no way for us to get outside?"
+  "en": "Ogami-san... Is there any way we can",
+  "text": "Ogami-san... Is there any way we can get outside?"
  },
  {
   "id": "ov27:002624",
@@ -1237,7 +1237,7 @@
   "jp": "そうだな……",
   "page": 190,
   "speaker": "c1",
-  "en": "That's true..."
+  "en": "Let's see..."
  },
  {
   "id": "ov27:002650",
@@ -1288,7 +1288,7 @@
   "jp": "はぁい……！",
   "page": 200,
   "speaker": "c34",
-  "en": "All right...!"
+  "en": "Yesss...!"
  },
  {
   "id": "ov27:0026ec",
@@ -1297,7 +1297,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "氷河が割れて……",
-  "en": "and now we're trapped, aren't we?"
+  "en": "and now we're trapped..."
  },
  {
   "id": "ov27:002704",

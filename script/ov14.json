@@ -1004,15 +1004,15 @@
   "jp": "ああ、突然出てきたと思うたら",
   "page": 85,
   "speaker": "c13",
-  "en": "Oh, y'mean the one who popped up",
-  "text": "Oh, y'mean the one who popped up outta nowhere, then up and vanished?"
+  "en": "Oh, you mean the one who popped up",
+  "text": "Oh, you mean the one who popped up out of nowhere and just vanished?"
  },
  {
   "id": "ov14:004abc",
   "jp": "突然消えよったあの人やろ？",
   "page": 85,
   "speaker": "c13",
-  "en": "outta nowhere, then up and vanished?"
+  "en": "out of nowhere and just vanished?"
  },
  {
   "id": "ov14:004ad8",
@@ -1298,14 +1298,14 @@
   "page": 107,
   "speaker": "c29",
   "en": "We don't know if it's the cause, but",
-  "text": "We don't know if it's the cause, but around the earthquake..."
+  "text": "We don't know if it's the cause, but around the time of the quake..."
  },
  {
   "id": "ov14:004ee8",
   "jp": "地震の発生と前後して……",
   "page": 107,
   "speaker": "c29",
-  "en": "around the earthquake..."
+  "en": "around the time of the quake..."
  },
  {
   "id": "ov14:004f04",
@@ -2045,14 +2045,14 @@
   "page": 163,
   "speaker": "c1",
   "en": "\"In peace, do not forget war.\" I",
-  "text": "\"In peace, do not forget war.\" I remember your lessons, sir."
+  "text": "\"In peace, do not forget war.\" I remember your lessons, Commander."
  },
  {
   "id": "ov14:005928",
   "jp": "米田司令の教えは忘れません。",
   "page": 163,
   "speaker": "c1",
-  "en": "remember your lessons, sir."
+  "en": "remember your lessons, Commander."
  },
  {
   "id": "ov14:005948",
@@ -4012,14 +4012,14 @@
   "page": 314,
   "speaker": "c8",
   "en": "And yet she was betrayed and",
-  "text": "And yet she was betrayed and executed. That's how it goes, isn't it?"
+  "text": "And yet she was betrayed and executed. That's the story, isn't it...?"
  },
  {
   "id": "ov14:0072cc",
   "jp": "そういう話でしたね……",
   "page": 314,
   "speaker": "c8",
-  "en": "executed. That's how it goes, isn't it?"
+  "en": "executed. That's the story, isn't it...?"
  },
  {
   "id": "ov14:0072e4",

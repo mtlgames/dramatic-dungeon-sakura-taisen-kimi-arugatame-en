@@ -119,15 +119,15 @@
   "jp": "そう……しかたないわね。",
   "page": 10,
   "speaker": "c35",
-  "en": "I see... It can't be helped. See you",
-  "text": "I see... It can't be helped. See you later, then, Tiger."
+  "en": "Aw... Well, can't be helped. See you",
+  "text": "Aw... Well, can't be helped. See you later, Tiger."
  },
  {
   "id": "ov09:001860",
   "jp": "じゃあまたね、タイガー。",
   "page": 10,
   "speaker": "c35",
-  "en": "later, then, Tiger."
+  "en": "later, Tiger."
  },
  {
   "id": "ov09:00187c",
@@ -553,15 +553,15 @@
   "jp": "おおっ、しんじろー！",
   "page": 41,
   "speaker": "c23",
-  "en": "Ooh, Shinjiro! Are you shopping at",
-  "text": "Ooh, Shinjiro! Are you shopping at Maggie's?"
+  "en": "Hey, Shinjiro! Shopping at Maggie's?",
+  "text": "Hey, Shinjiro! Shopping at Maggie's?"
  },
  {
   "id": "ov09:001db0",
   "jp": "マギーの店で買い物か？",
   "page": 41,
   "speaker": "c23",
-  "en": "Maggie's?"
+  "en": " "
  },
  {
   "id": "ov09:001dc8",
@@ -583,15 +583,15 @@
   "jp": "そっかっ！　マギーの店の",
   "page": 43,
   "speaker": "c23",
-  "en": "Oh yeah! The hot cakes at Maggie's",
-  "text": "Oh yeah! The hot cakes at Maggie's are the best!!"
+  "en": "Gotcha! The hot cakes at Maggie's are",
+  "text": "Gotcha! The hot cakes at Maggie's are the best!!"
  },
  {
   "id": "ov09:001e14",
   "jp": "ホットケーキは最高だぞっ!!",
   "page": 43,
   "speaker": "c23",
-  "en": "are the best!!"
+  "en": "the best!!"
  },
  {
   "id": "ov09:001e30",
@@ -639,7 +639,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "いえ……ダイアナさんの姿が",
-  "en": "so I tried calling out to you."
+  "en": "so I thought I'd call out."
  },
  {
   "id": "ov09:001ed0",
@@ -700,8 +700,8 @@
   "jp": "フッ……君はあいかわらず",
   "page": 52,
   "speaker": "c25",
-  "en": "Hmph... You are as amusing a man as",
-  "text": "Hmph... You are as amusing a man as ever..."
+  "en": "Heh... You are as amusing a man as",
+  "text": "Heh... You are as amusing a man as ever..."
  },
  {
   "id": "ov09:001f7c",
@@ -1709,15 +1709,15 @@
   "jp": "%s殿、該当するものを",
   "page": 129,
   "speaker": "c126",
-  "en": "%s-dono, you don't seem to",
-  "text": "%s-dono, you don't seem to be carrying anything of the kind."
+  "en": "%s-dono, you do not seem to",
+  "text": "%s-dono, you do not seem to carry anything of the kind."
  },
  {
   "id": "ov09:002c88",
   "jp": "お持ちではないようですな。",
   "page": 129,
   "speaker": "c126",
-  "en": "be carrying anything of the kind."
+  "en": "carry anything of the kind."
  },
  {
   "id": "ov09:002ca4",

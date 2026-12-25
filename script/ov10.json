@@ -338,15 +338,15 @@
   "jp": "そ、そうですか……",
   "page": 31,
   "speaker": "c16",
-  "en": "O-Oh, I see... Then I'll save it for",
-  "text": "O-Oh, I see... Then I'll save it for another time!"
+  "en": "O-Oh, I see... Then I'll leave it for",
+  "text": "O-Oh, I see... Then I'll leave it for another time."
  },
  {
   "id": "ov10:001d7c",
   "jp": "じゃ、また今度にします。",
   "page": 31,
   "speaker": "c16",
-  "en": "another time!"
+  "en": "another time."
  },
  {
   "id": "ov10:001d98",
@@ -1197,8 +1197,8 @@
   "jp": "……はっ！",
   "page": 102,
   "speaker": "c17",
-  "en": "...Hah! You there! Who goes there...!?",
-  "text": "...Hah! You there! Who goes there...!?"
+  "en": "...Hah! Who goes there...!?",
+  "text": "...Hah! Who goes there...!?"
  },
  {
   "id": "ov10:002868",
@@ -1466,15 +1466,15 @@
   "jp": "い……いかん！",
   "page": 120,
   "speaker": "c1",
-  "en": "Oh, no! I'd better run before they",
-  "text": "Oh, no! I'd better run before they spot me...!!"
+  "en": "Oh, no! I'd better run before I'm",
+  "text": "Oh, no! I'd better run before I'm spotted...!!"
  },
  {
   "id": "ov10:002bb4",
   "jp": "見つかる前に逃げるぞ……!!",
   "page": 120,
   "speaker": "c1",
-  "en": "spot me...!!"
+  "en": "spotted...!!"
  },
  {
   "id": "ov10:002bd0",
@@ -1920,7 +1920,7 @@
   "jp": "よく来たな！",
   "page": 161,
   "speaker": "c124",
-  "en": "Good of you to come!"
+  "en": "Glad you dropped by!"
  },
  {
   "id": "ov10:003110",

@@ -315,15 +315,15 @@
   "jp": "あかん、氷に足をはさまれて",
   "page": 38,
   "speaker": "c13",
-  "en": "No good. The ice has got my foot, and",
-  "text": "No good. The ice has got my foot, and it won't come out for nothin'..."
+  "en": "No good. My foot's pinned in the ice,",
+  "text": "No good. My foot's pinned in the ice, and it won't budge..."
  },
  {
   "id": "ov28:002bd0",
   "jp": "抜けなくなってもうた……",
   "page": 38,
   "speaker": "c13",
-  "en": "it won't come out for nothin'..."
+  "en": "and it won't budge..."
  },
  {
   "id": "ov28:002bec",
@@ -748,15 +748,15 @@
   "jp": "アイリス、そんなの絶対いや！",
   "page": 86,
   "speaker": "c12",
-  "en": "Iris doesn't want that at all! At least",
-  "text": "Iris doesn't want that at all! At least you run away, Big Brother!"
+  "en": "Iris doesn't want that at all! You have",
+  "text": "Iris doesn't want that at all! You have to get away, Big Brother!"
  },
  {
   "id": "ov28:0030e0",
   "jp": "お兄ちゃんだけでも逃げて！",
   "page": 86,
   "speaker": "c12",
-  "en": "you run away, Big Brother!"
+  "en": "to get away, Big Brother!"
  },
  {
   "id": "ov28:0030fc",
@@ -814,7 +814,7 @@
   "speaker": "c13",
   "row": 2,
   "with": "いまここが崩れたら、",
-  "en": "we're both done for, y'see!"
+  "en": "we're both done for!"
  },
  {
   "id": "ov28:003184",
@@ -1116,15 +1116,15 @@
   "jp": "ですがそれでは、ふたりとも",
   "page": 121,
   "speaker": "c9",
-  "en": "But if you do not, we shall both of us",
-  "text": "But if you do not, we shall both of us perish."
+  "en": "But at this rate, we shall both perish.",
+  "text": "But at this rate, we shall both perish."
  },
  {
   "id": "ov28:003578",
   "jp": "死んでしまいますわ。",
   "page": 121,
   "speaker": "c9",
-  "en": "perish."
+  "en": " "
  },
  {
   "id": "ov28:003590",
@@ -1248,15 +1248,15 @@
   "jp": "でも、そうせえへんと、",
   "page": 157,
   "speaker": "c13",
-  "en": "But if you don't, we're both gonna die,",
-  "text": "But if you don't, we're both gonna die, y'see!"
+  "en": "But if you don't go, we'll both die!",
+  "text": "But if you don't go, we'll both die!"
  },
  {
   "id": "ov28:003700",
   "jp": "ふたりとも死んでまうで！",
   "page": 157,
   "speaker": "c13",
-  "en": "y'see!"
+  "en": " "
  },
  {
   "id": "ov28:00371c",
@@ -1814,8 +1814,7 @@
   "jp": "俺ひとりが地上にもどって……",
   "page": 316,
   "speaker": "c1",
-  "en": "If I went back up to the surface[n]alone...",
-  "text": "If I went back up to the surface alone..."
+  "en": "If I go back up to the surface alone..."
  },
  {
   "id": "ov28:003da8",
@@ -2076,14 +2075,14 @@
   "page": 376,
   "speaker": "c13",
   "en": "Thank you... really, thank you. That",
-  "text": "Thank you... really, thank you. That made me... so happy, y'see."
+  "text": "Thank you... really, thank you. That made me... so happy."
  },
  {
   "id": "ov28:0040a8",
   "jp": "ウチ……うれしかったで。",
   "page": 376,
   "speaker": "c13",
-  "en": "made me... so happy, y'see."
+  "en": "made me... so happy."
  },
  {
   "id": "ov28:0040c4",
@@ -2245,7 +2244,7 @@
   "speaker": "c9",
   "row": 2,
   "with": "私も、もちろん……",
-  "en": "will go home alive with you, Captain!"
+  "en": "I will go home alive with you, Captain!"
  },
  {
   "id": "ov28:004288",
@@ -2254,7 +2253,7 @@
   "speaker": "c10",
   "row": 1,
   "with": "隊長と生きて一緒に帰ります！",
-  "en": "I, too... Of course, I"
+  "en": "I, too... Of course,"
  },
  {
   "id": "ov28:00429c",

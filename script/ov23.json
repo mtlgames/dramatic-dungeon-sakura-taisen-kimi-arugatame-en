@@ -1075,8 +1075,8 @@
   "jp": "エリカたちにも探してもらう。",
   "page": 81,
   "speaker": "c122",
-  "en": "I'll have Erica and the others search,",
-  "text": "I'll have Erica and the others search, too. If we learn anything, I'll call."
+  "en": "I'll have Erica and Coquelicot search,",
+  "text": "I'll have Erica and Coquelicot search, too. If we learn anything, I'll call."
  },
  {
   "id": "ov23:004e6c",
@@ -1470,8 +1470,8 @@
   "jp": "いいえ、そうは参りません。",
   "page": 114,
   "speaker": "c20",
-  "en": "No, I am afraid not. Hanabi Kitaoji,",
-  "text": "No, I am afraid not. Hanabi Kitaoji, stepping forth...!!"
+  "en": "No, I cannot do that. Hanabi Kitaoji,",
+  "text": "No, I cannot do that. Hanabi Kitaoji, stepping forth...!!"
  },
  {
   "id": "ov23:005330",
@@ -2716,7 +2716,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "とりあえず先手は打てたが……",
-  "en": "Ah..."
+  "en": "Yeah..."
  },
  {
   "id": "ov23:006310",
@@ -2883,7 +2883,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "でやあぁぁっ……!!",
-  "en": "Ngh... I've got no choice!"
+  "en": "Kh... I've got no choice!"
  },
  {
   "id": "ov23:006558",

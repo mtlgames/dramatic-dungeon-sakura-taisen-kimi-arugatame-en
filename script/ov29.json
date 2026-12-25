@@ -415,8 +415,8 @@
   "jp": "よいか、今の状況を考えろ。",
   "page": 44,
   "speaker": "c17",
-  "en": "Listen. Consider our situation. Its",
-  "text": "Listen. Consider our situation. Its collapse is only a matter of time..."
+  "en": "Listen. Consider our situation. A",
+  "text": "Listen. Consider our situation. A collapse is only a matter of time..."
  },
  {
   "id": "ov29:0020e8",
@@ -874,15 +874,15 @@
   "jp": "まったく、バカは死ななきゃ",
   "page": 97,
   "speaker": "c19",
-  "en": "Good grief. Is death the only cure for",
-  "text": "Good grief. Is death the only cure for an idiot?"
+  "en": "Jeez... Is death the only cure for an",
+  "text": "Jeez... Is death the only cure for an idiot?"
  },
  {
   "id": "ov29:002728",
   "jp": "直らないのかよ？",
   "page": 97,
   "speaker": "c19",
-  "en": "an idiot?"
+  "en": "idiot?"
  },
  {
   "id": "ov29:00273c",
@@ -938,15 +938,15 @@
   "jp": "えへへ……よかった。",
   "page": 114,
   "speaker": "c16",
-  "en": "Ehehe... Oh, good! Then off you go,",
-  "text": "Ehehe... Oh, good! Then off you go, please."
+  "en": "Ehehe... I'm glad. Well then, please go.",
+  "text": "Ehehe... I'm glad. Well then, please go."
  },
  {
   "id": "ov29:0027d0",
   "jp": "それじゃ、行ってくださいね。",
   "page": 114,
   "speaker": "c16",
-  "en": "please."
+  "en": " "
  },
  {
   "id": "ov29:0027f0",
@@ -1134,15 +1134,15 @@
   "jp": "大神さん……私のこと……",
   "page": 152,
   "speaker": "c20",
-  "en": "Ogami-san... if I may ask... please think",
-  "text": "Ogami-san... if I may ask... please think of me now and then."
+  "en": "Ogami-san... if you would... please",
+  "text": "Ogami-san... if you would... please think of me now and then."
  },
  {
   "id": "ov29:002a94",
   "jp": "たまに思い出してくださいね。",
   "page": 152,
   "speaker": "c20",
-  "en": "of me now and then."
+  "en": "think of me now and then."
  },
  {
   "id": "ov29:002ab4",
@@ -1274,8 +1274,7 @@
   "jp": "俺ひとりが地上にもどって……",
   "page": 198,
   "speaker": "c1",
-  "en": "If I went back up to the surface[n]alone...",
-  "text": "If I went back up to the surface alone..."
+  "en": "If I go back up to the surface alone..."
  },
  {
   "id": "ov29:002c1c",
@@ -1477,15 +1476,15 @@
   "jp": "まったく、おせっかいだね……",
   "page": 235,
   "speaker": "c19",
-  "en": "Honestly, what a busybody... That's",
-  "text": "Honestly, what a busybody... That's the trouble with idiots."
+  "en": "Sheesh, what a meddler... That's the",
+  "text": "Sheesh, what a meddler... That's the trouble with idiots."
  },
  {
   "id": "ov29:002e94",
   "jp": "バカはこれだから困るぜ。",
   "page": 235,
   "speaker": "c19",
-  "en": "the trouble with idiots."
+  "en": "trouble with idiots."
  },
  {
   "id": "ov29:002eb0",
@@ -1537,7 +1536,7 @@
   "jp": "……ああ！",
   "page": 244,
   "speaker": "c17",
-  "en": "...Indeed!"
+  "en": "...Agreed!"
  },
  {
   "id": "ov29:002f34",
@@ -1627,15 +1626,15 @@
   "jp": "さっきの言葉、真に受けるぜ。",
   "page": 259,
   "speaker": "c19",
-  "en": "I'm taking what you said at face value.",
-  "text": "I'm taking what you said at face value. You're stuck with me for life now!"
+  "en": "I'm taking you at your word. You're",
+  "text": "I'm taking you at your word. You're stuck with me for life now!"
  },
  {
   "id": "ov29:003038",
   "jp": "一生離れられないと思えよ！",
   "page": 259,
   "speaker": "c19",
-  "en": "You're stuck with me for life now!"
+  "en": "stuck with me for life now!"
  },
  {
   "id": "ov29:003054",

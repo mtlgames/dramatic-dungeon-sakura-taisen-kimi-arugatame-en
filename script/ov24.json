@@ -169,7 +169,7 @@
   "jp": "きゅ～っ!!",
   "page": 12,
   "speaker": "c133",
-  "en": "Kyuuu!!"
+  "en": "Squeeeak!!"
  },
  {
   "id": "ov24:0030e4",
@@ -281,15 +281,15 @@
   "jp": "そうなんですよ～、困っている",
   "page": 20,
   "speaker": "c16",
-  "en": "Yes, I do! I just can't leave anyone",
-  "text": "Yes, I do! I just can't leave anyone who's in trouble!"
+  "en": "Yes, I do! I just can't leave anyone in",
+  "text": "Yes, I do! I just can't leave anyone in trouble alone!"
  },
  {
   "id": "ov24:003274",
   "jp": "人を放っておけないんです！",
   "page": 20,
   "speaker": "c16",
-  "en": "who's in trouble!"
+  "en": "trouble alone!"
  },
  {
   "id": "ov24:003290",
@@ -491,15 +491,15 @@
   "jp": "リカリッタ・アリエスだ！",
   "page": 34,
   "speaker": "c23",
-  "en": "Rika is Rikaritta Aries! And this is",
-  "text": "Rika is Rikaritta Aries! And this is Noko, the emergency food!"
+  "en": "It's Rikaritta Aries! And this is Noko,",
+  "text": "It's Rikaritta Aries! And this is Noko, Rika's emergency food!"
  },
  {
   "id": "ov24:003544",
   "jp": "これはノコ、もしものゴハン！",
   "page": 34,
   "speaker": "c23",
-  "en": "Noko, the emergency food!"
+  "en": "Rika's emergency food!"
  },
  {
   "id": "ov24:003564",
@@ -1647,7 +1647,7 @@
   "jp": "そうだな……",
   "page": 121,
   "speaker": "c1",
-  "en": "That's true..."
+  "en": "Let's see..."
  },
  {
   "id": "ov24:004490",
@@ -2199,7 +2199,7 @@
   "jp": "はい、わかりました！",
   "page": 161,
   "speaker": "c2",
-  "en": "Yes, sir. I understand!"
+  "en": "Yes, I understand!"
  },
  {
   "id": "ov24:004bf8",
@@ -2258,7 +2258,7 @@
   "jp": "了解です!!",
   "page": 167,
   "speaker": "c2",
-  "en": "Yes, sir!!"
+  "en": "Yes, ma'am!!"
  },
  {
   "id": "ov24:004c94",
@@ -2332,7 +2332,7 @@
   "jp": "ええ……！",
   "page": 173,
   "speaker": "c9",
-  "en": "Of course...!"
+  "en": "Yes...!"
  },
  {
   "id": "ov24:004d88",
@@ -2395,14 +2395,14 @@
   "jp": "はぁい……！",
   "page": 197,
   "speaker": "c34",
-  "en": "All right...!"
+  "en": "Yesss...!"
  },
  {
   "id": "ov24:004e0c",
   "jp": "は～い！",
   "page": 198,
   "speaker": "c35",
-  "en": "All right!"
+  "en": "Rrright!"
  },
  {
   "id": "ov24:004e18",
@@ -3264,14 +3264,14 @@
   "page": 271,
   "speaker": "c35",
   "en": "Kya-hoo... We did get a signal that",
-  "text": "Kya-hoo... We did get a signal that looks like Jeanne, but, honey..."
+  "text": "Kya-hoo... We did get a signal that looks like Jeanne, buuut..."
  },
  {
   "id": "ov24:005938",
   "jp": "反応はあったんですけどぉ……",
   "page": 271,
   "speaker": "c35",
-  "en": "looks like Jeanne, but, honey..."
+  "en": "looks like Jeanne, buuut..."
  },
  {
   "id": "ov24:005958",

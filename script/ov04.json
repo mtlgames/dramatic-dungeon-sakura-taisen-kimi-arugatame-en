@@ -605,15 +605,15 @@
   "jp": "そうですよね……",
   "page": 59,
   "speaker": "c32",
-  "en": "You're right... I'm sorry for asking too",
-  "text": "You're right... I'm sorry for asking too much."
+  "en": "I understand... I'm sorry for asking",
+  "text": "I understand... I'm sorry for asking too much."
  },
  {
   "id": "ov04:002510",
   "jp": "無理を言ってごめんなさい。",
   "page": 59,
   "speaker": "c32",
-  "en": "much."
+  "en": "too much."
  },
  {
   "id": "ov04:00252c",
@@ -1145,7 +1145,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "よし、他の場所に行こう。",
-  "en": "...Nothing in particular, it seems."
+  "en": "...Nothing wrong with it, it seems."
  },
  {
   "id": "ov04:002bf4",
@@ -1641,7 +1641,7 @@
   "speaker": "c10",
   "row": 1,
   "with": "ありがとうございます。",
-  "en": "Hehe, Captain..."
+  "en": "Heh, Captain..."
  },
  {
   "id": "ov04:003218",
@@ -2077,8 +2077,8 @@
   "jp": "そう……？",
   "page": 183,
   "speaker": "c15",
-  "en": "You did...? That's our Captain.",
-  "text": "You did...? That's our Captain."
+  "en": "You did...? Impressive, Captain.",
+  "text": "You did...? Impressive, Captain."
  },
  {
   "id": "ov04:003774",

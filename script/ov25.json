@@ -34,7 +34,7 @@
   "jp": "そうですね……",
   "page": 3,
   "speaker": "c2",
-  "en": "That's true..."
+  "en": "Um, let's see..."
  },
  {
   "id": "ov25:0022c8",
@@ -475,7 +475,7 @@
   "jp": "はい、わかりました！",
   "page": 35,
   "speaker": "c2",
-  "en": "Yes, sir. I understand!"
+  "en": "Yes, I understand!"
  },
  {
   "id": "ov25:00298c",
@@ -534,7 +534,7 @@
   "jp": "了解です!!",
   "page": 41,
   "speaker": "c2",
-  "en": "Yes, sir!!"
+  "en": "Yes, ma'am!!"
  },
  {
   "id": "ov25:002a2c",
@@ -631,7 +631,7 @@
   "id": "ov25:002b30",
   "jp": "はい……！",
   "page": 47,
-  "en": "Yes, sir...!"
+  "en": "Yes, ma'am...!"
  },
  {
   "id": "ov25:002b3c",
@@ -712,7 +712,7 @@
   "id": "ov25:002c4c",
   "jp": "はい……！",
   "page": 53,
-  "en": "Yes, sir...!"
+  "en": "Yes, ma'am...!"
  },
  {
   "id": "ov25:002c58",
@@ -790,7 +790,7 @@
   "id": "ov25:002d5c",
   "jp": "はい……！",
   "page": 60,
-  "en": "Yes, sir...!"
+  "en": "Yes, ma'am...!"
  },
  {
   "id": "ov25:002d68",
@@ -1677,15 +1677,15 @@
   "jp": "遊びは終わりだ、サニーサイド。",
   "page": 132,
   "speaker": "c1",
-  "en": "Playtime's over, Sunnyside. If you're",
-  "text": "Playtime's over, Sunnyside. If you're gonna turn back, do it now."
+  "en": "Playtime's over, Sunnyside.",
+  "text": "Playtime's over, Sunnyside.[n]If you're gonna turn back, do it now."
  },
  {
   "id": "ov25:00390c",
   "jp": "引き返すなら今だぞ？",
   "page": 132,
   "speaker": "c1",
-  "en": "gonna turn back, do it now."
+  "en": "If you're gonna turn back, do it now."
  },
  {
   "id": "ov25:003924",
@@ -1909,7 +1909,7 @@
   "id": "ov25:003bbc",
   "jp": "ジャンヌが……どうしたんだ？",
   "page": 154,
-  "en": "Jeanne...? What about Jeanne?"
+  "en": "Jeanne...? What happened to her?"
  },
  {
   "id": "ov25:003bdc",
@@ -2266,7 +2266,7 @@
   "jp": "当然だな……",
   "page": 192,
   "speaker": "c19",
-  "en": "Of course..."
+  "en": "Obviously..."
  },
  {
   "id": "ov25:00409c",

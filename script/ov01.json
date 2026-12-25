@@ -535,7 +535,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "よろしくお願いします！",
-  "en": "Right..."
+  "en": "Yes..."
  },
  {
   "id": "ov01:003ddc",
@@ -1276,7 +1276,7 @@
   "jp": "はい……わかりました。",
   "page": 98,
   "speaker": "c2",
-  "en": "Yes... I will."
+  "en": "Yes... I understand."
  },
  {
   "id": "ov01:0047bc",
@@ -1864,7 +1864,7 @@
   "speaker": "c12",
   "row": 2,
   "with": "お兄ちゃん、アイリスもいく。",
-  "en": "Iris will do her best, so take her!"
+  "en": "Iris will do her best, so take Iris!"
  },
  {
   "id": "ov01:004f34",
@@ -2008,7 +2008,7 @@
   "jp": "科学の力を見せたるで！",
   "page": 172,
   "speaker": "c13",
-  "en": "I'll show ya the power of science!"
+  "en": "I'll show you the power of science!"
  },
  {
   "id": "ov01:005104",
@@ -2045,8 +2045,8 @@
   "jp": "月組の隠密活動の一環として",
   "page": 175,
   "speaker": "c13",
-  "en": "Hear he's runnin' Pass Rescue, as",
-  "text": "Hear he's runnin' Pass Rescue, as part of the Moon Division's spy work."
+  "en": "I hear he's running Pass Rescue as",
+  "text": "I hear he's running Pass Rescue as part of the Moon Division's spy work."
  },
  {
   "id": "ov01:00518c",
@@ -2354,23 +2354,23 @@
   "jp": "ジルっちゅうオッサンが",
   "page": 197,
   "speaker": "c13",
-  "en": "So that's the treasure of alchemy",
-  "text": "So that's the treasure of alchemy that old Gilles fella was after, huh."
+  "en": "So that's the alchemy treasure that",
+  "text": "So that's the alchemy treasure that old guy Gilles was after, huh."
  },
  {
   "id": "ov01:0055cc",
   "jp": "探し求めた、錬金術の秘宝か。",
   "page": 197,
   "speaker": "c13",
-  "en": "that old Gilles fella was after, huh."
+  "en": "old guy Gilles was after, huh."
  },
  {
   "id": "ov01:0055ec",
   "jp": "ウチは現代を生きる科学者で、",
   "page": 198,
   "speaker": "c13",
-  "en": "I'm a scientist livin' today. Gilles is an",
-  "text": "I'm a scientist livin' today. Gilles is an alchemist from the past."
+  "en": "I'm a scientist living today. Gilles is an",
+  "text": "I'm a scientist living today. Gilles is an alchemist from the past."
  },
  {
   "id": "ov01:00560c",
@@ -2523,15 +2523,15 @@
   "jp": "隊長さーん、ほっといたら",
   "page": 210,
   "speaker": "c14",
-  "en": "Captain-saaan, if we leave that boy",
-  "text": "Captain-saaan, if we leave that boy alone, he is in dangerrr."
+  "en": "Captain-san, if we leave that boy",
+  "text": "Captain-san, if we leave that boy alone, he is in daaanger."
  },
  {
   "id": "ov01:005820",
   "jp": "その子があぶないでーす。",
   "page": 210,
   "speaker": "c14",
-  "en": "alone, he is in dangerrr."
+  "en": "alone, he is in daaanger."
  },
  {
   "id": "ov01:00583c",
@@ -2698,15 +2698,15 @@
   "jp": "隊長さん、いよいよですねー。",
   "page": 224,
   "speaker": "c14",
-  "en": "Captain-san, the time is almost here.",
-  "text": "Captain-san, the time is almost here. Are you readyyy?"
+  "en": "Captain-san, the time is finally here.",
+  "text": "Captain-san, the time is finally here. Are you reaaady?"
  },
  {
   "id": "ov01:005a98",
   "jp": "準備はいいですかー？",
   "page": 224,
   "speaker": "c14",
-  "en": "Are you readyyy?"
+  "en": "Are you reaaady?"
  },
  {
   "id": "ov01:005ab0",
@@ -3170,14 +3170,14 @@
   "page": 265,
   "speaker": "c121",
   "en": "Looks like you've met up with Kohran's",
-  "text": "Looks like you've met up with Kohran's lot. Keep looking into Fukagawa."
+  "text": "Looks like you've met up with Kohran's crew. Keep looking into Fukagawa."
  },
  {
   "id": "ov01:0060d4",
   "jp": "深川の調査を続けてくれ。",
   "page": 265,
   "speaker": "c121",
-  "en": "lot. Keep looking into Fukagawa."
+  "en": "crew. Keep looking into Fukagawa."
  },
  {
   "id": "ov01:0060f0",
@@ -3398,7 +3398,7 @@
   "id": "ov01:0063fc",
   "jp": "はい……！",
   "page": 285,
-  "en": "Yes, sir...!"
+  "en": "Yes, ma'am...!"
  },
  {
   "id": "ov01:006408",
@@ -4067,7 +4067,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "がんばりましょう！",
-  "en": "With all our hearts joined as one,"
+  "en": "With all our hearts joined as one..."
  },
  {
   "id": "ov01:006cfc",
@@ -4149,15 +4149,15 @@
   "jp": "さくらさんの「真宮寺家」って",
   "page": 360,
   "speaker": "c31",
-  "en": "Rumor has it Sakura-san's family, the",
-  "text": "Rumor has it Sakura-san's family, the Shinguji, is one of the..."
+  "en": "Sakura-san's family, the Shinguji, is",
+  "text": "Sakura-san's family, the Shinguji, is one of the..."
  },
  {
   "id": "ov01:006e1c",
   "jp": "裏御三家の一つで……",
   "page": 360,
   "speaker": "c31",
-  "en": "Shinguji, is one of the..."
+  "en": "one of the..."
  },
  {
   "id": "ov01:006e34",
@@ -5173,14 +5173,14 @@
   "page": 447,
   "speaker": "c147",
   "en": "We linked this Command Room right to",
-  "text": "We linked this Command Room right to the storeroom for you, honey!"
+  "text": "We linked this Command Room right to the storeroom for youuu!"
  },
  {
   "id": "ov01:007ce8",
   "jp": "来られるようにしといたわ～！",
   "page": 447,
   "speaker": "c147",
-  "en": "the storeroom for you, honey!"
+  "en": "the storeroom for youuu!"
  },
  {
   "id": "ov01:007d08",

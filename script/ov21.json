@@ -109,15 +109,15 @@
   "jp": "サニーサイド……!!",
   "page": 8,
   "speaker": "c100",
-  "en": "Sunnyside...!! You'll pay for this...!!",
-  "text": "Sunnyside...!! You'll pay for this...!!"
+  "en": "We'll settle this, Sunnyside...!! You'll",
+  "text": "We'll settle this, Sunnyside...!! You'll pay...!!"
  },
  {
   "id": "ov21:002ab0",
   "jp": "覚えてろよ……!!",
   "page": 8,
   "speaker": "c100",
-  "en": " "
+  "en": "pay...!!"
  },
  {
   "id": "ov21:002ac4",
@@ -984,8 +984,8 @@
   "jp": "きゃっふ～んっ!!",
   "page": 69,
   "speaker": "c35",
-  "en": "Kya-hoo!! How mysteeerious, honey!!",
-  "text": "Kya-hoo!! How mysteeerious, honey!!"
+  "en": "Kya-hoo!! How mysteeerious!!",
+  "text": "Kya-hoo!! How mysteeerious!!"
  },
  {
   "id": "ov21:003674",
@@ -1369,7 +1369,7 @@
   "jp": "昴は思った。",
   "page": 99,
   "speaker": "c25",
-  "en": "Subaru thought."
+  "en": "Subaru thought:"
  },
  {
   "id": "ov21:003ba0",
@@ -1519,7 +1519,7 @@
   "jp": "きゅきゅーっ!!",
   "page": 113,
   "speaker": "c133",
-  "en": "Kyu-kyuuu!!"
+  "en": "Squeak, squeak!!"
  },
  {
   "id": "ov21:003d60",
@@ -1626,8 +1626,8 @@
   "jp": "「さん」はいらんで！",
   "page": 122,
   "speaker": "c13",
-  "en": "We don't need the \"-san\"! Right, one",
-  "text": "We don't need the \"-san\"! Right, one more time!"
+  "en": "No \"-san\" needed, y'see! Right, one",
+  "text": "No \"-san\" needed, y'see! Right, one more time!"
  },
  {
   "id": "ov21:003e88",
@@ -2041,7 +2041,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "よろしくお願いしますね。",
-  "en": "Kasumi Fujii... of the same."
+  "en": "Same here... I'm Kasumi Fujii."
  },
  {
   "id": "ov21:0043fc",
@@ -2443,7 +2443,7 @@
   "jp": "きゅー？",
   "page": 187,
   "speaker": "c133",
-  "en": "Kyu?"
+  "en": "Squeak?"
  },
  {
   "id": "ov21:0048f8",
@@ -2885,30 +2885,30 @@
   "jp": "まずは、ジュースバーで",
   "page": 220,
   "speaker": "c2",
-  "en": "First, she works as a waitress at our",
-  "text": "First, she works as a waitress at our juice bar..."
+  "en": "First up, our waitress at the juice",
+  "text": "First up, our waitress at the juice bar..."
  },
  {
   "id": "ov21:004e98",
   "jp": "ウェイトレスをやっている……",
   "page": 220,
   "speaker": "c2",
-  "en": "juice bar..."
+  "en": "bar..."
  },
  {
   "id": "ov21:004eb8",
   "jp": "きゃふ～ん、プラムよ～ん！",
   "page": 221,
   "speaker": "c35",
-  "en": "Kya-hoo, Plum's the name, honey! Nice",
-  "text": "Kya-hoo, Plum's the name, honey! Nice to meet you aaall!"
+  "en": "Kya-hoo, Plum's the name! Nice to meet",
+  "text": "Kya-hoo, Plum's the name! Nice to meet you aaall!"
  },
  {
   "id": "ov21:004ed4",
   "jp": "みんな、よろしくねぇん！",
   "page": 221,
   "speaker": "c35",
-  "en": "to meet you aaall!"
+  "en": "you aaall!"
  },
  {
   "id": "ov21:004ef0",
@@ -2924,15 +2924,15 @@
   "jp": "それから、売店の売り子を",
   "page": 224,
   "speaker": "c2",
-  "en": "And then, she works as the salesgirl",
-  "text": "And then, she works as the salesgirl at our shop..."
+  "en": "And next, the salesgirl at our shop...",
+  "text": "And next, the salesgirl at our shop..."
  },
  {
   "id": "ov21:004f28",
   "jp": "やっている……",
   "page": 224,
   "speaker": "c2",
-  "en": "at our shop..."
+  "en": " "
  },
  {
   "id": "ov21:004f38",
@@ -3287,8 +3287,8 @@
   "jp": "しまった……！",
   "page": 253,
   "speaker": "c1",
-  "en": "Oh no...! Has Jeanne noticed us!?",
-  "text": "Oh no...! Has Jeanne noticed us!?"
+  "en": "Damn it...! Did Jeanne spot us!?",
+  "text": "Damn it...! Did Jeanne spot us!?"
  },
  {
   "id": "ov21:0053e8",
@@ -3362,15 +3362,15 @@
   "jp": "きゃふ～ん、多すぎるわぁん!!",
   "page": 258,
   "speaker": "c35",
-  "en": "Kya-hoo, there's too maaany, honey!!",
-  "text": "Kya-hoo, there's too maaany, honey!! We can't handle this!"
+  "en": "Kya-hoo, there's way too maaany!! We",
+  "text": "Kya-hoo, there's way too maaany!! We can't handle this!"
  },
  {
   "id": "ov21:0054f8",
   "jp": "こんなの、ムリよぉ！",
   "page": 258,
   "speaker": "c35",
-  "en": "We can't handle this!"
+  "en": "can't handle this!"
  },
  {
   "id": "ov21:005510",
@@ -3653,6 +3653,6 @@
   "jp": "うわぁぁぁぁーっ！",
   "page": 280,
   "speaker": "c2",
-  "en": "Uwaaaaaah!"
+  "en": "Aaaaaaah!"
  }
 ]

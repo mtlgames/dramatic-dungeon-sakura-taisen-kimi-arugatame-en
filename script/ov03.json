@@ -645,7 +645,7 @@
   "jp": "はい……！",
   "page": 52,
   "speaker": "c2",
-  "en": "Right...!"
+  "en": "Yes, ma'am...!"
  },
  {
   "id": "ov03:0021b4",
@@ -667,15 +667,15 @@
   "jp": "うまく言えないけど……",
   "page": 54,
   "speaker": "c18",
-  "en": "I can't explain it very well, but...",
-  "text": "I can't explain it very well, but... something about that feels wrong."
+  "en": "I can't explain it well, but... I feel like",
+  "text": "I can't explain it well, but... I feel like that's not really it."
  },
  {
   "id": "ov03:0021fc",
   "jp": "何だか、ちがう気がするんだ。",
   "page": 54,
   "speaker": "c18",
-  "en": "something about that feels wrong."
+  "en": "that's not really it."
  },
  {
   "id": "ov03:00221c",
@@ -1073,8 +1073,8 @@
   "jp": "ルーブル美術館でお会いした",
   "page": 88,
   "speaker": "c20",
-  "en": "About Gilles-san, the alchemist we met",
-  "text": "About Gilles-san, the alchemist we met at the Louvre..."
+  "en": "About Gilles-san, the alchemist I met",
+  "text": "About Gilles-san, the alchemist I met at the Louvre..."
  },
  {
   "id": "ov03:00275c",
@@ -1088,8 +1088,8 @@
   "jp": "とても大きな、邪心のような",
   "page": 89,
   "speaker": "c20",
-  "en": "I sensed something very great in him,",
-  "text": "I sensed something very great in him, something like a wicked heart."
+  "en": "I sensed something vast in him,",
+  "text": "I sensed something vast in him, something like a wicked heart."
  },
  {
   "id": "ov03:002798",
@@ -1103,15 +1103,15 @@
   "jp": "大神さんがエメラルド碑文を",
   "page": 90,
   "speaker": "c20",
-  "en": "Even when you destroyed the Emerald",
-  "text": "Even when you destroyed the Emerald Tablet, Ogami-san..."
+  "en": "Even when Ogami-san destroyed the",
+  "text": "Even when Ogami-san destroyed the Emerald Tablet..."
  },
  {
   "id": "ov03:0027c8",
   "jp": "破壊した時だって……",
   "page": 90,
   "speaker": "c20",
-  "en": "Tablet, Ogami-san..."
+  "en": "Emerald Tablet..."
  },
  {
   "id": "ov03:0027e0",
@@ -1155,7 +1155,7 @@
   "jp": "はい……わかりました。",
   "page": 94,
   "speaker": "c2",
-  "en": "Yes... I will."
+  "en": "Yes... I understand."
  },
  {
   "id": "ov03:00287c",
