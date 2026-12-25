@@ -2036,7 +2036,7 @@
   "id": "campdata:00398",
   "jp": "[c:05]■魔物の「特殊攻撃」について　　[c:02]",
   "en": "[c:05]Monsters' Trick Attacks[c:02]",
-  "text": "[c:05]Monsters' Trick Attacks[c:02][n][n]They all have [c:05]their own trick attacks.[n]Monsters [c:03]confuse[c:02], [c:03]slow[c:02] or [c:03]poison[c:02] the hero and allies, make them drop items, curse things and attack in every way. First learn what each monster can do."
+  "text": "[c:05]Monsters' Trick Attacks[c:02][n][n]Each monster has its own [c:05]Trick Attack.[n]They [c:03]confuse[c:02], [c:03]slow[c:02] or [c:03]poison[c:02] the hero and allies, make them drop items, curse things and attack in every way. First learn what each monster can do."
  },
  {
   "id": "campdata:00399",
@@ -2046,27 +2046,27 @@
  {
   "id": "campdata:00400",
   "jp": "魔物はそれぞれ固有の[c:05]「特殊攻撃」",
-  "en": "They all have [c:05]their own trick attacks."
+  "en": "Each monster has its own [c:05]Trick Attack."
  },
  {
   "id": "campdata:00401",
   "jp": "を持っています。主人公や仲間たち",
-  "en": "Monsters [c:03]confuse[c:02], [c:03]slow[c:02] or [c:03]poison[c:02] the"
+  "en": "They [c:03]confuse[c:02], [c:03]slow[c:02] or [c:03]poison[c:02] the hero"
  },
  {
   "id": "campdata:00402",
   "jp": "を[c:03]混乱[c:02]や[c:03]鈍足[c:02]、[c:03]毒状態[c:02]にしてきたり",
-  "en": "hero and allies, make them drop items,"
+  "en": "and allies, make them drop items, curse"
  },
  {
   "id": "campdata:00403",
   "jp": "アイテムを落とさせたり呪ったりと",
-  "en": "curse things and attack in every way."
+  "en": "things and attack in every way. First"
  },
  {
   "id": "campdata:00404",
   "jp": "ありとあらゆる攻撃をしてきます。",
-  "en": "First learn what each monster can do."
+  "en": "learn what each monster can do."
  },
  {
   "id": "campdata:00405",

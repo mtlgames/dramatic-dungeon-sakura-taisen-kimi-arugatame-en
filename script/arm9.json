@@ -1837,7 +1837,7 @@
  {
   "id": "arm9:158af4",
   "jp": "ＨＰ　%5d",
-  "en": ""
+  "en": "HP %5d"
  },
  {
   "id": "arm9:158b00",
@@ -4244,12 +4244,12 @@
  {
   "id": "arm9:1789c8",
   "jp": "【%sのひぎしょ】",
-  "en": "<%s's Secret Arts Book>"
+  "en": "<Secret Arts Book: %s>"
  },
  {
   "id": "arm9:1789dc",
   "jp": "【%s】",
-  "en": ""
+  "en": "<%s>"
  },
  {
   "id": "arm9:1789e4",
@@ -4339,7 +4339,7 @@
  {
   "id": "arm9:178ad0",
   "jp": "　　　 「%s」",
-  "en": ""
+  "en": "   \"%s\""
  },
  {
   "id": "arm9:178ae0",
@@ -4555,7 +4555,7 @@
  {
   "id": "arm9:178d80",
   "jp": "[c:0A]？？？？？？？？[c:02]",
-  "en": ""
+  "en": "[c:0A]????????[c:02]"
  },
  {
   "id": "arm9:178d98",
@@ -4777,7 +4777,7 @@
  {
   "id": "arm9:1796e0",
   "jp": "あら？[n]持ち物がいっぱいみたいよ？",
-  "en": "Oh? Looks like your inventory is full, honey?"
+  "en": "Oh? Looks like your inventory is full, honey."
  },
  {
   "id": "arm9:179704",
@@ -5007,7 +5007,7 @@
  {
   "id": "arm9:179df8",
   "jp": "壺から 手が抜けない!",
-  "en": "Your hand won't come out of the pot!"
+  "en": "Your hand won't come out of the bag!"
  },
  {
   "id": "arm9:179e10",
@@ -5286,7 +5286,7 @@
   "speaker": "c27",
   "row": 2,
   "with": "アイテムをあずけるなりして、",
-  "en": "then come and see me again!"
+  "en": "Come and see me again!"
  },
  {
   "id": "arm9:17a1ac",
@@ -6878,7 +6878,7 @@
  {
   "id": "arm9:17c7d8",
   "jp": "存在を 封印されなかった！",
-  "en": "existence was not sealed away!"
+  "en": "their existence wasn't sealed!"
  },
  {
   "id": "arm9:17c7f4",
@@ -7223,7 +7223,7 @@
  {
   "id": "arm9:17cffc",
   "jp": "？？",
-  "en": ""
+  "en": "??"
  },
  {
   "id": "arm9:17d004",
@@ -7588,7 +7588,7 @@
  {
   "id": "arm9:17d750",
   "jp": "？",
-  "en": ""
+  "en": "?"
  },
  {
   "id": "arm9:17d754",
@@ -7836,7 +7836,7 @@
  {
   "id": "arm9:17db84",
   "jp": "－－－－－－",
-  "en": ""
+  "en": "------"
  },
  {
   "id": "arm9:17db94",
@@ -8107,7 +8107,7 @@
  {
   "id": "arm9:1835cc",
   "jp": "ＨＰ　%5d",
-  "en": ""
+  "en": "HP %5d"
  },
  {
   "id": "arm9:1835d8",
@@ -8888,8 +8888,8 @@
  {
   "id": "arm9:185c54",
   "jp": "氷結の状態異常を見切る[n]ことで、決して氷結状態に[n]ならなくなります。",
-  "en": "You see through the freezing ailment,[n]so you never become frozen.",
-  "text": "You see through the freezing ailment, so you never become frozen."
+  "en": "You see through the freeze ailment, so[n]you never become frozen.",
+  "text": "You see through the freeze ailment, so you never become frozen."
  },
  {
   "id": "arm9:185c98",
@@ -9123,12 +9123,12 @@
  {
   "id": "arm9:186668",
   "jp": "か……体が勝手に……！",
-  "en": "M-My body... It's moving by itself...!"
+  "en": "M-My body... won't obey me...!"
  },
  {
   "id": "arm9:186680",
   "jp": "わわっ……体が勝手に……！",
-  "en": "Whoa... My body's moving by itself...!"
+  "en": "W-Whoa... My body won't obey me...!"
  },
  {
   "id": "arm9:18669c",
@@ -9398,7 +9398,7 @@
  {
   "id": "arm9:186a80",
   "jp": "存在を 封印されなかった！",
-  "en": "existence was not sealed away!"
+  "en": "their existence wasn't sealed!"
  },
  {
   "id": "arm9:186a9c",
@@ -9423,7 +9423,7 @@
  {
   "id": "arm9:186ad8",
   "jp": "神の祝福を……！",
-  "en": "God's blessing...!"
+  "en": "the Lord's blessing...!"
  },
  {
   "id": "arm9:186aec",
@@ -9828,7 +9828,7 @@
  {
   "id": "arm9:1871ec",
   "jp": "なんともなかった！",
-  "en": "nothing came of it!"
+  "en": "was unaffected!"
  },
  {
   "id": "arm9:187200",
@@ -9918,7 +9918,7 @@
  {
   "id": "arm9:187374",
   "jp": "%sは 匂いにつられて 最大満腹度が",
-  "en": "%s fell for the scent; max fullness"
+  "en": "%s smelled it; maximum fullness"
  },
  {
   "id": "arm9:187398",
@@ -12260,7 +12260,7 @@
  {
   "id": "arm9:188c28",
   "jp": "ＮＰＣ",
-  "en": ""
+  "en": "NPC"
  },
  {
   "id": "arm9:188c30",
@@ -12691,7 +12691,7 @@
  {
   "id": "arm9:188f98",
   "jp": "ＨＩＥＩ",
-  "en": ""
+  "en": "HIEI"
  },
  {
   "id": "arm9:188fa4",
@@ -17737,7 +17737,7 @@
  {
   "id": "arm9:197920",
   "jp": "岩斬",
-  "en": "Cleave"
+  "en": "Rock Cleaver"
  },
  {
   "id": "arm9:197928",
@@ -17867,7 +17867,7 @@
  {
   "id": "arm9:197a08",
   "jp": "不滅",
-  "en": "Endure"
+  "en": "Undying"
  },
  {
   "id": "arm9:197a10",
@@ -18037,7 +18037,7 @@
  {
   "id": "arm9:197b48",
   "jp": "すりむ",
-  "en": "Slim Down"
+  "en": "Slim Up A"
  },
  {
   "id": "arm9:197b50",
@@ -18307,7 +18307,7 @@
  {
   "id": "arm9:197d00",
   "jp": "しのび",
-  "en": "Stealth"
+  "en": "Tiptoe"
  },
  {
   "id": "arm9:197d08",
@@ -23878,7 +23878,7 @@
  {
   "id": "arm9:1a7b60",
   "jp": "%sアイテムの名前を忘れてしまった！",
-  "en": "%s forgot the names of items!"
+  "en": "Forgot the names of %s items!"
  },
  {
   "id": "arm9:1a7b84",
@@ -24451,7 +24451,7 @@
  {
   "id": "arm9:1a8668",
   "jp": "こおりついてしまった！",
-  "en": "Frozen solid!"
+  "en": "froze solid!"
  },
  {
   "id": "arm9:1a8680",
@@ -25257,7 +25257,7 @@
  {
   "id": "arm9:1a9b4c",
   "jp": "%sワナを踏んだ！",
-  "en": "Stepped on a trap: %s!"
+  "en": "Stepped on a %s trap!"
  },
  {
   "id": "arm9:1a9b60",
@@ -25267,12 +25267,12 @@
  {
   "id": "arm9:1a9b7c",
   "jp": "%sは%s",
-  "en": "%s: %s"
+  "en": "%s %s"
  },
  {
   "id": "arm9:1a9b84",
   "jp": "%sを",
-  "en": "%s:"
+  "en": "saw %s and"
  },
  {
   "id": "arm9:1a9b8c",
@@ -25417,7 +25417,7 @@
  {
   "id": "arm9:1a9e10",
   "jp": "なんともなかった！",
-  "en": "nothing came of it!"
+  "en": "was unaffected!"
  },
  {
   "id": "arm9:1a9e24",
@@ -25437,12 +25437,12 @@
  {
   "id": "arm9:1a9e74",
   "jp": "%sは %sから",
-  "en": "%s: from %s,"
+  "en": "%s was hit by %s and"
  },
  {
   "id": "arm9:1a9e80",
   "jp": "装備がぜんぶ はずれてしまった！",
-  "en": "all equipment came off!"
+  "en": "had all equipment come off!"
  },
  {
   "id": "arm9:1a9ea0",
@@ -25885,8 +25885,8 @@
  {
   "id": "arm9:1aa6d0",
   "jp": "　　　　　　[c:05]謹　　警[c:02][n]",
-  "en": "[c:05]WARNING[c:02][n]",
-  "text": "                    [c:05]WARNING[c:02]"
+  "en": "[c:05]NOTICE[c:02][n]",
+  "text": "                    [c:05]NOTICE[c:02]"
  },
  {
   "id": "arm9:1aa70c",
@@ -25925,8 +25925,8 @@
  {
   "id": "arm9:1aa8a8",
   "jp": "　　　　　　謹　　警[n][n]作戦指令室「その他の場所へ行く」の[n]メニューに、新しいダンジョン[n][n]　　　　　[c:0E]「氷獄深層」[c:02][n]　　　　[c:0E]「大江戸大空洞」[c:02][n][n]が追加されました！",
-  "en": "WARNING[n][n]In the Command Room, new dungeons[n][n][c:0E]\"Frozen Hell Depths\"[c:02][n][c:0E]\"Great Edo Cavern\"[c:02][n][n]have been added to the \"Go somewhere else\"[n]menu!",
-  "text": "                    WARNING[n][n]In the Command Room, new dungeons[n][n]          [c:0E]\"Frozen Hell Depths\"[c:02][n]          [c:0E]\"Great Edo Cavern\"[c:02][n][n]have been added to the \"Go somewhere else\" menu!"
+  "en": "NOTICE[n][n]In the Command Room, new dungeons[n][n][c:0E]\"Frozen Hell Depths\"[c:02][n][c:0E]\"Great Edo Cavern\"[c:02][n][n]have been added to the \"Go somewhere else\"[n]menu!",
+  "text": "                    NOTICE[n][n]In the Command Room, new dungeons[n][n]          [c:0E]\"Frozen Hell Depths\"[c:02][n]          [c:0E]\"Great Edo Cavern\"[c:02][n][n]have been added to the \"Go somewhere else\" menu!"
  },
  {
   "id": "arm9:1aa94c",
@@ -27694,7 +27694,7 @@
  {
   "id": "arm9:1ad8ec",
   "jp": "どの印ッスか?",
-  "en": "Which mark'll it be, boss?"
+  "en": "Which Kotodama, boss?"
  },
  {
   "id": "arm9:1ad8fc",
@@ -27724,7 +27724,8 @@
  {
   "id": "arm9:1ad954",
   "jp": "の言霊を消すッスか?",
-  "en": "Kotodama, boss?"
+  "en": "Kotodama, boss?",
+  "text": " Kotodama, boss?"
  },
  {
   "id": "arm9:1ad968",
@@ -28201,8 +28202,8 @@
   "jp": "すっごーい、当たりですよぅ！",
   "page": 274,
   "speaker": "c34",
-  "en": "Wooow, you've got a winner! Woo-hoo!!",
-  "text": "Wooow, you've got a winner! Woo-hoo!!"
+  "en": "Wooow, you've got a winner! Woo-woo!!",
+  "text": "Wooow, you've got a winner! Woo-woo!!"
  },
  {
   "id": "arm9:1adfec",
@@ -28241,7 +28242,7 @@
   "speaker": "c27",
   "row": 2,
   "with": "アディオース！",
-  "en": "then come and see me again!"
+  "en": "Come and see me again!"
  },
  {
   "id": "arm9:1ae04c",
@@ -28831,8 +28832,7 @@
  {
   "id": "arm9:1ae86c",
   "jp": "持ち物が一杯でアイテムを[n]入手できなかった。",
-  "en": "Your bags are full, so you couldn't take the[n]item.",
-  "text": "Your bags are full, so you couldn't take the item."
+  "en": "Your inventory is full, so you couldn't take it."
  },
  {
   "id": "arm9:1ae8a0",

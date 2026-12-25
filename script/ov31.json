@@ -580,13 +580,13 @@
   "jp": "くっ、このままでは……",
   "page": 67,
   "en": "Ngh, at this rate...",
-  "text": "Ngh, at this rate...[n]Ngh, at this rate..."
+  "text": "Ngh, at this rate...[n]Ngh, if this goes on..."
  },
  {
   "id": "ov31:003f54",
   "jp": "くっ、このままじゃ……",
   "page": 67,
-  "en": "Ngh, at this rate..."
+  "en": "Ngh, if this goes on..."
  },
  {
   "id": "ov31:003f6c",
@@ -1271,8 +1271,8 @@
   "jp": "あたし……",
   "page": 134,
   "speaker": "c35",
-  "en": "You know, Tiger... I like you.",
-  "text": "You know, Tiger... I like you."
+  "en": "I... I really like you, Tiger.",
+  "text": "I... I really like you, Tiger."
  },
  {
   "id": "ov31:0047a8",
@@ -1353,8 +1353,8 @@
   "jp": "ちがうんですよぉっ!!",
   "page": 140,
   "speaker": "c36",
-  "en": "No, you've got it wrooong!! That's not",
-  "text": "No, you've got it wrooong!! That's not what I mean!"
+  "en": "No, you've got it all wrong!! That's not",
+  "text": "No, you've got it all wrong!! That's not what I mean!"
  },
  {
   "id": "ov31:0048c8",
@@ -2538,7 +2538,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Kaede-san."
+  "en": "want to live on with you, Kaede-san."
  },
  {
   "id": "ov31:0049e8",
@@ -2556,7 +2556,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Kasumi-kun."
+  "en": "want to live on with you, Kasumi-kun."
  },
  {
   "id": "ov31:0057e0",
@@ -2565,7 +2565,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Yuri-kun."
+  "en": "want to live on with you, Yuri-kun."
  },
  {
   "id": "ov31:0057fc",
@@ -2574,7 +2574,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to live on with Tsubaki-chan."
+  "en": "want to live with you, Tsubaki-chan."
  },
  {
   "id": "ov31:005818",
@@ -2583,7 +2583,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Mell-kun."
+  "en": "want to live on with you, Mell-kun."
  },
  {
   "id": "ov31:005834",
@@ -2592,7 +2592,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": "want to go on living with Ci-kun."
+  "en": "want to live on with you, Ci-kun."
  },
  {
   "id": "ov31:005850",
@@ -2634,7 +2634,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": "want to go on living with Ratchet-san."
+  "en": "want to live on with you, Ratchet-san."
  },
  {
   "id": "ov31:004a5c",
@@ -2712,7 +2712,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": "want to go on living with Plum-san."
+  "en": "want to live on with you, Plum-san."
  },
  {
   "id": "ov31:004a28",
@@ -2730,7 +2730,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": "want to go on living with Anri-kun."
+  "en": "want to live on with you, Anri-kun."
  },
  {
   "id": "ov31:005a00",
@@ -3382,15 +3382,15 @@
   "jp": "私も……大神さんと",
   "page": 560,
   "speaker": "c30",
-  "en": "I, too... Ogami-san, I would like to go",
-  "text": "I, too... Ogami-san, I would like to go home alive, together with you!"
+  "en": "I, too... I want to go home alive,",
+  "text": "I, too... I want to go home alive, together with you, Ogami-san!"
  },
  {
   "id": "ov31:0061cc",
   "jp": "生きて一緒に帰りたいです！",
   "page": 560,
   "speaker": "c30",
-  "en": "home alive, together with you!"
+  "en": "together with you, Ogami-san!"
  },
  {
   "id": "ov31:0061e8",
@@ -3408,7 +3408,7 @@
   "speaker": "c31",
   "row": 2,
   "with": "あたしも……大神さんと",
-  "en": "are going home alive together, period!"
+  "en": "are going home alive, both of us!"
  },
  {
   "id": "ov31:00621c",
@@ -3464,14 +3464,14 @@
   "page": 576,
   "speaker": "c35",
   "en": "Me too, Tiger... I want to go home alive",
-  "text": "Me too, Tiger... I want to go home alive with you, honey."
+  "text": "Me too, Tiger... I want to go home alive with youuu."
  },
  {
   "id": "ov31:0062e0",
   "jp": "生きて一緒に帰りたいわん。",
   "page": 576,
   "speaker": "c35",
-  "en": "with you, honey."
+  "en": "with youuu."
  },
  {
   "id": "ov31:0062fc",

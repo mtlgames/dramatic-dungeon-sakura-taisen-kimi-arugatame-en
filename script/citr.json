@@ -137,7 +137,7 @@
  {
   "id": "citr:00027",
   "jp": "Reni Milchstraβe",
-  "en": ""
+  "en": "Reni Milchstrasse"
  },
  {
   "id": "citr:00028",
@@ -242,7 +242,7 @@
  {
   "id": "citr:00048",
   "jp": "Sagiitta Weinberg",
-  "en": ""
+  "en": "Sagitta Weinberg"
  },
  {
   "id": "citr:00049",
@@ -287,7 +287,7 @@
  {
   "id": "citr:00057",
   "jp": "Kujou Subaru",
-  "en": ""
+  "en": "Subaru Kujo"
  },
  {
   "id": "citr:00058",
@@ -527,7 +527,7 @@
  {
   "id": "citr:00105",
   "jp": "Michel Sunnyside",
-  "en": ""
+  "en": "Michael Sunnyside"
  },
  {
   "id": "citr:00106",
@@ -542,7 +542,7 @@
  {
   "id": "citr:00108",
   "jp": "Gyochi Oh",
-  "en": ""
+  "en": "Gyochi Wong"
  },
  {
   "id": "citr:00109",
@@ -834,7 +834,7 @@
   "id": "citr:00165",
   "jp": "魔を祓い、封印する破邪の力を持つ",
   "en": "Heir to the Shinguji blood, whose power",
-  "text": "Heir to the Shinguji blood, whose power dispels and seals evil. A full master of the Hokushin Itto-ryu. Has a strong sense of justice, and is cheerful, bright and honest. Also a little jealous."
+  "text": "Heir to the Shinguji blood, whose power dispels and seals evil. A full master of Hokushin Itto. Has a strong sense of justice, and is cheerful, bright and honest. Also a little jealous."
  },
  {
   "id": "citr:00166",
@@ -844,17 +844,17 @@
  {
   "id": "citr:00167",
   "jp": "北辰一刀流免許皆伝の腕前を持つ。",
-  "en": "the Hokushin Itto-ryu. Has a strong"
+  "en": "Hokushin Itto. Has a strong sense of"
  },
  {
   "id": "citr:00168",
   "jp": "正義感が強く、快活で明るく素直。",
-  "en": "sense of justice, and is cheerful, bright"
+  "en": "justice, and is cheerful, bright and"
  },
  {
   "id": "citr:00169",
   "jp": "少々やきもち焼きなとこもある。",
-  "en": "and honest. Also a little jealous."
+  "en": "honest. Also a little jealous."
  },
  {
   "id": "citr:00170",
@@ -2381,7 +2381,7 @@
   "id": "citr:00465",
   "jp": "銃の腕前は超一流で知られている",
   "en": "A bounty hunter known as a first-class",
-  "text": "A bounty hunter known as a first-class shot. Cheerful and quick to learn. Her partner is Noko the ferret, her \"just-in-case dinner\" (emergency rations)."
+  "text": "A bounty hunter known as a first-class shot. Cheerful and quick to learn. Her partner is Noko the ferret, her \"just-in-case dinner\" (emergency food)."
  },
  {
   "id": "citr:00466",
@@ -2396,12 +2396,12 @@
  {
   "id": "citr:00468",
   "jp": "相棒は「もしものごはん（非常食）」",
-  "en": "\"just-in-case dinner\" (emergency"
+  "en": "\"just-in-case dinner\" (emergency food)."
  },
  {
   "id": "citr:00469",
   "jp": "のフェレットのノコ。",
-  "en": "rations)."
+  "en": " "
  },
  {
   "id": "citr:00470",
@@ -10954,28 +10954,28 @@
  {
   "id": "citr:02137",
   "jp": "蒸気併用怨霊子機関を内部に搭載する",
-  "en": "A self-thinking steam weapon with a",
-  "text": "A self-thinking steam weapon with a hybrid steam and vengeful spirit engine inside. It is also called \"Wakiji.\" Built for long-range combat, it is equipped with a reinforced steam matchlock."
+  "en": "An autonomous steam weapon with a hybrid",
+  "text": "An autonomous steam weapon with a hybrid steam and vengeful spirit engine inside. It is also called \"Wakiji.\" Built for long-range combat, it is equipped with a reinforced steam matchlock."
  },
  {
   "id": "citr:02138",
   "jp": "自立思考型蒸気兵器。",
-  "en": "hybrid steam and vengeful spirit engine"
+  "en": "steam and vengeful spirit engine inside. It"
  },
  {
   "id": "citr:02139",
   "jp": "「脇侍（わきじ）」とも呼ばれる。",
-  "en": "inside. It is also called \"Wakiji.\" Built for"
+  "en": "is also called \"Wakiji.\" Built for long-range"
  },
  {
   "id": "citr:02140",
   "jp": "遠距離戦を想定し、強化蒸気火縄銃を",
-  "en": "long-range combat, it is equipped with a"
+  "en": "combat, it is equipped with a reinforced"
  },
  {
   "id": "citr:02141",
   "jp": "装備している。",
-  "en": "reinforced steam matchlock."
+  "en": "steam matchlock."
  },
  {
   "id": "citr:02142",
@@ -11088,28 +11088,28 @@
  {
   "id": "citr:02163",
   "jp": "蒸気併用怨霊子機関を内部に搭載する",
-  "en": "A self-thinking steam weapon with a",
-  "text": "A self-thinking steam weapon with a hybrid steam and vengeful spirit engine inside. It is also called \"Wakiji.\" Built for long-range combat, it is equipped with a steam matchlock of maximum firepower."
+  "en": "An autonomous steam weapon with a hybrid",
+  "text": "An autonomous steam weapon with a hybrid steam and vengeful spirit engine inside. It is also called \"Wakiji.\" Built for long-range combat, it is equipped with a steam matchlock of maximum firepower."
  },
  {
   "id": "citr:02164",
   "jp": "自立思考型蒸気兵器。",
-  "en": "hybrid steam and vengeful spirit engine"
+  "en": "steam and vengeful spirit engine inside. It"
  },
  {
   "id": "citr:02165",
   "jp": "「脇侍（わきじ）」とも呼ばれる。",
-  "en": "inside. It is also called \"Wakiji.\" Built for"
+  "en": "is also called \"Wakiji.\" Built for long-range"
  },
  {
   "id": "citr:02166",
   "jp": "遠距離戦を想定し、最大火力とした",
-  "en": "long-range combat, it is equipped with a"
+  "en": "combat, it is equipped with a steam"
  },
  {
   "id": "citr:02167",
   "jp": "蒸気火縄銃を装備している。",
-  "en": "steam matchlock of maximum firepower."
+  "en": "matchlock of maximum firepower."
  },
  {
   "id": "citr:02168",
@@ -23877,7 +23877,7 @@
   "id": "citr:04645",
   "jp": "落ちているモノを拾っては、水中から",
   "en": "Picks up things from the ground and",
-  "text": "Picks up things from the ground and throws them, even from in the water. They do hit, so I wish it would stop."
+  "text": "Picks up things from the ground and throws them, even from in the water. They do hit, so we wish it would stop."
  },
  {
   "id": "citr:04646",
@@ -23887,7 +23887,7 @@
  {
   "id": "citr:04647",
   "jp": "当たるので、できればやめてほしい。",
-  "en": "do hit, so I wish it would stop."
+  "en": "do hit, so we wish it would stop."
  },
  {
   "id": "citr:04648",
@@ -25819,7 +25819,7 @@
  {
   "id": "citr:05022",
   "jp": "シリーズ名　　：　蒸気ドーザー種",
-  "en": "Series: Steam Dozer"
+  "en": "Series Name: Steam Dozer"
  },
  {
   "id": "citr:05023",
@@ -25855,13 +25855,13 @@
  {
   "id": "citr:05029",
   "jp": "シャベルによる隣接１マス攻撃です。",
-  "en": "A 1-tile shovel attack. It is capable of",
-  "text": "A 1-tile shovel attack. It is capable of raising the shovel high and letting gravity slam it onto the target."
+  "en": "This shovel attack hits 1 adjacent tile. It",
+  "text": "This shovel attack hits 1 adjacent tile. It can raise its shovel high and let gravity slam it onto the target."
  },
  {
   "id": "citr:05030",
   "jp": "大きくシャベルを振りかぶり、重力に",
-  "en": "raising the shovel high and letting gravity"
+  "en": "can raise its shovel high and let gravity"
  },
  {
   "id": "citr:05031",
@@ -25953,7 +25953,7 @@
  {
   "id": "citr:05048",
   "jp": "シリーズ名　　：　蒸気ドーザー種",
-  "en": "Series: Steam Dozer"
+  "en": "Series Name: Steam Dozer"
  },
  {
   "id": "citr:05049",
@@ -25989,13 +25989,13 @@
  {
   "id": "citr:05055",
   "jp": "シャベルによる隣接１マス攻撃です。",
-  "en": "A 1-tile shovel attack. It is capable of",
-  "text": "A 1-tile shovel attack. It is capable of raising the shovel high and letting gravity slam it onto the target."
+  "en": "This shovel attack hits 1 adjacent tile. It",
+  "text": "This shovel attack hits 1 adjacent tile. It can raise its shovel high and let gravity slam it onto the target."
  },
  {
   "id": "citr:05056",
   "jp": "大きくシャベルを振りかぶり、重力に",
-  "en": "raising the shovel high and letting gravity"
+  "en": "can raise its shovel high and let gravity"
  },
  {
   "id": "citr:05057",
@@ -26087,7 +26087,7 @@
  {
   "id": "citr:05074",
   "jp": "シリーズ名　　：　蒸気ドーザー種",
-  "en": "Series: Steam Dozer"
+  "en": "Series Name: Steam Dozer"
  },
  {
   "id": "citr:05075",
@@ -26123,13 +26123,13 @@
  {
   "id": "citr:05081",
   "jp": "シャベルによる隣接１マス攻撃です。",
-  "en": "A 1-tile shovel attack. It is capable of",
-  "text": "A 1-tile shovel attack. It is capable of raising the shovel high and letting gravity slam it onto the target."
+  "en": "This shovel attack hits 1 adjacent tile. It",
+  "text": "This shovel attack hits 1 adjacent tile. It can raise its shovel high and let gravity slam it onto the target."
  },
  {
   "id": "citr:05082",
   "jp": "大きくシャベルを振りかぶり、重力に",
-  "en": "raising the shovel high and letting gravity"
+  "en": "can raise its shovel high and let gravity"
  },
  {
   "id": "citr:05083",
@@ -26221,7 +26221,7 @@
  {
   "id": "citr:05100",
   "jp": "シリーズ名　　：　蒸気ドーザー種",
-  "en": "Series: Steam Dozer"
+  "en": "Series Name: Steam Dozer"
  },
  {
   "id": "citr:05101",
@@ -26257,13 +26257,13 @@
  {
   "id": "citr:05107",
   "jp": "シャベルによる隣接１マス攻撃です。",
-  "en": "A 1-tile shovel attack. It is capable of",
-  "text": "A 1-tile shovel attack. It is capable of raising the shovel high and letting gravity slam it onto the target."
+  "en": "This shovel attack hits 1 adjacent tile. It",
+  "text": "This shovel attack hits 1 adjacent tile. It can raise its shovel high and let gravity slam it onto the target."
  },
  {
   "id": "citr:05108",
   "jp": "大きくシャベルを振りかぶり、重力に",
-  "en": "raising the shovel high and letting gravity"
+  "en": "can raise its shovel high and let gravity"
  },
  {
   "id": "citr:05109",
@@ -32490,7 +32490,7 @@
  {
   "id": "citr:06317",
   "jp": "２倍速２回行動",
-  "en": "Double speed, 2 actions"
+  "en": "Double Speed, 2 Actions"
  },
  {
   "id": "citr:06318",
@@ -32624,7 +32624,7 @@
  {
   "id": "citr:06343",
   "jp": "２倍速２回行動",
-  "en": "Double speed, 2 actions"
+  "en": "Double Speed, 2 Actions"
  },
  {
   "id": "citr:06344",

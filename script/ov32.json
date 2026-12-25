@@ -32,8 +32,8 @@
   "id": "ov32:000ab8",
   "jp": "ジル・ド・レイ！",
   "page": 4,
-  "en": "Gilles de Rais! You were still alive...!?",
-  "text": "Gilles de Rais! You were still alive...!?"
+  "en": "Gilles de Rais! You're still alive...!?",
+  "text": "Gilles de Rais! You're still alive...!?"
  },
  {
   "id": "ov32:000acc",
@@ -61,15 +61,15 @@
   "jp": "ワシの最高傑作でもある",
   "page": 6,
   "speaker": "c101",
-  "en": "my greatest masterpiece... For",
-  "text": "my greatest masterpiece... For destroying the Philosopher's Stone..."
+  "en": "my greatest masterpiece, the",
+  "text": "my greatest masterpiece, the Philosopher's Stone. For destroying it,"
  },
  {
   "id": "ov32:000b20",
   "jp": "『賢者の石』を破壊した罪……",
   "page": 6,
   "speaker": "c101",
-  "en": "destroying the Philosopher's Stone..."
+  "en": "Philosopher's Stone. For destroying it,"
  },
  {
   "id": "ov32:000b40",
@@ -148,7 +148,7 @@
   "page": 18,
   "row": 1,
   "with": "思いをわかってくれた。",
-  "en": "Jeanne saw how we all felt, y'know."
+  "en": "Jeanne saw how we all felt."
  },
  {
   "id": "ov32:000c3c",
@@ -491,7 +491,7 @@
   "id": "ov32:0010d4",
   "jp": "なんだと……？",
   "page": 83,
-  "en": "What...?"
+  "en": "What was that...?"
  },
  {
   "id": "ov32:0010e4",
@@ -596,7 +596,7 @@
   "page": 92,
   "row": 1,
   "with": "ずっとだましてたんだ……",
-  "en": "That's awful... You tricked Jeanne"
+  "en": "How awful... You were tricking Jeanne"
  },
  {
   "id": "ov32:00127c",
@@ -707,7 +707,7 @@
   "page": 113,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": "You're vile... You meant to use Jeanne"
+  "en": "How low... You meant to use Jeanne"
  },
  {
   "id": "ov32:001430",
