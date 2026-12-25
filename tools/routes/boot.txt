@@ -1,0 +1,8 @@
+# cold boot, no save -> title menu
+600 -
+# "save formatted" message
+6 a
+# SEGA and RED logos, then the title screen
+1500 -
+6 start
+400 -
