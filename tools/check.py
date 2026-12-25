@@ -12,8 +12,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def run(args):
+    # stdin=DEVNULL: a harness may run us with an invalid stdin handle, which Popen can't duplicate (WinError 6)
     r = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT, encoding="utf-8",
-                       errors="replace", stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+                       errors="replace", stdin=subprocess.DEVNULL,stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     print(f"{Path(args[-1]).name}\n{r.stdout}", end="", flush=True)
     return r.returncode
 
