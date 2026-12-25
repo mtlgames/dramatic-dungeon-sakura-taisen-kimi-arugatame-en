@@ -2,8 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon, not started. No build yet.
-- **Done:** phase 0: repo wired (hooks, check, smoke, ROM hash), DeSmuME `qa-6` and xdelta3 fetched, emulator self-check ok (boot, input, Lua; `--mash-key a`), guard hook blocks the `sed -i` canary.
-- **Next:** phase 1. Leads, only listed so far: cart code YS9J, 2,789 files, 38 ARM9 overlays. `text/` (`CAMPDATA.DAT`, `CITR.DAT`), `scr/*.bin` (18), `font/` (3), `cpk/faCpkData.cpk`, 966 `face/` files, and NCER/NCGR sets in `cutin/`, `cinema/`, `itemwin/` (likely graphics text). The title menu and title logo are Japanese; the menu may be drawn text or font text.
+- **Phase:** 2. Debug tool, not started. No build yet.
+- **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`; `tools/unpack.py`, `unpack_cpk.py`, `crilayla.py`,
+  `gfx_sheets.py`; `tests/test_recon.py`).
+- **Next:** phase 2. Story scripts are Thumb code in ARM9 overlays 1-34 (load 0x227C3C0): find the overlay loader
+  and the scene/flag variables to warp. Title menu: 最初から始める is the first entry.
 - **Open bugs:** `ndsrom.py` identity rebuild differs in two 4 KiB blocks (0x0, 0x2db000); for phase 3.
+- **For later:** the build needs a CRILAYLA compressor (or proof the game reads stored entries); English needs
+  half-width / VWF drawing (12x12 1bpp font, no ASCII glyphs).
 - **Waiting on the user:** nothing.
