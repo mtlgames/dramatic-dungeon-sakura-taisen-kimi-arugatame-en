@@ -34,7 +34,8 @@ Item, monster and skill names live in `script/arm9.json`; `batches.py split` cop
 | さくら | Sakura | | | |
 | 神崎すみれ | Sumire Kanzaki | | retired from the stage, runs Kanzaki Heavy Industries | |
 | すみれ | Sumire | | | |
-| マリア | Maria | | Maria Tachibana | |
+| 花組さん | Flower Division | | no -san on a unit | |
+| マリア | Maria / Mary | | Maria Tachibana; "Mary" only in 聖母マリア | |
 | カンナ | Kanna | | Kanna Kirishima | |
 | アイリス | Iris | | Iris Chateaubriand | |
 | 紅蘭 | Kohran | | Kohran Ri | Koran, Kouran |
@@ -93,9 +94,12 @@ Item, monster and skill names live in `script/arm9.json`; `batches.py split` cop
 ## Groups and places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 帝国華撃団 | Imperial Combat Revue | | | |
-| 巴里華撃団 | Paris Combat Revue | | | |
-| 紐育華撃団 | New York Combat Revue | | | |
+| 帝国華撃団の盾 | Imperial Revue Shield | | the full name is wider than the item list | |
+| 巴里華撃団の盾 | Paris Revue Shield | | | |
+| 紐育華撃団の盾 | New York Revue Shield | | | |
+| 帝国華撃団 | Imperial Combat Revue / Imperial Revue | | short form only in the shield's name | |
+| 巴里華撃団 | Paris Combat Revue / Paris Revue | | short form only in the shield's name | |
+| 紐育華撃団 | New York Combat Revue / New York Revue | | short form only in the shield's name | |
 | 帝国歌劇団 | Imperial Revue | | the stage troupe | |
 | 紐育歌劇団 | New York Revue | | | |
 | 帝撃 | Imperial Combat Revue | | | |
@@ -185,6 +189,9 @@ Item, monster and skill names live in `script/arm9.json`; `batches.py split` cop
 | 巴里の悪魔 | Devil of Paris | | Lobelia | |
 | 赤い貴族 | Red Noble | | Orihime | |
 | 異端者 | heretic | | | |
+| バク弾魔 | Bomb Demon | | the Fukagawa Manor boss | Bomb Baku |
+| 日本男児 | man of Japan | | | |
+| 聖母マリア | Virgin Mary | | | |
 | クエスト | quest / Quest | | | |
 | ブロマイド | bromide / Bromide | | star photo cards | |
 | 霊剣荒鷹 | Reiken Arataka | | Sakura's sword | |

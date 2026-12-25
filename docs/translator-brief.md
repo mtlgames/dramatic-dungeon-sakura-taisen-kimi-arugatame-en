@@ -15,6 +15,8 @@ a whole read of a big file comes back cut. Skip nothing.
 3. `docs/synopsis.md` (story, ov14-ov34) or `docs/synopsis_hub.md` (ov01-ov13) - only the sections of the overlays your
    ids belong to, plus "Who is who". Don't give a reveal away early.
 
+4. `docs/word-puzzles.md` if a batch has ids of ov14, ov15, ov16, ov18, ov19 or ov24: the answer words are fixed.
+
 ## Input: `work/tl/<batch>.tsv`
 `id<TAB>speaker<TAB>box<TAB>limit<TAB>Japanese`.
 - speaker: who says it; empty = narration, a menu, or the speaker of the lines around it. `cNN` = a minor character.
@@ -64,6 +66,23 @@ Dry run: `python -X utf8 tools/batches.py fit "text" --id <id>`.
 - `にせ%s` = "Fake %s". Unidentified items: adjective + kind ("Purple Medicine", "Libra Seal", "Wool Bag").
 - Skill and special-attack names: skills in English, special attacks in romaji (Roko Mekkyaku: Kaito Ranma). A bracketed
   or spaced kana reading under a special attack becomes its English meaning in the same brackets.
+
+## Books, help, descriptions, dungeon log (book, profile, help_*, item_desc, top_desc, msg, voice)
+- `【X】` = `<X>` (`<Normal Attack>`, `<Special Attack>`), `『X』` = `"X"`, a leading `・` = `- `, `■` before a coloured title: leave
+  it out. Never write `[` or `]` except for the codes. No full-width blanks: drop padding inside coloured titles.
+- `1903年 1月 3日 生まれ` = `Born January 3, 1903`; `身長 176cm 体重 65kg` = `Height 176 cm   Weight 65 kg`; `血液型 Ａ型 星座 山羊座` =
+  `Blood type A   Capricorn`; `出身地 日本・栃木` = `From Tochigi, Japan`.
+- Descriptions are running text in plain, slightly playful prose: join the Japanese lines and let the tool wrap; keep a
+  list as a list with `[n]`. Descriptions that share a sentence pattern in Japanese share it in English
+  (`このワナにかかると、` = "Step on this trap and ..."; `この指輪をはめると、` = "Wear this ring and ..."; `読むと、` = "Read it and ...").
+- Names of items, monsters, skills, menus and commands are already translated: look each up and copy it
+  (`grep -h -A1 '"jp": "合体攻撃' script/arm9.json`; the English is the `en` below it).
+- msg: the pieces of one sentence are neighbours in the file and in the log (`%sを ` + `%s に 使った！`). Read the whole run, then
+  write pieces that join in that order ("%s is " + "used on %s!"). Past tense, no article before `%s`.
+- `ポイント` = "points", `金 %d` = "%d gold", `レベル%d` = "level %d", `ターン` = "turn", `フロア` = "floor", `部屋` = "room", `マス` = "space",
+  `仲間` = "ally", `魔物` = "monster", `快心の一撃` = "critical hit", `混乱` = "confused", `眠り` = "asleep", `暗闇` = "blinded".
+- voice: at most 2 short lines, in character (style reference). A special attack shouted in kana with a line break and
+  blanks is `Roko Mekkyaku:[n]    Kaito Ranma!`: romaji, same spelling as the glossary or the skill name in `script/arm9.json`.
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.

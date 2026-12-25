@@ -4,91 +4,96 @@
   "jp": "よろしくお願いします！",
   "page": 1,
   "speaker": "c8",
-  "en": ""
+  "en": "I'll be counting on you!"
  },
  {
   "id": "ov01:003678",
   "jp": "がんばりましょう、大神さん！",
   "page": 2,
   "speaker": "c8",
-  "en": ""
+  "en": "Let's do our best, Ogami-san!"
  },
  {
   "id": "ov01:003698",
   "jp": "がんばりましょう、大河さん！",
   "page": 3,
   "speaker": "c8",
-  "en": ""
+  "en": "Let's do our best, Taiga-san!"
  },
  {
   "id": "ov01:0036b8",
   "jp": "今回の目的は、上野公園付近に",
   "page": 4,
   "speaker": "c8",
-  "en": ""
+  "en": "This time we're investigating the spirit",
+  "text": "This time we're investigating the spirit power anomaly near Ueno Park."
  },
  {
   "id": "ov01:0036d8",
   "jp": "発生した霊力異常の調査です。",
   "page": 4,
   "speaker": "c8",
-  "en": ""
+  "en": "power anomaly near Ueno Park."
  },
  {
   "id": "ov01:0036f8",
   "jp": "あたしとマリアさんと、",
   "page": 5,
   "speaker": "c8",
-  "en": ""
+  "en": "Maria-san, Iris, and I will be coming",
+  "text": "Maria-san, Iris, and I will be coming along on the investigation."
  },
  {
   "id": "ov01:003710",
   "jp": "アイリスが調査に同行します。",
   "page": 5,
   "speaker": "c8",
-  "en": ""
+  "en": "along on the investigation."
  },
  {
   "id": "ov01:003730",
   "jp": "作戦指令室で、花組にこうして",
   "page": 6,
   "speaker": "c8",
-  "en": ""
+  "en": "Normally, by talking to the Flower",
+  "text": "Normally, by talking to the Flower Division here in the Command Room..."
  },
  {
   "id": "ov01:003750",
   "jp": "話しかけることで、本来は……",
   "page": 6,
   "speaker": "c8",
-  "en": ""
+  "en": "Division here in the Command Room..."
  },
  {
   "id": "ov01:003770",
   "jp": "同行する仲間を変更できますが",
   "page": 7,
   "speaker": "c8",
-  "en": ""
+  "en": "...you can change who comes with you.",
+  "text": "...you can change who comes with you. But this time, it's only us."
  },
  {
   "id": "ov01:003790",
   "jp": "今回はあたしたちだけですね。",
   "page": 7,
   "speaker": "c8",
-  "en": ""
+  "en": "But this time, it's only us."
  },
  {
   "id": "ov01:0037b0",
   "jp": "準備が出来たら、下に見える",
   "page": 8,
   "speaker": "c8",
-  "en": ""
+  "en": "When you're ready, you can set out",
+  "text": "When you're ready, you can set out through the exit down below."
  },
  {
   "id": "ov01:0037cc",
   "jp": "出口から調査に出撃できます。",
   "page": 8,
   "speaker": "c8",
-  "en": ""
+  "en": "through the exit down below."
  },
  {
   "id": "ov01:0037ec",
@@ -97,266 +102,284 @@
   "speaker": "c8",
   "row": 1,
   "with": "がんばりましょう、大神さん！",
-  "en": ""
+  "en": "Once more, for the peace of Tokyo..."
  },
  {
   "id": "ov01:003808",
   "jp": "ああ……さくらくん、",
   "page": 10,
   "speaker": "c1",
-  "en": ""
+  "en": "Right... Let's do our best, Sakura-kun!",
+  "text": "Right... Let's do our best, Sakura-kun!"
  },
  {
   "id": "ov01:003820",
   "jp": "がんばろう！",
   "page": 10,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:003830",
   "jp": "深川のお屋敷って、米田さんの",
   "page": 11,
   "speaker": "c8",
-  "en": ""
+  "en": "The Fukagawa manor... Yoneda-san",
+  "text": "The Fukagawa manor... Yoneda-san sent you there once, Ogami-san..."
  },
  {
   "id": "ov01:003850",
   "jp": "命令で、前にも大神さんが……",
   "page": 11,
   "speaker": "c8",
-  "en": ""
+  "en": "sent you there once, Ogami-san..."
  },
  {
   "id": "ov01:003870",
   "jp": "すみれさんやカンナさんと",
   "page": 12,
   "speaker": "c8",
-  "en": ""
+  "en": "...to investigate it with Sumire-san and",
+  "text": "...to investigate it with Sumire-san and Kanna-san, didn't he?"
  },
  {
   "id": "ov01:00388c",
   "jp": "一緒に調査した場所ですよね。",
   "page": 12,
   "speaker": "c8",
-  "en": ""
+  "en": "Kanna-san, didn't he?"
  },
  {
   "id": "ov01:0038ac",
   "jp": "ああ、そうだった……",
   "page": 13,
   "speaker": "c1",
-  "en": ""
+  "en": "Oh, that's right... That was a rough",
+  "text": "Oh, that's right... That was a rough one, all right..."
  },
  {
   "id": "ov01:0038c4",
   "jp": "あの時は大変だったなぁ……",
   "page": 13,
   "speaker": "c1",
-  "en": ""
+  "en": "one, all right..."
  },
  {
   "id": "ov01:0038e0",
   "jp": "ふふっ……ふたりが大ゲンカ",
   "page": 14,
   "speaker": "c8",
-  "en": ""
+  "en": "Hehe... Those two ended up having a",
+  "text": "Hehe... Those two ended up having a huge fight, didn't they?"
  },
  {
   "id": "ov01:0038fc",
   "jp": "してしまったんですよね。",
   "page": 14,
   "speaker": "c8",
-  "en": ""
+  "en": "huge fight, didn't they?"
  },
  {
   "id": "ov01:003918",
   "jp": "懐かしいなぁ……すみれさん、",
   "page": 15,
   "speaker": "c8",
-  "en": ""
+  "en": "That takes me back... I do hope",
+  "text": "That takes me back... I do hope Sumire-san is doing well."
  },
  {
   "id": "ov01:003938",
   "jp": "お元気だといいんですけど。",
   "page": 15,
   "speaker": "c8",
-  "en": ""
+  "en": "Sumire-san is doing well."
  },
  {
   "id": "ov01:003954",
   "jp": "実家を継いで、神崎重工の",
   "page": 16,
   "speaker": "c1",
-  "en": ""
+  "en": "She took over the family business as",
+  "text": "She took over the family business as director of Kanzaki Heavy Industries."
  },
  {
   "id": "ov01:003970",
   "jp": "取締役になったんだったな。",
   "page": 16,
   "speaker": "c1",
-  "en": ""
+  "en": "director of Kanzaki Heavy Industries."
  },
  {
   "id": "ov01:00398c",
   "jp": "あれから連絡もないし……",
   "page": 17,
   "speaker": "c1",
-  "en": ""
+  "en": "We haven't heard from her since... I",
+  "text": "We haven't heard from her since... I wonder how she's doing now..."
  },
  {
   "id": "ov01:0039a8",
   "jp": "今ごろ、どうしてるかな……",
   "page": 17,
   "speaker": "c1",
-  "en": ""
+  "en": "wonder how she's doing now..."
  },
  {
   "id": "ov01:0039c4",
   "jp": "もう、織姫さんったら……",
   "page": 18,
   "speaker": "c8",
-  "en": ""
+  "en": "Oh, honestly, Orihime-san... She hasn't",
+  "text": "Oh, honestly, Orihime-san... She hasn't changed one bit."
  },
  {
   "id": "ov01:0039e0",
   "jp": "あいからわずなんですから。",
   "page": 18,
   "speaker": "c8",
-  "en": ""
+  "en": "changed one bit."
  },
  {
   "id": "ov01:0039fc",
   "jp": "でも、レニがぐれていなくて",
   "page": 19,
   "speaker": "c8",
-  "en": ""
+  "en": "But I'm glad Reni isn't hissing after",
+  "text": "But I'm glad Reni isn't hissing after all... Hehe."
  },
  {
   "id": "ov01:003a18",
   "jp": "良かったですね……ふふっ。",
   "page": 19,
   "speaker": "c8",
-  "en": ""
+  "en": "all... Hehe."
  },
  {
   "id": "ov01:003a34",
   "jp": "ハハハ……そうだな。",
   "page": 20,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha... So am I."
  },
  {
   "id": "ov01:003a4c",
   "jp": "ジャンヌは賢者の石を作るため",
   "page": 21,
   "speaker": "c8",
-  "en": ""
+  "en": "Jeanne is after the Elixir of Life to",
+  "text": "Jeanne is after the Elixir of Life to make the Philosopher's Stone..."
  },
  {
   "id": "ov01:003a6c",
   "jp": "生命の霊薬を探している……",
   "page": 21,
   "speaker": "c8",
-  "en": ""
+  "en": "make the Philosopher's Stone..."
  },
  {
   "id": "ov01:003a88",
   "jp": "そして、その霊薬は……上野で",
   "page": 22,
   "speaker": "c8",
-  "en": ""
+  "en": "And the one who has that elixir... is",
+  "text": "And the one who has that elixir... is the boy we met in Ueno."
  },
  {
   "id": "ov01:003aa8",
   "jp": "会った男の子が持っている。",
   "page": 22,
   "speaker": "c8",
-  "en": ""
+  "en": "the boy we met in Ueno."
  },
  {
   "id": "ov01:003ac4",
   "jp": "大神さん、ジャンヌより先に",
   "page": 23,
   "speaker": "c8",
-  "en": ""
+  "en": "Ogami-san, we've got to get that boy",
+  "text": "Ogami-san, we've got to get that boy to safety before Jeanne finds him..."
  },
  {
   "id": "ov01:003ae0",
   "jp": "その男の子を保護しないと……",
   "page": 23,
   "speaker": "c8",
-  "en": ""
+  "en": "to safety before Jeanne finds him..."
  },
  {
   "id": "ov01:003b00",
   "jp": "ああ、そうだな。",
   "page": 24,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah, you're right. Please, let him be",
+  "text": "Yeah, you're right. Please, let him be safe..."
  },
  {
   "id": "ov01:003b14",
   "jp": "どうか無事でいてくれ……",
   "page": 24,
   "speaker": "c1",
-  "en": ""
+  "en": "safe..."
  },
  {
   "id": "ov01:003b30",
   "jp": "ノートルダム寺院……そこに",
   "page": 25,
   "speaker": "c8",
-  "en": ""
+  "en": "Notre-Dame... So that's where Jeanne",
+  "text": "Notre-Dame... So that's where Jeanne and the others are."
  },
  {
   "id": "ov01:003b4c",
   "jp": "ジャンヌたちがいるんですね。",
   "page": 25,
   "speaker": "c8",
-  "en": ""
+  "en": "and the others are."
  },
  {
   "id": "ov01:003b6c",
   "jp": "彼女たちの目的は、いったい",
   "page": 26,
   "speaker": "c8",
-  "en": ""
+  "en": "What in the world could they be",
+  "text": "What in the world could they be after...?"
  },
  {
   "id": "ov01:003b88",
   "jp": "何なんでしょうか……",
   "page": 26,
   "speaker": "c8",
-  "en": ""
+  "en": "after...?"
  },
  {
   "id": "ov01:003ba0",
   "jp": "わからない……",
   "page": 27,
   "speaker": "c1",
-  "en": ""
+  "en": "I don't know... For now, let's just go",
+  "text": "I don't know... For now, let's just go after them."
  },
  {
   "id": "ov01:003bb0",
   "jp": "いまは、とにかく追おう。",
   "page": 27,
   "speaker": "c1",
-  "en": ""
+  "en": "after them."
  },
  {
   "id": "ov01:003bcc",
   "jp": "まだ、わかりません……",
   "page": 28,
   "speaker": "c2",
-  "en": ""
+  "en": "I don't know yet... Anyway, we have to",
+  "text": "I don't know yet... Anyway, we have to go after them."
  },
  {
   "id": "ov01:003be4",
   "jp": "とにかく、追わなくては。",
   "page": 28,
   "speaker": "c2",
-  "en": ""
+  "en": "go after them."
  },
  {
   "id": "ov01:003c00",
@@ -365,7 +388,7 @@
   "speaker": "c8",
   "row": 1,
   "with": "いよいよ、決戦ですね。",
-  "en": ""
+  "en": "Ogami-san..."
  },
  {
   "id": "ov01:003c10",
@@ -374,105 +397,112 @@
   "speaker": "c8",
   "row": 2,
   "with": "大神さん……",
-  "en": ""
+  "en": "It's finally time for the last battle."
  },
  {
   "id": "ov01:003c28",
   "jp": "地の果ての南極が戦場……",
   "page": 31,
   "speaker": "c8",
-  "en": ""
+  "en": "Antarctica, end of the earth... Bitter",
+  "text": "Antarctica, end of the earth... Bitter cold, unknown creatures..."
  },
  {
   "id": "ov01:003c44",
   "jp": "極寒の地に、未知の生物……",
   "page": 31,
   "speaker": "c8",
-  "en": ""
+  "en": "cold, unknown creatures..."
  },
  {
   "id": "ov01:003c60",
   "jp": "そして、錬金術師と賢者の石。",
   "page": 32,
   "speaker": "c8",
-  "en": ""
+  "en": "An alchemist, the Philosopher's Stone,",
+  "text": "An alchemist, the Philosopher's Stone, and our foe, hero Jeanne d'Arc..."
  },
  {
   "id": "ov01:003c80",
   "jp": "敵は英雄ジャンヌ・ダルク……",
   "page": 32,
   "speaker": "c8",
-  "en": ""
+  "en": "and our foe, hero Jeanne d'Arc..."
  },
  {
   "id": "ov01:003ca0",
   "jp": "はっきり言って……",
   "page": 33,
   "speaker": "c8",
-  "en": ""
+  "en": "To be honest... there's nothing here",
+  "text": "To be honest... there's nothing here that doesn't worry me."
  },
  {
   "id": "ov01:003cb4",
   "jp": "不安なことだらけです。",
   "page": 33,
   "speaker": "c8",
-  "en": ""
+  "en": "that doesn't worry me."
  },
  {
   "id": "ov01:003ccc",
   "jp": "でも、あたしたちは……",
   "page": 34,
   "speaker": "c8",
-  "en": ""
+  "en": "But I believe that we... that we're",
+  "text": "But I believe that we... that we're going to win, no matter what."
  },
  {
   "id": "ov01:003ce4",
   "jp": "絶対に、勝てると思います。",
   "page": 34,
   "speaker": "c8",
-  "en": ""
+  "en": "going to win, no matter what."
  },
  {
   "id": "ov01:003d00",
   "jp": "だって、みんなが……そして、",
   "page": 35,
   "speaker": "c8",
-  "en": ""
+  "en": "After all, everyone's with us... and so",
+  "text": "After all, everyone's with us... and so are you, Ogami-san!"
  },
  {
   "id": "ov01:003d20",
   "jp": "大神さんが一緒ですもの！",
   "page": 35,
   "speaker": "c8",
-  "en": ""
+  "en": "are you, Ogami-san!"
  },
  {
   "id": "ov01:003d3c",
   "jp": "がんばりましょうね、",
   "page": 36,
   "speaker": "c8",
-  "en": ""
+  "en": "Let's do our best, all right,",
+  "text": "Let's do our best, all right, Ogami-san...!"
  },
  {
   "id": "ov01:003d54",
   "jp": "大神さん……！",
   "page": 36,
   "speaker": "c8",
-  "en": ""
+  "en": "Ogami-san...!"
  },
  {
   "id": "ov01:003d64",
   "jp": "ああ……よろしく頼むよ、",
   "page": 37,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah... I'm counting on you,",
+  "text": "Yeah... I'm counting on you, Sakura-kun."
  },
  {
   "id": "ov01:003d80",
   "jp": "さくらくん。",
   "page": 37,
   "speaker": "c1",
-  "en": ""
+  "en": "Sakura-kun."
  },
  {
   "id": "ov01:003d90",
@@ -481,21 +511,22 @@
   "speaker": "c8",
   "row": 1,
   "with": "いよいよ、決戦ですね。",
-  "en": ""
+  "en": "Taiga-san..."
  },
  {
   "id": "ov01:003da0",
   "jp": "大丈夫です。あたしたちが",
   "page": 39,
   "speaker": "c8",
-  "en": ""
+  "en": "It'll be all right. You've got us with",
+  "text": "It'll be all right. You've got us with you!"
  },
  {
   "id": "ov01:003dbc",
   "jp": "ついていますから！",
   "page": 39,
   "speaker": "c8",
-  "en": ""
+  "en": "you!"
  },
  {
   "id": "ov01:003dd0",
@@ -504,21 +535,22 @@
   "speaker": "c2",
   "row": 1,
   "with": "よろしくお願いします！",
-  "en": ""
+  "en": "Right..."
  },
  {
   "id": "ov01:003ddc",
   "jp": "華麗に、優雅に……",
   "page": 41,
   "speaker": "c9",
-  "en": ""
+  "en": "With splendor and with grace... let us",
+  "text": "With splendor and with grace... let us be off."
  },
  {
   "id": "ov01:003df0",
   "jp": "参りましょう。",
   "page": 41,
   "speaker": "c9",
-  "en": ""
+  "en": "be off."
  },
  {
   "id": "ov01:003e00",
@@ -527,7 +559,7 @@
   "speaker": "c9",
   "row": 1,
   "with": "どうかいたしまして？",
-  "en": ""
+  "en": "Why, Captain."
  },
  {
   "id": "ov01:003e10",
@@ -536,7 +568,7 @@
   "speaker": "c9",
   "row": 2,
   "with": "あら、隊長。",
-  "en": ""
+  "en": "Is something the matter?"
  },
  {
   "id": "ov01:003e28",
@@ -545,84 +577,89 @@
   "speaker": "c9",
   "row": 1,
   "with": "どうかいたしまして？",
-  "en": ""
+  "en": "Why, Captain Taiga."
  },
  {
   "id": "ov01:003e3c",
   "jp": "戸じまり役ですって……カンナ",
   "page": 45,
   "speaker": "c9",
-  "en": ""
+  "en": "In charge of locking up, she says...",
+  "text": "In charge of locking up, she says... Kanna-san leaves me speechless."
  },
  {
   "id": "ov01:003e5c",
   "jp": "さんにはあきれてしまいます。",
   "page": 45,
   "speaker": "c9",
-  "en": ""
+  "en": "Kanna-san leaves me speechless."
  },
  {
   "id": "ov01:003e7c",
   "jp": "しかも、いまだにヘビが苦手",
   "page": 46,
   "speaker": "c9",
-  "en": ""
+  "en": "And to think she is still afraid of",
+  "text": "And to think she is still afraid of snakes... Ohohoho!"
  },
  {
   "id": "ov01:003e98",
   "jp": "だなんて……おーっほっほっ！",
   "page": 46,
   "speaker": "c9",
-  "en": ""
+  "en": "snakes... Ohohoho!"
  },
  {
   "id": "ov01:003eb8",
   "jp": "それは、すみれくんも",
   "page": 47,
   "speaker": "c1",
-  "en": ""
+  "en": "Aren't you just the same,",
+  "text": "Aren't you just the same, Sumire-kun...?"
  },
  {
   "id": "ov01:003ed0",
   "jp": "一緒なんじゃ……",
   "page": 47,
   "speaker": "c1",
-  "en": ""
+  "en": "Sumire-kun...?"
  },
  {
   "id": "ov01:003ee4",
   "jp": "生命の霊薬などという美容薬は",
   "page": 48,
   "speaker": "c9",
-  "en": ""
+  "en": "I know nothing of any beauty potion",
+  "text": "I know nothing of any beauty potion called the Elixir of Life..."
  },
  {
   "id": "ov01:003f04",
   "jp": "存じ上げませんけれど……",
   "page": 48,
   "speaker": "c9",
-  "en": ""
+  "en": "called the Elixir of Life..."
  },
  {
   "id": "ov01:003f20",
   "jp": "そのようなものに頼らずとも、",
   "page": 49,
   "speaker": "c9",
-  "en": ""
+  "en": "But my youth and beauty are eternal",
+  "text": "But my youth and beauty are eternal without the help of such things."
  },
  {
   "id": "ov01:003f40",
   "jp": "私の若さと美貌は永遠ですわ。",
   "page": 49,
   "speaker": "c9",
-  "en": ""
+  "en": "without the help of such things."
  },
  {
   "id": "ov01:003f60",
   "jp": "おーっほっほっほっ……！",
   "page": 50,
   "speaker": "c9",
-  "en": ""
+  "en": "Ohohohoho...!"
  },
  {
   "id": "ov01:003f7c",
@@ -631,7 +668,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "ハハハ……",
-  "en": ""
+  "en": "Y-Yes, of course..."
  },
  {
   "id": "ov01:003f90",
@@ -640,7 +677,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そ、そうだね……",
-  "en": ""
+  "en": "Hahaha..."
  },
  {
   "id": "ov01:003f9c",
@@ -649,7 +686,7 @@
   "speaker": "c9",
   "row": 1,
   "with": "かつてのフランスの英雄。",
-  "en": ""
+  "en": "Jeanne d'Arc..."
  },
  {
   "id": "ov01:003fb4",
@@ -658,119 +695,126 @@
   "speaker": "c9",
   "row": 2,
   "with": "ジャンヌ・ダルク……",
-  "en": ""
+  "en": "The hero of France in days gone by."
  },
  {
   "id": "ov01:003fd0",
   "jp": "伝説の中だけに生きていれば",
   "page": 55,
   "speaker": "c9",
-  "en": ""
+  "en": "If only she had been content to live",
+  "text": "If only she had been content to live on in legend..."
  },
  {
   "id": "ov01:003fec",
   "jp": "よかったものを……",
   "page": 55,
   "speaker": "c9",
-  "en": ""
+  "en": "on in legend..."
  },
  {
   "id": "ov01:004000",
   "jp": "すみれくん……",
   "page": 56,
   "speaker": "c1",
-  "en": ""
+  "en": "Sumire-kun..."
  },
  {
   "id": "ov01:004010",
   "jp": "すみれさん……",
   "page": 57,
   "speaker": "c2",
-  "en": ""
+  "en": "Sumire-san..."
  },
  {
   "id": "ov01:004020",
   "jp": "隊長……やはり、こうして",
   "page": 58,
   "speaker": "c9",
-  "en": ""
+  "en": "Captain... Being here like this, with my",
+  "text": "Captain... Being here like this, with my friends of the Flower Division..."
  },
  {
   "id": "ov01:00403c",
   "jp": "花組の仲間たちとともに……",
   "page": 58,
   "speaker": "c9",
-  "en": ""
+  "en": "friends of the Flower Division..."
  },
  {
   "id": "ov01:004058",
   "jp": "ともに歌い、ともに踊り、",
   "page": 59,
   "speaker": "c9",
-  "en": ""
+  "en": "Singing together, dancing together,",
+  "text": "Singing together, dancing together, and fighting together..."
  },
  {
   "id": "ov01:004074",
   "jp": "そしてともに戦う……",
   "page": 59,
   "speaker": "c9",
-  "en": ""
+  "en": "and fighting together..."
  },
  {
   "id": "ov01:00408c",
   "jp": "そんな生活の方が、私には",
   "page": 60,
   "speaker": "c9",
-  "en": ""
+  "en": "It seems that such a life suits me",
+  "text": "It seems that such a life suits me better after all."
  },
  {
   "id": "ov01:0040a8",
   "jp": "向いているようですわ。",
   "page": 60,
   "speaker": "c9",
-  "en": ""
+  "en": "better after all."
  },
  {
   "id": "ov01:0040c0",
   "jp": "そうか……この戦いが",
   "page": 61,
   "speaker": "c1",
-  "en": ""
+  "en": "I see... What will you do once this",
+  "text": "I see... What will you do once this battle is over?"
  },
  {
   "id": "ov01:0040d8",
   "jp": "終わったら、どうするんだい？",
   "page": 61,
   "speaker": "c1",
-  "en": ""
+  "en": "battle is over?"
  },
  {
   "id": "ov01:0040f8",
   "jp": "それは……",
   "page": 62,
   "speaker": "c9",
-  "en": ""
+  "en": "That... I do not yet know.",
+  "text": "That... I do not yet know."
  },
  {
   "id": "ov01:004104",
   "jp": "まだわかりません。",
   "page": 62,
   "speaker": "c9",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:004118",
   "jp": "戦いが終われば……自然に",
   "page": 63,
   "speaker": "c9",
-  "en": ""
+  "en": "Once the fighting ends... I dare say",
+  "text": "Once the fighting ends... I dare say the answer will come of itself."
  },
  {
   "id": "ov01:004134",
   "jp": "結論は出ると思いますわ。",
   "page": 63,
   "speaker": "c9",
-  "en": ""
+  "en": "the answer will come of itself."
  },
  {
   "id": "ov01:004150",
@@ -779,7 +823,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "まずは戦いを終わらせよう！",
-  "en": ""
+  "en": "You're right..."
  },
  {
   "id": "ov01:004160",
@@ -788,112 +832,119 @@
   "speaker": "c1",
   "row": 2,
   "with": "そうだな……",
-  "en": ""
+  "en": "First, let's put an end to this fight!"
  },
  {
   "id": "ov01:00417c",
   "jp": "おそらく……これが、",
   "page": 66,
   "speaker": "c9",
-  "en": ""
+  "en": "This will most likely... be our final",
+  "text": "This will most likely... be our final battle."
  },
  {
   "id": "ov01:004194",
   "jp": "最後の戦いとなるでしょう。",
   "page": 66,
   "speaker": "c9",
-  "en": ""
+  "en": "battle."
  },
  {
   "id": "ov01:0041b0",
   "jp": "大河隊長、準備はよろしくて？",
   "page": 67,
   "speaker": "c9",
-  "en": ""
+  "en": "Are you ready, Captain Taiga? Do not",
+  "text": "Are you ready, Captain Taiga? Do not forget to dress for the cold."
  },
  {
   "id": "ov01:0041d0",
   "jp": "防寒対策もお忘れなきよう。",
   "page": 67,
   "speaker": "c9",
-  "en": ""
+  "en": "forget to dress for the cold."
  },
  {
   "id": "ov01:0041ec",
   "jp": "（……すみれさんも、かなり",
   "page": 68,
   "speaker": "c2",
-  "en": ""
+  "en": "(...Sumire-san's outfit looks pretty",
+  "text": "(...Sumire-san's outfit looks pretty chilly itself, though...)"
  },
  {
   "id": "ov01:004208",
   "jp": "　寒そうなかっこだけど……）",
   "page": 68,
   "speaker": "c2",
-  "en": ""
+  "en": "chilly itself, though...)"
  },
  {
   "id": "ov01:004228",
   "jp": "さあ、参りましょう。",
   "page": 69,
   "speaker": "c10",
-  "en": ""
+  "en": "Now, let us be going."
  },
  {
   "id": "ov01:004240",
   "jp": "事前の準備が大切です。",
   "page": 70,
   "speaker": "c10",
-  "en": ""
+  "en": "Preparation is important. Let us",
+  "text": "Preparation is important. Let us proceed surely, without haste."
  },
  {
   "id": "ov01:004258",
   "jp": "あせらず確実にいきましょう。",
   "page": 70,
   "speaker": "c10",
-  "en": ""
+  "en": "proceed surely, without haste."
  },
  {
   "id": "ov01:004278",
   "jp": "紅蘭とカンナが向かった深川は",
   "page": 71,
   "speaker": "c10",
-  "en": ""
+  "en": "Fukagawa, where Kohran and Kanna",
+  "text": "Fukagawa, where Kohran and Kanna went, is an industrial district today..."
  },
  {
   "id": "ov01:004298",
   "jp": "今でこそ工業地帯ですが……",
   "page": 71,
   "speaker": "c10",
-  "en": ""
+  "en": "went, is an industrial district today..."
  },
  {
   "id": "ov01:0042b4",
   "jp": "かつては神社や仏閣が集中する",
   "page": 72,
   "speaker": "c10",
-  "en": ""
+  "en": "But I hear it was once a famous holy",
+  "text": "But I hear it was once a famous holy place, full of shrines and temples."
  },
  {
   "id": "ov01:0042d4",
   "jp": "有名な霊地だったそうです。",
   "page": 72,
   "speaker": "c10",
-  "en": ""
+  "en": "place, full of shrines and temples."
  },
  {
   "id": "ov01:0042f0",
   "jp": "深川で霊力異常があったのも、",
   "page": 73,
   "speaker": "c10",
-  "en": ""
+  "en": "I doubt that is unrelated to the spirit",
+  "text": "I doubt that is unrelated to the spirit power anomaly in Fukagawa..."
  },
  {
   "id": "ov01:004310",
   "jp": "無関係とは思えません……",
   "page": 73,
   "speaker": "c10",
-  "en": ""
+  "en": "power anomaly in Fukagawa..."
  },
  {
   "id": "ov01:00432c",
@@ -902,7 +953,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "そうかも知れないな。",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "ov01:00433c",
@@ -911,392 +962,417 @@
   "speaker": "c1",
   "row": 2,
   "with": "なるほど……",
-  "en": ""
+  "en": "You may be right about that."
  },
  {
   "id": "ov01:004354",
   "jp": "銀座は、この大帝国劇場が",
   "page": 76,
   "speaker": "c10",
-  "en": ""
+  "en": "Ginza is a large district, home to our",
+  "text": "Ginza is a large district, home to our own Imperial Theater..."
  },
  {
   "id": "ov01:004370",
   "jp": "ある大きな街ですが……",
   "page": 76,
   "speaker": "c10",
-  "en": ""
+  "en": "own Imperial Theater..."
  },
  {
   "id": "ov01:004388",
   "jp": "迷宮になってしまって……",
   "page": 77,
   "speaker": "c10",
-  "en": ""
+  "en": "Now that it has become a labyrinth...",
+  "text": "Now that it has become a labyrinth... even more people will get lost."
  },
  {
   "id": "ov01:0043a4",
   "jp": "さらに迷子が増えそうですね。",
   "page": 77,
   "speaker": "c10",
-  "en": ""
+  "en": "even more people will get lost."
  },
  {
   "id": "ov01:0043c4",
   "jp": "そうだな……はやく",
   "page": 78,
   "speaker": "c1",
-  "en": ""
+  "en": "You're right... We have to do something",
+  "text": "You're right... We have to do something about it, and fast..."
  },
  {
   "id": "ov01:0043d8",
   "jp": "なんとかしなければ……",
   "page": 78,
   "speaker": "c1",
-  "en": ""
+  "en": "about it, and fast..."
  },
  {
   "id": "ov01:0043f0",
   "jp": "錬金術とジャンヌ・ダルク……",
   "page": 79,
   "speaker": "c10",
-  "en": ""
+  "en": "Alchemy and Jeanne d'Arc... It is a",
+  "text": "Alchemy and Jeanne d'Arc... It is a fascinating subject, but..."
  },
  {
   "id": "ov01:004410",
   "jp": "興味を惹くテーマですが……",
   "page": 79,
   "speaker": "c10",
-  "en": ""
+  "en": "fascinating subject, but..."
  },
  {
   "id": "ov01:00442c",
   "jp": "５００年も前に生きた英雄が",
   "page": 80,
   "speaker": "c10",
-  "en": ""
+  "en": "Why would a hero from five hundred",
+  "text": "Why would a hero from five hundred years ago appear before us..."
  },
  {
   "id": "ov01:004448",
   "jp": "なぜ、私たちの前に現れ……",
   "page": 80,
   "speaker": "c10",
-  "en": ""
+  "en": "years ago appear before us..."
  },
  {
   "id": "ov01:004464",
   "jp": "敵として立ちはだかっている",
   "page": 81,
   "speaker": "c10",
-  "en": ""
+  "en": "...and stand in our way as an enemy?",
+  "text": "...and stand in our way as an enemy? It is a strange feeling."
  },
  {
   "id": "ov01:004480",
   "jp": "のか……不思議な気持ちです。",
   "page": 81,
   "speaker": "c10",
-  "en": ""
+  "en": "It is a strange feeling."
  },
  {
   "id": "ov01:0044a0",
   "jp": "ああ……とにかく今は、",
   "page": 82,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah... For now, we have to find out",
+  "text": "Yeah... For now, we have to find out where that boy went."
  },
  {
   "id": "ov01:0044b8",
   "jp": "少年の行方を追わなくては。",
   "page": 82,
   "speaker": "c1",
-  "en": ""
+  "en": "where that boy went."
  },
  {
   "id": "ov01:0044d4",
   "jp": "エイハブが墜落した時は",
   "page": 83,
   "speaker": "c10",
-  "en": ""
+  "en": "When the Ahab went down, I thought it",
+  "text": "When the Ahab went down, I thought it was all over for us..."
  },
  {
   "id": "ov01:0044ec",
   "jp": "もうダメかと思いましたが……",
   "page": 83,
   "speaker": "c10",
-  "en": ""
+  "en": "was all over for us..."
  },
  {
   "id": "ov01:00450c",
   "jp": "目を閉じた時に、ふと",
   "page": 84,
   "speaker": "c10",
-  "en": ""
+  "en": "But when I closed my eyes, I suddenly",
+  "text": "But when I closed my eyes, I suddenly saw you there, Captain..."
  },
  {
   "id": "ov01:004524",
   "jp": "隊長の姿が思い浮かんで……",
   "page": 84,
   "speaker": "c10",
-  "en": ""
+  "en": "saw you there, Captain..."
  },
  {
   "id": "ov01:004540",
   "jp": "あきらめるな、マリア……と",
   "page": 85,
   "speaker": "c10",
-  "en": ""
+  "en": "I felt as if you were telling me, \"Don't",
+  "text": "I felt as if you were telling me, \"Don't give up, Maria...\""
  },
  {
   "id": "ov01:00455c",
   "jp": "言われたように感じました。",
   "page": 85,
   "speaker": "c10",
-  "en": ""
+  "en": "give up, Maria...\""
  },
  {
   "id": "ov01:004578",
   "jp": "だから、私は……私たちは、",
   "page": 86,
   "speaker": "c10",
-  "en": ""
+  "en": "That is why I am... why all of us are",
+  "text": "That is why I am... why all of us are here now, alive."
  },
  {
   "id": "ov01:004594",
   "jp": "いまここに生きているのです。",
   "page": 86,
   "speaker": "c10",
-  "en": ""
+  "en": "here now, alive."
  },
  {
   "id": "ov01:0045b4",
   "jp": "隊長……",
   "page": 87,
   "speaker": "c10",
-  "en": ""
+  "en": "Captain... Thank you.",
+  "text": "Captain... Thank you."
  },
  {
   "id": "ov01:0045c0",
   "jp": "ありがとうございました。",
   "page": 87,
   "speaker": "c10",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:0045dc",
   "jp": "マリア……",
   "page": 88,
   "speaker": "c1",
-  "en": ""
+  "en": "Maria... I'm truly glad you're safe.",
+  "text": "Maria... I'm truly glad you're safe."
  },
  {
   "id": "ov01:0045e8",
   "jp": "本当に、無事でよかったよ。",
   "page": 88,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:004604",
   "jp": "ジャンヌらはノートルダム寺院",
   "page": 89,
   "speaker": "c10",
-  "en": ""
+  "en": "It seems that Jeanne and her allies",
+  "text": "It seems that Jeanne and her allies have gone to Notre-Dame."
  },
  {
   "id": "ov01:004624",
   "jp": "に向かったようです。",
   "page": 89,
   "speaker": "c10",
-  "en": ""
+  "en": "have gone to Notre-Dame."
  },
  {
   "id": "ov01:00463c",
   "jp": "あの場所は以前にも、地下に",
   "page": 90,
   "speaker": "c10",
-  "en": ""
+  "en": "A powerful evil once slept beneath",
+  "text": "A powerful evil once slept beneath that place..."
  },
  {
   "id": "ov01:004658",
   "jp": "強大な魔が眠っていました……",
   "page": 90,
   "speaker": "c10",
-  "en": ""
+  "en": "that place..."
  },
  {
   "id": "ov01:004678",
   "jp": "なにが起こるか分かりません。",
   "page": 91,
   "speaker": "c10",
-  "en": ""
+  "en": "There is no telling what may happen.",
+  "text": "There is no telling what may happen. Please be careful, Captain Taiga."
  },
  {
   "id": "ov01:004698",
   "jp": "大河隊長、お気をつけて。",
   "page": 91,
   "speaker": "c10",
-  "en": ""
+  "en": "Please be careful, Captain Taiga."
  },
  {
   "id": "ov01:0046b4",
   "jp": "はい……了解です！",
   "page": 92,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes... Understood!"
  },
  {
   "id": "ov01:0046c8",
   "jp": "遠い北のロシアで生まれ育った",
   "page": 93,
   "speaker": "c10",
-  "en": ""
+  "en": "To think that I, born and raised in the",
+  "text": "To think that I, born and raised in the far north of Russia..."
  },
  {
   "id": "ov01:0046e8",
   "jp": "私が、南極に行くなんて……",
   "page": 93,
   "speaker": "c10",
-  "en": ""
+  "en": "far north of Russia..."
  },
  {
   "id": "ov01:004704",
   "jp": "地球を縦断してしまいますね。",
   "page": 94,
   "speaker": "c10",
-  "en": ""
+  "en": "...would go to the South Pole. I will",
+  "text": "...would go to the South Pole. I will have crossed the globe. Hehe..."
  },
  {
   "id": "ov01:004724",
   "jp": "ふふっ……",
   "page": 94,
   "speaker": "c10",
-  "en": ""
+  "en": "have crossed the globe. Hehe..."
  },
  {
   "id": "ov01:004730",
   "jp": "南極はまだ発見されて間もない",
   "page": 96,
   "speaker": "c10",
-  "en": ""
+  "en": "Antarctica was discovered only",
+  "text": "Antarctica was discovered only recently. It is still poorly surveyed."
  },
  {
   "id": "ov01:004750",
   "jp": "大陸……調査も不十分です。",
   "page": 96,
   "speaker": "c10",
-  "en": ""
+  "en": "recently. It is still poorly surveyed."
  },
  {
   "id": "ov01:00476c",
   "jp": "大河隊長、くれぐれも準備は",
   "page": 97,
   "speaker": "c10",
-  "en": ""
+  "en": "Captain Taiga, please be sure to make",
+  "text": "Captain Taiga, please be sure to make your preparations thoroughly."
  },
  {
   "id": "ov01:004788",
   "jp": "念入りにお願いいたします。",
   "page": 97,
   "speaker": "c10",
-  "en": ""
+  "en": "your preparations thoroughly."
  },
  {
   "id": "ov01:0047a4",
   "jp": "はい……わかりました。",
   "page": 98,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes... I will."
  },
  {
   "id": "ov01:0047bc",
   "jp": "よーし、行くぜ！",
   "page": 99,
   "speaker": "c11",
-  "en": ""
+  "en": "All right, let's go!"
  },
  {
   "id": "ov01:0047d0",
   "jp": "気力十分、体力満タン！",
   "page": 100,
   "speaker": "c11",
-  "en": ""
+  "en": "Full of fight and full of beans! I'm",
+  "text": "Full of fight and full of beans! I'm ready to go anytime!"
  },
  {
   "id": "ov01:0047e8",
   "jp": "いつでもいけるぜ！",
   "page": 100,
   "speaker": "c11",
-  "en": ""
+  "en": "ready to go anytime!"
  },
  {
   "id": "ov01:0047fc",
   "jp": "今までずっと、光武に乗って",
   "page": 101,
   "speaker": "c11",
-  "en": ""
+  "en": "Y'know, up till now, we've always",
+  "text": "Y'know, up till now, we've always fought in our Koubu..."
  },
  {
   "id": "ov01:004818",
   "jp": "戦ってきたけどさ……",
   "page": 101,
   "speaker": "c11",
-  "en": ""
+  "en": "fought in our Koubu..."
  },
  {
   "id": "ov01:004830",
   "jp": "今回みたいに、自分の手足で",
   "page": 102,
   "speaker": "c11",
-  "en": ""
+  "en": "But fightin' with your own two hands",
+  "text": "But fightin' with your own two hands and feet like this ain't half bad."
  },
  {
   "id": "ov01:00484c",
   "jp": "戦うってのも悪くはねぇな。",
   "page": 102,
   "speaker": "c11",
-  "en": ""
+  "en": "and feet like this ain't half bad."
  },
  {
   "id": "ov01:004868",
   "jp": "少なくとも、あたいは自分の",
   "page": 103,
   "speaker": "c11",
-  "en": ""
+  "en": "For me, at least, it's a great way to",
+  "text": "For me, at least, it's a great way to test my own strength."
  },
  {
   "id": "ov01:004884",
   "jp": "チカラ試しになっていいぜ。",
   "page": 103,
   "speaker": "c11",
-  "en": ""
+  "en": "test my own strength."
  },
  {
   "id": "ov01:0048a0",
   "jp": "なるほど……そういうものか。",
   "page": 104,
   "speaker": "c1",
-  "en": ""
+  "en": "I see... So that's how you look at it."
  },
  {
   "id": "ov01:0048c0",
   "jp": "隊長、その子供が気がかりだ。",
   "page": 105,
   "speaker": "c11",
-  "en": ""
+  "en": "Captain, I'm worried about that kid.",
+  "text": "Captain, I'm worried about that kid. C'mon, let's go save him, quick!"
  },
  {
   "id": "ov01:0048e0",
   "jp": "早いとこ助けに行こうぜ！",
   "page": 105,
   "speaker": "c11",
-  "en": ""
+  "en": "C'mon, let's go save him, quick!"
  },
  {
   "id": "ov01:0048fc",
   "jp": "ああ、そうだな……",
   "page": 106,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah, you're right..."
  },
  {
   "id": "ov01:004910",
@@ -1305,35 +1381,37 @@
   "speaker": "c11",
   "row": 1,
   "with": "ジャンヌ・ダルク……",
-  "en": ""
+  "en": "The hero of France,"
  },
  {
   "id": "ov01:004924",
   "jp": "そして、ともに戦争で戦った",
   "page": 108,
   "speaker": "c11",
-  "en": ""
+  "en": "and her three war buddies who fought",
+  "text": "and her three war buddies who fought right there beside her... huh."
  },
  {
   "id": "ov01:004940",
   "jp": "三人の戦友たち……か。",
   "page": 108,
   "speaker": "c11",
-  "en": ""
+  "en": "right there beside her... huh."
  },
  {
   "id": "ov01:004958",
   "jp": "相手にとって不足なしだ。",
   "page": 109,
   "speaker": "c11",
-  "en": ""
+  "en": "Now that's what I call a worthy foe.",
+  "text": "Now that's what I call a worthy foe. Heheh, I'm itchin' to go...!"
  },
  {
   "id": "ov01:004974",
   "jp": "へへっ、腕がなるぜ……！",
   "page": 109,
   "speaker": "c11",
-  "en": ""
+  "en": "Heheh, I'm itchin' to go...!"
  },
  {
   "id": "ov01:004990",
@@ -1342,14 +1420,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……",
-  "en": ""
+  "en": "Go easy on them, will you?"
  },
  {
   "id": "ov01:0049a8",
   "jp": "あはは……頼もしいです。",
   "page": 112,
   "speaker": "c2",
-  "en": ""
+  "en": "Ahaha... That's reassuring."
  },
  {
   "id": "ov01:0049c4",
@@ -1358,7 +1436,7 @@
   "speaker": "c11",
   "row": 1,
   "with": "ジャンヌのこと、どう思う？",
-  "en": ""
+  "en": "Hey, Captain..."
  },
  {
   "id": "ov01:0049d4",
@@ -1367,7 +1445,7 @@
   "speaker": "c11",
   "row": 2,
   "with": "なあ、隊長……",
-  "en": ""
+  "en": "What d'ya think about Jeanne?"
  },
  {
   "id": "ov01:0049f0",
@@ -1376,7 +1454,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "どうって……？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "ov01:0049fc",
@@ -1385,35 +1463,37 @@
   "speaker": "c1",
   "row": 2,
   "with": "え……？",
-  "en": ""
+  "en": "What do I think...?"
  },
  {
   "id": "ov01:004a0c",
   "jp": "いや、さ……ほら。",
   "page": 117,
   "speaker": "c11",
-  "en": ""
+  "en": "Well, I mean... y'know. Jeanne's still a",
+  "text": "Well, I mean... y'know. Jeanne's still a woman, right?"
  },
  {
   "id": "ov01:004a20",
   "jp": "ジャンヌも一応、女じゃんか。",
   "page": 117,
   "speaker": "c11",
-  "en": ""
+  "en": "woman, right?"
  },
  {
   "id": "ov01:004a40",
   "jp": "もし説得に応じなくて、",
   "page": 118,
   "speaker": "c11",
-  "en": ""
+  "en": "So if she won't listen to reason, and",
+  "text": "So if she won't listen to reason, and it comes down to a fight..."
  },
  {
   "id": "ov01:004a58",
   "jp": "戦いになった時にさ……",
   "page": 118,
   "speaker": "c11",
-  "en": ""
+  "en": "it comes down to a fight..."
  },
  {
   "id": "ov01:004a70",
@@ -1422,7 +1502,7 @@
   "speaker": "c11",
   "row": 1,
   "with": "ジャンヌを、斬れるのか？",
-  "en": ""
+  "en": "Captain, she's a woman..."
  },
  {
   "id": "ov01:004a84",
@@ -1431,49 +1511,51 @@
   "speaker": "c11",
   "row": 2,
   "with": "隊長は……女である",
-  "en": ""
+  "en": "Could you really cut Jeanne down?"
  },
  {
   "id": "ov01:004aa0",
   "jp": "…………",
   "page": 121,
   "speaker": "c1",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov01:004aac",
   "jp": "……ああ、悪りぃ。",
   "page": 122,
   "speaker": "c11",
-  "en": ""
+  "en": "...Ah, sorry. Forget I said anything...",
+  "text": "...Ah, sorry. Forget I said anything..."
  },
  {
   "id": "ov01:004ac0",
   "jp": "今のは忘れてくれ……",
   "page": 122,
   "speaker": "c11",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:004ad8",
   "jp": "まあイザとなったらさ、この",
   "page": 123,
   "speaker": "c11",
-  "en": ""
+  "en": "Well, if push comes to shove, I'll just",
+  "text": "Well, if push comes to shove, I'll just send her flyin' myself!"
  },
  {
   "id": "ov01:004af4",
   "jp": "あたいがぶっとばしてやるよ！",
   "page": 123,
   "speaker": "c11",
-  "en": ""
+  "en": "send her flyin' myself!"
  },
  {
   "id": "ov01:004b14",
   "jp": "カンナ……",
   "page": 124,
   "speaker": "c1",
-  "en": ""
+  "en": "Kanna..."
  },
  {
   "id": "ov01:004b20",
@@ -1482,7 +1564,7 @@
   "speaker": "c11",
   "row": 1,
   "with": "ジャンヌのこと、どう思う？",
-  "en": ""
+  "en": "Hey, Captain Taiga..."
  },
  {
   "id": "ov01:004b34",
@@ -1491,7 +1573,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "え……？",
-  "en": ""
+  "en": "Um, what do you mean by that?"
  },
  {
   "id": "ov01:004b54",
@@ -1500,140 +1582,148 @@
   "speaker": "c11",
   "row": 1,
   "with": "ジャンヌを、斬れるのか？",
-  "en": ""
+  "en": "Captain Taiga, she's a woman..."
  },
  {
   "id": "ov01:004b6c",
   "jp": "そ……それは……",
   "page": 131,
   "speaker": "c2",
-  "en": ""
+  "en": "Th... That's..."
  },
  {
   "id": "ov01:004b80",
   "jp": "カンナさん……",
   "page": 134,
   "speaker": "c2",
-  "en": ""
+  "en": "Kanna-san..."
  },
  {
   "id": "ov01:004b90",
   "jp": "は～い、アイリスで～す！",
   "page": 135,
   "speaker": "c12",
-  "en": ""
+  "en": "Hiii, it's Iris!"
  },
  {
   "id": "ov01:004bac",
   "jp": "お兄ちゃん！",
   "page": 136,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother! Iris is gonna do her best!",
+  "text": "Big Brother! Iris is gonna do her best!"
  },
  {
   "id": "ov01:004bbc",
   "jp": "アイリス、がんばるよ！",
   "page": 136,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:004bd4",
   "jp": "新ちゃん！",
   "page": 137,
   "speaker": "c12",
-  "en": ""
+  "en": "Shin-chan! Iris is gonna do her best,",
+  "text": "Shin-chan! Iris is gonna do her best, okay?"
  },
  {
   "id": "ov01:004be0",
   "jp": "アイリス、がんばるからね！",
   "page": 137,
   "speaker": "c12",
-  "en": ""
+  "en": "okay?"
  },
  {
   "id": "ov01:004bfc",
   "jp": "舞台で地震があった時ね……",
   "page": 138,
   "speaker": "c12",
-  "en": ""
+  "en": "When the earthquake hit during the",
+  "text": "When the earthquake hit during the play... Iris felt something funny."
  },
  {
   "id": "ov01:004c18",
   "jp": "ふしぎな感じがしたの。",
   "page": 138,
   "speaker": "c12",
-  "en": ""
+  "en": "play... Iris felt something funny."
  },
  {
   "id": "ov01:004c30",
   "jp": "アイリスがテレポートする時の",
   "page": 139,
   "speaker": "c12",
-  "en": ""
+  "en": "It was just like the feeling Iris gets",
+  "text": "It was just like the feeling Iris gets when she teleports."
  },
  {
   "id": "ov01:004c50",
   "jp": "感じに、そっくりだったんだ。",
   "page": 139,
   "speaker": "c12",
-  "en": ""
+  "en": "when she teleports."
  },
  {
   "id": "ov01:004c70",
   "jp": "もしかして、あの人……舞台に",
   "page": 140,
   "speaker": "c12",
-  "en": ""
+  "en": "Maybe that lady... teleported onto the",
+  "text": "Maybe that lady... teleported onto the stage?"
  },
  {
   "id": "ov01:004c90",
   "jp": "テレポートしてきたのかな？",
   "page": 140,
   "speaker": "c12",
-  "en": ""
+  "en": "stage?"
  },
  {
   "id": "ov01:004cac",
   "jp": "あの人……って、上演中に",
   "page": 141,
   "speaker": "c1",
-  "en": ""
+  "en": "That lady... You mean the woman who",
+  "text": "That lady... You mean the woman who appeared on stage during the show?"
  },
  {
   "id": "ov01:004cc8",
   "jp": "舞台に現れた女性のことか。",
   "page": 141,
   "speaker": "c1",
-  "en": ""
+  "en": "appeared on stage during the show?"
  },
  {
   "id": "ov01:004ce4",
   "jp": "帝都で起きている霊力異常と",
   "page": 142,
   "speaker": "c1",
-  "en": ""
+  "en": "Maybe it has something to do with the",
+  "text": "Maybe it has something to do with the spirit power anomalies in Tokyo..."
  },
  {
   "id": "ov01:004d00",
   "jp": "なにか関係があるのかもな……",
   "page": 142,
   "speaker": "c1",
-  "en": ""
+  "en": "spirit power anomalies in Tokyo..."
  },
  {
   "id": "ov01:004d20",
   "jp": "深川って昔、料亭にさくらと",
   "page": 143,
   "speaker": "c12",
-  "en": ""
+  "en": "Fukagawa's where Sakura and Kohran",
+  "text": "Fukagawa's where Sakura and Kohran snuck into that restaurant, right?"
  },
  {
   "id": "ov01:004d3c",
   "jp": "紅蘭がしのびこんだ所だよね！",
   "page": 143,
   "speaker": "c12",
-  "en": ""
+  "en": "snuck into that restaurant, right?"
  },
  {
   "id": "ov01:004d5c",
@@ -1642,7 +1732,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "そんなこともあったな……",
-  "en": ""
+  "en": "Hahaha... That's right."
  },
  {
   "id": "ov01:004d74",
@@ -1651,105 +1741,112 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……そうだね。",
-  "en": ""
+  "en": "That did happen, didn't it..."
  },
  {
   "id": "ov01:004d90",
   "jp": "やだ、大神さん。",
   "page": 146,
   "speaker": "c8",
-  "en": ""
+  "en": "Oh, no, Ogami-san. Please forget",
+  "text": "Oh, no, Ogami-san. Please forget about that, will you...?"
  },
  {
   "id": "ov01:004da4",
   "jp": "忘れてくださいよ、もう……",
   "page": 146,
   "speaker": "c8",
-  "en": ""
+  "en": "about that, will you...?"
  },
  {
   "id": "ov01:004dc0",
   "jp": "お兄ちゃん……レニは、",
   "page": 147,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother... Reni got separated from",
+  "text": "Big Brother... Reni got separated from Orihime, huh?"
  },
  {
   "id": "ov01:004dd8",
   "jp": "織姫とはぐれちゃったんだね。",
   "page": 147,
   "speaker": "c12",
-  "en": ""
+  "en": "Orihime, huh?"
  },
  {
   "id": "ov01:004df8",
   "jp": "レニ、大丈夫かなぁ……",
   "page": 148,
   "speaker": "c12",
-  "en": ""
+  "en": "Is Reni okay...? Iris is worried.",
+  "text": "Is Reni okay...? Iris is worried."
  },
  {
   "id": "ov01:004e10",
   "jp": "心配だよ。",
   "page": 148,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:004e1c",
   "jp": "うーん……どっちかと言うと",
   "page": 149,
   "speaker": "c1",
-  "en": ""
+  "en": "Hmm... If anything, I think Orihime-kun",
+  "text": "Hmm... If anything, I think Orihime-kun is the one who got lost..."
  },
  {
   "id": "ov01:004e38",
   "jp": "織姫くんがはぐれたんじゃ……",
   "page": 149,
   "speaker": "c1",
-  "en": ""
+  "en": "is the one who got lost..."
  },
  {
   "id": "ov01:004e58",
   "jp": "お兄ちゃん、アイリスも",
   "page": 150,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother, take Iris to Shibuya too!",
+  "text": "Big Brother, take Iris to Shibuya too!"
  },
  {
   "id": "ov01:004e70",
   "jp": "渋谷につれていって！",
   "page": 150,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:004e88",
   "jp": "ぜったいに、あの子を",
   "page": 151,
   "speaker": "c12",
-  "en": ""
+  "en": "We've really, really got to protect",
+  "text": "We've really, really got to protect that boy from Jeanne!"
  },
  {
   "id": "ov01:004ea0",
   "jp": "ジャンヌから守らなきゃ！",
   "page": 151,
   "speaker": "c12",
-  "en": ""
+  "en": "that boy from Jeanne!"
  },
  {
   "id": "ov01:004ebc",
   "jp": "ジャンヌたちは、ノートルダム",
   "page": 153,
   "speaker": "c12",
-  "en": ""
+  "en": "So Jeanne and the others are",
+  "text": "So Jeanne and the others are underneath Notre-Dame..."
  },
  {
   "id": "ov01:004edc",
   "jp": "寺院の地下にいるんだね……",
   "page": 153,
   "speaker": "c12",
-  "en": ""
+  "en": "underneath Notre-Dame..."
  },
  {
   "id": "ov01:004ef8",
@@ -1758,7 +1855,7 @@
   "speaker": "c12",
   "row": 1,
   "with": "がんばるから、つれてって！",
-  "en": ""
+  "en": "Big Brother, Iris is going too."
  },
  {
   "id": "ov01:004f18",
@@ -1767,14 +1864,14 @@
   "speaker": "c12",
   "row": 2,
   "with": "お兄ちゃん、アイリスもいく。",
-  "en": ""
+  "en": "Iris will do her best, so take her!"
  },
  {
   "id": "ov01:004f34",
   "jp": "アイリス……",
   "page": 156,
   "speaker": "c1",
-  "en": ""
+  "en": "Iris..."
  },
  {
   "id": "ov01:004f44",
@@ -1783,14 +1880,14 @@
   "speaker": "c12",
   "row": 1,
   "with": "がんばるから、つれてって！",
-  "en": ""
+  "en": "Shin-chan, Iris is going too."
  },
  {
   "id": "ov01:004f60",
   "jp": "アイリスさん……",
   "page": 159,
   "speaker": "c2",
-  "en": ""
+  "en": "Iris-san..."
  },
  {
   "id": "ov01:004f74",
@@ -1799,7 +1896,7 @@
   "speaker": "c12",
   "row": 1,
   "with": "どんなところなんだろうね？",
-  "en": ""
+  "en": "Hey, Big Brother, the South Pole..."
  },
  {
   "id": "ov01:004f90",
@@ -1808,49 +1905,52 @@
   "speaker": "c12",
   "row": 2,
   "with": "ねえお兄ちゃん、南極って",
-  "en": ""
+  "en": "What kind of place is it, anyway?"
  },
  {
   "id": "ov01:004fac",
   "jp": "南極っていうくらいだから、",
   "page": 162,
   "speaker": "c12",
-  "en": ""
+  "en": "It's the South Pole, so it's a nice, warm",
+  "text": "It's the South Pole, so it's a nice, warm southern land, right?"
  },
  {
   "id": "ov01:004fc8",
   "jp": "あったかい南の国なんだよね？",
   "page": 162,
   "speaker": "c12",
-  "en": ""
+  "en": "southern land, right?"
  },
  {
   "id": "ov01:004fe8",
   "jp": "ハハハ……アイリス、南極は",
   "page": 163,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha... Iris, the South Pole is an",
+  "text": "Hahaha... Iris, the South Pole is an incredibly cold place."
  },
  {
   "id": "ov01:005004",
   "jp": "ものすごく寒い所なんだよ。",
   "page": 163,
   "speaker": "c1",
-  "en": ""
+  "en": "incredibly cold place."
  },
  {
   "id": "ov01:005020",
   "jp": "えーっ、そうなの……!?",
   "page": 164,
   "speaker": "c12",
-  "en": ""
+  "en": "Whaaat, really...!? But it's in the",
+  "text": "Whaaat, really...!? But it's in the south, so why...?"
  },
  {
   "id": "ov01:005038",
   "jp": "南にあるのに、どうして……？",
   "page": 164,
   "speaker": "c12",
-  "en": ""
+  "en": "south, so why...?"
  },
  {
   "id": "ov01:005058",
@@ -1859,7 +1959,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "どうしてだったかな……",
-  "en": ""
+  "en": "Uh... Well..."
  },
  {
   "id": "ov01:00506c",
@@ -1868,7 +1968,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "え……えーと……",
-  "en": ""
+  "en": "Why was that again...?"
  },
  {
   "id": "ov01:005084",
@@ -1877,21 +1977,22 @@
   "speaker": "c12",
   "row": 1,
   "with": "どんなところなんだろうね？",
-  "en": ""
+  "en": "Hey, Shin-chan, the South Pole..."
  },
  {
   "id": "ov01:00509c",
   "jp": "うーん、どうかな……",
   "page": 169,
   "speaker": "c2",
-  "en": ""
+  "en": "Hmm, I'm not sure... I think it's probably",
+  "text": "Hmm, I'm not sure... I think it's probably a cold place."
  },
  {
   "id": "ov01:0050b4",
   "jp": "たぶん寒い場所だと思うよ。",
   "page": 169,
   "speaker": "c2",
-  "en": ""
+  "en": "a cold place."
  },
  {
   "id": "ov01:0050d0",
@@ -1900,210 +2001,224 @@
   "speaker": "c2",
   "row": 1,
   "with": "どうしてだったかな……",
-  "en": ""
+  "en": "Huh...!? W-Well, that's..."
  },
  {
   "id": "ov01:0050ec",
   "jp": "科学の力を見せたるで！",
   "page": 172,
   "speaker": "c13",
-  "en": ""
+  "en": "I'll show ya the power of science!"
  },
  {
   "id": "ov01:005104",
   "jp": "ウチ、待っとる間は",
   "page": 173,
   "speaker": "c13",
-  "en": ""
+  "en": "While I wait around, I'm thinking up a",
+  "text": "While I wait around, I'm thinking up a new invention."
  },
  {
   "id": "ov01:005118",
   "jp": "新しい発明品を考えとるんや。",
   "page": 173,
   "speaker": "c13",
-  "en": ""
+  "en": "new invention."
  },
  {
   "id": "ov01:005138",
   "jp": "加山はん、いつの間にか",
   "page": 174,
   "speaker": "c13",
-  "en": ""
+  "en": "So Kayama-han got back from New",
+  "text": "So Kayama-han got back from New York without any of us noticin'."
  },
  {
   "id": "ov01:005150",
   "jp": "紐育からもどっとったんやな。",
   "page": 174,
   "speaker": "c13",
-  "en": ""
+  "en": "York without any of us noticin'."
  },
  {
   "id": "ov01:005170",
   "jp": "月組の隠密活動の一環として",
   "page": 175,
   "speaker": "c13",
-  "en": ""
+  "en": "Hear he's runnin' Pass Rescue, as",
+  "text": "Hear he's runnin' Pass Rescue, as part of the Moon Division's spy work."
  },
  {
   "id": "ov01:00518c",
   "jp": "パス救助を始めたらしいで。",
   "page": 175,
   "speaker": "c13",
-  "en": ""
+  "en": "part of the Moon Division's spy work."
  },
  {
   "id": "ov01:0051a8",
   "jp": "パス救助……？",
   "page": 176,
   "speaker": "c1",
-  "en": ""
+  "en": "Pass Rescue...? What's that...?",
+  "text": "Pass Rescue...? What's that...?"
  },
  {
   "id": "ov01:0051b8",
   "jp": "なんだい、それは……？",
   "page": 176,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:0051d0",
   "jp": "パスワードで他の友達を",
   "page": 177,
   "speaker": "c13",
-  "en": ""
+  "en": "Y'see, with a password, you can go",
+  "text": "Y'see, with a password, you can go and rescue your other friends."
  },
  {
   "id": "ov01:0051e8",
   "jp": "助けることができるんやて。",
   "page": 177,
   "speaker": "c13",
-  "en": ""
+  "en": "and rescue your other friends."
  },
  {
   "id": "ov01:005204",
   "jp": "くわしくは、地下倉庫におる",
   "page": 178,
   "speaker": "c13",
-  "en": ""
+  "en": "For the details, go ask Kayama-han.",
+  "text": "For the details, go ask Kayama-han. He's down in the basement storeroom."
  },
  {
   "id": "ov01:005220",
   "jp": "加山はんに聞いてみてや。",
   "page": 178,
   "speaker": "c13",
-  "en": ""
+  "en": "He's down in the basement storeroom."
  },
  {
   "id": "ov01:00523c",
   "jp": "そうか……",
   "page": 179,
   "speaker": "c1",
-  "en": ""
+  "en": "I see... Maybe I'll drop by later.",
+  "text": "I see... Maybe I'll drop by later."
  },
  {
   "id": "ov01:005248",
   "jp": "あとで行ってみるか。",
   "page": 179,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:005260",
   "jp": "錬金術なんて怪しいモン、",
   "page": 180,
   "speaker": "c13",
-  "en": ""
+  "en": "Alchemy? I can't bring myself to trust",
+  "text": "Alchemy? I can't bring myself to trust somethin' that shady."
  },
  {
   "id": "ov01:00527c",
   "jp": "ウチは信じられへんな。",
   "page": 180,
   "speaker": "c13",
-  "en": ""
+  "en": "somethin' that shady."
  },
  {
   "id": "ov01:005294",
   "jp": "科学こそ信じられる存在や。",
   "page": 181,
   "speaker": "c13",
-  "en": ""
+  "en": "Science is what you can believe in.",
+  "text": "Science is what you can believe in. Just you watch my new invention!"
  },
  {
   "id": "ov01:0052b0",
   "jp": "ウチの新発明、よう見とき！",
   "page": 181,
   "speaker": "c13",
-  "en": ""
+  "en": "Just you watch my new invention!"
  },
  {
   "id": "ov01:0052cc",
   "jp": "（……紅蘭の発明も、",
   "page": 182,
   "speaker": "c1",
-  "en": ""
+  "en": "(...I'd say Kohran's inventions are",
+  "text": "(...I'd say Kohran's inventions are plenty shady themselves...)"
  },
  {
   "id": "ov01:0052e4",
   "jp": "　十分怪しいと思うけど……）",
   "page": 182,
   "speaker": "c1",
-  "en": ""
+  "en": "plenty shady themselves...)"
  },
  {
   "id": "ov01:005304",
   "jp": "さっきな、久しぶりに",
   "page": 183,
   "speaker": "c13",
-  "en": ""
+  "en": "Just now I went and saw Chief Jean.",
+  "text": "Just now I went and saw Chief Jean. First time in ages!"
  },
  {
   "id": "ov01:00531c",
   "jp": "ジャン班長に会うて来たわ。",
   "page": 183,
   "speaker": "c13",
-  "en": ""
+  "en": "First time in ages!"
  },
  {
   "id": "ov01:005338",
   "jp": "また新しい蒸気の使い方の話で",
   "page": 184,
   "speaker": "c13",
-  "en": ""
+  "en": "We had a grand old time talking about",
+  "text": "We had a grand old time talking about new ways to use steam!"
  },
  {
   "id": "ov01:005358",
   "jp": "大盛り上がりやったで！",
   "page": 184,
   "speaker": "c13",
-  "en": ""
+  "en": "new ways to use steam!"
  },
  {
   "id": "ov01:005370",
   "jp": "そうか……ジャン班長は",
   "page": 185,
   "speaker": "c1",
-  "en": ""
+  "en": "I see... Well, you and Chief Jean do",
+  "text": "I see... Well, you and Chief Jean do get along, Kohran."
  },
  {
   "id": "ov01:005388",
   "jp": "紅蘭と気が合うからね。",
   "page": 185,
   "speaker": "c1",
-  "en": ""
+  "en": "get along, Kohran."
  },
  {
   "id": "ov01:0053a0",
   "jp": "ああ、大河はん。",
   "page": 186,
   "speaker": "c13",
-  "en": ""
+  "en": "Oh, Taiga-han. Come to think of it, did",
+  "text": "Oh, Taiga-han. Come to think of it, did that delivery reach you?"
  },
  {
   "id": "ov01:0053b4",
   "jp": "そういえば、荷物届きました？",
   "page": 186,
   "speaker": "c13",
-  "en": ""
+  "en": "that delivery reach you?"
  },
  {
   "id": "ov01:0053d4",
@@ -2112,252 +2227,269 @@
   "speaker": "c2",
   "row": 2,
   "with": "え……？",
-  "en": ""
+  "en": "What delivery do you mean?"
  },
  {
   "id": "ov01:0053ec",
   "jp": "前に渋谷の地下で大神はんが",
   "page": 189,
   "speaker": "c13",
-  "en": ""
+  "en": "Back when Jeanne beat Ogami-han",
+  "text": "Back when Jeanne beat Ogami-han down there under Shibuya..."
  },
  {
   "id": "ov01:005408",
   "jp": "ジャンヌに倒された時に……",
   "page": 189,
   "speaker": "c13",
-  "en": ""
+  "en": "down there under Shibuya..."
  },
  {
   "id": "ov01:005424",
   "jp": "大神はんから「新次郎に……」",
   "page": 190,
   "speaker": "c13",
-  "en": ""
+  "en": "Ogami-han handed me his items and",
+  "text": "Ogami-han handed me his items and said, \"Give these to Shinjiro...\""
  },
  {
   "id": "ov01:005444",
   "jp": "ってアイテムを渡されたんや。",
   "page": 190,
   "speaker": "c13",
-  "en": ""
+  "en": "said, \"Give these to Shinjiro...\""
  },
  {
   "id": "ov01:005464",
   "jp": "こんなこともあろうかと、用意",
   "page": 191,
   "speaker": "c13",
-  "en": ""
+  "en": "I'd reckoned this might happen, so I",
+  "text": "I'd reckoned this might happen, so I had my \"Carry-kun\" all ready..."
  },
  {
   "id": "ov01:005484",
   "jp": "してた「はこべるくん」で……",
   "page": 191,
   "speaker": "c13",
-  "en": ""
+  "en": "had my \"Carry-kun\" all ready..."
  },
  {
   "id": "ov01:0054a4",
   "jp": "大神はんの荷物を、大河はんに",
   "page": 192,
   "speaker": "c13",
-  "en": ""
+  "en": "...and that's how I sent Ogami-han's",
+  "text": "...and that's how I sent Ogami-han's things over to you, Taiga-han."
  },
  {
   "id": "ov01:0054c4",
   "jp": "送りつけたっちゅうわけや。",
   "page": 192,
   "speaker": "c13",
-  "en": ""
+  "en": "things over to you, Taiga-han."
  },
  {
   "id": "ov01:0054e0",
   "jp": "あ……あれは、紅蘭さんの",
   "page": 193,
   "speaker": "c2",
-  "en": ""
+  "en": "Oh... So that was all thanks to you,",
+  "text": "Oh... So that was all thanks to you, Kohran-san!"
  },
  {
   "id": "ov01:0054fc",
   "jp": "おかげだったんですね！",
   "page": 193,
   "speaker": "c2",
-  "en": ""
+  "en": "Kohran-san!"
  },
  {
   "id": "ov01:005514",
   "jp": "あの時は、助かりました……",
   "page": 194,
   "speaker": "c2",
-  "en": ""
+  "en": "You really saved me back then...",
+  "text": "You really saved me back then... Thank you so much!"
  },
  {
   "id": "ov01:005530",
   "jp": "ありがとうございます！",
   "page": 194,
   "speaker": "c2",
-  "en": ""
+  "en": "Thank you so much!"
  },
  {
   "id": "ov01:005548",
   "jp": "気にせんでええで。",
   "page": 195,
   "speaker": "c13",
-  "en": ""
+  "en": "Don't mention it. If you're ever in a",
+  "text": "Don't mention it. If you're ever in a fix, just tell me!"
  },
  {
   "id": "ov01:00555c",
   "jp": "困った時はウチに言いな！",
   "page": 195,
   "speaker": "c13",
-  "en": ""
+  "en": "fix, just tell me!"
  },
  {
   "id": "ov01:005578",
   "jp": "生命の霊薬とウロボロスの指輪",
   "page": 196,
   "speaker": "c13",
-  "en": ""
+  "en": "The Philosopher's Stone, made from",
+  "text": "The Philosopher's Stone, made from the Elixir of Life and Ouroboros Ring..."
  },
  {
   "id": "ov01:005598",
   "jp": "で錬成される、賢者の石……",
   "page": 196,
   "speaker": "c13",
-  "en": ""
+  "en": "the Elixir of Life and Ouroboros Ring..."
  },
  {
   "id": "ov01:0055b4",
   "jp": "ジルっちゅうオッサンが",
   "page": 197,
   "speaker": "c13",
-  "en": ""
+  "en": "So that's the treasure of alchemy",
+  "text": "So that's the treasure of alchemy that old Gilles fella was after, huh."
  },
  {
   "id": "ov01:0055cc",
   "jp": "探し求めた、錬金術の秘宝か。",
   "page": 197,
   "speaker": "c13",
-  "en": ""
+  "en": "that old Gilles fella was after, huh."
  },
  {
   "id": "ov01:0055ec",
   "jp": "ウチは現代を生きる科学者で、",
   "page": 198,
   "speaker": "c13",
-  "en": ""
+  "en": "I'm a scientist livin' today. Gilles is an",
+  "text": "I'm a scientist livin' today. Gilles is an alchemist from the past."
  },
  {
   "id": "ov01:00560c",
   "jp": "ジルは過去に生きた錬金術師。",
   "page": 198,
   "speaker": "c13",
-  "en": ""
+  "en": "alchemist from the past."
  },
  {
   "id": "ov01:00562c",
   "jp": "生きる時代が違うだけで……",
   "page": 199,
   "speaker": "c13",
-  "en": ""
+  "en": "We just live in different times... Maybe",
+  "text": "We just live in different times... Maybe we're not so different."
  },
  {
   "id": "ov01:005648",
   "jp": "大差無いのかも知れへんな。",
   "page": 199,
   "speaker": "c13",
-  "en": ""
+  "en": "we're not so different."
  },
  {
   "id": "ov01:005664",
   "jp": "たしかに、科学と錬金術は",
   "page": 200,
   "speaker": "c1",
-  "en": ""
+  "en": "It's true, science and alchemy may be",
+  "text": "It's true, science and alchemy may be much the same sort of thing."
  },
  {
   "id": "ov01:005680",
   "jp": "似たようなものかも知れない。",
   "page": 200,
   "speaker": "c1",
-  "en": ""
+  "en": "much the same sort of thing."
  },
  {
   "id": "ov01:0056a0",
   "jp": "でも紅蘭の科学は、人を幸せに",
   "page": 201,
   "speaker": "c1",
-  "en": ""
+  "en": "Still, your science is meant to make",
+  "text": "Still, your science is meant to make people happy, isn't it, Kohran?"
  },
  {
   "id": "ov01:0056c0",
   "jp": "するためのものだろう？",
   "page": 201,
   "speaker": "c1",
-  "en": ""
+  "en": "people happy, isn't it, Kohran?"
  },
  {
   "id": "ov01:0056d8",
   "jp": "紅蘭とジルは、目的がちがう。",
   "page": 202,
   "speaker": "c1",
-  "en": ""
+  "en": "You and Gilles have different aims,",
+  "text": "You and Gilles have different aims, Kohran. That's a big difference."
  },
  {
   "id": "ov01:0056f8",
   "jp": "それは大きな差だと思うよ。",
   "page": 202,
   "speaker": "c1",
-  "en": ""
+  "en": "Kohran. That's a big difference."
  },
  {
   "id": "ov01:005714",
   "jp": "そうか……そうやな。",
   "page": 203,
   "speaker": "c13",
-  "en": ""
+  "en": "Yeah... Yeah, you're right. Thanks a",
+  "text": "Yeah... Yeah, you're right. Thanks a bunch, Ogami-han!"
  },
  {
   "id": "ov01:00572c",
   "jp": "おおきにな、大神はん！",
   "page": 203,
   "speaker": "c13",
-  "en": ""
+  "en": "bunch, Ogami-han!"
  },
  {
   "id": "ov01:005744",
   "jp": "なるほど……そういう考え方も",
   "page": 204,
   "speaker": "c2",
-  "en": ""
+  "en": "I see... So you can look at it that way,",
+  "text": "I see... So you can look at it that way, too..."
  },
  {
   "id": "ov01:005764",
   "jp": "あるんですね……",
   "page": 204,
   "speaker": "c2",
-  "en": ""
+  "en": "too..."
  },
  {
   "id": "ov01:005778",
   "jp": "ま、気にしてもしゃーない。",
   "page": 205,
   "speaker": "c13",
-  "en": ""
+  "en": "Well, no use frettin' over it. I'm me, and",
+  "text": "Well, no use frettin' over it. I'm me, and that's that... Let's do this!"
  },
  {
   "id": "ov01:005794",
   "jp": "ウチはウチや……やったるで！",
   "page": 205,
   "speaker": "c13",
-  "en": ""
+  "en": "that's that... Let's do this!"
  },
  {
   "id": "ov01:0057b4",
   "jp": "レッツらゴーでーす！",
   "page": 206,
   "speaker": "c14",
-  "en": ""
+  "en": "Let's go-go-gooo!"
  },
  {
   "id": "ov01:0057cc",
@@ -2366,7 +2498,7 @@
   "speaker": "c14",
   "row": 1,
   "with": "なにかご用ですかー？",
-  "en": ""
+  "en": "Captain-saaan!"
  },
  {
   "id": "ov01:0057dc",
@@ -2375,7 +2507,7 @@
   "speaker": "c14",
   "row": 2,
   "with": "隊長さーん！",
-  "en": ""
+  "en": "Is there something you neeed?"
  },
  {
   "id": "ov01:0057f4",
@@ -2384,154 +2516,164 @@
   "speaker": "c14",
   "row": 1,
   "with": "なにかご用ですかー？",
-  "en": ""
+  "en": "Taiga-saaan!"
  },
  {
   "id": "ov01:005804",
   "jp": "隊長さーん、ほっといたら",
   "page": 210,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-saaan, if we leave that boy",
+  "text": "Captain-saaan, if we leave that boy alone, he is in dangerrr."
  },
  {
   "id": "ov01:005820",
   "jp": "その子があぶないでーす。",
   "page": 210,
   "speaker": "c14",
-  "en": ""
+  "en": "alone, he is in dangerrr."
  },
  {
   "id": "ov01:00583c",
   "jp": "わたしも一緒に、渋谷まで",
   "page": 211,
   "speaker": "c14",
-  "en": ""
+  "en": "Please take me with you to Shibuya,",
+  "text": "Please take me with you to Shibuya, tooo!"
  },
  {
   "id": "ov01:005858",
   "jp": "連れていってくださーい！",
   "page": 211,
   "speaker": "c14",
-  "en": ""
+  "en": "tooo!"
  },
  {
   "id": "ov01:005874",
   "jp": "織姫くん……",
   "page": 212,
   "speaker": "c1",
-  "en": ""
+  "en": "Orihime-kun..."
  },
  {
   "id": "ov01:005884",
   "jp": "ノートルダム寺院……",
   "page": 213,
   "speaker": "c14",
-  "en": ""
+  "en": "Notre-Dame... I have bad memories of",
+  "text": "Notre-Dame... I have bad memories of that place."
  },
  {
   "id": "ov01:00589c",
   "jp": "イヤな思い出がありますねー。",
   "page": 213,
   "speaker": "c14",
-  "en": ""
+  "en": "that place."
  },
  {
   "id": "ov01:0058bc",
   "jp": "ライオン怪人に、レニと一緒に",
   "page": 214,
   "speaker": "c14",
-  "en": ""
+  "en": "It is where the lion monster crucified",
+  "text": "It is where the lion monster crucified me, together with Reniii."
  },
  {
   "id": "ov01:0058dc",
   "jp": "はりつけにされた所でーす。",
   "page": 214,
   "speaker": "c14",
-  "en": ""
+  "en": "me, together with Reniii."
  },
  {
   "id": "ov01:0058f8",
   "jp": "ああ、そうだね……あの時は",
   "page": 215,
   "speaker": "c1",
-  "en": ""
+  "en": "Yes, that's right... It was Kayama who",
+  "text": "Yes, that's right... It was Kayama who saved you that time, wasn't it?"
  },
  {
   "id": "ov01:005914",
   "jp": "加山が助けてくれたんだよな。",
   "page": 215,
   "speaker": "c1",
-  "en": ""
+  "en": "saved you that time, wasn't it?"
  },
  {
   "id": "ov01:005934",
   "jp": "でも、おかげで勝利のポーズが",
   "page": 216,
   "speaker": "c14",
-  "en": ""
+  "en": "But because of that, I did not get to",
+  "text": "But because of that, I did not get to do the victory pose at aaall."
  },
  {
   "id": "ov01:005954",
   "jp": "できませんでしたー。",
   "page": 216,
   "speaker": "c14",
-  "en": ""
+  "en": "do the victory pose at aaall."
  },
  {
   "id": "ov01:00596c",
   "jp": "隊長さん、今度こそわたしも",
   "page": 217,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-san, this time I want to do the",
+  "text": "Captain-san, this time I want to do the victory pose, tooo!"
  },
  {
   "id": "ov01:005988",
   "jp": "勝利のポーズしたいでーす！",
   "page": 217,
   "speaker": "c14",
-  "en": ""
+  "en": "victory pose, tooo!"
  },
  {
   "id": "ov01:0059a4",
   "jp": "ノートルダム寺院にはイヤな",
   "page": 219,
   "speaker": "c14",
-  "en": ""
+  "en": "Notre-Dame gives me bad memorieees...",
+  "text": "Notre-Dame gives me bad memorieees..."
  },
  {
   "id": "ov01:0059c0",
   "jp": "思い出がありまーす……",
   "page": 219,
   "speaker": "c14",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:0059d8",
   "jp": "でも、個人的にやっておきたい",
   "page": 220,
   "speaker": "c14",
-  "en": ""
+  "en": "But there is also something personal I",
+  "text": "But there is also something personal I want to do theeere."
  },
  {
   "id": "ov01:0059f8",
   "jp": "こともあるんでーす。",
   "page": 220,
   "speaker": "c14",
-  "en": ""
+  "en": "want to do theeere."
  },
  {
   "id": "ov01:005a10",
   "jp": "ですから、わたしも一緒に",
   "page": 221,
   "speaker": "c14",
-  "en": ""
+  "en": "So please, take me along with you,",
+  "text": "So please, take me along with you, tooo."
  },
  {
   "id": "ov01:005a2c",
   "jp": "連れていってくださーい。",
   "page": 221,
   "speaker": "c14",
-  "en": ""
+  "en": "tooo."
  },
  {
   "id": "ov01:005a48",
@@ -2540,7 +2682,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "よろしくお願いします。",
-  "en": ""
+  "en": "Y-Yes... When that time comes,"
  },
  {
   "id": "ov01:005a60",
@@ -2549,49 +2691,52 @@
   "speaker": "c2",
   "row": 2,
   "with": "は、はい……その時は",
-  "en": ""
+  "en": "I'll be counting on you."
  },
  {
   "id": "ov01:005a78",
   "jp": "隊長さん、いよいよですねー。",
   "page": 224,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-san, the time is almost here.",
+  "text": "Captain-san, the time is almost here. Are you readyyy?"
  },
  {
   "id": "ov01:005a98",
   "jp": "準備はいいですかー？",
   "page": 224,
   "speaker": "c14",
-  "en": ""
+  "en": "Are you readyyy?"
  },
  {
   "id": "ov01:005ab0",
   "jp": "みんなで力を合わせれば",
   "page": 225,
   "speaker": "c14",
-  "en": ""
+  "en": "If we all put our strength together, I",
+  "text": "If we all put our strength together, I am sure it works out somehooow!"
  },
  {
   "id": "ov01:005ac8",
   "jp": "きっと、何とかなりまーす！",
   "page": 225,
   "speaker": "c14",
-  "en": ""
+  "en": "am sure it works out somehooow!"
  },
  {
   "id": "ov01:005ae4",
   "jp": "なんてったって、１８人も",
   "page": 226,
   "speaker": "c14",
-  "en": ""
+  "en": "After all, there are eighteen of us,",
+  "text": "After all, there are eighteen of us, you knooow!"
  },
  {
   "id": "ov01:005b00",
   "jp": "いるんですからねー！",
   "page": 226,
   "speaker": "c14",
-  "en": ""
+  "en": "you knooow!"
  },
  {
   "id": "ov01:005b18",
@@ -2600,7 +2745,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……そうだな。",
-  "en": ""
+  "en": "All right, let's do our best...!"
  },
  {
   "id": "ov01:005b30",
@@ -2609,7 +2754,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "がんばりましょう！",
-  "en": ""
+  "en": "Ahaha... That's true."
  },
  {
   "id": "ov01:005b48",
@@ -2618,217 +2763,231 @@
   "speaker": "c2",
   "row": 2,
   "with": "あはは……そうですね。",
-  "en": ""
+  "en": "Let's do our best!"
  },
  {
   "id": "ov01:005b5c",
   "jp": "戦闘開始……",
   "page": 231,
   "speaker": "c15",
-  "en": ""
+  "en": "Commencing battle..."
  },
  {
   "id": "ov01:005b6c",
   "jp": "ボクは問題ない……",
   "page": 232,
   "speaker": "c15",
-  "en": ""
+  "en": "I have no problems... Captain, your",
+  "text": "I have no problems... Captain, your condition?"
  },
  {
   "id": "ov01:005b80",
   "jp": "隊長、調子は？",
   "page": 232,
   "speaker": "c15",
-  "en": ""
+  "en": "condition?"
  },
  {
   "id": "ov01:005b90",
   "jp": "ボクは問題ない。",
   "page": 233,
   "speaker": "c15",
-  "en": ""
+  "en": "I have no problems. I can move out at",
+  "text": "I have no problems. I can move out at any time."
  },
  {
   "id": "ov01:005ba4",
   "jp": "いつでも出撃できるよ。",
   "page": 233,
   "speaker": "c15",
-  "en": ""
+  "en": "any time."
  },
  {
   "id": "ov01:005bbc",
   "jp": "子が父親のために手に入れた",
   "page": 234,
   "speaker": "c15",
-  "en": ""
+  "en": "Stealing medicine that a child got for",
+  "text": "Stealing medicine that a child got for his father... I can't forgive that."
  },
  {
   "id": "ov01:005bd8",
   "jp": "薬を奪うなんて……許せない。",
   "page": 234,
   "speaker": "c15",
-  "en": ""
+  "en": "his father... I can't forgive that."
  },
  {
   "id": "ov01:005bf8",
   "jp": "隊長、今回の任務には",
   "page": 235,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain, I want you to take me along",
+  "text": "Captain, I want you to take me along on this mission."
  },
  {
   "id": "ov01:005c10",
   "jp": "ボクも連れていって欲しい。",
   "page": 235,
   "speaker": "c15",
-  "en": ""
+  "en": "on this mission."
  },
  {
   "id": "ov01:005c2c",
   "jp": "レニ……",
   "page": 236,
   "speaker": "c1",
-  "en": ""
+  "en": "Reni..."
  },
  {
   "id": "ov01:005c38",
   "jp": "ノートルダムとは、フランス語",
   "page": 237,
   "speaker": "c15",
-  "en": ""
+  "en": "Notre-Dame is French for \"Our Lady.\"",
+  "text": "Notre-Dame is French for \"Our Lady.\" In other words..."
  },
  {
   "id": "ov01:005c58",
   "jp": "で「我らが貴婦人」つまり……",
   "page": 237,
   "speaker": "c15",
-  "en": ""
+  "en": "In other words..."
  },
  {
   "id": "ov01:005c78",
   "jp": "聖母マリアをたたえる言葉だ。",
   "page": 238,
   "speaker": "c15",
-  "en": ""
+  "en": "It praises the Virgin Mary. The",
+  "text": "It praises the Virgin Mary. The cathedral that bears her name..."
  },
  {
   "id": "ov01:005c98",
   "jp": "その名を冠した大聖堂を……",
   "page": 238,
   "speaker": "c15",
-  "en": ""
+  "en": "cathedral that bears her name..."
  },
  {
   "id": "ov01:005cb4",
   "jp": "「聖女」であるはずのジャンヌ",
   "page": 239,
   "speaker": "c15",
-  "en": ""
+  "en": "...is about to be defiled by Jeanne,",
+  "text": "...is about to be defiled by Jeanne, who is supposed to be a \"saint\"..."
  },
  {
   "id": "ov01:005cd4",
   "jp": "たちが、荒そうとしている……",
   "page": 239,
   "speaker": "c15",
-  "en": ""
+  "en": "who is supposed to be a \"saint\"..."
  },
  {
   "id": "ov01:005cf4",
   "jp": "ジャンヌの目的は何なのか……",
   "page": 240,
   "speaker": "c15",
-  "en": ""
+  "en": "What is Jeanne's goal...? Why did she",
+  "text": "What is Jeanne's goal...? Why did she come back to life in our time?"
  },
  {
   "id": "ov01:005d14",
   "jp": "なぜ現代によみがえったのか。",
   "page": 240,
   "speaker": "c15",
-  "en": ""
+  "en": "come back to life in our time?"
  },
  {
   "id": "ov01:005d34",
   "jp": "ボクは、この目で確かめたい。",
   "page": 241,
   "speaker": "c15",
-  "en": ""
+  "en": "I want to see it with my own eyes. So",
+  "text": "I want to see it with my own eyes. So take me with you."
  },
  {
   "id": "ov01:005d54",
   "jp": "だから、ボクも連れていって。",
   "page": 241,
   "speaker": "c15",
-  "en": ""
+  "en": "take me with you."
  },
  {
   "id": "ov01:005d74",
   "jp": "レニさん……",
   "page": 243,
   "speaker": "c2",
-  "en": ""
+  "en": "Reni-san..."
  },
  {
   "id": "ov01:005d84",
   "jp": "南極……",
   "page": 244,
   "speaker": "c15",
-  "en": ""
+  "en": "The South Pole... It is still an unknown",
+  "text": "The South Pole... It is still an unknown land..."
  },
  {
   "id": "ov01:005d90",
   "jp": "それはまだ未知の大地……",
   "page": 244,
   "speaker": "c15",
-  "en": ""
+  "en": "land..."
  },
  {
   "id": "ov01:005dac",
   "jp": "しかし、敵は賢者の石の錬成の",
   "page": 245,
   "speaker": "c15",
-  "en": ""
+  "en": "But to make the Philosopher's Stone,",
+  "text": "But to make the Philosopher's Stone, the enemy must have surveyed it."
  },
  {
   "id": "ov01:005dcc",
   "jp": "ため、すでに調査済のはず。",
   "page": 245,
   "speaker": "c15",
-  "en": ""
+  "en": "the enemy must have surveyed it."
  },
  {
   "id": "ov01:005de8",
   "jp": "状況は、敵が圧倒的に有利……",
   "page": 246,
   "speaker": "c15",
-  "en": ""
+  "en": "The situation overwhelmingly favors[n]the enemy...",
+  "text": "The situation overwhelmingly favors the enemy..."
  },
  {
   "id": "ov01:005e08",
   "jp": "でも、きっと大丈夫だ……",
   "page": 247,
   "speaker": "c15",
-  "en": ""
+  "en": "But I'm sure it will be all right... We",
+  "text": "But I'm sure it will be all right... We have you, Captain."
  },
  {
   "id": "ov01:005e24",
   "jp": "ボクたちには、隊長がいる。",
   "page": 247,
   "speaker": "c15",
-  "en": ""
+  "en": "have you, Captain."
  },
  {
   "id": "ov01:005e40",
   "jp": "みんなの力をあわせれば……",
   "page": 248,
   "speaker": "c15",
-  "en": ""
+  "en": "If we all combine our strength... I'm",
+  "text": "If we all combine our strength... I'm sure we can win."
  },
  {
   "id": "ov01:005e5c",
   "jp": "きっと勝てるよ。",
   "page": 248,
   "speaker": "c15",
-  "en": ""
+  "en": "sure we can win."
  },
  {
   "id": "ov01:005e70",
@@ -2837,21 +2996,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "そうだな……",
-  "en": ""
+  "en": "Let's do our best, Reni."
  },
  {
   "id": "ov01:005e88",
   "jp": "でも、ボクたちは負けない。",
   "page": 251,
   "speaker": "c15",
-  "en": ""
+  "en": "But we won't lose. No matter how bad",
+  "text": "But we won't lose. No matter how bad the odds are..."
  },
  {
   "id": "ov01:005ea4",
   "jp": "どんなに不利な状態でも……",
   "page": 251,
   "speaker": "c15",
-  "en": ""
+  "en": "the odds are..."
  },
  {
   "id": "ov01:005ec0",
@@ -2860,245 +3020,261 @@
   "speaker": "c2",
   "row": 1,
   "with": "がんばりましょう！",
-  "en": ""
+  "en": "You're right..."
  },
  {
   "id": "ov01:005ed0",
   "jp": "大神よ。",
   "page": 254,
   "speaker": "c121",
-  "en": ""
+  "en": "Listen, Ogami. I may have stepped down",
+  "text": "Listen, Ogami. I may have stepped down from the front lines..."
  },
  {
   "id": "ov01:005edc",
   "jp": "俺は一線を退いた身だが……",
   "page": 254,
   "speaker": "c121",
-  "en": ""
+  "en": "from the front lines..."
  },
  {
   "id": "ov01:005ef8",
   "jp": "今回は、お前の参謀として",
   "page": 255,
   "speaker": "c121",
-  "en": ""
+  "en": "...but this time, I'll be speaking my mind",
+  "text": "...but this time, I'll be speaking my mind as your adviser."
  },
  {
   "id": "ov01:005f14",
   "jp": "意見を言わせてもらうぜ。",
   "page": 255,
   "speaker": "c121",
-  "en": ""
+  "en": "as your adviser."
  },
  {
   "id": "ov01:005f30",
   "jp": "うむ……さて、さくらたち以外",
   "page": 257,
   "speaker": "c121",
-  "en": ""
+  "en": "Right... Everyone but Sakura and her",
+  "text": "Right... Everyone but Sakura and her group has already moved out."
  },
  {
   "id": "ov01:005f50",
   "jp": "の連中はひと足先に出撃した。",
   "page": 257,
   "speaker": "c121",
-  "en": ""
+  "en": "group has already moved out."
  },
  {
   "id": "ov01:005f70",
   "jp": "カンナと紅蘭は深川の調査……",
   "page": 258,
   "speaker": "c121",
-  "en": ""
+  "en": "Kanna and Kohran are looking into",
+  "text": "Kanna and Kohran are looking into Fukagawa... Orihime and Reni, Ginza."
  },
  {
   "id": "ov01:005f90",
   "jp": "織姫とレニは銀座の調査だ。",
   "page": 258,
   "speaker": "c121",
-  "en": ""
+  "en": "Fukagawa... Orihime and Reni, Ginza."
  },
  {
   "id": "ov01:005fac",
   "jp": "大神、お前はさくらたちと",
   "page": 259,
   "speaker": "c121",
-  "en": ""
+  "en": "You're investigating around Ueno with",
+  "text": "You're investigating around Ueno with Sakura and the others, eh, Ogami?"
  },
  {
   "id": "ov01:005fc8",
   "jp": "上野付近を調査するんだよな？",
   "page": 259,
   "speaker": "c121",
-  "en": ""
+  "en": "Sakura and the others, eh, Ogami?"
  },
  {
   "id": "ov01:005fe8",
   "jp": "はい……上野の調査は",
   "page": 260,
   "speaker": "c1",
-  "en": ""
+  "en": "Yes, sir... Please leave the Ueno",
+  "text": "Yes, sir... Please leave the Ueno investigation to us."
  },
  {
   "id": "ov01:006000",
   "jp": "俺たちにまかせてください。",
   "page": 260,
   "speaker": "c1",
-  "en": ""
+  "en": "investigation to us."
  },
  {
   "id": "ov01:00601c",
   "jp": "うむ……",
   "page": 261,
   "speaker": "c121",
-  "en": ""
+  "en": "Good... I'm counting on you, Ogami!",
+  "text": "Good... I'm counting on you, Ogami!"
  },
  {
   "id": "ov01:006028",
   "jp": "頼んだぞ、大神よ！",
   "page": 261,
   "speaker": "c121",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:00603c",
   "jp": "紅蘭を置いていっちまうたぁ、",
   "page": 262,
   "speaker": "c121",
-  "en": ""
+  "en": "Going off and leaving Kohran behind...",
+  "text": "Going off and leaving Kohran behind... That damn Kanna is hopeless."
  },
  {
   "id": "ov01:00605c",
   "jp": "カンナもしょうがねえヤツだ。",
   "page": 262,
   "speaker": "c121",
-  "en": ""
+  "en": "That damn Kanna is hopeless."
  },
  {
   "id": "ov01:00607c",
   "jp": "大神、すまねえが",
   "page": 263,
   "speaker": "c121",
-  "en": ""
+  "en": "Sorry, Ogami, but go on over to",
+  "text": "Sorry, Ogami, but go on over to Fukagawa for me, will you?"
  },
  {
   "id": "ov01:006090",
   "jp": "深川まで行ってやってくれ。",
   "page": 263,
   "speaker": "c121",
-  "en": ""
+  "en": "Fukagawa for me, will you?"
  },
  {
   "id": "ov01:0060ac",
   "jp": "はい！",
   "page": 264,
   "speaker": "c1",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "ov01:0060b4",
   "jp": "紅蘭たちと合流したようだな。",
   "page": 265,
   "speaker": "c121",
-  "en": ""
+  "en": "Looks like you've met up with Kohran's",
+  "text": "Looks like you've met up with Kohran's lot. Keep looking into Fukagawa."
  },
  {
   "id": "ov01:0060d4",
   "jp": "深川の調査を続けてくれ。",
   "page": 265,
   "speaker": "c121",
-  "en": ""
+  "en": "lot. Keep looking into Fukagawa."
  },
  {
   "id": "ov01:0060f0",
   "jp": "次は、この銀座の地下道か……",
   "page": 267,
   "speaker": "c121",
-  "en": ""
+  "en": "Next up is the Ginza Underpass, eh...",
+  "text": "Next up is the Ginza Underpass, eh... Take good care as you investigate."
  },
  {
   "id": "ov01:006110",
   "jp": "十分注意して調査してくれ。",
   "page": 267,
   "speaker": "c121",
-  "en": ""
+  "en": "Take good care as you investigate."
  },
  {
   "id": "ov01:00612c",
   "jp": "銀座の地下には、多数の怨念が",
   "page": 268,
   "speaker": "c121",
-  "en": ""
+  "en": "A whole lot of grudges sleep beneath",
+  "text": "A whole lot of grudges sleep beneath Ginza... Watch yourself."
  },
  {
   "id": "ov01:00614c",
   "jp": "眠っている……気をつけろよ。",
   "page": 268,
   "speaker": "c121",
-  "en": ""
+  "en": "Ginza... Watch yourself."
  },
  {
   "id": "ov01:00616c",
   "jp": "渋谷の地下に大空洞……か。",
   "page": 270,
   "speaker": "c121",
-  "en": ""
+  "en": "A great cavern under Shibuya, huh...",
+  "text": "A great cavern under Shibuya, huh... It can't be the Great Edo Cavern..."
  },
  {
   "id": "ov01:006188",
   "jp": "まさか、大江戸大空洞が……",
   "page": 270,
   "speaker": "c121",
-  "en": ""
+  "en": "It can't be the Great Edo Cavern..."
  },
  {
   "id": "ov01:0061a4",
   "jp": "どうにも嫌な予感がするぜ……",
   "page": 271,
   "speaker": "c121",
-  "en": ""
+  "en": "I've got a real bad feeling about",
+  "text": "I've got a real bad feeling about this... Get to Shibuya, and fast."
  },
  {
   "id": "ov01:0061c4",
   "jp": "急いで渋谷に向かってくれ。",
   "page": 271,
   "speaker": "c121",
-  "en": ""
+  "en": "this... Get to Shibuya, and fast."
  },
  {
   "id": "ov01:0061e0",
   "jp": "了解……！",
   "page": 272,
   "speaker": "c1",
-  "en": ""
+  "en": "Understood...!"
  },
  {
   "id": "ov01:0061ec",
   "jp": "やれやれ、エイハブの墜落から",
   "page": 273,
   "speaker": "c121",
-  "en": ""
+  "en": "Good grief. You only just made it back",
+  "text": "Good grief. You only just made it back alive from the Ahab crash..."
  },
  {
   "id": "ov01:00620c",
   "jp": "奇跡の生還をしたってのに……",
   "page": 273,
   "speaker": "c121",
-  "en": ""
+  "en": "alive from the Ahab crash..."
  },
  {
   "id": "ov01:00622c",
   "jp": "敵さんも容赦ねぇぜ。",
   "page": 274,
   "speaker": "c121",
-  "en": ""
+  "en": "The enemy's got no mercy. They won't",
+  "text": "The enemy's got no mercy. They won't even give us time to breathe."
  },
  {
   "id": "ov01:006244",
   "jp": "息つくヒマも与えねぇとはな。",
   "page": 274,
   "speaker": "c121",
-  "en": ""
+  "en": "even give us time to breathe."
  },
  {
   "id": "ov01:006264",
@@ -3107,7 +3283,7 @@
   "speaker": "c121",
   "row": 1,
   "with": "ヤツを止めるんだ……頼むぜ。",
-  "en": ""
+  "en": "Ogami... Get to Notre-Dame."
  },
  {
   "id": "ov01:006280",
@@ -3116,7 +3292,7 @@
   "speaker": "c121",
   "row": 2,
   "with": "大神……ノートルダム寺院で",
-  "en": ""
+  "en": "Stop her... I'm counting on you."
  },
  {
   "id": "ov01:0062a0",
@@ -3125,7 +3301,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "大河……ノートルダム寺院で",
-  "en": ""
+  "en": "Yes, sir... Understood!"
  },
  {
   "id": "ov01:0062b8",
@@ -3134,286 +3310,304 @@
   "speaker": "c1",
   "row": 2,
   "with": "はい……了解しました！",
-  "en": ""
+  "en": "Taiga... Get to Notre-Dame."
  },
  {
   "id": "ov01:0062d4",
   "jp": "はい、了解です……！",
   "page": 279,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes, sir. Understood...!"
  },
  {
   "id": "ov01:0062ec",
   "jp": "大神よ。引退した俺から言える",
   "page": 280,
   "speaker": "c121",
-  "en": ""
+  "en": "Listen, Ogami. I'm retired. There's",
+  "text": "Listen, Ogami. I'm retired. There's nothing left for me to tell you."
  },
  {
   "id": "ov01:00630c",
   "jp": "ことはもう、何もねぇ。",
   "page": 280,
   "speaker": "c121",
-  "en": ""
+  "en": "nothing left for me to tell you."
  },
  {
   "id": "ov01:006324",
   "jp": "大河よ、お前なら大丈夫だ。",
   "page": 281,
   "speaker": "c121",
-  "en": ""
+  "en": "Listen, Taiga. You'll be fine. I believe",
+  "text": "Listen, Taiga. You'll be fine. I believe you'll do a damn good job."
  },
  {
   "id": "ov01:006340",
   "jp": "立派にやれると信じてるぜ。",
   "page": 281,
   "speaker": "c121",
-  "en": ""
+  "en": "you'll do a damn good job."
  },
  {
   "id": "ov01:00635c",
   "jp": "いまやるべき事はひとつ……",
   "page": 282,
   "speaker": "c121",
-  "en": ""
+  "en": "One job left... Stop them from",
+  "text": "One job left... Stop them from completing the Philosopher's Stone."
  },
  {
   "id": "ov01:006378",
   "jp": "賢者の石の完成阻止、だ。",
   "page": 282,
   "speaker": "c121",
-  "en": ""
+  "en": "completing the Philosopher's Stone."
  },
  {
   "id": "ov01:006394",
   "jp": "敵の攻撃も、これまで以上に",
   "page": 283,
   "speaker": "c121",
-  "en": ""
+  "en": "The enemy's bound to hit us harder",
+  "text": "The enemy's bound to hit us harder than they ever have before."
  },
  {
   "id": "ov01:0063b0",
   "jp": "激しさを増すにちがいない。",
   "page": 283,
   "speaker": "c121",
-  "en": ""
+  "en": "than they ever have before."
  },
  {
   "id": "ov01:0063cc",
   "jp": "これが最後の戦いだ……",
   "page": 284,
   "speaker": "c121",
-  "en": ""
+  "en": "This is the last battle... Go in there",
+  "text": "This is the last battle... Go in there with all the fight you've got!"
  },
  {
   "id": "ov01:0063e4",
   "jp": "気合いを入れてゆけ！",
   "page": 284,
   "speaker": "c121",
-  "en": ""
+  "en": "with all the fight you've got!"
  },
  {
   "id": "ov01:0063fc",
   "jp": "はい……！",
   "page": 285,
-  "en": ""
+  "en": "Yes, sir...!"
  },
  {
   "id": "ov01:006408",
   "jp": "よろしくね！",
   "page": 286,
   "speaker": "c29",
-  "en": ""
+  "en": "I'm counting on you!"
  },
  {
   "id": "ov01:006418",
   "jp": "あら……大神くん。",
   "page": 287,
   "speaker": "c29",
-  "en": ""
+  "en": "Oh... Ogami-kun. What is it?",
+  "text": "Oh... Ogami-kun. What is it?"
  },
  {
   "id": "ov01:00642c",
   "jp": "なにかしら？",
   "page": 287,
   "speaker": "c29",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:00643c",
   "jp": "あら……大河くん。",
   "page": 288,
   "speaker": "c29",
-  "en": ""
+  "en": "Oh... Taiga-kun. Is something wrong?",
+  "text": "Oh... Taiga-kun. Is something wrong?"
  },
  {
   "id": "ov01:006450",
   "jp": "どうかしたの？",
   "page": 288,
   "speaker": "c29",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:006460",
   "jp": "出撃地点の上野公園に、",
   "page": 289,
   "speaker": "c29",
-  "en": ""
+  "en": "Monsters have been confirmed in Ueno",
+  "text": "Monsters have been confirmed in Ueno Park, your starting point."
  },
  {
   "id": "ov01:006478",
   "jp": "魔物の存在が確認されたわ。",
   "page": 289,
   "speaker": "c29",
-  "en": ""
+  "en": "Park, your starting point."
  },
  {
   "id": "ov01:006494",
   "jp": "光武が使えないのは厄介ね……",
   "page": 290,
   "speaker": "c29",
-  "en": ""
+  "en": "It's a nuisance not being able to use",
+  "text": "It's a nuisance not being able to use the Koubu... Do be careful."
  },
  {
   "id": "ov01:0064b4",
   "jp": "くれぐれも気をつけて。",
   "page": 290,
   "speaker": "c29",
-  "en": ""
+  "en": "the Koubu... Do be careful."
  },
  {
   "id": "ov01:0064cc",
   "jp": "ジャンヌ・ダルクと錬金術……",
   "page": 291,
   "speaker": "c29",
-  "en": ""
+  "en": "Jeanne d'Arc and alchemy... I wonder",
+  "text": "Jeanne d'Arc and alchemy... I wonder how the two are connected."
  },
  {
   "id": "ov01:0064ec",
   "jp": "どんな繋がりがあるのかしら。",
   "page": 291,
   "speaker": "c29",
-  "en": ""
+  "en": "how the two are connected."
  },
  {
   "id": "ov01:00650c",
   "jp": "ジャンヌ・ダルクに関する",
   "page": 292,
   "speaker": "c29",
-  "en": ""
+  "en": "I looked through the literature on",
+  "text": "I looked through the literature on Jeanne d'Arc, and..."
  },
  {
   "id": "ov01:006528",
   "jp": "文献を調べてみたけど……",
   "page": 292,
   "speaker": "c29",
-  "en": ""
+  "en": "Jeanne d'Arc, and..."
  },
  {
   "id": "ov01:006544",
   "jp": "ジャンヌには、百年戦争を",
   "page": 293,
   "speaker": "c29",
-  "en": ""
+  "en": "Jeanne had three allies who fought",
+  "text": "Jeanne had three allies who fought beside her in the Hundred Years' War..."
  },
  {
   "id": "ov01:006560",
   "jp": "ともに戦った三人の仲間……",
   "page": 293,
   "speaker": "c29",
-  "en": ""
+  "en": "beside her in the Hundred Years' War..."
  },
  {
   "id": "ov01:00657c",
   "jp": "三人の戦友がいるらしいの。",
   "page": 294,
   "speaker": "c29",
-  "en": ""
+  "en": "Three comrades-in-arms, it seems. And",
+  "text": "Three comrades-in-arms, it seems. And listed as one of them..."
  },
  {
   "id": "ov01:006598",
   "jp": "そして、その一人として……",
   "page": 294,
   "speaker": "c29",
-  "en": ""
+  "en": "listed as one of them..."
  },
  {
   "id": "ov01:0065b4",
   "jp": "錬金術師ジル・ド・レイの名が",
   "page": 295,
   "speaker": "c29",
-  "en": ""
+  "en": "...is the name of the alchemist, Gilles",
+  "text": "...is the name of the alchemist, Gilles de Rais."
  },
  {
   "id": "ov01:0065d4",
   "jp": "記されているわ。",
   "page": 295,
   "speaker": "c29",
-  "en": ""
+  "en": "de Rais."
  },
  {
   "id": "ov01:0065e8",
   "jp": "無関係とは言えなさそうね。",
   "page": 296,
   "speaker": "c29",
-  "en": ""
+  "en": "I don't think we can call that",
+  "text": "I don't think we can call that unrelated. Be careful, Ogami-kun."
  },
  {
   "id": "ov01:006604",
   "jp": "気をつけて、大神くん。",
   "page": 296,
   "speaker": "c29",
-  "en": ""
+  "en": "unrelated. Be careful, Ogami-kun."
  },
  {
   "id": "ov01:00661c",
   "jp": "はい……了解しました。",
   "page": 297,
   "speaker": "c1",
-  "en": ""
+  "en": "Yes, ma'am... Understood."
  },
  {
   "id": "ov01:006634",
   "jp": "生命の霊薬、エメラルド碑文。",
   "page": 298,
   "speaker": "c29",
-  "en": ""
+  "en": "The Elixir of Life, the Emerald Tablet.",
+  "text": "The Elixir of Life, the Emerald Tablet. And the Philosopher's Stone..."
  },
  {
   "id": "ov01:006654",
   "jp": "そして、賢者の石……",
   "page": 298,
   "speaker": "c29",
-  "en": ""
+  "en": "And the Philosopher's Stone..."
  },
  {
   "id": "ov01:00666c",
   "jp": "この太正時代に、そんな",
   "page": 299,
   "speaker": "c29",
-  "en": ""
+  "en": "To think I'd hear such words of",
+  "text": "To think I'd hear such words of alchemy here in the Taisho era."
  },
  {
   "id": "ov01:006684",
   "jp": "錬金術の言葉を聞くなんてね。",
   "page": 299,
   "speaker": "c29",
-  "en": ""
+  "en": "alchemy here in the Taisho era."
  },
  {
   "id": "ov01:0066a4",
   "jp": "大神くん、渋谷に急いで。",
   "page": 300,
   "speaker": "c29",
-  "en": ""
+  "en": "Ogami-kun, hurry to Shibuya. Protect",
+  "text": "Ogami-kun, hurry to Shibuya. Protect the boy who has the elixir!"
  },
  {
   "id": "ov01:0066c0",
   "jp": "霊薬を持つ少年を守って！",
   "page": 300,
   "speaker": "c29",
-  "en": ""
+  "en": "the boy who has the elixir!"
  },
  {
   "id": "ov01:0066dc",
@@ -3422,7 +3616,7 @@
   "speaker": "c29",
   "row": 1,
   "with": "守るわ。",
-  "en": ""
+  "en": "Taiga-kun and the rest of us"
  },
  {
   "id": "ov01:0066f8",
@@ -3431,7 +3625,7 @@
   "speaker": "c29",
   "row": 2,
   "with": "ここは大河くんと私たちで",
-  "en": ""
+  "en": "will protect this place."
  },
  {
   "id": "ov01:006704",
@@ -3440,7 +3634,7 @@
   "speaker": "c29",
   "row": 1,
   "with": "急いでちょうだい。",
-  "en": ""
+  "en": "Ogami-kun, you go to Notre-Dame."
  },
  {
   "id": "ov01:006724",
@@ -3449,7 +3643,7 @@
   "speaker": "c29",
   "row": 2,
   "with": "大神くんはノートルダム寺院に",
-  "en": ""
+  "en": "Please hurry."
  },
  {
   "id": "ov01:006738",
@@ -3458,7 +3652,7 @@
   "speaker": "c29",
   "row": 1,
   "with": "守るわ。",
-  "en": ""
+  "en": "Ogami-kun and the rest of us"
  },
  {
   "id": "ov01:006754",
@@ -3467,42 +3661,43 @@
   "speaker": "c29",
   "row": 1,
   "with": "急いでちょうだい。",
-  "en": ""
+  "en": "Taiga-kun, you go to Notre-Dame."
  },
  {
   "id": "ov01:006774",
   "jp": "賢者の石の完成までに",
   "page": 310,
   "speaker": "c29",
-  "en": ""
+  "en": "We have to stop Jeanne before the",
+  "text": "We have to stop Jeanne before the Philosopher's Stone is complete..."
  },
  {
   "id": "ov01:00678c",
   "jp": "ジャンヌを止めないと……",
   "page": 310,
   "speaker": "c29",
-  "en": ""
+  "en": "Philosopher's Stone is complete..."
  },
  {
   "id": "ov01:0067a8",
   "jp": "急いでね、大神くん！",
   "page": 311,
   "speaker": "c29",
-  "en": ""
+  "en": "Hurry, Ogami-kun!"
  },
  {
   "id": "ov01:0067c0",
   "jp": "急いでね、大河くん！",
   "page": 314,
   "speaker": "c29",
-  "en": ""
+  "en": "Hurry, Taiga-kun!"
  },
  {
   "id": "ov01:0067d8",
   "jp": "お手やわらかにお願いします。",
   "page": 316,
   "speaker": "c30",
-  "en": ""
+  "en": "Please go easy on me."
  },
  {
   "id": "ov01:0067f8",
@@ -3511,7 +3706,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "どうかなさいました？",
-  "en": ""
+  "en": "Oh, Ogami-san..."
  },
  {
   "id": "ov01:00680c",
@@ -3520,7 +3715,7 @@
   "speaker": "c30",
   "row": 2,
   "with": "あら、大神さん……",
-  "en": ""
+  "en": "Is something the matter?"
  },
  {
   "id": "ov01:006824",
@@ -3529,49 +3724,52 @@
   "speaker": "c30",
   "row": 1,
   "with": "どうかなさいました？",
-  "en": ""
+  "en": "Oh, Taiga-san..."
  },
  {
   "id": "ov01:006838",
   "jp": "おひさしぶりです、大神さん。",
   "page": 320,
   "speaker": "c30",
-  "en": ""
+  "en": "It's been a while, Ogami-san. I look",
+  "text": "It's been a while, Ogami-san. I look forward to working with you again."
  },
  {
   "id": "ov01:006858",
   "jp": "またよろしくお願いしますね。",
   "page": 320,
   "speaker": "c30",
-  "en": ""
+  "en": "forward to working with you again."
  },
  {
   "id": "ov01:006878",
   "jp": "ああ……",
   "page": 321,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah... I'm counting on you,",
+  "text": "Yeah... I'm counting on you, Kasumi-kun."
  },
  {
   "id": "ov01:006884",
   "jp": "よろしく、かすみくん。",
   "page": 321,
   "speaker": "c1",
-  "en": ""
+  "en": "Kasumi-kun."
  },
  {
   "id": "ov01:00689c",
   "jp": "さて……花組のみなさんには",
   "page": 322,
   "speaker": "c30",
-  "en": ""
+  "en": "Now then... We've asked everyone in",
+  "text": "Now then... We've asked everyone in the Flower Division to investigate."
  },
  {
   "id": "ov01:0068b8",
   "jp": "状況調査をお願いしています。",
   "page": 322,
   "speaker": "c30",
-  "en": ""
+  "en": "the Flower Division to investigate."
  },
  {
   "id": "ov01:0068d8",
@@ -3580,7 +3778,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "向かっていただけますか？",
-  "en": ""
+  "en": "Ogami-san, we must search Ueno Park."
  },
  {
   "id": "ov01:0068f8",
@@ -3589,42 +3787,44 @@
   "speaker": "c30",
   "row": 2,
   "with": "大神さんは、上野公園の調査に",
-  "en": ""
+  "en": "Could I ask you to head there?"
  },
  {
   "id": "ov01:006914",
   "jp": "ああ、わかったよ。",
   "page": 325,
   "speaker": "c1",
-  "en": ""
+  "en": "Sure, I'll do that."
  },
  {
   "id": "ov01:006928",
   "jp": "それと、この作戦指令室内では",
   "page": 326,
   "speaker": "c30",
-  "en": ""
+  "en": "Also, you can save at any time here in",
+  "text": "Also, you can save at any time here in the Command Room."
  },
  {
   "id": "ov01:006948",
   "jp": "いつでもセーブができます。",
   "page": 326,
   "speaker": "c30",
-  "en": ""
+  "en": "the Command Room."
  },
  {
   "id": "ov01:006964",
   "jp": "Ｘボタンでメニューを開いて、",
   "page": 327,
   "speaker": "c30",
-  "en": ""
+  "en": "Just open the menu with the X Button",
+  "text": "Just open the menu with the X Button and choose \"Save,\" please."
  },
  {
   "id": "ov01:006984",
   "jp": "「セーブ」してくださいね。",
   "page": 327,
   "speaker": "c30",
-  "en": ""
+  "en": "and choose \"Save,\" please."
  },
  {
   "id": "ov01:0069a0",
@@ -3633,21 +3833,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "なるほど……",
-  "en": ""
+  "en": "Thank you, Kasumi-kun."
  },
  {
   "id": "ov01:0069bc",
   "jp": "紅蘭さんから、深川屋敷地下に",
   "page": 330,
   "speaker": "c30",
-  "en": ""
+  "en": "Kohran-san has sent a call for help",
+  "text": "Kohran-san has sent a call for help from beneath Fukagawa Manor."
  },
  {
   "id": "ov01:0069dc",
   "jp": "救援要請がありました。",
   "page": 330,
   "speaker": "c30",
-  "en": ""
+  "en": "from beneath Fukagawa Manor."
  },
  {
   "id": "ov01:0069f4",
@@ -3656,140 +3857,148 @@
   "speaker": "c30",
   "row": 1,
   "with": "向かっていただけますか？",
-  "en": ""
+  "en": "Ogami-san, Fukagawa Manor, at once."
  },
  {
   "id": "ov01:006a10",
   "jp": "ああ、わかった。",
   "page": 332,
   "speaker": "c1",
-  "en": ""
+  "en": "Sure, leave it to me."
  },
  {
   "id": "ov01:006a24",
   "jp": "織姫さんから、レニさんが銀座",
   "page": 333,
   "speaker": "c30",
-  "en": ""
+  "en": "Orihime-san called for help. She says",
+  "text": "Orihime-san called for help. She says Reni-san got lost in Ginza..."
  },
  {
   "id": "ov01:006a44",
   "jp": "ではぐれたとの救援要請が……",
   "page": 333,
   "speaker": "c30",
-  "en": ""
+  "en": "Reni-san got lost in Ginza..."
  },
  {
   "id": "ov01:006a64",
   "jp": "ふふっ、本当はどちらの方が",
   "page": 334,
   "speaker": "c30",
-  "en": ""
+  "en": "Hehe. I wonder which one of them is",
+  "text": "Hehe. I wonder which one of them is really the one who got lost?"
  },
  {
   "id": "ov01:006a80",
   "jp": "はぐれてしまったんでしょう？",
   "page": 334,
   "speaker": "c30",
-  "en": ""
+  "en": "really the one who got lost?"
  },
  {
   "id": "ov01:006aa0",
   "jp": "ハハハ、そうだな……",
   "page": 335,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha, good question..."
  },
  {
   "id": "ov01:006ab8",
   "jp": "渋谷の地下に、大空洞が存在",
   "page": 336,
   "speaker": "c30",
-  "en": ""
+  "en": "There seems to be a great cavern",
+  "text": "There seems to be a great cavern beneath Shibuya. And there..."
  },
  {
   "id": "ov01:006ad4",
   "jp": "しているようです。そこで……",
   "page": 336,
   "speaker": "c30",
-  "en": ""
+  "en": "beneath Shibuya. And there..."
  },
  {
   "id": "ov01:006af4",
   "jp": "ジャンヌと思われる強い霊力の",
   "page": 337,
   "speaker": "c30",
-  "en": ""
+  "en": "...we've detected a strong spirit power",
+  "text": "...we've detected a strong spirit power reading. We believe it is Jeanne."
  },
  {
   "id": "ov01:006b14",
   "jp": "反応が検出されました。",
   "page": 337,
   "speaker": "c30",
-  "en": ""
+  "en": "reading. We believe it is Jeanne."
  },
  {
   "id": "ov01:006b2c",
   "jp": "大神さん、至急渋谷に急行して",
   "page": 338,
   "speaker": "c30",
-  "en": ""
+  "en": "Ogami-san, could I ask you to hurry to",
+  "text": "Ogami-san, could I ask you to hurry to Shibuya at once...?"
  },
  {
   "id": "ov01:006b4c",
   "jp": "いただけますか……？",
   "page": 338,
   "speaker": "c30",
-  "en": ""
+  "en": "Shibuya at once...?"
  },
  {
   "id": "ov01:006b64",
   "jp": "ああ、了解だ。",
   "page": 339,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah, understood."
  },
  {
   "id": "ov01:006b74",
   "jp": "ノートルダム寺院の地下から",
   "page": 340,
   "speaker": "c30",
-  "en": ""
+  "en": "We're picking up several spirit power",
+  "text": "We're picking up several spirit power readings from beneath Notre-Dame."
  },
  {
   "id": "ov01:006b90",
   "jp": "複数の霊力反応が出ています。",
   "page": 340,
   "speaker": "c30",
-  "en": ""
+  "en": "readings from beneath Notre-Dame."
  },
  {
   "id": "ov01:006bb0",
   "jp": "特に大きな反応が１つ……",
   "page": 341,
   "speaker": "c30",
-  "en": ""
+  "en": "There's one especially large reading...",
+  "text": "There's one especially large reading... and two others."
  },
  {
   "id": "ov01:006bcc",
   "jp": "その他の反応が２つですね。",
   "page": 341,
   "speaker": "c30",
-  "en": ""
+  "en": "and two others."
  },
  {
   "id": "ov01:006be8",
   "jp": "その特に大きい方が、",
   "page": 342,
   "speaker": "c30",
-  "en": ""
+  "en": "We believe that the especially large",
+  "text": "We believe that the especially large one is Jeanne."
  },
  {
   "id": "ov01:006c00",
   "jp": "ジャンヌの反応と思われます。",
   "page": 342,
   "speaker": "c30",
-  "en": ""
+  "en": "one is Jeanne."
  },
  {
   "id": "ov01:006c20",
@@ -3798,7 +4007,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "向かっていただけますか？",
-  "en": ""
+  "en": "Ogami-san, it's Notre-Dame."
  },
  {
   "id": "ov01:006c40",
@@ -3807,7 +4016,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "大河さん、ノートルダム寺院に",
-  "en": ""
+  "en": "Yeah... Understood!"
  },
  {
   "id": "ov01:006c54",
@@ -3816,7 +4025,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ああ……了解だ！",
-  "en": ""
+  "en": "Taiga-san, it's Notre-Dame."
  },
  {
   "id": "ov01:006c74",
@@ -3825,7 +4034,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "最終決戦の時ですね……",
-  "en": ""
+  "en": "Ogami-san... At long last,"
  },
  {
   "id": "ov01:006c8c",
@@ -3834,21 +4043,22 @@
   "speaker": "c30",
   "row": 2,
   "with": "大神さん……ついに、",
-  "en": ""
+  "en": "it's time for the final battle..."
  },
  {
   "id": "ov01:006ca4",
   "jp": "ジャンヌは、南極の奥地……",
   "page": 349,
   "speaker": "c30",
-  "en": ""
+  "en": "Jeanne is deep in the South Pole...",
+  "text": "Jeanne is deep in the South Pole... underground, surrounded by ice."
  },
  {
   "id": "ov01:006cc0",
   "jp": "氷に囲まれた地下にいます。",
   "page": 349,
   "speaker": "c30",
-  "en": ""
+  "en": "underground, surrounded by ice."
  },
  {
   "id": "ov01:006cdc",
@@ -3857,21 +4067,22 @@
   "speaker": "c30",
   "row": 1,
   "with": "がんばりましょう！",
-  "en": ""
+  "en": "With all our hearts joined as one,"
  },
  {
   "id": "ov01:006cfc",
   "jp": "そうだな。",
   "page": 351,
   "speaker": "c1",
-  "en": ""
+  "en": "You're right. Let's do our best,",
+  "text": "You're right. Let's do our best, Kasumi-kun!"
  },
  {
   "id": "ov01:006d08",
   "jp": "がんばろう、かすみくん！",
   "page": 351,
   "speaker": "c1",
-  "en": ""
+  "en": "Kasumi-kun!"
  },
  {
   "id": "ov01:006d24",
@@ -3880,357 +4091,379 @@
   "speaker": "c30",
   "row": 1,
   "with": "最終決戦の時ですね……",
-  "en": ""
+  "en": "Taiga-san... At long last,"
  },
  {
   "id": "ov01:006d3c",
   "jp": "はい……がんばりましょう！",
   "page": 355,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes... Let's do our best!"
  },
  {
   "id": "ov01:006d58",
   "jp": "いっちょ、やりますか！",
   "page": 356,
   "speaker": "c31",
-  "en": ""
+  "en": "Well, let's give it a go!"
  },
  {
   "id": "ov01:006d70",
   "jp": "こんにちは、大神さん。",
   "page": 357,
   "speaker": "c31",
-  "en": ""
+  "en": "Hello, Ogami-san. Have I got a juicy",
+  "text": "Hello, Ogami-san. Have I got a juicy rumor for you!"
  },
  {
   "id": "ov01:006d88",
   "jp": "面白いウワサ話がありますよ！",
   "page": 357,
   "speaker": "c31",
-  "en": ""
+  "en": "rumor for you!"
  },
  {
   "id": "ov01:006da8",
   "jp": "こんにちは、大河さん。",
   "page": 358,
   "speaker": "c31",
-  "en": ""
+  "en": "Hello, Taiga-san. Could I interest you",
+  "text": "Hello, Taiga-san. Could I interest you in a rumor?"
  },
  {
   "id": "ov01:006dc0",
   "jp": "ウワサ話はいかがですか？",
   "page": 358,
   "speaker": "c31",
-  "en": ""
+  "en": "in a rumor?"
  },
  {
   "id": "ov01:006ddc",
   "jp": "ここだけの話なんですけど……",
   "page": 359,
   "speaker": "c31",
-  "en": ""
+  "en": "Now, this is just between us, but..."
  },
  {
   "id": "ov01:006dfc",
   "jp": "さくらさんの「真宮寺家」って",
   "page": 360,
   "speaker": "c31",
-  "en": ""
+  "en": "Rumor has it Sakura-san's family, the",
+  "text": "Rumor has it Sakura-san's family, the Shinguji, is one of the..."
  },
  {
   "id": "ov01:006e1c",
   "jp": "裏御三家の一つで……",
   "page": 360,
   "speaker": "c31",
-  "en": ""
+  "en": "Shinguji, is one of the..."
  },
  {
   "id": "ov01:006e34",
   "jp": "「破邪の血統」といって、",
   "page": 361,
   "speaker": "c31",
-  "en": ""
+  "en": "...Hidden Three Houses. Their",
+  "text": "...Hidden Three Houses. Their \"evil-smiting blood\" can banish demons!"
  },
  {
   "id": "ov01:006e50",
   "jp": "退魔の力があるらしいですよ。",
   "page": 361,
   "speaker": "c31",
-  "en": ""
+  "en": "\"evil-smiting blood\" can banish demons!"
  },
  {
   "id": "ov01:006e70",
   "jp": "しかもさくらさんって、実は",
   "page": 362,
   "speaker": "c31",
-  "en": ""
+  "en": "And did you hear? Sakura-san is a",
+  "text": "And did you hear? Sakura-san is a full master of the Hokushin Itto style."
  },
  {
   "id": "ov01:006e8c",
   "jp": "北辰一刀流免許皆伝ですって。",
   "page": 362,
   "speaker": "c31",
-  "en": ""
+  "en": "full master of the Hokushin Itto style."
  },
  {
   "id": "ov01:006eac",
   "jp": "さすがはさくらさん、",
   "page": 363,
   "speaker": "c31",
-  "en": ""
+  "en": "That's Sakura-san for you. She sure",
+  "text": "That's Sakura-san for you. She sure is strong!"
  },
  {
   "id": "ov01:006ec4",
   "jp": "強いんですねー。",
   "page": 363,
   "speaker": "c31",
-  "en": ""
+  "en": "is strong!"
  },
  {
   "id": "ov01:006ed8",
   "jp": "アイリスの実家である",
   "page": 365,
   "speaker": "c31",
-  "en": ""
+  "en": "Iris's family, the \"Chateaubriand\"",
+  "text": "Iris's family, the \"Chateaubriand\" family..."
  },
  {
   "id": "ov01:006ef0",
   "jp": "「シャトーブリアン家」は……",
   "page": 365,
   "speaker": "c31",
-  "en": ""
+  "en": "family..."
  },
  {
   "id": "ov01:006f10",
   "jp": "フランスの伯爵家で、",
   "page": 366,
   "speaker": "c31",
-  "en": ""
+  "en": "...is a house of French counts, and",
+  "text": "...is a house of French counts, and rumor has it they're filthy rich."
  },
  {
   "id": "ov01:006f28",
   "jp": "すごいお金持ちらしいですよ。",
   "page": 366,
   "speaker": "c31",
-  "en": ""
+  "en": "rumor has it they're filthy rich."
  },
  {
   "id": "ov01:006f48",
   "jp": "アイリスって、ものすごく",
   "page": 367,
   "speaker": "c31",
-  "en": ""
+  "en": "So Iris is a really, truly high-class",
+  "text": "So Iris is a really, truly high-class young lady!"
  },
  {
   "id": "ov01:006f64",
   "jp": "お嬢さまなんですねー。",
   "page": 367,
   "speaker": "c31",
-  "en": ""
+  "en": "young lady!"
  },
  {
   "id": "ov01:006f7c",
   "jp": "マリアさんの父親はロシア人、",
   "page": 369,
   "speaker": "c31",
-  "en": ""
+  "en": "I hear Maria-san's father was Russian",
+  "text": "I hear Maria-san's father was Russian and her mother was Japanese."
  },
  {
   "id": "ov01:006f9c",
   "jp": "母親は日本人らしいですよ。",
   "page": 369,
   "speaker": "c31",
-  "en": ""
+  "en": "and her mother was Japanese."
  },
  {
   "id": "ov01:006fb8",
   "jp": "国際結婚って",
   "page": 370,
   "speaker": "c31",
-  "en": ""
+  "en": "An international marriage... Oh, how I'd",
+  "text": "An international marriage... Oh, how I'd love that!"
  },
  {
   "id": "ov01:006fc8",
   "jp": "あこがれちゃいます。",
   "page": 370,
   "speaker": "c31",
-  "en": ""
+  "en": "love that!"
  },
  {
   "id": "ov01:006fe0",
   "jp": "紅蘭って、帝都の前は神戸で",
   "page": 372,
   "speaker": "c31",
-  "en": ""
+  "en": "Did you hear? Before Tokyo, Kohran",
+  "text": "Did you hear? Before Tokyo, Kohran used to live in Kobe."
  },
  {
   "id": "ov01:006ffc",
   "jp": "暮らしていたらしいですよ。",
   "page": 372,
   "speaker": "c31",
-  "en": ""
+  "en": "used to live in Kobe."
  },
  {
   "id": "ov01:007018",
   "jp": "だから、どことなく",
   "page": 373,
   "speaker": "c31",
-  "en": ""
+  "en": "So that's why her Kansai dialect is a",
+  "text": "So that's why her Kansai dialect is a little bit odd!"
  },
  {
   "id": "ov01:00702c",
   "jp": "変な関西弁なんですねー。",
   "page": 373,
   "speaker": "c31",
-  "en": ""
+  "en": "little bit odd!"
  },
  {
   "id": "ov01:007048",
   "jp": "すみれさんの実家、神崎重工は",
   "page": 375,
   "speaker": "c31",
-  "en": ""
+  "en": "Kanzaki Heavy Industries, Sumire-san's",
+  "text": "Kanzaki Heavy Industries, Sumire-san's family firm, created the Koubu!"
  },
  {
   "id": "ov01:007068",
   "jp": "光武を開発したところですよ。",
   "page": 375,
   "speaker": "c31",
-  "en": ""
+  "en": "family firm, created the Koubu!"
  },
  {
   "id": "ov01:007088",
   "jp": "さすが帝劇のトップスタァ",
   "page": 376,
   "speaker": "c31",
-  "en": ""
+  "en": "That's the Imperial Theater's top star",
+  "text": "That's the Imperial Theater's top star for you."
  },
  {
   "id": "ov01:0070a4",
   "jp": "ですね。",
   "page": 376,
   "speaker": "c31",
-  "en": ""
+  "en": "for you."
  },
  {
   "id": "ov01:0070b0",
   "jp": "カンナさんって、虎を倒した",
   "page": 378,
   "speaker": "c31",
-  "en": ""
+  "en": "Rumor has it that Kanna-san once",
+  "text": "Rumor has it that Kanna-san once beat a tiger."
  },
  {
   "id": "ov01:0070cc",
   "jp": "ことがあるらしいですよ。",
   "page": 378,
   "speaker": "c31",
-  "en": ""
+  "en": "beat a tiger."
  },
  {
   "id": "ov01:0070e8",
   "jp": "本当ですって！",
   "page": 379,
   "speaker": "c31",
-  "en": ""
+  "en": "It's true, I tell you!"
  },
  {
   "id": "ov01:0070f8",
   "jp": "織姫さんのお父様は日本人で、",
   "page": 381,
   "speaker": "c31",
-  "en": ""
+  "en": "Orihime-san's father is Japanese. I",
+  "text": "Orihime-san's father is Japanese. I hear they often meet on days off."
  },
  {
   "id": "ov01:007118",
   "jp": "休日によく会うらしいですよ。",
   "page": 381,
   "speaker": "c31",
-  "en": ""
+  "en": "hear they often meet on days off."
  },
  {
   "id": "ov01:007138",
   "jp": "仲がいいんですね。",
   "page": 382,
   "speaker": "c31",
-  "en": ""
+  "en": "They really get along, don't they?"
  },
  {
   "id": "ov01:00714c",
   "jp": "ここだけの話なんですけど、",
   "page": 383,
   "speaker": "c31",
-  "en": ""
+  "en": "This is just between us, but",
+  "text": "This is just between us, but Reni-san..."
  },
  {
   "id": "ov01:007168",
   "jp": "レニさんって……",
   "page": 383,
   "speaker": "c31",
-  "en": ""
+  "en": "Reni-san..."
  },
  {
   "id": "ov01:00717c",
   "jp": "紐育のラチェットさんと同じ",
   "page": 384,
   "speaker": "c31",
-  "en": ""
+  "en": "...was once in the same unit as",
+  "text": "...was once in the same unit as Ratchet-san from New York, I hear."
  },
  {
   "id": "ov01:007198",
   "jp": "部隊にいたらしいですよ。",
   "page": 384,
   "speaker": "c31",
-  "en": ""
+  "en": "Ratchet-san from New York, I hear."
  },
  {
   "id": "ov01:0071b4",
   "jp": "不思議な縁ですね。",
   "page": 385,
   "speaker": "c31",
-  "en": ""
+  "en": "Funny how fate works, isn't it?"
  },
  {
   "id": "ov01:0071c8",
   "jp": "Ｘボタンメニュー「その他」の",
   "page": 387,
   "speaker": "c31",
-  "en": ""
+  "en": "Do you know about \"View Hints,\" under",
+  "text": "Do you know about \"View Hints,\" under \"Other\" in the X Button menu?"
  },
  {
   "id": "ov01:0071e8",
   "jp": "「ヒントを見る」は知ってる？",
   "page": 387,
   "speaker": "c31",
-  "en": ""
+  "en": "\"Other\" in the X Button menu?"
  },
  {
   "id": "ov01:007208",
   "jp": "ダンジョンで分からないことが",
   "page": 388,
   "speaker": "c31",
-  "en": ""
+  "en": "If anything in a dungeon has you",
+  "text": "If anything in a dungeon has you stumped, you should take a look."
  },
  {
   "id": "ov01:007228",
   "jp": "あったら、見てみるといいわ。",
   "page": 388,
   "speaker": "c31",
-  "en": ""
+  "en": "stumped, you should take a look."
  },
  {
   "id": "ov01:007248",
   "jp": "戦い方のコツや、ウラワザまで",
   "page": 389,
   "speaker": "c31",
-  "en": ""
+  "en": "I hear it has hints on everything from",
+  "text": "I hear it has hints on everything from fighting tips to secret tricks."
  },
  {
   "id": "ov01:007268",
   "jp": "ヒントが見られるそうよ。",
   "page": 389,
   "speaker": "c31",
-  "en": ""
+  "en": "fighting tips to secret tricks."
  },
  {
   "id": "ov01:007284",
@@ -4239,7 +4472,7 @@
   "speaker": "c31",
   "row": 1,
   "with": "は拾うと所持金になるけど……",
-  "en": ""
+  "en": "The \"gold\" you find lying in dungeons"
  },
  {
   "id": "ov01:0072a4",
@@ -4248,21 +4481,22 @@
   "speaker": "c31",
   "row": 2,
   "with": "ダンジョンに落ちている「金」",
-  "en": ""
+  "en": "is yours to spend if you grab it..."
  },
  {
   "id": "ov01:0072c4",
   "jp": "「袋」に入れると、アイテムと",
   "page": 393,
   "speaker": "c31",
-  "en": ""
+  "en": "But rumor has it, if you put it in a",
+  "text": "But rumor has it, if you put it in a \"Bag,\" you can pick it up as an item."
  },
  {
   "id": "ov01:0072e4",
   "jp": "して拾えるらしいですよ。",
   "page": 393,
   "speaker": "c31",
-  "en": ""
+  "en": "\"Bag,\" you can pick it up as an item."
  },
  {
   "id": "ov01:007300",
@@ -4271,812 +4505,869 @@
   "speaker": "c31",
   "row": 2,
   "with": "ダンジョンに落ちている「金」",
-  "en": ""
+  "en": "is pretty heavy stuff, isn't it?"
  },
  {
   "id": "ov01:00731c",
   "jp": "だから投げて当たると、かなり",
   "page": 397,
   "speaker": "c31",
-  "en": ""
+  "en": "So if you throw it and it hits, I hear it",
+  "text": "So if you throw it and it hits, I hear it does quite a lot of damage."
  },
  {
   "id": "ov01:00733c",
   "jp": "のダメージらしいですよ。",
   "page": 397,
   "speaker": "c31",
-  "en": ""
+  "en": "does quite a lot of damage."
  },
  {
   "id": "ov01:007358",
   "jp": "魔物に投げつけられないよう、",
   "page": 398,
   "speaker": "c31",
-  "en": ""
+  "en": "Do be careful that the monsters don't",
+  "text": "Do be careful that the monsters don't throw any at you."
  },
  {
   "id": "ov01:007378",
   "jp": "気をつけてくださいね。",
   "page": 398,
   "speaker": "c31",
-  "en": ""
+  "en": "throw any at you."
  },
  {
   "id": "ov01:007390",
   "jp": "ダンジョンで、「見わたす」",
   "page": 400,
   "speaker": "c31",
-  "en": ""
+  "en": "Are you using the \"Look Around\"",
+  "text": "Are you using the \"Look Around\" command in dungeons...?"
  },
  {
   "id": "ov01:0073ac",
   "jp": "コマンドは使ってます……？",
   "page": 400,
   "speaker": "c31",
-  "en": ""
+  "en": "command in dungeons...?"
  },
  {
   "id": "ov01:0073c8",
   "jp": "画面にあるアイテムや魔物の",
   "page": 401,
   "speaker": "c31",
-  "en": ""
+  "en": "I hear it shows names and details of",
+  "text": "I hear it shows names and details of the items and monsters on screen."
  },
  {
   "id": "ov01:0073e4",
   "jp": "名前や説明を見られるそうよ。",
   "page": 401,
   "speaker": "c31",
-  "en": ""
+  "en": "the items and monsters on screen."
  },
  {
   "id": "ov01:007404",
   "jp": "たしか、スタートボタンでも",
   "page": 402,
   "speaker": "c31",
-  "en": ""
+  "en": "If I remember right, the START Button",
+  "text": "If I remember right, the START Button lets you look around, too."
  },
  {
   "id": "ov01:007420",
   "jp": "見わたせるらしいわね。",
   "page": 402,
   "speaker": "c31",
-  "en": ""
+  "en": "lets you look around, too."
  },
  {
   "id": "ov01:007438",
   "jp": "かなり便利ってウワサだから、",
   "page": 403,
   "speaker": "c31",
-  "en": ""
+  "en": "Rumor has it it's awfully handy, so do",
+  "text": "Rumor has it it's awfully handy, so do give it a try."
  },
  {
   "id": "ov01:007458",
   "jp": "使ってみてくださいね。",
   "page": 403,
   "speaker": "c31",
-  "en": ""
+  "en": "give it a try."
  },
  {
   "id": "ov01:007470",
   "jp": "弾丸が飛んでくるワナ。",
   "page": 405,
   "speaker": "c31",
-  "en": ""
+  "en": "Those traps that shoot bullets at",
+  "text": "Those traps that shoot bullets at you... Ugh, I just hate them!"
  },
  {
   "id": "ov01:007488",
   "jp": "あれってイヤなのよね～。",
   "page": 405,
   "speaker": "c31",
-  "en": ""
+  "en": "you... Ugh, I just hate them!"
  },
  {
   "id": "ov01:0074a4",
   "jp": "でも「いつも自分の右手側から",
   "page": 406,
   "speaker": "c31",
-  "en": ""
+  "en": "But did you know? The bullets always",
+  "text": "But did you know? The bullets always come from your own right-hand side."
  },
  {
   "id": "ov01:0074c4",
   "jp": "飛んでくる」って、知ってた？",
   "page": 406,
   "speaker": "c31",
-  "en": ""
+  "en": "come from your own right-hand side."
  },
  {
   "id": "ov01:0074e4",
   "jp": "だからワザとワナの上に乗って",
   "page": 407,
   "speaker": "c31",
-  "en": ""
+  "en": "So if you get on the trap on purpose",
+  "text": "So if you get on the trap on purpose and set it off with \"Step On\"..."
  },
  {
   "id": "ov01:007504",
   "jp": "「踏む」で起動させると……",
   "page": 407,
   "speaker": "c31",
-  "en": ""
+  "en": "and set it off with \"Step On\"..."
  },
  {
   "id": "ov01:007520",
   "jp": "自分の右にいる魔物に、飛んで",
   "page": 408,
   "speaker": "c31",
-  "en": ""
+  "en": "...I hear the bullet will hit any monster",
+  "text": "...I hear the bullet will hit any monster standing to your right."
  },
  {
   "id": "ov01:007540",
   "jp": "くる弾を当てられるそうよ。",
   "page": 408,
   "speaker": "c31",
-  "en": ""
+  "en": "standing to your right."
  },
  {
   "id": "ov01:00755c",
   "jp": "ロベリアさんが、この間また",
   "page": 410,
   "speaker": "c31",
-  "en": ""
+  "en": "Did you hear? Lobelia-san pulled off",
+  "text": "Did you hear? Lobelia-san pulled off another robbery the other day."
  },
  {
   "id": "ov01:007578",
   "jp": "ドロボウに成功したそうよ。",
   "page": 410,
   "speaker": "c31",
-  "en": ""
+  "en": "another robbery the other day."
  },
  {
   "id": "ov01:007594",
   "jp": "値札つきアイテムを持ったまま",
   "page": 411,
   "speaker": "c31",
-  "en": ""
+  "en": "Walking right out of a shop with items",
+  "text": "Walking right out of a shop with items that still have price tags on..."
  },
  {
   "id": "ov01:0075b4",
   "jp": "お店を出られるなんて……",
   "page": 411,
   "speaker": "c31",
-  "en": ""
+  "en": "that still have price tags on..."
  },
  {
   "id": "ov01:0075d0",
   "jp": "すごい才能というか、",
   "page": 412,
   "speaker": "c31",
-  "en": ""
+  "en": "I suppose you'd call it an amazing",
+  "text": "I suppose you'd call it an amazing talent, or, well..."
  },
  {
   "id": "ov01:0075e8",
   "jp": "なんというか……",
   "page": 412,
   "speaker": "c31",
-  "en": ""
+  "en": "talent, or, well..."
  },
  {
   "id": "ov01:0075fc",
   "jp": "マイクやタッチスクリーンで",
   "page": 414,
   "speaker": "c31",
-  "en": ""
+  "en": "I hear you can give orders to faraway",
+  "text": "I hear you can give orders to faraway allies by mic or Touch Screen."
  },
  {
   "id": "ov01:007618",
   "jp": "遠くの仲間に命令できるとか。",
   "page": 414,
   "speaker": "c31",
-  "en": ""
+  "en": "allies by mic or Touch Screen."
  },
  {
   "id": "ov01:007638",
   "jp": "それって、遠くのアイテムの",
   "page": 415,
   "speaker": "c31",
-  "en": ""
+  "en": "So if you call to an ally who's",
+  "text": "So if you call to an ally who's standing on a faraway item..."
  },
  {
   "id": "ov01:007654",
   "jp": "上にいる仲間を呼んで……",
   "page": 415,
   "speaker": "c31",
-  "en": ""
+  "en": "standing on a faraway item..."
  },
  {
   "id": "ov01:007670",
   "jp": "「拾う」って命令を出せば、",
   "page": 416,
   "speaker": "c31",
-  "en": ""
+  "en": "...and give the order \"Pick Up,\" they'll",
+  "text": "...and give the order \"Pick Up,\" they'll pick it up for you, right?"
  },
  {
   "id": "ov01:00768c",
   "jp": "拾ってくれるってことでしょ？",
   "page": 416,
   "speaker": "c31",
-  "en": ""
+  "en": "pick it up for you, right?"
  },
  {
   "id": "ov01:0076ac",
   "jp": "うまく使えば、すごく楽に",
   "page": 417,
   "speaker": "c31",
-  "en": ""
+  "en": "Use that well, and exploring should",
+  "text": "Use that well, and exploring should get a whole lot easier."
  },
  {
   "id": "ov01:0076c8",
   "jp": "探索ができそうよね。",
   "page": 417,
   "speaker": "c31",
-  "en": ""
+  "en": "get a whole lot easier."
  },
  {
   "id": "ov01:0076e0",
   "jp": "あたし、がんばります！",
   "page": 418,
   "speaker": "c32",
-  "en": ""
+  "en": "I'll do my very best!"
  },
  {
   "id": "ov01:0076f8",
   "jp": "いらっしゃいませ、大神さん！",
   "page": 419,
   "speaker": "c32",
-  "en": ""
+  "en": "Welcome, Ogami-san! What are you",
+  "text": "Welcome, Ogami-san! What are you looking for today...?"
  },
  {
   "id": "ov01:007718",
   "jp": "なにをお求めですか……？",
   "page": 419,
   "speaker": "c32",
-  "en": ""
+  "en": "looking for today...?"
  },
  {
   "id": "ov01:007734",
   "jp": "いらっしゃいませ、大河さん！",
   "page": 420,
   "speaker": "c32",
-  "en": ""
+  "en": "Welcome, Taiga-san! I'll give you a good",
+  "text": "Welcome, Taiga-san! I'll give you a good price!"
  },
  {
   "id": "ov01:007754",
   "jp": "お安くしておきますよ！",
   "page": 420,
   "speaker": "c32",
-  "en": ""
+  "en": "price!"
  },
  {
   "id": "ov01:00776c",
   "jp": "あたし、この作戦指令室で",
   "page": 421,
   "speaker": "c32",
-  "en": ""
+  "en": "I'm going to run a branch of the shop",
+  "text": "I'm going to run a branch of the shop right here in the Command Room!"
  },
  {
   "id": "ov01:007788",
   "jp": "売店の出張所をやるんです！",
   "page": 421,
   "speaker": "c32",
-  "en": ""
+  "en": "right here in the Command Room!"
  },
  {
   "id": "ov01:0077a4",
   "jp": "便利なアイテムをご用意します",
   "page": 422,
   "speaker": "c32",
-  "en": ""
+  "en": "I'll have lots of handy items ready, so",
+  "text": "I'll have lots of handy items ready, so please be sure to buy some!"
  },
  {
   "id": "ov01:0077c4",
   "jp": "から、ぜひ買ってくださいね！",
   "page": 422,
   "speaker": "c32",
-  "en": ""
+  "en": "please be sure to buy some!"
  },
  {
   "id": "ov01:0077e4",
   "jp": "ダンジョンって、いろいろな",
   "page": 423,
   "speaker": "c32",
-  "en": ""
+  "en": "There are all kinds of items lying",
+  "text": "There are all kinds of items lying around in dungeons, aren't there?"
  },
  {
   "id": "ov01:007800",
   "jp": "アイテムが落ちてるんですね。",
   "page": 423,
   "speaker": "c32",
-  "en": ""
+  "en": "around in dungeons, aren't there?"
  },
  {
   "id": "ov01:007820",
   "jp": "それなら、仕入れ値がタダ……",
   "page": 424,
   "speaker": "c32",
-  "en": ""
+  "en": "So if I stocked those, they'd cost me",
+  "text": "So if I stocked those, they'd cost me nothing... No, no, I mustn't!"
  },
  {
   "id": "ov01:007840",
   "jp": "いや、そんなのダメですよね。",
   "page": 424,
   "speaker": "c32",
-  "en": ""
+  "en": "nothing... No, no, I mustn't!"
  },
  {
   "id": "ov01:007860",
   "jp": "そうそう、「帰還の封紙」は",
   "page": 425,
   "speaker": "c32",
-  "en": ""
+  "en": "Oh, that's right! The \"Return Seal\" is",
+  "text": "Oh, that's right! The \"Return Seal\" is one I really recommend!"
  },
  {
   "id": "ov01:00787c",
   "jp": "オススメ商品ですよ！",
   "page": 425,
   "speaker": "c32",
-  "en": ""
+  "en": "one I really recommend!"
  },
  {
   "id": "ov01:007894",
   "jp": "これを使えば、アイテムを全部",
   "page": 426,
   "speaker": "c32",
-  "en": ""
+  "en": "If you use one, you can escape with",
+  "text": "If you use one, you can escape with every last one of your items!"
  },
  {
   "id": "ov01:0078b4",
   "jp": "持ったまま脱出できるんです。",
   "page": 426,
   "speaker": "c32",
-  "en": ""
+  "en": "every last one of your items!"
  },
  {
   "id": "ov01:0078d4",
   "jp": "そういえば、いつも売っている",
   "page": 427,
   "speaker": "c32",
-  "en": ""
+  "en": "By the way, about the bromides I'm",
+  "text": "By the way, about the bromides I'm always selling..."
  },
  {
   "id": "ov01:0078f4",
   "jp": "ブロマイドですけど……",
   "page": 427,
   "speaker": "c32",
-  "en": ""
+  "en": "always selling..."
  },
  {
   "id": "ov01:00790c",
   "jp": "現在は、帝都の迷宮化の影響で",
   "page": 428,
   "speaker": "c32",
-  "en": ""
+  "en": "I can't get any in right now, because",
+  "text": "I can't get any in right now, because Tokyo has turned into a labyrinth."
  },
  {
   "id": "ov01:00792c",
   "jp": "仕入れができないんです。",
   "page": 428,
   "speaker": "c32",
-  "en": ""
+  "en": "Tokyo has turned into a labyrinth."
  },
  {
   "id": "ov01:007948",
   "jp": "たまに品物を入れ替えますから",
   "page": 429,
   "speaker": "c32",
-  "en": ""
+  "en": "I change my stock now and then, so",
+  "text": "I change my stock now and then, so please drop by once in a while!"
  },
  {
   "id": "ov01:007968",
   "jp": "時々のぞいてくださいね！",
   "page": 429,
   "speaker": "c32",
-  "en": ""
+  "en": "please drop by once in a while!"
  },
  {
   "id": "ov01:007984",
   "jp": "大神さん、新しいアイテムを",
   "page": 430,
   "speaker": "c32",
-  "en": ""
+  "en": "Ogami-san, I've got lots of new items",
+  "text": "Ogami-san, I've got lots of new items in stock!"
  },
  {
   "id": "ov01:0079a0",
   "jp": "たくさん入荷しましたよ！",
   "page": 430,
   "speaker": "c32",
-  "en": ""
+  "en": "in stock!"
  },
  {
   "id": "ov01:0079bc",
   "jp": "どれも便利ですから、",
   "page": 431,
   "speaker": "c32",
-  "en": ""
+  "en": "They're all really handy, so please be",
+  "text": "They're all really handy, so please be sure to buy some!"
  },
  {
   "id": "ov01:0079d4",
   "jp": "ぜひ買っていってくださいね！",
   "page": 431,
   "speaker": "c32",
-  "en": ""
+  "en": "sure to buy some!"
  },
  {
   "id": "ov01:0079f4",
   "jp": "大河さん、新しいアイテムを",
   "page": 432,
   "speaker": "c32",
-  "en": ""
+  "en": "Taiga-san, I've got lots of new items",
+  "text": "Taiga-san, I've got lots of new items in stock!"
  },
  {
   "id": "ov01:007a10",
   "jp": "たくさん入荷してますよ！",
   "page": 432,
   "speaker": "c32",
-  "en": ""
+  "en": "in stock!"
  },
  {
   "id": "ov01:007a2c",
   "jp": "シャノワールの売店を",
   "page": 434,
   "speaker": "c32",
-  "en": ""
+  "en": "They let me have a look at the shop",
+  "text": "They let me have a look at the shop in Chattes Noires, and..."
  },
  {
   "id": "ov01:007a44",
   "jp": "見せてもらったんですけど……",
   "page": 434,
   "speaker": "c32",
-  "en": ""
+  "en": "in Chattes Noires, and..."
  },
  {
   "id": "ov01:007a64",
   "jp": "とっても華やかで、まさに",
   "page": 435,
   "speaker": "c32",
-  "en": ""
+  "en": "It was so glamorous! It really felt like",
+  "text": "It was so glamorous! It really felt like the \"City of Flowers\"!"
  },
  {
   "id": "ov01:007a80",
   "jp": "「花の都」って感じでした！",
   "page": 435,
   "speaker": "c32",
-  "en": ""
+  "en": "the \"City of Flowers\"!"
  },
  {
   "id": "ov01:007a9c",
   "jp": "リトルリップ・シアターの",
   "page": 436,
   "speaker": "c32",
-  "en": ""
+  "en": "The shop at the Littlelip Theater is so",
+  "text": "The shop at the Littlelip Theater is so glamorous, isn't it?"
  },
  {
   "id": "ov01:007ab8",
   "jp": "売店って、華やかですよね。",
   "page": 436,
   "speaker": "c32",
-  "en": ""
+  "en": "glamorous, isn't it?"
  },
  {
   "id": "ov01:007ad4",
   "jp": "帝劇の売店も、あんなふうに",
   "page": 437,
   "speaker": "c32",
-  "en": ""
+  "en": "Maybe I should make the Imperial",
+  "text": "Maybe I should make the Imperial Theater's shop look like that, too..."
  },
  {
   "id": "ov01:007af0",
   "jp": "してみようかな……",
   "page": 437,
   "speaker": "c32",
-  "en": ""
+  "en": "Theater's shop look like that, too..."
  },
  {
   "id": "ov01:007b04",
   "jp": "帝国華撃団・薔薇組、参上！",
   "page": 438,
   "speaker": "c145",
-  "en": ""
+  "en": "Imperial Combat Revue, Rose Division,[n]at your service!",
+  "text": "Imperial Combat Revue, Rose Division, at your service!"
  },
  {
   "id": "ov01:007b20",
   "jp": "うわっ……！",
   "page": 439,
   "speaker": "c1",
-  "en": ""
+  "en": "Whoa...! Th-The Rose Division...!?",
+  "text": "Whoa...! Th-The Rose Division...!?"
  },
  {
   "id": "ov01:007b30",
   "jp": "ば、ばらぐみのみなさん……!?",
   "page": 439,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov01:007b50",
   "jp": "うれしい！　イチローちゃん、",
   "page": 440,
   "speaker": "c147",
-  "en": ""
+  "en": "I'm so happy! Ichiro-chan, you",
+  "text": "I'm so happy! Ichiro-chan, you remembered us, you sweet thaaang!"
  },
  {
   "id": "ov01:007b70",
   "jp": "覚えててくれたのね～ん！",
   "page": 440,
   "speaker": "c147",
-  "en": ""
+  "en": "remembered us, you sweet thaaang!"
  },
  {
   "id": "ov01:007b8c",
   "jp": "大神さん……この日をずっと、",
   "page": 441,
   "speaker": "c146",
-  "en": ""
+  "en": "Ogami-san... I have been dreaming of",
+  "text": "Ogami-san... I have been dreaming of this day all this time..."
  },
  {
   "id": "ov01:007bac",
   "jp": "夢見ていました……",
   "page": 441,
   "speaker": "c146",
-  "en": ""
+  "en": "this day all this time..."
  },
  {
   "id": "ov01:007bc0",
   "jp": "そ、それはともかく……",
   "page": 442,
   "speaker": "c1",
-  "en": ""
+  "en": "A-Anyway, putting that aside... What",
+  "text": "A-Anyway, putting that aside... What are you all doing here...?"
  },
  {
   "id": "ov01:007bd8",
   "jp": "一体どうしたんですか……？",
   "page": 442,
   "speaker": "c1",
-  "en": ""
+  "en": "are you all doing here...?"
  },
  {
   "id": "ov01:007bf4",
   "jp": "一度は解散した薔薇組だけど、",
   "page": 443,
   "speaker": "c145",
-  "en": ""
+  "en": "The Rose Division was disbanded once,",
+  "text": "The Rose Division was disbanded once, but for you, Commander Ogami..."
  },
  {
   "id": "ov01:007c14",
   "jp": "大神司令のために……",
   "page": 443,
   "speaker": "c145",
-  "en": ""
+  "en": "but for you, Commander Ogami..."
  },
  {
   "id": "ov01:007c2c",
   "jp": "「倉庫の番人」として",
   "page": 444,
   "speaker": "c145",
-  "en": ""
+  "en": "...we have re-formed as the",
+  "text": "...we have re-formed as the \"Storeroom Keepers\"!"
  },
  {
   "id": "ov01:007c44",
   "jp": "再結成したのよ！",
   "page": 444,
   "speaker": "c145",
-  "en": ""
+  "en": "\"Storeroom Keepers\"!"
  },
  {
   "id": "ov01:007c58",
   "jp": "倉庫の番人……？",
   "page": 445,
   "speaker": "c1",
-  "en": ""
+  "en": "Storeroom Keepers...? What's that",
+  "text": "Storeroom Keepers...? What's that supposed to mean...?"
  },
  {
   "id": "ov01:007c6c",
   "jp": "なんですか、それは……？",
   "page": 445,
   "speaker": "c1",
-  "en": ""
+  "en": "supposed to mean...?"
  },
  {
   "id": "ov01:007c88",
   "jp": "大神さんが持ちきれなくなった",
   "page": 446,
   "speaker": "c146",
-  "en": ""
+  "en": "We shall look after any items that you",
+  "text": "We shall look after any items that you can no longer carry, Ogami-san."
  },
  {
   "id": "ov01:007ca8",
   "jp": "アイテムをおあずかりします。",
   "page": 446,
   "speaker": "c146",
-  "en": ""
+  "en": "can no longer carry, Ogami-san."
  },
  {
   "id": "ov01:007cc8",
   "jp": "この作戦指令室から直接倉庫に",
   "page": 447,
   "speaker": "c147",
-  "en": ""
+  "en": "We linked this Command Room right to",
+  "text": "We linked this Command Room right to the storeroom for you, honey!"
  },
  {
   "id": "ov01:007ce8",
   "jp": "来られるようにしといたわ～！",
   "page": 447,
   "speaker": "c147",
-  "en": ""
+  "en": "the storeroom for you, honey!"
  },
  {
   "id": "ov01:007d08",
   "jp": "地下への階段を降りて、倉庫に",
   "page": 448,
   "speaker": "c147",
-  "en": ""
+  "en": "Take the stairs down to the",
+  "text": "Take the stairs down to the storeroom, okay? I'll be waiting!"
  },
  {
   "id": "ov01:007d28",
   "jp": "来てね。アタシが待ってるわ！",
   "page": 448,
   "speaker": "c147",
-  "en": ""
+  "en": "storeroom, okay? I'll be waiting!"
  },
  {
   "id": "ov01:007d48",
   "jp": "斧彦さん、３人で交代するって",
   "page": 449,
   "speaker": "c146",
-  "en": ""
+  "en": "Onohiko-san, please don't forget your",
+  "text": "Onohiko-san, please don't forget your promise that we three take turns."
  },
  {
   "id": "ov01:007d68",
   "jp": "約束、忘れないでくださいね。",
   "page": 449,
   "speaker": "c146",
-  "en": ""
+  "en": "promise that we three take turns."
  },
  {
   "id": "ov01:007d88",
   "jp": "まあ、そんなわけで……",
   "page": 450,
   "speaker": "c145",
-  "en": ""
+  "en": "Well, there you have it... We'll be",
+  "text": "Well, there you have it... We'll be waiting for you, Commander Ogami."
  },
  {
   "id": "ov01:007da0",
   "jp": "大神司令、お待ちしているわ。",
   "page": 450,
   "speaker": "c145",
-  "en": ""
+  "en": "waiting for you, Commander Ogami."
  },
  {
   "id": "ov01:007dc0",
   "jp": "さあ、地下倉庫に戻るわよ！",
   "page": 451,
   "speaker": "c145",
-  "en": ""
+  "en": "Come, back to the basement[n]storeroom we go!",
+  "text": "Come, back to the basement storeroom we go!"
  },
  {
   "id": "ov01:007ddc",
   "jp": "は～い！",
   "page": 452,
   "speaker": "c146",
-  "en": ""
+  "en": "Yeees!"
  },
  {
   "id": "ov01:007de8",
   "jp": "うーん……行きづらいな。",
   "page": 453,
   "speaker": "c1",
-  "en": ""
+  "en": "Hmm... I'm not too keen on going there."
  },
  {
   "id": "ov01:007e04",
   "jp": "でも、アイテムをあずかって",
   "page": 454,
   "speaker": "c1",
-  "en": ""
+  "en": "But they'll look after my items, huh...",
+  "text": "But they'll look after my items, huh... Maybe I'll stop by."
  },
  {
   "id": "ov01:007e20",
   "jp": "くれるのか……行ってみるか。",
   "page": 454,
   "speaker": "c1",
-  "en": ""
+  "en": "Maybe I'll stop by."
  },
  {
   "id": "ov01:007e40",
   "jp": "……大神くん、",
   "page": 455,
   "speaker": "c29",
-  "en": ""
+  "en": "...Ogami-kun, is the investigation going",
+  "text": "...Ogami-kun, is the investigation going well?"
  },
  {
   "id": "ov01:007e50",
   "jp": "調査は順調に進んでる？",
   "page": 455,
   "speaker": "c29",
-  "en": ""
+  "en": "well?"
  },
  {
   "id": "ov01:007e68",
   "jp": "魔物が強いと感じたら、",
   "page": 456,
   "speaker": "c29",
-  "en": ""
+  "en": "If the monsters feel too strong, you'll",
+  "text": "If the monsters feel too strong, you'll need to train yourself, too."
  },
  {
   "id": "ov01:007e80",
   "jp": "自分を鍛えることも必要よ。",
   "page": 456,
   "speaker": "c29",
-  "en": ""
+  "en": "need to train yourself, too."
  },
  {
   "id": "ov01:007e9c",
   "jp": "「見まわり」をしていると、",
   "page": 457,
   "speaker": "c29",
-  "en": ""
+  "en": "When you go on \"patrol,\" the members",
+  "text": "When you go on \"patrol,\" the members of the Flower Division..."
  },
  {
   "id": "ov01:007eb8",
   "jp": "花組のみんなから……",
   "page": 457,
   "speaker": "c29",
-  "en": ""
+  "en": "of the Flower Division..."
  },
  {
   "id": "ov01:007ed0",
   "jp": "「クエスト」に誘われる",
   "page": 458,
   "speaker": "c29",
-  "en": ""
+  "en": "...may sometimes invite you along on a",
+  "text": "...may sometimes invite you along on a \"quest.\""
  },
  {
   "id": "ov01:007ee8",
   "jp": "ことがあると思うわ。",
   "page": 458,
   "speaker": "c29",
-  "en": ""
+  "en": "\"quest.\""
  },
  {
   "id": "ov01:007f00",
   "jp": "クエストダンジョンなら、",
   "page": 459,
   "speaker": "c29",
-  "en": ""
+  "en": "In quest dungeons, you can train",
+  "text": "In quest dungeons, you can train yourself anytime you like..."
  },
  {
   "id": "ov01:007f1c",
   "jp": "いつでも自分を鍛えたり……",
   "page": 459,
   "speaker": "c29",
-  "en": ""
+  "en": "yourself anytime you like..."
  },
  {
   "id": "ov01:007f38",
   "jp": "クリアすれば強力なアイテムを",
   "page": 460,
   "speaker": "c29",
-  "en": ""
+  "en": "...and if you clear one, you can get",
+  "text": "...and if you clear one, you can get your hands on a powerful item."
  },
  {
   "id": "ov01:007f58",
   "jp": "手に入れることができるの。",
   "page": 460,
   "speaker": "c29",
-  "en": ""
+  "en": "your hands on a powerful item."
  },
  {
   "id": "ov01:007f74",
   "jp": "「見まわり」で誘われたら、",
   "page": 461,
   "speaker": "c29",
-  "en": ""
+  "en": "If someone invites you while you're on",
+  "text": "If someone invites you while you're on \"patrol,\" you should go along."
  },
  {
   "id": "ov01:007f90",
   "jp": "行ってみるといいわよ。",
   "page": 461,
   "speaker": "c29",
-  "en": ""
+  "en": "\"patrol,\" you should go along."
  },
  {
   "id": "ov01:007fa8",
@@ -5085,62 +5376,66 @@
   "speaker": "c1",
   "row": 2,
   "with": "はい……",
-  "en": ""
+  "en": "I understand."
  },
  {
   "id": "ov01:007fb8",
   "jp": "大神くん……",
   "page": 464,
   "speaker": "c29",
-  "en": ""
+  "en": "Ogami-kun... The whole Flower Division",
+  "text": "Ogami-kun... The whole Flower Division is together again."
  },
  {
   "id": "ov01:007fc8",
   "jp": "花組が全員そろったわね。",
   "page": 464,
   "speaker": "c29",
-  "en": ""
+  "en": "is together again."
  },
  {
   "id": "ov01:007fe4",
   "jp": "次の渋谷には、花組を３人まで",
   "page": 465,
   "speaker": "c29",
-  "en": ""
+  "en": "For Shibuya, freely pick up to three",
+  "text": "For Shibuya, freely pick up to three of the Flower Division to take."
  },
  {
   "id": "ov01:008004",
   "jp": "自由に選んで連れて行って。",
   "page": 465,
   "speaker": "c29",
-  "en": ""
+  "en": "of the Flower Division to take."
  },
  {
   "id": "ov01:008020",
   "jp": "話しかけて、「出動命令」で",
   "page": 466,
   "speaker": "c29",
-  "en": ""
+  "en": "Talk to them and give a \"Sortie Order,\"",
+  "text": "Talk to them and give a \"Sortie Order,\" and they'll go with you."
  },
  {
   "id": "ov01:00803c",
   "jp": "連れていくことができるわ。",
   "page": 466,
   "speaker": "c29",
-  "en": ""
+  "en": "and they'll go with you."
  },
  {
   "id": "ov01:008058",
   "jp": "連れている子を待機させる時は",
   "page": 467,
   "speaker": "c29",
-  "en": ""
+  "en": "To have someone you've chosen stay",
+  "text": "To have someone you've chosen stay behind, give a \"Standby Order.\""
  },
  {
   "id": "ov01:008078",
   "jp": "「待機命令」を出してね。",
   "page": 467,
   "speaker": "c29",
-  "en": ""
+  "en": "behind, give a \"Standby Order.\""
  }
 ]

@@ -3,7 +3,7 @@
   "id": "ov13:002530",
   "jp": "お疲れさま、%s。",
   "page": 1,
-  "en": ""
+  "en": "Good work, %s."
  },
  {
   "id": "ov13:002544",
@@ -11,7 +11,7 @@
   "page": 2,
   "row": 1,
   "with": "かえでさん、お疲れさまです。",
-  "en": ""
+  "en": "Well, shall we head back?"
  },
  {
   "id": "ov13:002558",
@@ -19,7 +19,7 @@
   "page": 3,
   "row": 2,
   "with": "さあ、もどろうか。",
-  "en": ""
+  "en": "Good work today, Kaede-san."
  },
  {
   "id": "ov13:002578",
@@ -27,7 +27,7 @@
   "page": 4,
   "row": 1,
   "with": "お疲れさま、%s。",
-  "en": ""
+  "en": "Well, let's be getting back."
  },
  {
   "id": "ov13:002590",
@@ -35,7 +35,7 @@
   "page": 6,
   "row": 2,
   "with": "さあ、もどろうか。",
-  "en": ""
+  "en": "Thank you for your hard work,"
  },
  {
   "id": "ov13:0025a4",
@@ -43,7 +43,7 @@
   "page": 7,
   "row": 3,
   "with": "お疲れさまです、",
-  "en": ""
+  "en": "%s."
  },
  {
   "id": "ov13:0025ac",
@@ -51,7 +51,7 @@
   "page": 9,
   "row": 1,
   "with": "ええ……！",
-  "en": ""
+  "en": "Yes!"
  },
  {
   "id": "ov13:0025b4",
@@ -59,7 +59,7 @@
   "page": 10,
   "row": 2,
   "with": "はい！",
-  "en": ""
+  "en": "Of course...!"
  },
  {
   "id": "ov13:0025c0",
@@ -67,7 +67,7 @@
   "page": 11,
   "row": 1,
   "with": "うん……！",
-  "en": ""
+  "en": "You bet...!"
  },
  {
   "id": "ov13:0025cc",
@@ -75,31 +75,33 @@
   "page": 12,
   "row": 2,
   "with": "おう……！",
-  "en": ""
+  "en": "Okay...!"
  },
  {
   "id": "ov13:0025d8",
   "jp": "はいな……！",
   "page": 13,
-  "en": ""
+  "en": "Righto...!",
+  "text": "Righto...![n]Understooood!"
  },
  {
   "id": "ov13:0025e8",
   "jp": "了解でーす！",
   "page": 13,
-  "en": ""
+  "en": "Understooood!"
  },
  {
   "id": "ov13:0025f8",
   "jp": "了解。",
   "page": 14,
-  "en": ""
+  "en": "Understood.",
+  "text": "Understood.[n]Mm...!"
  },
  {
   "id": "ov13:002600",
   "jp": "うむ……！",
   "page": 14,
-  "en": ""
+  "en": "Mm...!"
  },
  {
   "id": "ov13:00260c",
@@ -107,7 +109,7 @@
   "page": 15,
   "row": 1,
   "with": "はい……！",
-  "en": ""
+  "en": "Yeah, yeah..."
  },
  {
   "id": "ov13:00261c",
@@ -115,31 +117,33 @@
   "page": 16,
   "row": 2,
   "with": "はいはい……",
-  "en": ""
+  "en": "Yes...!"
  },
  {
   "id": "ov13:002628",
   "jp": "ああ……！",
   "page": 17,
-  "en": ""
+  "en": "Sure...!",
+  "text": "Sure...![n]Yeaaah!"
  },
  {
   "id": "ov13:002634",
   "jp": "おーう！",
   "page": 17,
-  "en": ""
+  "en": "Yeaaah!"
  },
  {
   "id": "ov13:002640",
   "jp": "……わかった。",
   "page": 18,
-  "en": ""
+  "en": "...Very well.",
+  "text": "...Very well.[n]Yes... I understand."
  },
  {
   "id": "ov13:002650",
   "jp": "ええ……わかったわ。",
   "page": 18,
-  "en": ""
+  "en": "Yes... I understand."
  },
  {
   "id": "ov13:002668",
@@ -147,7 +151,7 @@
   "page": 19,
   "row": 1,
   "with": "オッケェ～ン！",
-  "en": ""
+  "en": "Okaaay!"
  },
  {
   "id": "ov13:002674",
@@ -155,21 +159,22 @@
   "page": 20,
   "row": 2,
   "with": "はぁい！",
-  "en": ""
+  "en": "Okaaay, honey!"
  },
  {
   "id": "ov13:002684",
   "jp": "大神さん、めずらしい武器って",
   "page": 21,
   "speaker": "c8",
-  "en": ""
+  "en": "Ogami-san, so this is the rare weapon",
+  "text": "Ogami-san, so this is the rare weapon we heard about."
  },
  {
   "id": "ov13:0026a4",
   "jp": "これだったんですね。",
   "page": 21,
   "speaker": "c8",
-  "en": ""
+  "en": "we heard about."
  },
  {
   "id": "ov13:0026bc",
@@ -178,7 +183,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "これ、もらってもいいのかい？",
-  "en": ""
+  "en": "You're right..."
  },
  {
   "id": "ov13:0026cc",
@@ -187,21 +192,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "そうだな……",
-  "en": ""
+  "en": "Is it all right if I keep this?"
  },
  {
   "id": "ov13:0026ec",
   "jp": "ふふっ、もちろんです。",
   "page": 24,
   "speaker": "c8",
-  "en": ""
+  "en": "Hehe, of course. Now, let's go back to",
+  "text": "Hehe, of course. Now, let's go back to the Imperial Theater!"
  },
  {
   "id": "ov13:002704",
   "jp": "では、帝劇にもどりましょう！",
   "page": 24,
   "speaker": "c8",
-  "en": ""
+  "en": "the Imperial Theater!"
  },
  {
   "id": "ov13:002724",
@@ -210,7 +216,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "行こう、さくらくん！",
-  "en": ""
+  "en": "All right..."
  },
  {
   "id": "ov13:002730",
@@ -219,49 +225,52 @@
   "speaker": "c1",
   "row": 2,
   "with": "よし……",
-  "en": ""
+  "en": "Let's go, Sakura-kun!"
  },
  {
   "id": "ov13:002748",
   "jp": "隊長、それが村雨の短剣です。",
   "page": 28,
   "speaker": "c9",
-  "en": ""
+  "en": "Captain, that is the Murasame Dagger.",
+  "text": "Captain, that is the Murasame Dagger. Is it not beautiful...?"
  },
  {
   "id": "ov13:002768",
   "jp": "美しいでしょう……？",
   "page": 28,
   "speaker": "c9",
-  "en": ""
+  "en": "Is it not beautiful...?"
  },
  {
   "id": "ov13:002780",
   "jp": "そうだな……すみれくん、",
   "page": 29,
   "speaker": "c1",
-  "en": ""
+  "en": "It is... I'm glad we were able to get it",
+  "text": "It is... I'm glad we were able to get it back, Sumire-kun."
  },
  {
   "id": "ov13:00279c",
   "jp": "取り戻せてよかったね。",
   "page": 29,
   "speaker": "c1",
-  "en": ""
+  "en": "back, Sumire-kun."
  },
  {
   "id": "ov13:0027b4",
   "jp": "ええ……隊長のおかげですわ。",
   "page": 30,
   "speaker": "c9",
-  "en": ""
+  "en": "Yes... All thanks to you, Captain. Allow",
+  "text": "Yes... All thanks to you, Captain. Allow me to give it to you in return."
  },
  {
   "id": "ov13:0027d4",
   "jp": "お礼にそれは差し上げます。",
   "page": 30,
   "speaker": "c9",
-  "en": ""
+  "en": "me to give it to you in return."
  },
  {
   "id": "ov13:0027f0",
@@ -270,7 +279,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "だって、これは大切な……",
-  "en": ""
+  "en": "Oh... Are you sure?"
  },
  {
   "id": "ov13:002808",
@@ -279,63 +288,67 @@
   "speaker": "c1",
   "row": 2,
   "with": "えっ……いいのかい？",
-  "en": ""
+  "en": "I mean, this is your precious..."
  },
  {
   "id": "ov13:002824",
   "jp": "私がよいと言っているのです。",
   "page": 33,
   "speaker": "c9",
-  "en": ""
+  "en": "I say that it is quite all right. Come,",
+  "text": "I say that it is quite all right. Come, back to the Imperial Theater."
  },
  {
   "id": "ov13:002844",
   "jp": "さあ、帝劇に戻りましょう。",
   "page": 33,
   "speaker": "c9",
-  "en": ""
+  "en": "back to the Imperial Theater."
  },
  {
   "id": "ov13:002860",
   "jp": "隊長……上野公園の",
   "page": 34,
   "speaker": "c10",
-  "en": ""
+  "en": "Captain... How did you find our stroll",
+  "text": "Captain... How did you find our stroll through Ueno Park?"
  },
  {
   "id": "ov13:002874",
   "jp": "散策は、いかがでしたか？",
   "page": 34,
   "speaker": "c10",
-  "en": ""
+  "en": "through Ueno Park?"
  },
  {
   "id": "ov13:002890",
   "jp": "ありがとう、マリア。",
   "page": 35,
   "speaker": "c1",
-  "en": ""
+  "en": "Thank you, Maria. It was a nice change",
+  "text": "Thank you, Maria. It was a nice change of pace."
  },
  {
   "id": "ov13:0028a8",
   "jp": "いい気分転換になったよ。",
   "page": 35,
   "speaker": "c1",
-  "en": ""
+  "en": "of pace."
  },
  {
   "id": "ov13:0028c4",
   "jp": "ふふ、そうですか……",
   "page": 36,
   "speaker": "c10",
-  "en": ""
+  "en": "Hehe, was it...? I am glad to hear that.",
+  "text": "Hehe, was it...? I am glad to hear that."
  },
  {
   "id": "ov13:0028dc",
   "jp": "それは良かったです。",
   "page": 36,
   "speaker": "c10",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:0028f4",
@@ -344,77 +357,82 @@
   "speaker": "c1",
   "row": 2,
   "with": "よし……",
-  "en": ""
+  "en": "Let's head back soon, Maria."
  },
  {
   "id": "ov13:002910",
   "jp": "よし、トレーニング終了！",
   "page": 40,
   "speaker": "c11",
-  "en": ""
+  "en": "All right, training's over! Good work,",
+  "text": "All right, training's over! Good work, Captain!"
  },
  {
   "id": "ov13:00292c",
   "jp": "お疲れさん、隊長！",
   "page": 40,
   "speaker": "c11",
-  "en": ""
+  "en": "Captain!"
  },
  {
   "id": "ov13:002940",
   "jp": "お疲れさま、カンナ。",
   "page": 41,
   "speaker": "c1",
-  "en": ""
+  "en": "Good work, Kanna. Thanks to you, I",
+  "text": "Good work, Kanna. Thanks to you, I got some good exercise."
  },
  {
   "id": "ov13:002958",
   "jp": "おかげでいい運動になったよ。",
   "page": 41,
   "speaker": "c1",
-  "en": ""
+  "en": "got some good exercise."
  },
  {
   "id": "ov13:002978",
   "jp": "へへっ、そうかい……？",
   "page": 42,
   "speaker": "c11",
-  "en": ""
+  "en": "Heheh, ya think so...? Then come train",
+  "text": "Heheh, ya think so...? Then come train with me again!"
  },
  {
   "id": "ov13:002990",
   "jp": "じゃ、また付きあってくれよ！",
   "page": 42,
   "speaker": "c11",
-  "en": ""
+  "en": "with me again!"
  },
  {
   "id": "ov13:0029b0",
   "jp": "ああ、もちろんだ。",
   "page": 43,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah, of course. Well, shall we go",
+  "text": "Yeah, of course. Well, shall we go back to the Imperial Theater?"
  },
  {
   "id": "ov13:0029c4",
   "jp": "それじゃ、帝劇に戻ろうか。",
   "page": 43,
   "speaker": "c1",
-  "en": ""
+  "en": "back to the Imperial Theater?"
  },
  {
   "id": "ov13:0029e0",
   "jp": "えへへ……お兄ちゃん、",
   "page": 45,
   "speaker": "c12",
-  "en": ""
+  "en": "Teehee... Big Brother, the flower",
+  "text": "Teehee... Big Brother, the flower viewing was fun, wasn't it?"
  },
  {
   "id": "ov13:0029f8",
   "jp": "お花見、楽しかったね。",
   "page": 45,
   "speaker": "c12",
-  "en": ""
+  "en": "viewing was fun, wasn't it?"
  },
  {
   "id": "ov13:002a10",
@@ -423,21 +441,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "そうだな……",
-  "en": ""
+  "en": "Did you have fun too, Iris?"
  },
  {
   "id": "ov13:002a2c",
   "jp": "うん！　だって、",
   "page": 48,
   "speaker": "c12",
-  "en": ""
+  "en": "Yeah! 'Cause Iris was with you, Big",
+  "text": "Yeah! 'Cause Iris was with you, Big Brother!"
  },
  {
   "id": "ov13:002a40",
   "jp": "お兄ちゃんと一緒なんだもん！",
   "page": 48,
   "speaker": "c12",
-  "en": ""
+  "en": "Brother!"
  },
  {
   "id": "ov13:002a60",
@@ -446,7 +465,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "そろそろ戻ろう、アイリス。",
-  "en": ""
+  "en": "Hahaha..."
  },
  {
   "id": "ov13:002a6c",
@@ -455,21 +474,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……",
-  "en": ""
+  "en": "Let's head back soon, Iris."
  },
  {
   "id": "ov13:002a88",
   "jp": "これや！",
   "page": 52,
   "speaker": "c13",
-  "en": ""
+  "en": "This is it! This is the model number I",
+  "text": "This is it! This is the model number I wanted to see!"
  },
  {
   "id": "ov13:002a94",
   "jp": "これの型番を見たかったんや！",
   "page": 52,
   "speaker": "c13",
-  "en": ""
+  "en": "wanted to see!"
  },
  {
   "id": "ov13:002ab4",
@@ -478,21 +498,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……",
-  "en": ""
+  "en": "I'm glad your search is over."
  },
  {
   "id": "ov13:002acc",
   "jp": "おおきに、大神はん！",
   "page": 55,
   "speaker": "c13",
-  "en": ""
+  "en": "Much obliged, Ogami-han! As thanks, I",
+  "text": "Much obliged, Ogami-han! As thanks, I reckon you should have it."
  },
  {
   "id": "ov13:002ae4",
   "jp": "お礼に、それはあげますわ。",
   "page": 55,
   "speaker": "c13",
-  "en": ""
+  "en": "reckon you should have it."
  },
  {
   "id": "ov13:002b00",
@@ -501,7 +522,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "だって、探してたんじゃ……",
-  "en": ""
+  "en": "Oh, are you sure...?"
  },
  {
   "id": "ov13:002b18",
@@ -510,112 +531,119 @@
   "speaker": "c1",
   "row": 2,
   "with": "えっ、いいのかい……？",
-  "en": ""
+  "en": "I mean, weren't you looking for it...?"
  },
  {
   "id": "ov13:002b34",
   "jp": "もう用は済んだからええねん。",
   "page": 58,
   "speaker": "c13",
-  "en": ""
+  "en": "I'm done with it now, so it's all yours.",
+  "text": "I'm done with it now, so it's all yours. Right, let's head back!"
  },
  {
   "id": "ov13:002b54",
   "jp": "ささ、戻りましょ！",
   "page": 58,
   "speaker": "c13",
-  "en": ""
+  "en": "Right, let's head back!"
  },
  {
   "id": "ov13:002b68",
   "jp": "ありましたー！",
   "page": 59,
   "speaker": "c14",
-  "en": ""
+  "en": "I found iiit! This is the ring I was",
+  "text": "I found iiit! This is the ring I was looking for!"
  },
  {
   "id": "ov13:002b78",
   "jp": "この指輪を探してたのでーす！",
   "page": 59,
   "speaker": "c14",
-  "en": ""
+  "en": "looking for!"
  },
  {
   "id": "ov13:002b98",
   "jp": "んー、よく見たら隊長さんに",
   "page": 61,
   "speaker": "c14",
-  "en": ""
+  "en": "Hmmm, now I look closely, this ring",
+  "text": "Hmmm, now I look closely, this ring suits you better, Captain-san."
  },
  {
   "id": "ov13:002bb4",
   "jp": "お似合いの指輪でーす。",
   "page": 61,
   "speaker": "c14",
-  "en": ""
+  "en": "suits you better, Captain-san."
  },
  {
   "id": "ov13:002bcc",
   "jp": "いいといったらいいのでーす！",
   "page": 63,
   "speaker": "c14",
-  "en": ""
+  "en": "When I say it is good, it is gooood! Now,",
+  "text": "When I say it is good, it is gooood! Now, back to the Imperial Theater!"
  },
  {
   "id": "ov13:002bec",
   "jp": "さあ、帝劇に戻るでーす！",
   "page": 63,
   "speaker": "c14",
-  "en": ""
+  "en": "back to the Imperial Theater!"
  },
  {
   "id": "ov13:002c08",
   "jp": "ごめん、隊長……もっと奥まで",
   "page": 64,
   "speaker": "c15",
-  "en": ""
+  "en": "I'm sorry, Captain... I had a feeling we",
+  "text": "I'm sorry, Captain... I had a feeling we could get farther in..."
  },
  {
   "id": "ov13:002c28",
   "jp": "行けそうな感じがしたのに……",
   "page": 64,
   "speaker": "c15",
-  "en": ""
+  "en": "could get farther in..."
  },
  {
   "id": "ov13:002c48",
   "jp": "ハハハ、いや、いいよ……",
   "page": 65,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha, no, it's fine... I got to fight",
+  "text": "Hahaha, no, it's fine... I got to fight alongside you, Reni."
  },
  {
   "id": "ov13:002c64",
   "jp": "レニと一緒に戦えたしな。",
   "page": 65,
   "speaker": "c1",
-  "en": ""
+  "en": "alongside you, Reni."
  },
  {
   "id": "ov13:002c80",
   "jp": "……ありがとう、隊長。",
   "page": 66,
   "speaker": "c15",
-  "en": ""
+  "en": "...Thank you, Captain."
  },
  {
   "id": "ov13:002c98",
   "jp": "さあ、それじゃそろそろ",
   "page": 67,
   "speaker": "c1",
-  "en": ""
+  "en": "Well then, it's about time we went back",
+  "text": "Well then, it's about time we went back to the Imperial Theater, Reni."
  },
  {
   "id": "ov13:002cb0",
   "jp": "帝劇に戻ろう、レニ。",
   "page": 67,
   "speaker": "c1",
-  "en": ""
+  "en": "to the Imperial Theater, Reni."
  },
  {
   "id": "ov13:002cc8",
@@ -624,7 +652,7 @@
   "speaker": "c16",
   "row": 1,
   "with": "これを探してたんですよ。",
-  "en": ""
+  "en": "Thank you very much!"
  },
  {
   "id": "ov13:002ce0",
@@ -633,7 +661,7 @@
   "speaker": "c16",
   "row": 2,
   "with": "ありがとうございます！",
-  "en": ""
+  "en": "This is what I was looking for."
  },
  {
   "id": "ov13:002cfc",
@@ -642,105 +670,112 @@
   "speaker": "c1",
   "row": 1,
   "with": "見つかって良かったね。",
-  "en": ""
+  "en": "Hahaha, I see..."
  },
  {
   "id": "ov13:002d10",
   "jp": "ハイ！　それじゃ、",
   "page": 72,
   "speaker": "c16",
-  "en": ""
+  "en": "Yes! And now, I'm giving this to you,",
+  "text": "Yes! And now, I'm giving this to you, Ogami-san!"
  },
  {
   "id": "ov13:002d24",
   "jp": "これは大神さんにあげますね。",
   "page": 72,
   "speaker": "c16",
-  "en": ""
+  "en": "Ogami-san!"
  },
  {
   "id": "ov13:002d44",
   "jp": "いいんです。大神さんのほうが",
   "page": 74,
   "speaker": "c16",
-  "en": ""
+  "en": "It's all right. It suits you better,",
+  "text": "It's all right. It suits you better, Ogami-san!"
  },
  {
   "id": "ov13:002d64",
   "jp": "お似合いですから！",
   "page": 74,
   "speaker": "c16",
-  "en": ""
+  "en": "Ogami-san!"
  },
  {
   "id": "ov13:002d78",
   "jp": "そ、そうかな……",
   "page": 75,
   "speaker": "c1",
-  "en": ""
+  "en": "D-Does it...? Thank you, Erica-kun...",
+  "text": "D-Does it...? Thank you, Erica-kun..."
  },
  {
   "id": "ov13:002d8c",
   "jp": "ありがとう、エリカくん……",
   "page": 75,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:002da8",
   "jp": "それじゃ、そろそろ",
   "page": 76,
   "speaker": "c16",
-  "en": ""
+  "en": "Well then, it's about time we went back",
+  "text": "Well then, it's about time we went back to Chattes Noires!"
  },
  {
   "id": "ov13:002dbc",
   "jp": "お店に戻りましょう！",
   "page": 76,
   "speaker": "c16",
-  "en": ""
+  "en": "to Chattes Noires!"
  },
  {
   "id": "ov13:002dd4",
   "jp": "ご苦労であった、隊長。",
   "page": 77,
   "speaker": "c17",
-  "en": ""
+  "en": "Well done, Captain. The legendary",
+  "text": "Well done, Captain. The legendary weapon... Its power is astounding."
  },
  {
   "id": "ov13:002dec",
   "jp": "伝説の武器……すごい力だ。",
   "page": 77,
   "speaker": "c17",
-  "en": ""
+  "en": "weapon... Its power is astounding."
  },
  {
   "id": "ov13:002e08",
   "jp": "たしかに、すごい力だ……",
   "page": 78,
   "speaker": "c1",
-  "en": ""
+  "en": "It really is astounding... I'm happy for",
+  "text": "It really is astounding... I'm happy for you, Glycine."
  },
  {
   "id": "ov13:002e24",
   "jp": "良かったな、グリシーヌ。",
   "page": 78,
   "speaker": "c1",
-  "en": ""
+  "en": "you, Glycine."
  },
  {
   "id": "ov13:002e40",
   "jp": "ふっ、もう満足だ……",
   "page": 79,
   "speaker": "c17",
-  "en": ""
+  "en": "Heh, I am already satisfied... I shall",
+  "text": "Heh, I am already satisfied... I shall give this to you, Captain."
  },
  {
   "id": "ov13:002e58",
   "jp": "これは、隊長にやろう。",
   "page": 79,
   "speaker": "c17",
-  "en": ""
+  "en": "give this to you, Captain."
  },
  {
   "id": "ov13:002e70",
@@ -749,56 +784,59 @@
   "speaker": "c1",
   "row": 2,
   "with": "えっ、いいのかい……？",
-  "en": ""
+  "en": "But it's such a strong weapon..."
  },
  {
   "id": "ov13:002e8c",
   "jp": "それを貴公が持って、",
   "page": 82,
   "speaker": "c17",
-  "en": ""
+  "en": "You need only carry it and protect",
+  "text": "You need only carry it and protect me. Will that not do?"
  },
  {
   "id": "ov13:002ea4",
   "jp": "私を守れば良いだろう？",
   "page": 82,
   "speaker": "c17",
-  "en": ""
+  "en": "me. Will that not do?"
  },
  {
   "id": "ov13:002ebc",
   "jp": "グリシーヌ……",
   "page": 83,
   "speaker": "c1",
-  "en": ""
+  "en": "Glycine..."
  },
  {
   "id": "ov13:002ecc",
   "jp": "な、なにを照れておるのだ！",
   "page": 84,
   "speaker": "c17",
-  "en": ""
+  "en": "Wh-What are you blushing for!? We",
+  "text": "Wh-What are you blushing for!? We return to Chattes Noires!"
  },
  {
   "id": "ov13:002ee8",
   "jp": "シャノワールに戻るぞ！",
   "page": 84,
   "speaker": "c17",
-  "en": ""
+  "en": "return to Chattes Noires!"
  },
  {
   "id": "ov13:002f00",
   "jp": "やっぱり、あそこにあったね。",
   "page": 85,
   "speaker": "c18",
-  "en": ""
+  "en": "It was there all along, just like we",
+  "text": "It was there all along, just like we thought. Thank you, Ichiro!"
  },
  {
   "id": "ov13:002f20",
   "jp": "ありがとう、イチロー！",
   "page": 85,
   "speaker": "c18",
-  "en": ""
+  "en": "thought. Thank you, Ichiro!"
  },
  {
   "id": "ov13:002f38",
@@ -807,91 +845,97 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ、そうか……",
-  "en": ""
+  "en": "I'm glad we found it."
  },
  {
   "id": "ov13:002f50",
   "jp": "うん……でも、これは",
   "page": 88,
   "speaker": "c18",
-  "en": ""
+  "en": "Yep... But I'm gonna give this to you,",
+  "text": "Yep... But I'm gonna give this to you, Ichiro."
  },
  {
   "id": "ov13:002f68",
   "jp": "イチローにあげるね。",
   "page": 88,
   "speaker": "c18",
-  "en": ""
+  "en": "Ichiro."
  },
  {
   "id": "ov13:002f80",
   "jp": "へへへ……イチローのおかげで",
   "page": 90,
   "speaker": "c18",
-  "en": ""
+  "en": "Heehee... Thanks to you, Ichiro, I came",
+  "text": "Heehee... Thanks to you, Ichiro, I came up with a brand-new act!"
  },
  {
   "id": "ov13:002fa0",
   "jp": "新しい芸を思いついたんだ！",
   "page": 90,
   "speaker": "c18",
-  "en": ""
+  "en": "up with a brand-new act!"
  },
  {
   "id": "ov13:002fbc",
   "jp": "さあ、はやく戻ろうよ！",
   "page": 91,
   "speaker": "c18",
-  "en": ""
+  "en": "Come on, let's hurry back! Everyone's",
+  "text": "Come on, let's hurry back! Everyone's waiting for us!"
  },
  {
   "id": "ov13:002fd4",
   "jp": "みんなが待ってるよ！",
   "page": 91,
   "speaker": "c18",
-  "en": ""
+  "en": "waiting for us!"
  },
  {
   "id": "ov13:002fec",
   "jp": "どうだい、アタシのお宝は？",
   "page": 92,
   "speaker": "c19",
-  "en": ""
+  "en": "So, what do you think of my treasure?",
+  "text": "So, what do you think of my treasure? Not bad at all, is it...?"
  },
  {
   "id": "ov13:003008",
   "jp": "なかなかのモンだろ……？",
   "page": 92,
   "speaker": "c19",
-  "en": ""
+  "en": "Not bad at all, is it...?"
  },
  {
   "id": "ov13:003024",
   "jp": "ああ、たしかに……",
   "page": 93,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah, you're right... This is amazing.",
+  "text": "Yeah, you're right... This is amazing."
  },
  {
   "id": "ov13:003038",
   "jp": "これは、すごいな。",
   "page": 93,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:00304c",
   "jp": "フッ、わかってるじゃないか。",
   "page": 94,
   "speaker": "c19",
-  "en": ""
+  "en": "Heh, so you've got some taste. In that",
+  "text": "Heh, so you've got some taste. In that case, it's yours."
  },
  {
   "id": "ov13:00306c",
   "jp": "ならそいつはアンタにやるよ。",
   "page": 94,
   "speaker": "c19",
-  "en": ""
+  "en": "case, it's yours."
  },
  {
   "id": "ov13:00308c",
@@ -900,91 +944,97 @@
   "speaker": "c1",
   "row": 2,
   "with": "えっ、いいのかい……？",
-  "en": ""
+  "en": "But isn't it your treasure, Lobelia...?"
  },
  {
   "id": "ov13:0030a8",
   "jp": "いいって言ってんだろ？",
   "page": 97,
   "speaker": "c19",
-  "en": ""
+  "en": "I said it's fine, didn't I? If you don't",
+  "text": "I said it's fine, didn't I? If you don't want it, give it back."
  },
  {
   "id": "ov13:0030c0",
   "jp": "いらないなら、返しなよ。",
   "page": 97,
   "speaker": "c19",
-  "en": ""
+  "en": "want it, give it back."
  },
  {
   "id": "ov13:0030dc",
   "jp": "い、いや……",
   "page": 98,
   "speaker": "c1",
-  "en": ""
+  "en": "N-No... That's not what I meant...",
+  "text": "N-No... That's not what I meant..."
  },
  {
   "id": "ov13:0030ec",
   "jp": "そういうわけでは……",
   "page": 98,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:003104",
   "jp": "今日は気分がいいんだ……",
   "page": 99,
   "speaker": "c19",
-  "en": ""
+  "en": "I'm in a good mood today... Come on,",
+  "text": "I'm in a good mood today... Come on, let's go home."
  },
  {
   "id": "ov13:003120",
   "jp": "さあ、帰ろうぜ。",
   "page": 99,
   "speaker": "c19",
-  "en": ""
+  "en": "let's go home."
  },
  {
   "id": "ov13:003134",
   "jp": "ありがとうございました……",
   "page": 100,
   "speaker": "c20",
-  "en": ""
+  "en": "Thank you very much... I have passed",
+  "text": "Thank you very much... I have passed the first trial."
  },
  {
   "id": "ov13:003150",
   "jp": "第一の試練を突破できました。",
   "page": 100,
   "speaker": "c20",
-  "en": ""
+  "en": "the first trial."
  },
  {
   "id": "ov13:003170",
   "jp": "そうか……",
   "page": 101,
   "speaker": "c1",
-  "en": ""
+  "en": "I see... I'm glad for you, Hanabi-kun.",
+  "text": "I see... I'm glad for you, Hanabi-kun."
  },
  {
   "id": "ov13:00317c",
   "jp": "良かったね、花火くん。",
   "page": 101,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:003194",
   "jp": "はい……では、これは",
   "page": 102,
   "speaker": "c20",
-  "en": ""
+  "en": "Yes... And now, I would like to give this",
+  "text": "Yes... And now, I would like to give this to you, Ogami-san."
  },
  {
   "id": "ov13:0031ac",
   "jp": "大神さんに差し上げます。",
   "page": 102,
   "speaker": "c20",
-  "en": ""
+  "en": "to you, Ogami-san."
  },
  {
   "id": "ov13:0031c8",
@@ -993,49 +1043,52 @@
   "speaker": "c1",
   "row": 2,
   "with": "えっ、いいのかい……？",
-  "en": ""
+  "en": "After all we did to get it..."
  },
  {
   "id": "ov13:0031e4",
   "jp": "ええ……そのかわりと",
   "page": 105,
   "speaker": "c20",
-  "en": ""
+  "en": "Yes... And if I may ask something of",
+  "text": "Yes... And if I may ask something of you in return..."
  },
  {
   "id": "ov13:0031fc",
   "jp": "言ってはなんですが……",
   "page": 105,
   "speaker": "c20",
-  "en": ""
+  "en": "you in return..."
  },
  {
   "id": "ov13:003214",
   "jp": "また……１００の試練に",
   "page": 106,
   "speaker": "c20",
-  "en": ""
+  "en": "Would you... join me again for the",
+  "text": "Would you... join me again for the Hundred Trials...?"
  },
  {
   "id": "ov13:00322c",
   "jp": "おつきあい頂けますか……？",
   "page": 106,
   "speaker": "c20",
-  "en": ""
+  "en": "Hundred Trials...?"
  },
  {
   "id": "ov13:003248",
   "jp": "ああ……",
   "page": 107,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah... Of course I will, Hanabi-kun.",
+  "text": "Yeah... Of course I will, Hanabi-kun."
  },
  {
   "id": "ov13:003254",
   "jp": "もちろんさ、花火くん。",
   "page": 107,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:00326c",
@@ -1044,7 +1097,7 @@
   "speaker": "c20",
   "row": 1,
   "with": "大神さん……ぽっ。",
-  "en": ""
+  "en": "Thank you very much,"
  },
  {
   "id": "ov13:003284",
@@ -1053,7 +1106,7 @@
   "speaker": "c20",
   "row": 2,
   "with": "ありがとうございます、",
-  "en": ""
+  "en": "Ogami-san... Oh, my..."
  },
  {
   "id": "ov13:003298",
@@ -1062,21 +1115,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……",
-  "en": ""
+  "en": "Well, shall we head back soon?"
  },
  {
   "id": "ov13:0032b4",
   "jp": "ごめんね、新次郎……",
   "page": 113,
   "speaker": "c21",
-  "en": ""
+  "en": "Sorry, Shinjiro... Larry was sulking in",
+  "text": "Sorry, Shinjiro... Larry was sulking in bed at home the whole time."
  },
  {
   "id": "ov13:0032cc",
   "jp": "ラリー、ウチでふて寝してたよ。",
   "page": 113,
   "speaker": "c21",
-  "en": ""
+  "en": "bed at home the whole time."
  },
  {
   "id": "ov13:0032ec",
@@ -1085,217 +1139,232 @@
   "speaker": "c2",
   "row": 1,
   "with": "見つかって良かったね。",
-  "en": ""
+  "en": "Hahaha... But still,"
  },
  {
   "id": "ov13:003300",
   "jp": "うん……そうだ、おわびに",
   "page": 115,
   "speaker": "c21",
-  "en": ""
+  "en": "Yeah... Oh, I know! You can have that",
+  "text": "Yeah... Oh, I know! You can have that weapon from before, as an apology!"
  },
  {
   "id": "ov13:00331c",
   "jp": "さっきの武器をあげるからさ！",
   "page": 115,
   "speaker": "c21",
-  "en": ""
+  "en": "weapon from before, as an apology!"
  },
  {
   "id": "ov13:00333c",
   "jp": "えっ、いいの……？",
   "page": 116,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh, are you sure...? It looks like a",
+  "text": "Huh, are you sure...? It looks like a really strong weapon..."
  },
  {
   "id": "ov13:003350",
   "jp": "すごく強そうな武器だけど……",
   "page": 116,
   "speaker": "c2",
-  "en": ""
+  "en": "really strong weapon..."
  },
  {
   "id": "ov13:003370",
   "jp": "うん、新次郎が持ってる方が",
   "page": 117,
   "speaker": "c21",
-  "en": ""
+  "en": "Yeah, it looks way cooler on you,",
+  "text": "Yeah, it looks way cooler on you, Shinjiro!"
  },
  {
   "id": "ov13:00338c",
   "jp": "キマってるしね！",
   "page": 117,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro!"
  },
  {
   "id": "ov13:0033a0",
   "jp": "ありがとう、ジェミニ。",
   "page": 118,
   "speaker": "c2",
-  "en": ""
+  "en": "Thank you, Gemini. Well, shall we head",
+  "text": "Thank you, Gemini. Well, shall we head back?"
  },
  {
   "id": "ov13:0033b8",
   "jp": "じゃあ、戻ろうか。",
   "page": 118,
   "speaker": "c2",
-  "en": ""
+  "en": "back?"
  },
  {
   "id": "ov13:0033cc",
   "jp": "ああ……子猫がたくさん……",
   "page": 120,
   "speaker": "c22",
-  "en": ""
+  "en": "Ahh... So many kittens... I'm gonna have",
+  "text": "Ahh... So many kittens... I'm gonna have sweet dreams tonight..."
  },
  {
   "id": "ov13:0033e8",
   "jp": "今夜はいい夢が見られるよ……",
   "page": 120,
   "speaker": "c22",
-  "en": ""
+  "en": "sweet dreams tonight..."
  },
  {
   "id": "ov13:003408",
   "jp": "ははは……良かったですね、",
   "page": 121,
   "speaker": "c2",
-  "en": ""
+  "en": "Hahaha... I'm glad for you,",
+  "text": "Hahaha... I'm glad for you, Sagitta-san."
  },
  {
   "id": "ov13:003424",
   "jp": "サジータさん。",
   "page": 121,
   "speaker": "c2",
-  "en": ""
+  "en": "Sagitta-san."
  },
  {
   "id": "ov13:003434",
   "jp": "し、新次郎……この事は、",
   "page": 122,
   "speaker": "c22",
-  "en": ""
+  "en": "Sh-Shinjiro... Don't you go telling",
+  "text": "Sh-Shinjiro... Don't you go telling anyone about this."
  },
  {
   "id": "ov13:003450",
   "jp": "だれにも言うんじゃないよ。",
   "page": 122,
   "speaker": "c22",
-  "en": ""
+  "en": "anyone about this."
  },
  {
   "id": "ov13:00346c",
   "jp": "さっき拾ったアイテムは",
   "page": 123,
   "speaker": "c22",
-  "en": ""
+  "en": "You can have that item we picked up",
+  "text": "You can have that item we picked up earlier, so..."
  },
  {
   "id": "ov13:003484",
   "jp": "アンタにやるからさ……",
   "page": 123,
   "speaker": "c22",
-  "en": ""
+  "en": "earlier, so..."
  },
  {
   "id": "ov13:00349c",
   "jp": "べつに、言いませんけど……",
   "page": 124,
   "speaker": "c2",
-  "en": ""
+  "en": "I wasn't going to tell anyone... but",
+  "text": "I wasn't going to tell anyone... but thank you very much."
  },
  {
   "id": "ov13:0034b8",
   "jp": "ありがとうございます。",
   "page": 124,
   "speaker": "c2",
-  "en": ""
+  "en": "thank you very much."
  },
  {
   "id": "ov13:0034d0",
   "jp": "さあ、シアターに戻るよ！",
   "page": 125,
   "speaker": "c22",
-  "en": ""
+  "en": "Look, we're going back to the Theater!",
+  "text": "Look, we're going back to the Theater! Follow me, Shinjiro!"
  },
  {
   "id": "ov13:0034ec",
   "jp": "ついといで、新次郎！",
   "page": 125,
   "speaker": "c22",
-  "en": ""
+  "en": "Follow me, Shinjiro!"
  },
  {
   "id": "ov13:003504",
   "jp": "ふーっ、うまかった！",
   "page": 126,
   "speaker": "c23",
-  "en": ""
+  "en": "Phew, that was yummy! Rika's tummy is",
+  "text": "Phew, that was yummy! Rika's tummy is full!"
  },
  {
   "id": "ov13:00351c",
   "jp": "リカ、おなかいっぱいだぞ！",
   "page": 126,
   "speaker": "c23",
-  "en": ""
+  "en": "full!"
  },
  {
   "id": "ov13:003538",
   "jp": "ははは……美味しかったね。",
   "page": 127,
   "speaker": "c2",
-  "en": ""
+  "en": "Hahaha... It was delicious. I'm full too.",
+  "text": "Hahaha... It was delicious. I'm full too."
  },
  {
   "id": "ov13:003554",
   "jp": "ぼくもおなかいっぱいだよ。",
   "page": 127,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:003570",
   "jp": "そうだ、しんじろー。さっきの",
   "page": 128,
   "speaker": "c23",
-  "en": ""
+  "en": "Oh yeah, Shinjiro. That item from",
+  "text": "Oh yeah, Shinjiro. That item from before, Rika gives it to you!"
  },
  {
   "id": "ov13:003590",
   "jp": "アイテムは、やるからな！",
   "page": 128,
   "speaker": "c23",
-  "en": ""
+  "en": "before, Rika gives it to you!"
  },
  {
   "id": "ov13:0035ac",
   "jp": "ホントに……？",
   "page": 129,
   "speaker": "c2",
-  "en": ""
+  "en": "Really...? Thank you, Rika!",
+  "text": "Really...? Thank you, Rika!"
  },
  {
   "id": "ov13:0035bc",
   "jp": "ありがとう、リカ！",
   "page": 129,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:0035d0",
   "jp": "それじゃ、帰るぞっ！",
   "page": 130,
   "speaker": "c23",
-  "en": ""
+  "en": "Okay, going home! Spin, spin, spin!!",
+  "text": "Okay, going home! Spin, spin, spin!!"
  },
  {
   "id": "ov13:0035e8",
   "jp": "くるくるくるーっ!!",
   "page": 130,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:0035fc",
@@ -1304,7 +1373,7 @@
   "speaker": "c24",
   "row": 1,
   "with": "ありがとうございました。",
-  "en": ""
+  "en": "It is a wonderful medicine..."
  },
  {
   "id": "ov13:003614",
@@ -1313,35 +1382,37 @@
   "speaker": "c24",
   "row": 2,
   "with": "すばらしいお薬です……",
-  "en": ""
+  "en": "Thank you very much."
  },
  {
   "id": "ov13:003630",
   "jp": "ははは……",
   "page": 133,
   "speaker": "c2",
-  "en": ""
+  "en": "Hahaha... I'm glad we found it.",
+  "text": "Hahaha... I'm glad we found it."
  },
  {
   "id": "ov13:00363c",
   "jp": "見つかって良かったですね。",
   "page": 133,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:003658",
   "jp": "はい……あの、これ……",
   "page": 134,
   "speaker": "c24",
-  "en": ""
+  "en": "Yes... Um, this... If you don't mind,",
+  "text": "Yes... Um, this... If you don't mind, please have it."
  },
  {
   "id": "ov13:003670",
   "jp": "良かったら、どうぞ。",
   "page": 134,
   "speaker": "c24",
-  "en": ""
+  "en": "please have it."
  },
  {
   "id": "ov13:003688",
@@ -1350,7 +1421,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "貴重な薬なのに……",
-  "en": ""
+  "en": "Oh, are you sure...?"
  },
  {
   "id": "ov13:0036a4",
@@ -1359,21 +1430,22 @@
   "speaker": "c2",
   "row": 2,
   "with": "えっ、いいんですか……？",
-  "en": ""
+  "en": "But it's such precious medicine..."
  },
  {
   "id": "ov13:0036b8",
   "jp": "はい……大河さんのお役に",
   "page": 137,
   "speaker": "c24",
-  "en": ""
+  "en": "Yes... I would be happier if it could be",
+  "text": "Yes... I would be happier if it could be of use to you, Taiga-san."
  },
  {
   "id": "ov13:0036d4",
   "jp": "立てるほうが嬉しいですから。",
   "page": 137,
   "speaker": "c24",
-  "en": ""
+  "en": "of use to you, Taiga-san."
  },
  {
   "id": "ov13:0036f4",
@@ -1382,63 +1454,67 @@
   "speaker": "c2",
   "row": 2,
   "with": "ありがとうございます、",
-  "en": ""
+  "en": "Diana-san."
  },
  {
   "id": "ov13:003704",
   "jp": "ええ……では、",
   "page": 140,
   "speaker": "c24",
-  "en": ""
+  "en": "Yes... Well then, shall we be going",
+  "text": "Yes... Well then, shall we be going home?"
  },
  {
   "id": "ov13:003714",
   "jp": "そろそろ帰りましょう。",
   "page": 140,
   "speaker": "c24",
-  "en": ""
+  "en": "home?"
  },
  {
   "id": "ov13:00372c",
   "jp": "大河……どうだった？",
   "page": 141,
   "speaker": "c25",
-  "en": ""
+  "en": "Taiga... How was it? Did the tea taste",
+  "text": "Taiga... How was it? Did the tea taste good?"
  },
  {
   "id": "ov13:003744",
   "jp": "お茶は美味しかったかい？",
   "page": 141,
   "speaker": "c25",
-  "en": ""
+  "en": "good?"
  },
  {
   "id": "ov13:003760",
   "jp": "そ、それが……緊張しちゃって",
   "page": 142,
   "speaker": "c2",
-  "en": ""
+  "en": "W-Well... I was so nervous that I",
+  "text": "W-Well... I was so nervous that I couldn't taste a thing..."
  },
  {
   "id": "ov13:003780",
   "jp": "味がわかりませんでした……",
   "page": 142,
   "speaker": "c2",
-  "en": ""
+  "en": "couldn't taste a thing..."
  },
  {
   "id": "ov13:00379c",
   "jp": "フッ、ちょっと高級な店だった",
   "page": 143,
   "speaker": "c25",
-  "en": ""
+  "en": "Heh. It was a rather high-class",
+  "text": "Heh. It was a rather high-class place... I suppose it can't be helped."
  },
  {
   "id": "ov13:0037bc",
   "jp": "からね……無理もないか。",
   "page": 143,
   "speaker": "c25",
-  "en": ""
+  "en": "place... I suppose it can't be helped."
  },
  {
   "id": "ov13:0037d8",
@@ -1447,7 +1523,7 @@
   "speaker": "c25",
   "row": 1,
   "with": "大河が持って行くといい。",
-  "en": ""
+  "en": "And that weapon we found earlier..."
  },
  {
   "id": "ov13:0037f8",
@@ -1456,7 +1532,7 @@
   "speaker": "c25",
   "row": 2,
   "with": "そうそう、さっき拾った武器は",
-  "en": ""
+  "en": "You should take it with you, Taiga."
  },
  {
   "id": "ov13:003814",
@@ -1465,63 +1541,67 @@
   "speaker": "c2",
   "row": 1,
   "with": "ありがとうございます！",
-  "en": ""
+  "en": "Really...?"
  },
  {
   "id": "ov13:003828",
   "jp": "さあ、それじゃ……",
   "page": 147,
   "speaker": "c25",
-  "en": ""
+  "en": "Now, then... Let us return to the",
+  "text": "Now, then... Let us return to the Theater."
  },
  {
   "id": "ov13:00383c",
   "jp": "シアターに帰ろうか。",
   "page": 147,
   "speaker": "c25",
-  "en": ""
+  "en": "Theater."
  },
  {
   "id": "ov13:003854",
   "jp": "大河くん、その封紙は",
   "page": 148,
   "speaker": "c26",
-  "en": ""
+  "en": "Taiga-kun, I'll give you that Seal.",
+  "text": "Taiga-kun, I'll give you that Seal."
  },
  {
   "id": "ov13:00386c",
   "jp": "あなたにあげるわね。",
   "page": 148,
   "speaker": "c26",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:003884",
   "jp": "えっ……いいんですか、",
   "page": 149,
   "speaker": "c2",
-  "en": ""
+  "en": "Oh... Are you sure, Ratchet-san?",
+  "text": "Oh... Are you sure, Ratchet-san?"
  },
  {
   "id": "ov13:00389c",
   "jp": "ラチェットさん？",
   "page": 149,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:0038b0",
   "jp": "ええ……そのために",
   "page": 150,
   "speaker": "c26",
-  "en": ""
+  "en": "Of course... That's the whole reason I",
+  "text": "Of course... That's the whole reason I asked you to come."
  },
  {
   "id": "ov13:0038c4",
   "jp": "来てもらったんですもの。",
   "page": 150,
   "speaker": "c26",
-  "en": ""
+  "en": "asked you to come."
  },
  {
   "id": "ov13:0038e0",
@@ -1530,35 +1610,37 @@
   "speaker": "c2",
   "row": 2,
   "with": "ありがとうございます！",
-  "en": ""
+  "en": "I'll take good care of it."
  },
  {
   "id": "ov13:0038f0",
   "jp": "ふふっ、ちゃんと使ってね。",
   "page": 153,
   "speaker": "c26",
-  "en": ""
+  "en": "Hehe, just make sure you use it. Now,",
+  "text": "Hehe, just make sure you use it. Now, shall we go home?"
  },
  {
   "id": "ov13:00390c",
   "jp": "さあ、帰りましょう。",
   "page": 153,
   "speaker": "c26",
-  "en": ""
+  "en": "shall we go home?"
  },
  {
   "id": "ov13:003924",
   "jp": "しあわせだなぁ……",
   "page": 154,
   "speaker": "c27",
-  "en": ""
+  "en": "Ahh, I'm a happy man... To think I'd live",
+  "text": "Ahh, I'm a happy man... To think I'd live to go traveling with you."
  },
  {
   "id": "ov13:003938",
   "jp": "お前と旅する日が来るなんて。",
   "page": 154,
   "speaker": "c27",
-  "en": ""
+  "en": "to go traveling with you."
  },
  {
   "id": "ov13:003958",
@@ -1567,119 +1649,127 @@
   "speaker": "c27",
   "row": 2,
   "with": "そうそう、さっき拾った武器は",
-  "en": ""
+  "en": "it's all yours, Ogami."
  },
  {
   "id": "ov13:003970",
   "jp": "えっ、いいのか……？",
   "page": 157,
   "speaker": "c1",
-  "en": ""
+  "en": "Huh, are you sure...? It's such a",
+  "text": "Huh, are you sure...? It's such a valuable weapon..."
  },
  {
   "id": "ov13:003988",
   "jp": "貴重な武器なのに……",
   "page": 157,
   "speaker": "c1",
-  "en": ""
+  "en": "valuable weapon..."
  },
  {
   "id": "ov13:0039a0",
   "jp": "俺はお前の喜ぶ顔を見るのが、",
   "page": 158,
   "speaker": "c27",
-  "en": ""
+  "en": "Seeing the joy on your face is what",
+  "text": "Seeing the joy on your face is what makes me happiest of all..."
  },
  {
   "id": "ov13:0039c0",
   "jp": "一番幸せなんだ……",
   "page": 158,
   "speaker": "c27",
-  "en": ""
+  "en": "makes me happiest of all..."
  },
  {
   "id": "ov13:0039d4",
   "jp": "じゃあな、大神！",
   "page": 159,
   "speaker": "c27",
-  "en": ""
+  "en": "So long, Ogami! Adios, till we meet",
+  "text": "So long, Ogami! Adios, till we meet again!"
  },
  {
   "id": "ov13:0039e8",
   "jp": "アディオス、また会おうー！",
   "page": 159,
   "speaker": "c27",
-  "en": ""
+  "en": "again!"
  },
  {
   "id": "ov13:003a04",
   "jp": "消えた……",
   "page": 160,
   "speaker": "c1",
-  "en": ""
+  "en": "He vanished... Honestly, that guy",
+  "text": "He vanished... Honestly, that guy comes and goes like a phantom."
  },
  {
   "id": "ov13:003a10",
   "jp": "まったく、神出鬼没なヤツだ。",
   "page": 160,
   "speaker": "c1",
-  "en": ""
+  "en": "comes and goes like a phantom."
  },
  {
   "id": "ov13:003a30",
   "jp": "ふう、トレーニングは",
   "page": 161,
   "speaker": "c29",
-  "en": ""
+  "en": "Phew. Let's call that enough training",
+  "text": "Phew. Let's call that enough training for today."
  },
  {
   "id": "ov13:003a48",
   "jp": "これくらいにしましょう。",
   "page": 161,
   "speaker": "c29",
-  "en": ""
+  "en": "for today."
  },
  {
   "id": "ov13:003a64",
   "jp": "はい……かえでさん、",
   "page": 162,
   "speaker": "c1",
-  "en": ""
+  "en": "Yes, ma'am... Thank you for your hard",
+  "text": "Yes, ma'am... Thank you for your hard work, Kaede-san."
  },
  {
   "id": "ov13:003a7c",
   "jp": "お疲れさまでした。",
   "page": 162,
   "speaker": "c1",
-  "en": ""
+  "en": "work, Kaede-san."
  },
  {
   "id": "ov13:003a90",
   "jp": "お疲れさま、大神くん。",
   "page": 163,
   "speaker": "c29",
-  "en": ""
+  "en": "Good work, Ogami-kun. Thank you for",
+  "text": "Good work, Ogami-kun. Thank you for keeping me company."
  },
  {
   "id": "ov13:003aa8",
   "jp": "つきあってくれてありがとう。",
   "page": 163,
   "speaker": "c29",
-  "en": ""
+  "en": "keeping me company."
  },
  {
   "id": "ov13:003ac8",
   "jp": "お礼に、その武器は……",
   "page": 164,
   "speaker": "c29",
-  "en": ""
+  "en": "As thanks, that weapon... I'm giving it",
+  "text": "As thanks, that weapon... I'm giving it to you, Ogami-kun."
  },
  {
   "id": "ov13:003ae0",
   "jp": "大神くんに、あげるわね。",
   "page": 164,
   "speaker": "c29",
-  "en": ""
+  "en": "to you, Ogami-kun."
  },
  {
   "id": "ov13:003afc",
@@ -1688,49 +1778,52 @@
   "speaker": "c1",
   "row": 2,
   "with": "えっ、いいんですか……？",
-  "en": ""
+  "en": "But this should be yours, Kaede-san..."
  },
  {
   "id": "ov13:003b14",
   "jp": "ふふっ、いいのよ。",
   "page": 167,
   "speaker": "c29",
-  "en": ""
+  "en": "Hehe, it's quite all right. Take good",
+  "text": "Hehe, it's quite all right. Take good care of it."
  },
  {
   "id": "ov13:003b28",
   "jp": "大切に使ってね。",
   "page": 167,
   "speaker": "c29",
-  "en": ""
+  "en": "care of it."
  },
  {
   "id": "ov13:003b3c",
   "jp": "さあ……",
   "page": 168,
   "speaker": "c29",
-  "en": ""
+  "en": "Now then... Let's go back to the",
+  "text": "Now then... Let's go back to the Imperial Theater!"
  },
  {
   "id": "ov13:003b48",
   "jp": "帝劇に戻りましょう！",
   "page": 168,
   "speaker": "c29",
-  "en": ""
+  "en": "Imperial Theater!"
  },
  {
   "id": "ov13:003b60",
   "jp": "大神さん、お疲れさまでした。",
   "page": 169,
   "speaker": "c30",
-  "en": ""
+  "en": "Thank you for your hard work,",
+  "text": "Thank you for your hard work, Ogami-san. You were a great help."
  },
  {
   "id": "ov13:003b80",
   "jp": "おかげで助かりました。",
   "page": 169,
   "speaker": "c30",
-  "en": ""
+  "en": "Ogami-san. You were a great help."
  },
  {
   "id": "ov13:003b98",
@@ -1739,21 +1832,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……",
-  "en": ""
+  "en": "I'm glad the car arrived safely."
  },
  {
   "id": "ov13:003bb8",
   "jp": "ええ、ほんとに。これで、",
   "page": 172,
   "speaker": "c30",
-  "en": ""
+  "en": "Yes, so am I. Now everyone's salaries",
+  "text": "Yes, so am I. Now everyone's salaries are safe as well."
  },
  {
   "id": "ov13:003bd4",
   "jp": "みなさんのお給料も安泰です。",
   "page": 172,
   "speaker": "c30",
-  "en": ""
+  "en": "are safe as well."
  },
  {
   "id": "ov13:003bf4",
@@ -1762,77 +1856,82 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……",
-  "en": ""
+  "en": "I'm really, truly glad..."
  },
  {
   "id": "ov13:003c08",
   "jp": "ふふふ……さあ、",
   "page": 175,
   "speaker": "c30",
-  "en": ""
+  "en": "Hehehe... Now, let us go back to the",
+  "text": "Hehehe... Now, let us go back to the Imperial Theater."
  },
  {
   "id": "ov13:003c1c",
   "jp": "帝劇に戻りましょう。",
   "page": 175,
   "speaker": "c30",
-  "en": ""
+  "en": "Imperial Theater."
  },
  {
   "id": "ov13:003c34",
   "jp": "モンストルさんって……",
   "page": 176,
   "speaker": "c31",
-  "en": ""
+  "en": "That Monstre-san... Kind of inhuman,",
+  "text": "That Monstre-san... Kind of inhuman, don't you think?"
  },
  {
   "id": "ov13:003c4c",
   "jp": "人間離れした感じだったわね。",
   "page": 176,
   "speaker": "c31",
-  "en": ""
+  "en": "don't you think?"
  },
  {
   "id": "ov13:003c6c",
   "jp": "うーん、たしかに……",
   "page": 177,
   "speaker": "c1",
-  "en": ""
+  "en": "Hmm, now that you mention it... It felt",
+  "text": "Hmm, now that you mention it... It felt like someone I'd seen before."
  },
  {
   "id": "ov13:003c84",
   "jp": "どこかで見た感じだったな。",
   "page": 177,
   "speaker": "c1",
-  "en": ""
+  "en": "like someone I'd seen before."
  },
  {
   "id": "ov13:003ca0",
   "jp": "ま、いっか。大神さん、",
   "page": 178,
   "speaker": "c31",
-  "en": ""
+  "en": "Oh, well, never mind. Ogami-san, thanks",
+  "text": "Oh, well, never mind. Ogami-san, thanks for coming with me!"
  },
  {
   "id": "ov13:003cb8",
   "jp": "つきあってくれてありがとね！",
   "page": 178,
   "speaker": "c31",
-  "en": ""
+  "en": "for coming with me!"
  },
  {
   "id": "ov13:003cd8",
   "jp": "そうだ、さっき拾った袋は",
   "page": 179,
   "speaker": "c31",
-  "en": ""
+  "en": "Oh, right! That bag we picked up? You",
+  "text": "Oh, right! That bag we picked up? You use it, Ogami-san."
  },
  {
   "id": "ov13:003cf4",
   "jp": "大神さんが使ってね。",
   "page": 179,
   "speaker": "c31",
-  "en": ""
+  "en": "use it, Ogami-san."
  },
  {
   "id": "ov13:003d0c",
@@ -1841,7 +1940,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "えっ……いいのかい？",
-  "en": ""
+  "en": "Thank you, Yuri-kun."
  },
  {
   "id": "ov13:003d24",
@@ -1850,7 +1949,7 @@
   "speaker": "c31",
   "row": 1,
   "with": "じゃ、帰りましょ！",
-  "en": ""
+  "en": "It's fine, it's fine."
  },
  {
   "id": "ov13:003d38",
@@ -1859,21 +1958,22 @@
   "speaker": "c31",
   "row": 2,
   "with": "いいの、いいの。",
-  "en": ""
+  "en": "Well, let's go home!"
  },
  {
   "id": "ov13:003d4c",
   "jp": "大神さん、おかげさまで",
   "page": 184,
   "speaker": "c32",
-  "en": ""
+  "en": "Ogami-san, thanks to you, I was able",
+  "text": "Ogami-san, thanks to you, I was able to stock up on lots of things!"
  },
  {
   "id": "ov13:003d64",
   "jp": "いっぱい仕入れられました！",
   "page": 184,
   "speaker": "c32",
-  "en": ""
+  "en": "to stock up on lots of things!"
  },
  {
   "id": "ov13:003d80",
@@ -1882,21 +1982,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……",
-  "en": ""
+  "en": "That's great, Tsubaki-chan."
  },
  {
   "id": "ov13:003d98",
   "jp": "はい！　お礼に、",
   "page": 187,
   "speaker": "c32",
-  "en": ""
+  "en": "Yes! As thanks, please take that",
+  "text": "Yes! As thanks, please take that shield from earlier!"
  },
  {
   "id": "ov13:003dac",
   "jp": "さっきの盾は差し上げます！",
   "page": 187,
   "speaker": "c32",
-  "en": ""
+  "en": "shield from earlier!"
  },
  {
   "id": "ov13:003dc8",
@@ -1905,7 +2006,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "ありがとう、椿ちゃん。",
-  "en": ""
+  "en": "Are you sure...?"
  },
  {
   "id": "ov13:003ddc",
@@ -1914,21 +2015,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "いいのかい……？",
-  "en": ""
+  "en": "Thank you, Tsubaki-chan."
  },
  {
   "id": "ov13:003df4",
   "jp": "どういたしまして。",
   "page": 190,
   "speaker": "c32",
-  "en": ""
+  "en": "You're welcome! Well, shall we go home?",
+  "text": "You're welcome! Well, shall we go home?"
  },
  {
   "id": "ov13:003e08",
   "jp": "じゃあ、帰りましょうか！",
   "page": 190,
   "speaker": "c32",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:003e24",
@@ -1937,7 +2039,7 @@
   "speaker": "c33",
   "row": 1,
   "with": "ありがとうございました。",
-  "en": ""
+  "en": "Ogami-san... You were a great help."
  },
  {
   "id": "ov13:003e38",
@@ -1946,35 +2048,37 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……",
-  "en": ""
+  "en": "Can you write your report now?"
  },
  {
   "id": "ov13:003e54",
   "jp": "はい、おかげさまで……",
   "page": 194,
   "speaker": "c33",
-  "en": ""
+  "en": "Yes, thanks to you... Oh, and to show",
+  "text": "Yes, thanks to you... Oh, and to show my gratitude..."
  },
  {
   "id": "ov13:003e6c",
   "jp": "そうだ、お礼に……",
   "page": 194,
   "speaker": "c33",
-  "en": ""
+  "en": "my gratitude..."
  },
  {
   "id": "ov13:003e80",
   "jp": "先ほどの盾は、差し上げます。",
   "page": 195,
   "speaker": "c33",
-  "en": ""
+  "en": "Please accept the shield from earlier.",
+  "text": "Please accept the shield from earlier. Do take good care of it."
  },
  {
   "id": "ov13:003ea0",
   "jp": "大切に使ってくださいね。",
   "page": 195,
   "speaker": "c33",
-  "en": ""
+  "en": "Do take good care of it."
  },
  {
   "id": "ov13:003ebc",
@@ -1983,7 +2087,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "いいのかい……？",
-  "en": ""
+  "en": "Thank you, Mell-kun."
  },
  {
   "id": "ov13:003ed4",
@@ -1992,7 +2096,7 @@
   "speaker": "c33",
   "row": 1,
   "with": "では、戻りましょうか。",
-  "en": ""
+  "en": "Yes..."
  },
  {
   "id": "ov13:003ee0",
@@ -2001,77 +2105,82 @@
   "speaker": "c33",
   "row": 2,
   "with": "はい……",
-  "en": ""
+  "en": "Well then, shall we go back?"
  },
  {
   "id": "ov13:003ef8",
   "jp": "はぁー、しあわせですぅ。",
   "page": 200,
   "speaker": "c34",
-  "en": ""
+  "en": "Haaah, I'm so happy. I can't eat",
+  "text": "Haaah, I'm so happy. I can't eat another biiite!"
  },
  {
   "id": "ov13:003f14",
   "jp": "もう食べられませぇん！",
   "page": 200,
   "speaker": "c34",
-  "en": ""
+  "en": "another biiite!"
  },
  {
   "id": "ov13:003f2c",
   "jp": "シーくん……",
   "page": 201,
   "speaker": "c1",
-  "en": ""
+  "en": "Ci-kun... Are you all right after eating",
+  "text": "Ci-kun... Are you all right after eating that much?"
  },
  {
   "id": "ov13:003f3c",
   "jp": "あんなに食べて大丈夫かい？",
   "page": 201,
   "speaker": "c1",
-  "en": ""
+  "en": "that much?"
  },
  {
   "id": "ov13:003f58",
   "jp": "だってぇ、どれも美味しそう",
   "page": 202,
   "speaker": "c34",
-  "en": ""
+  "en": "But it's just... everything looked sooo",
+  "text": "But it's just... everything looked sooo delicious..."
  },
  {
   "id": "ov13:003f74",
   "jp": "だったんですもん……",
   "page": 202,
   "speaker": "c34",
-  "en": ""
+  "en": "delicious..."
  },
  {
   "id": "ov13:003f8c",
   "jp": "あ、そうだ……美味しそうな",
   "page": 203,
   "speaker": "c34",
-  "en": ""
+  "en": "Oh, that's right... About that",
+  "text": "Oh, that's right... About that tasty-looking weapon from before..."
  },
  {
   "id": "ov13:003fa8",
   "jp": "さっきの武器ですけど……",
   "page": 203,
   "speaker": "c34",
-  "en": ""
+  "en": "tasty-looking weapon from before..."
  },
  {
   "id": "ov13:003fc4",
   "jp": "大神さんに、あげますぅ。",
   "page": 204,
   "speaker": "c34",
-  "en": ""
+  "en": "I'm giving it to you, Ogami-san. Take",
+  "text": "I'm giving it to you, Ogami-san. Take good care of it, pleeease."
  },
  {
   "id": "ov13:003fe0",
   "jp": "大事にしてくださぁい。",
   "page": 204,
   "speaker": "c34",
-  "en": ""
+  "en": "good care of it, pleeease."
  },
  {
   "id": "ov13:003ff8",
@@ -2080,7 +2189,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "いいのかい……？",
-  "en": ""
+  "en": "Thank you, Ci-kun."
  },
  {
   "id": "ov13:004010",
@@ -2089,7 +2198,7 @@
   "speaker": "c34",
   "row": 1,
   "with": "じゃ、帰りましょっ！",
-  "en": ""
+  "en": "Teehee..."
  },
  {
   "id": "ov13:00401c",
@@ -2098,147 +2207,157 @@
   "speaker": "c34",
   "row": 2,
   "with": "えへへ……",
-  "en": ""
+  "en": "Well, let's go hooome!"
  },
  {
   "id": "ov13:004034",
   "jp": "ステキな青空だったわね～ん！",
   "page": 209,
   "speaker": "c35",
-  "en": ""
+  "en": "What a gorgeous blue sky that was,",
+  "text": "What a gorgeous blue sky that was, honey! How'd you like it, Tiger?"
  },
  {
   "id": "ov13:004054",
   "jp": "どうだった、タイガー？",
   "page": 209,
   "speaker": "c35",
-  "en": ""
+  "en": "honey! How'd you like it, Tiger?"
  },
  {
   "id": "ov13:00406c",
   "jp": "はい……紐育の街が",
   "page": 210,
   "speaker": "c2",
-  "en": ""
+  "en": "It was wonderful... We could see all of",
+  "text": "It was wonderful... We could see all of New York from up there."
  },
  {
   "id": "ov13:004080",
   "jp": "見わたせて、最高でした。",
   "page": 210,
   "speaker": "c2",
-  "en": ""
+  "en": "New York from up there."
  },
  {
   "id": "ov13:00409c",
   "jp": "よかったわ～ん！",
   "page": 211,
   "speaker": "c35",
-  "en": ""
+  "en": "I'm sooo glad, honey! Oh, that's right,",
+  "text": "I'm sooo glad, honey! Oh, that's right, Tiger..."
  },
  {
   "id": "ov13:0040b0",
   "jp": "そうそう、タイガー……",
   "page": 211,
   "speaker": "c35",
-  "en": ""
+  "en": "Tiger..."
  },
  {
   "id": "ov13:0040c8",
   "jp": "さっき拾ったあの指輪……",
   "page": 212,
   "speaker": "c35",
-  "en": ""
+  "en": "That ring we picked up earlier... It's",
+  "text": "That ring we picked up earlier... It's yours, Tiger honey."
  },
  {
   "id": "ov13:0040e4",
   "jp": "タイガーにあげるわねん。",
   "page": 212,
   "speaker": "c35",
-  "en": ""
+  "en": "yours, Tiger honey."
  },
  {
   "id": "ov13:004100",
   "jp": "きっとタイガーの役に立つわ。",
   "page": 213,
   "speaker": "c35",
-  "en": ""
+  "en": "I'm sure it'll come in handy, Tiger.",
+  "text": "I'm sure it'll come in handy, Tiger. Treasure it, honeyyy!"
  },
  {
   "id": "ov13:004120",
   "jp": "大切にしてね～ん！",
   "page": 213,
   "speaker": "c35",
-  "en": ""
+  "en": "Treasure it, honeyyy!"
  },
  {
   "id": "ov13:004134",
   "jp": "にゃうん！　すごい……",
   "page": 216,
   "speaker": "c36",
-  "en": ""
+  "en": "Meow! Wow... This shield has such a",
+  "text": "Meow! Wow... This shield has such a Japanese-style design."
  },
  {
   "id": "ov13:00414c",
   "jp": "和風なデザインの盾ですね。",
   "page": 216,
   "speaker": "c36",
-  "en": ""
+  "en": "Japanese-style design."
  },
  {
   "id": "ov13:004168",
   "jp": "これは、花札って言って",
   "page": 217,
   "speaker": "c2",
-  "en": ""
+  "en": "These are called hanafuda. It's a",
+  "text": "These are called hanafuda. It's a Japanese card game."
  },
  {
   "id": "ov13:004180",
   "jp": "日本のカードゲームなんだ。",
   "page": 217,
   "speaker": "c2",
-  "en": ""
+  "en": "Japanese card game."
  },
  {
   "id": "ov13:00419c",
   "jp": "へぇ……そうなんだ。",
   "page": 218,
   "speaker": "c36",
-  "en": ""
+  "en": "Huh... I didn't know that. It really",
+  "text": "Huh... I didn't know that. It really makes me want to create something..."
  },
  {
   "id": "ov13:0041b4",
   "jp": "創作意欲がわくなぁ……",
   "page": 218,
   "speaker": "c36",
-  "en": ""
+  "en": "makes me want to create something..."
  },
  {
   "id": "ov13:0041cc",
   "jp": "そうだ、その盾は",
   "page": 219,
   "speaker": "c36",
-  "en": ""
+  "en": "Oh, right. You can have that shield,",
+  "text": "Oh, right. You can have that shield, Taiga-san."
  },
  {
   "id": "ov13:0041e0",
   "jp": "大河さんにあげるね。",
   "page": 219,
   "speaker": "c36",
-  "en": ""
+  "en": "Taiga-san."
  },
  {
   "id": "ov13:0041f8",
   "jp": "ホント……？",
   "page": 220,
   "speaker": "c2",
-  "en": ""
+  "en": "Really...? Thank you, Anri-kun.",
+  "text": "Really...? Thank you, Anri-kun."
  },
  {
   "id": "ov13:004208",
   "jp": "ありがとう、杏里くん。",
   "page": 220,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov13:004220",
@@ -2247,12 +2366,12 @@
   "speaker": "c36",
   "row": 2,
   "with": "えへへ……",
-  "en": ""
+  "en": "Well, let's go back to the Theater!"
  },
  {
   "id": "ov13:004240",
   "jp": "クエストクリア！",
   "page": 223,
-  "en": ""
+  "en": "Quest clear!"
  }
 ]

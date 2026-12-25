@@ -1,0 +1,11 @@
+# where	Japanese	English ("|" = second line)
+# cell N = cinema/top_change_txt cell N; sub N = sprite N of subStatus/top_change_txt.bin
+cell 0	ボタンガイド	Button Guide
+cell 1	撃つ	Fire
+cell 2	必殺攻撃	Special Attack
+cell 3	自動回復	Auto Recovery
+cell 4	マイク入力	Mic Input
+cell 5	上画面切替	Top Screen|Switch
+cell 6	上画面送り	Top Screen|Scroll
+sub 0	上画面タテ切替	Top Screen|Vertical Switch
+sub 1	上画面ヨコ切替	Top Screen|Horizontal Switch

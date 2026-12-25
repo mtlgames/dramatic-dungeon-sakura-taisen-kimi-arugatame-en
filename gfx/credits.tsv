@@ -1,0 +1,179 @@
+# Staff roll and cast. source, Japanese, English, layout.
+# source: CPK id of a scrolling roll (1553 1556 1563) or id:picture for a fixed overlay; rows of one source are the
+# original's text lines, top to bottom. English segments are split by |, one layout word per segment:
+# c = centred, cN = centred on x N, lN = starts at N, rN = ends at N; trailing p = pink, s = the small font,
+# @Y = top of the letters in the roll (where the original's own row would cross a picture with no tile room).
+1551:3	ドラマチックダンジョン	Dramatic Dungeon	c
+1551:3	サクラ大戦〜君あるがため〜	Sakura Taisen - Kimi Arugatame -	cs
+1551:3	スタッフ	STAFF	c
+1551:4	原作・総合プロデューサー	Original Work & General Producer	cs
+1551:4	広井王子	Oji Hiroi	c
+1551:5	キャラクター原案	Original Character Design	c
+1551:5	藤島康介	Kosuke Fujishima	c
+1551:6	キャラクターデザイン	Character Design	c
+1551:6	松原秀典	Hidenori Matsubara	c
+1551:7	スーパーバイザー	Supervisor	c
+1551:7	あかほりさとる	Satoru Akahori	c
+1551:8	作曲・音楽監督	Composer & Music Director	cs
+1551:8	田中公平	Kohei Tanaka	c
+1554:0	＜企画監修＞	< Planning Supervision >	c
+1554:0	株式会社	RED Entertainment	c
+1554:0	レッド・エンタテインメント	Co., Ltd.	c
+1554:1	スーパーバイザー	Supervisor	c
+1554:1	名越康晃	Yasuaki Nagoshi	c
+1554:1	プロデューサー	Producer	c
+1554:1	福井隆	Takashi Fukui	c
+1554:2	設定・監修	Setting & Supervision	c
+1554:2	伊井俊一	Shunichi Ii	c
+1554:2	森田直樹	Naoki Morita	c
+1554:3	＜ゲーム開発協力＞	< Game Development Cooperation >	cs
+1554:3	株式会社ネバーランドカンパニー	Neverland Company Co., Ltd.	cs
+1554:4	ディレクター	Director	c
+1554:4	受田直之	Naoyuki Ukeda	c
+1554:5	プランナー	Planners	c
+1554:5	大園泰樹・朝多浩幸	Yasuki Ozono|Hiroyuki Asada	c46s c132s
+1554:5	並木淳・佐藤暢	Jun Namiki|Toru Sato	c46s c132s
+1554:5	内田佐武郎	Saburo Uchida	c46s
+1554:6	プログラマー	Programmers	c
+1554:6	鈴木秀道・松澤大茂	Hidemichi Suzuki|Hiroshige Matsuzawa	c44s c132s
+1554:6	佐々木敦史・渡邊治	Atsushi Sasaki|Osamu Watanabe	c44s c132s
+1554:6	高野竜維・竹山寛之	Tatsuyuki Takano|Hiroyuki Takeyama	c44s c132s
+1554:6	Takion	Takion	c132s
+1554:7	グラフィック	Graphics	c
+1554:7	土井智樹・新井伸洋	Tomoki Doi|Nobuhiro Arai	c44s c132s
+1554:7	高橋桂司・辻畑孝信	Keiji Takahashi|Takanobu Tsujihata	c44s c132s
+1554:7	糸井豊樹・青田浩二	Toyoki Itoi|Koji Aota	c44s c132s
+1554:8	グラフィック	Graphics	c
+1554:8	町田秀範・玉井裕和	Hidenori Machida|Hirokazu Tamai	c44s c132s
+1554:8	竹中俊介・嘉者熊伸夫	Shunsuke Takenaka|Nobuo Kajakuma	c44s c132s
+1554:8	上野智・渡辺茂樹	Satoshi Ueno|Shigeki Watanabe	c44s c132s
+1554:8	池田佳正	Yoshimasa Ikeda	c132s
+1554:9	サウンド	Sound	c
+1554:9	中島享生	Takao Nakajima	c
+1554:9	森田朋子	Tomoko Morita	c
+1554:10	スペシャルサンクス	Special Thanks	c
+1554:10	増田保人	Yasuhito Masuda	c
+1554:10	高田誠	Makoto Takada	c
+# cast
+1553	＜キャスト＞	< Cast >	c
+1553	真宮寺さくら 横山智佐	Sakura Shinguji|Chisa Yokoyama	r106ps l112
+1553	神崎すみれ 富沢美智恵	Sumire Kanzaki|Michie Tomizawa	r106ps l112
+1553	マリア・タチバナ 高乃麗	Maria Tachibana|Urara Takano	r106ps l112
+1553	アイリス 西原久美子	Iris|Kumiko Nishihara	r106ps l112
+1553	李紅蘭 渕崎ゆり子	Kohran Ri|Yuriko Fuchizaki	r106ps l112
+1553	桐島カンナ 田中真弓	Kanna Kirishima|Mayumi Tanaka	r106ps l112
+1553	ソレッタ・織姫 岡本麻弥	Orihime Soletta|Maya Okamoto	r106ps l112
+1553	レニ・ミルヒシュトラーセ 伊倉一恵	Reni Milchstrasse|Kazue Ikura	r106ps l112
+1553	エリカ・フォンティーヌ 日髙のり子	Erica Fontaine|Noriko Hidaka	r106ps l112
+1553	グリシーヌ・ブルーメール 島津冴子	Glycine Bleumer|Saeko Shimazu	r106ps l112
+1553	コクリコ 小桜エツ子	Coquelicot|Etsuko Kozakura	r106ps l112
+1553	ロベリア・カルリーニ 井上喜久子	Lobelia Carlini|Kikuko Inoue	r106ps l112
+1553	北大路花火 鷹森淑乃	Hanabi Kitaoji|Yoshino Takamori	r106ps l112
+1553	ジェミニ・サンライズ 小林沙苗	Gemini Sunrise|Sanae Kobayashi	r106ps l112
+1553	サジータ・ワインバーグ 皆川純子	Sagitta Weinberg|Junko Minagawa	r106ps l112
+1553	リカリッタ・アリエス 齋藤彩夏	Rikaritta Aries|Ayaka Saito	r106ps l112
+1553	ダイアナ・カプリス 松谷彼哉	Diana Caprice|Kaya Matsutani	r106ps l112
+1553	九条昴 園崎未恵	Subaru Kujo|Mie Sonozaki	r106ps l112
+1553	加山雄一 子安武人	Yuichi Kayama|Takehito Koyasu	r106ps l112
+1553	藤枝かえで 折笠愛	Kaede Fujieda|Ai Orikasa	r106ps l112
+1553	藤井かすみ 岡村明美	Kasumi Fujii|Akemi Okamura	r106ps l112
+1553	榊原由里 増田ゆき	Yuri Sakakibara|Yuki Masuda	r106ps l112
+1553	高村椿 氷上恭子	Tsubaki Takamura|Kyoko Hikami	r106ps l112
+1553	メル・レゾン 小島幸子	Mell Raison|Sachiko Kojima	r106ps l112
+1553	シー・カプリス かないみか	Ci Caprice|Mika Kanai	r106ps l112
+1553	ラチェット・アルタイル 久野綾希子	Ratchet Altair|Akiko Kuno	r106ps l112
+1553	プラム・スパニエル 麻生かほ里	Plum Spaniel|Kahori Aso	r106ps l112
+1553	吉野杏里 本名陽子	Anri Yoshino|Yoko Honna	r106ps l112
+1553	大神一郎 陶山章央	Ichiro Ogami|Akio Suyama	r106ps l112
+1553	大河新次郎 菅沼久義	Shinjiro Taiga|Hisayoshi Suganuma	r106ps l112
+1553	＜エンディングテーマ＞	< Ending Theme >	c
+1553	「笑って、笑って」	"Waratte, Waratte"	c
+1553	唄：	Vocals:	l6p
+1553	横山智佐（真宮寺さくら）	Chisa Yokoyama|(Sakura Shinguji)	l16 l142ps
+1553	富沢美智恵（神崎すみれ）	Michie Tomizawa|(Sumire Kanzaki)	l16 l142ps
+1553	高乃麗（マリア・タチバナ）	Urara Takano|(Maria Tachibana)	l16 l142ps
+1553	西原久美子（アイリス）	Kumiko Nishihara|(Iris)	l16 l142ps
+1553	渕崎ゆり子（李紅蘭）	Yuriko Fuchizaki|(Kohran Ri)	l16 l142ps
+1553	田中真弓（桐島カンナ）	Mayumi Tanaka|(Kanna Kirishima)	l16 l142ps
+1553	岡本麻弥（ソレッタ・織姫）	Maya Okamoto|(Orihime Soletta)	l16 l142ps
+1553	伊倉一恵（レニ・ミルヒシュトラーセ）	Kazue Ikura|(Reni Milchstrasse)	l16 l142ps
+1553	日髙のり子（エリカ・フォンティーヌ）	Noriko Hidaka|(Erica Fontaine)	l16 l142ps
+1553	島津冴子（グリシーヌ・ブルーメール）	Saeko Shimazu|(Glycine Bleumer)	l16 l142ps
+1553	小桜エツ子（コクリコ）	Etsuko Kozakura|(Coquelicot)	l16 l142ps
+1553	井上喜久子（ロベリア・カルリーニ）	Kikuko Inoue|(Lobelia Carlini)	l16 l142ps
+1553	鷹森淑乃（北大路花火）	Yoshino Takamori|(Hanabi Kitaoji)	l16 l142ps
+1553	小林沙苗（ジェミニ・サンライズ）	Sanae Kobayashi|(Gemini Sunrise)	l16 l142ps
+1553	皆川純子（サジータ・ワインバーグ）	Junko Minagawa|(Sagitta Weinberg)	l16 l142ps
+1553	齋藤彩夏（リカリッタ・アリエス）	Ayaka Saito|(Rikaritta Aries)	l16 l142ps
+1553	松谷彼哉（ダイアナ・カプリス）	Kaya Matsutani|(Diana Caprice)	l16 l142ps
+1553	園崎未恵（九条昴）	Mie Sonozaki|(Subaru Kujo)	l16 l142ps
+1553	＜作詞＞広井王子	< Lyrics >|Oji Hiroi	l56s l136
+1553	＜作曲＞田中公平	< Music >|Kohei Tanaka	l56s l136
+1553	＜編曲＞多田彰文	< Arrangement >|Akifumi Tada	l56s l136
+# 1556
+1556	＜音楽制作協力＞	< Music Production Cooperation >	cs
+1556	株式会社イマジン	Imagine Co., Ltd.	cs
+1556	プロデューサー 齋藤裕二	Producer|Yuji Saito	r106ps l112
+1556	ディレクター 當眞一	Director|Hajime Toma	r106ps l112
+1556	＜音響制作協力＞	< Sound Production Cooperation >	cs
+1556	株式会社ティーズミュージック	T's Music Co., Ltd.	cs
+1556	演出 佐藤敏夫	Sound Director|Toshio Sato	r106ps l112
+1556	プロデューサー 寺澤和宏	Producer|Kazuhiro Terazawa	r106ps l112
+1556	株式会社東北新社	Tohokushinsha Film Corporation	cs
+1556	プロデューサー 稲毛弘之	Producer|Hiroyuki Inage	r106ps l112
+1556	＜製作＞	< Production >	cs
+1556	株式会社セガ	SEGA Corporation	cs
+1556	マーケティング 今井聡	Marketing|Satoshi Imai	r106ps l112
+1556	宣伝 浅海和宏	Advertising|Kazuhiro Asami	r106ps l112
+1556	パブリシティ 馬場克美	Publicity|Katsumi Baba	r106ps l112
+1556	営業 大岡直子	Sales|Naoko Ooka	r106ps l112
+1556	市村彰英	Akihide Ichimura	l112
+1556	＜製作協力＞	< Production Cooperation >	cs
+1556	取扱説明書＆ 作田喜尋	Instruction Manual &|Yoshihiro Sakuta	r106ps l112
+1556	パッケージデザイン 石上悟	Package Design|Satoru Ishigami	r106ps l112
+1556	太田誠人	Masato Ota	l112
+1556	テストチーム	Test Team	cps
+1556	清水順一・西川彰	Junichi Shimizu|Akira Nishikawa	c78s c178s
+1556	宮野広行・桑野聡	Hiroyuki Miyano|Satoshi Kuwano	c78s c178s
+1556	CRMチーム	CRM Team	cps
+1556	本田義治	Yoshiharu Honda	cs
+1556	八木一徳・細野早祐美	Kazunori Yagi|Sayumi Hosono	c78s c178s
+1556	田口幸博・岡田真理子	Yukihiro Taguchi|Mariko Okada	c78s c178s
+1556	QCチーム	QC Team	cps
+1556	村山直	Nao Murayama	cs
+1556	スペシャルサンクス	Special Thanks	cps
+1556	渡邊正勝・中山雅弘	Masakatsu Watanabe|Masahiro Nakayama	c78s c178s
+1556	和泉つばさ・宮内正也	Tsubasa Izumi|Masaya Miyauchi	c78s c178s
+1556	堀川祐史・小川卓哉	Yuji Horikawa|Takuya Ogawa	c78s c178s
+1556	大坪鉄弥・山下雅水	Tetsuya Otsubo|Masami Yamashita	c78s c178s
+1556	片岡匠・高田暁子	Takumi Kataoka|Akiko Takada	c78s c178s
+1556	油井千絵美・田村朋子	Chiemi Yui|Tomoko Tamura	c78s c178s
+1556	島武史・西尾洋	Takeshi Shima|Hiroshi Nishio	c78s c178s
+1556	堀越優子・加藤小雪	Yuko Horikoshi|Koyuki Kato	c78s c178s
+# 1563
+1563	＜ゲーム制作＞	< Game Production >	c
+1563	ディレクター	Director	cps
+1563	中村圭介	Keisuke Nakamura	c
+1563	携帯連動サポート	Mobile Link Support	cps
+1563	「ケイタイクラブ」チーム	"Keitai Club" Team	cps
+1563	吉田徹	Toru Yoshida	c
+1563	鈴木由布子	Yuko Suzuki	c
+1563	佐野江利	Eri Sano	c
+1563	スペシャルゲームアドバイザー	Special Game Advisers	cps
+1563	伊藤俊博	Toshihiro Ito	c
+1563	円藤義秋	Yoshiaki Endo	c
+1563	田中俊太郎	Shuntaro Tanaka	c
+1563	『サクラ大戦』シリーズ開発チーム	Sakura Taisen Series Development Team	cs
+1563	プロデューサー	Producer	cps
+1563	川野貴之	Takayuki Kawano	c
+1563	チーフプロデューサー	Chief Producers	cps
+1563	川越隆幸	Takayuki Kawagoe	c
+1563	西野陽	Akira Nishino	c
+1563	エグゼクティブマネージメント	Executive Management	cps
+1563	岡村秀樹	Hideki Okamura	c
+1563	前田雅尚	Masanao Maeda	c
+1563	宮崎浩幸	Hiroyuki Miyazaki	c
+1563	エグゼクティブプロデューサー	Executive Producer	cps@486
+1563	小口久雄	Hisao Oguchi	c@498
+1563	©SEGA	=	c
+1563	©RED	=	c

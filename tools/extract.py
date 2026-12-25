@@ -17,7 +17,10 @@ def main():
         for e in out:
             prev = old.pop(e["id"], None)
             del e["off"]  # the id holds it (tables: the build reads the offsets from the file)
-            e["en"] = prev["en"] if prev and prev["jp"] == e["jp"] else ""
+            same = prev and prev["jp"] == e["jp"]
+            e["en"] = prev["en"] if same else ""
+            if same and "text" in prev:  # the English of the whole box (units.py)
+                e["text"] = prev["text"]
         lost = [i for i, e in old.items() if e.get("en")]
         if lost:
             sys.exit(f"{path.name}: {len(lost)} translated entries would be dropped: {lost[:5]}")

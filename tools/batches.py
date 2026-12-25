@@ -193,15 +193,19 @@ def width_problems(entry, en):
 
 def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
+    under script/, in story order; GLOB#a|b = its box groups a and b, GLOB#!a|b = all but those). synopsis_hub.md beside
+    it holds more chapters."""
     out, loaded = [], {path: us for path, _, us in docs()}
-    for line in synopsis.read_text(encoding="utf-8").splitlines():
+    text = "\n".join(p.read_text(encoding="utf-8") for p in (synopsis, synopsis.with_name("synopsis_hub.md")) if p.exists())
+    for line in text.splitlines():
         if line.startswith("## "):
             out.append((line[3:].strip(), []))
         elif out and line.lower().startswith("scripts:"):
             for g in line.split(":", 1)[1].split():
+                g, _, boxes = g.partition("#")
+                named = boxes.lstrip("!").split("|")
                 for path in sorted(SCRIPT.glob(g)):
-                    out[-1][1].extend(loaded[path])
+                    out[-1][1].extend(u for u in loaded[path] if not boxes or (u["box"] in named) != boxes.startswith("!"))
     return out
 
 
@@ -294,9 +298,11 @@ def problems(entry, en, terms):
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
+    if re.search(r"(?<!%)%(?!-?\d*[sdc%])", en):
+        out.append('a bare % may be read as a format code: write "percent"')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
-    for jps, ens, avoid in terms:
+    for jps, ens, avoid in terms if entry.get("box") != "effect_icon" else ():  # one-word gear tags
         hit = any(has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")

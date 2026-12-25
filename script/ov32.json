@@ -3,82 +3,88 @@
   "id": "ov32:000a60",
   "jp": "お前は……!!",
   "page": 1,
-  "en": ""
+  "en": "You're...!!"
  },
  {
   "id": "ov32:000a70",
   "jp": "ヒッヒッヒッ……",
   "page": 2,
   "speaker": "c101",
-  "en": ""
+  "en": "Hee hee hee... You shall not escape",
+  "text": "Hee hee hee... You shall not escape me, Ichiro Ogami."
  },
  {
   "id": "ov32:000a84",
   "jp": "逃がさぬぞ、大神一郎。",
   "page": 2,
   "speaker": "c101",
-  "en": ""
+  "en": "me, Ichiro Ogami."
  },
  {
   "id": "ov32:000a9c",
   "jp": "逃がさぬぞ、大河新次郎。",
   "page": 3,
   "speaker": "c101",
-  "en": ""
+  "en": "You shall not escape me, Shinjiro[n]Taiga.",
+  "text": "You shall not escape me, Shinjiro Taiga."
  },
  {
   "id": "ov32:000ab8",
   "jp": "ジル・ド・レイ！",
   "page": 4,
-  "en": ""
+  "en": "Gilles de Rais! You were still alive...!?",
+  "text": "Gilles de Rais! You were still alive...!?"
  },
  {
   "id": "ov32:000acc",
   "jp": "生きていたのか……!?",
   "page": 4,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov32:000ae4",
   "jp": "錬金術の究極の秘宝……",
   "page": 5,
   "speaker": "c101",
-  "en": ""
+  "en": "The ultimate treasure of alchemy...",
+  "text": "The ultimate treasure of alchemy... And moreover..."
  },
  {
   "id": "ov32:000afc",
   "jp": "そして……",
   "page": 5,
   "speaker": "c101",
-  "en": ""
+  "en": "And moreover..."
  },
  {
   "id": "ov32:000b08",
   "jp": "ワシの最高傑作でもある",
   "page": 6,
   "speaker": "c101",
-  "en": ""
+  "en": "you destroyed my masterpiece, the",
+  "text": "you destroyed my masterpiece, the Philosopher's Stone. For that crime..."
  },
  {
   "id": "ov32:000b20",
   "jp": "『賢者の石』を破壊した罪……",
   "page": 6,
   "speaker": "c101",
-  "en": ""
+  "en": "Philosopher's Stone. For that crime..."
  },
  {
   "id": "ov32:000b40",
   "jp": "その命をもって……",
   "page": 7,
   "speaker": "c101",
-  "en": ""
+  "en": "you shall pay with your lives... I",
+  "text": "you shall pay with your lives... I assure you of that!!"
  },
  {
   "id": "ov32:000b54",
   "jp": "かならず償ってもらうぞ!!",
   "page": 7,
   "speaker": "c101",
-  "en": ""
+  "en": "assure you of that!!"
  },
  {
   "id": "ov32:000b70",
@@ -86,7 +92,7 @@
   "page": 8,
   "row": 1,
   "with": "思いをわかってくれたわ。",
-  "en": ""
+  "en": "Jeanne saw how we felt."
  },
  {
   "id": "ov32:000b8c",
@@ -94,7 +100,7 @@
   "page": 9,
   "row": 2,
   "with": "ジャンヌは、あたしたちの",
-  "en": ""
+  "en": "She came to understand it."
  },
  {
   "id": "ov32:000ba8",
@@ -102,7 +108,7 @@
   "page": 10,
   "row": 1,
   "with": "わからないの……!?",
-  "en": ""
+  "en": "Then why is it that you"
  },
  {
   "id": "ov32:000bc0",
@@ -110,7 +116,7 @@
   "page": 11,
   "row": 2,
   "with": "なぜ、あなたにはそれが",
-  "en": ""
+  "en": "can't understand it...!?"
  },
  {
   "id": "ov32:000bd4",
@@ -118,7 +124,7 @@
   "page": 12,
   "row": 1,
   "with": "思いをわかってくれました。",
-  "en": ""
+  "en": "Jeanne saw how all of us felt."
  },
  {
   "id": "ov32:000bec",
@@ -126,7 +132,7 @@
   "page": 13,
   "row": 2,
   "with": "ジャンヌは、私たちの",
-  "en": ""
+  "en": "She did come to understand it."
  },
  {
   "id": "ov32:000c08",
@@ -134,7 +140,7 @@
   "page": 15,
   "row": 2,
   "with": "なぜ、あなたにはそれが",
-  "en": ""
+  "en": "do not understand it...!?"
  },
  {
   "id": "ov32:000c20",
@@ -142,7 +148,7 @@
   "page": 18,
   "row": 1,
   "with": "思いをわかってくれた。",
-  "en": ""
+  "en": "Jeanne saw how we all felt, y'know."
  },
  {
   "id": "ov32:000c3c",
@@ -150,7 +156,7 @@
   "page": 19,
   "row": 2,
   "with": "ジャンヌは、あたいたちの",
-  "en": ""
+  "en": "She understood it."
  },
  {
   "id": "ov32:000c54",
@@ -158,7 +164,7 @@
   "page": 20,
   "row": 1,
   "with": "わからねぇんだ……!!",
-  "en": ""
+  "en": "Then why the heck is it that you"
  },
  {
   "id": "ov32:000c6c",
@@ -166,7 +172,7 @@
   "page": 21,
   "row": 2,
   "with": "なぜ、お前にはそれが",
-  "en": ""
+  "en": "just don't get it...!!"
  },
  {
   "id": "ov32:000c84",
@@ -174,7 +180,7 @@
   "page": 22,
   "row": 1,
   "with": "思いをわかってくれたよ。",
-  "en": ""
+  "en": "Jeanne saw how Iris and all of us felt."
  },
  {
   "id": "ov32:000ca0",
@@ -182,19 +188,20 @@
   "page": 23,
   "row": 2,
   "with": "ジャンヌは、アイリスたちの",
-  "en": ""
+  "en": "She really understood it."
  },
  {
   "id": "ov32:000cbc",
   "jp": "どうして、おじちゃんは",
   "page": 24,
-  "en": ""
+  "en": "Mister, how come you won't understand",
+  "text": "Mister, how come you won't understand it...!?"
  },
  {
   "id": "ov32:000cd4",
   "jp": "わかってくれないの……!?",
   "page": 24,
-  "en": ""
+  "en": "it...!?"
  },
  {
   "id": "ov32:000cf0",
@@ -202,19 +209,20 @@
   "page": 25,
   "row": 1,
   "with": "思いをわかってくれた。",
-  "en": ""
+  "en": "Jeanne saw how our lot felt, y'see."
  },
  {
   "id": "ov32:000d08",
   "jp": "なぜ、あんたにはそれが",
   "page": 26,
-  "en": ""
+  "en": "So how come it is you can't get it",
+  "text": "So how come it is you can't get it through your head...!?"
  },
  {
   "id": "ov32:000d20",
   "jp": "わからへんのや……!?",
   "page": 26,
-  "en": ""
+  "en": "through your head...!?"
  },
  {
   "id": "ov32:000d38",
@@ -222,7 +230,7 @@
   "page": 27,
   "row": 1,
   "with": "思いをわかってくれました。",
-  "en": ""
+  "en": "Jeanne saw how every one of us felt."
  },
  {
   "id": "ov32:000d54",
@@ -230,7 +238,7 @@
   "page": 29,
   "row": 2,
   "with": "なぜ、あなたにはそれが",
-  "en": ""
+  "en": "do not understaaand it!?"
  },
  {
   "id": "ov32:000d6c",
@@ -238,7 +246,7 @@
   "page": 30,
   "row": 1,
   "with": "思いをわかってくれた。",
-  "en": ""
+  "en": "Jeanne saw what we were feeling."
  },
  {
   "id": "ov32:000d84",
@@ -246,7 +254,7 @@
   "page": 32,
   "row": 2,
   "with": "なぜ、お前にはそれが",
-  "en": ""
+  "en": "can't understand it...!?"
  },
  {
   "id": "ov32:000d9c",
@@ -254,55 +262,59 @@
   "page": 35,
   "row": 2,
   "with": "なぜ、あなたにはそれが",
-  "en": ""
+  "en": "don't understand it...!?"
  },
  {
   "id": "ov32:000db8",
   "jp": "なぜ、貴様にはそれが",
   "page": 37,
-  "en": ""
+  "en": "Why, then, can you not understand it,",
+  "text": "Why, then, can you not understand it, villain...!?"
  },
  {
   "id": "ov32:000dd0",
   "jp": "わからぬのだ……!?",
   "page": 37,
-  "en": ""
+  "en": "villain...!?"
  },
  {
   "id": "ov32:000de4",
   "jp": "どうして、キミには",
   "page": 39,
-  "en": ""
+  "en": "So how come you don't understand",
+  "text": "So how come you don't understand that...!?"
  },
  {
   "id": "ov32:000df8",
   "jp": "それがわからないの……!?",
   "page": 39,
-  "en": ""
+  "en": "that...!?"
  },
  {
   "id": "ov32:000e14",
   "jp": "ジャンヌは、アタシらの",
   "page": 40,
-  "en": ""
+  "en": "Jeanne understood how we felt, and",
+  "text": "Jeanne understood how we felt, and then she was gone..."
  },
  {
   "id": "ov32:000e2c",
   "jp": "思いを理解して、消えた……",
   "page": 40,
-  "en": ""
+  "en": "then she was gone..."
  },
  {
   "id": "ov32:000e48",
   "jp": "いい年して、そんなことも",
   "page": 41,
-  "en": ""
+  "en": "A man your age, and you can't even",
+  "text": "A man your age, and you can't even understand that...? Idiot."
  },
  {
   "id": "ov32:000e64",
   "jp": "わからないのか……バカが。",
   "page": 41,
-  "en": ""
+  "en": "understand that...? Idiot."
  },
  {
   "id": "ov32:000e80",
@@ -310,7 +322,7 @@
   "page": 43,
   "row": 2,
   "with": "ジャンヌは、私たちの",
-  "en": ""
+  "en": "She did come to understand it..."
  },
  {
   "id": "ov32:000ea0",
@@ -318,7 +330,7 @@
   "page": 48,
   "row": 1,
   "with": "それがわからないんだ……!?",
-  "en": ""
+  "en": "So why is it that you"
  },
  {
   "id": "ov32:000eb4",
@@ -326,19 +338,20 @@
   "page": 49,
   "row": 2,
   "with": "どうして、お前には",
-  "en": ""
+  "en": "can't understand that...!?"
  },
  {
   "id": "ov32:000ed0",
   "jp": "ジャンヌは、リカたちの",
   "page": 50,
-  "en": ""
+  "en": "Jeanne understood how Rika and",
+  "text": "Jeanne understood how Rika and everybody felt...!"
  },
  {
   "id": "ov32:000ee8",
   "jp": "思いをわかってくれたぞ……！",
   "page": 50,
-  "en": ""
+  "en": "everybody felt...!"
  },
  {
   "id": "ov32:000f08",
@@ -346,19 +359,20 @@
   "page": 51,
   "row": 1,
   "with": "それがわからないんだ……!?",
-  "en": ""
+  "en": "So how come you"
  },
  {
   "id": "ov32:000f20",
   "jp": "どうして、あなたには",
   "page": 53,
-  "en": ""
+  "en": "Why is it that you do not understand",
+  "text": "Why is it that you do not understand that...!?"
  },
  {
   "id": "ov32:000f38",
   "jp": "それがわからないんです……!?",
   "page": 53,
-  "en": ""
+  "en": "that...!?"
  },
  {
   "id": "ov32:000f58",
@@ -366,7 +380,7 @@
   "page": 54,
   "row": 1,
   "with": "思いをわかってくれた……",
-  "en": ""
+  "en": "Jeanne saw what was in our hearts."
  },
  {
   "id": "ov32:000f70",
@@ -374,19 +388,20 @@
   "page": 55,
   "row": 2,
   "with": "ジャンヌは、僕たちの",
-  "en": ""
+  "en": "She understood it..."
  },
  {
   "id": "ov32:000f8c",
   "jp": "お前には……",
   "page": 56,
-  "en": ""
+  "en": "And you... Do you not understand",
+  "text": "And you... Do you not understand that...?"
  },
  {
   "id": "ov32:000f9c",
   "jp": "それがわからないのか……？",
   "page": 56,
-  "en": ""
+  "en": "that...?"
  },
  {
   "id": "ov32:000fb8",
@@ -394,7 +409,7 @@
   "page": 58,
   "row": 1,
   "with": "それがわからないの……？",
-  "en": ""
+  "en": "And you..."
  },
  {
   "id": "ov32:000fc8",
@@ -402,7 +417,7 @@
   "page": 59,
   "row": 2,
   "with": "あなたには……",
-  "en": ""
+  "en": "Don't you understand that...?"
  },
  {
   "id": "ov32:000fe4",
@@ -410,7 +425,7 @@
   "page": 60,
   "row": 1,
   "with": "ジャンヌは、星組たちの",
-  "en": ""
+  "en": "The Flower Division reached Jeanne."
  },
  {
   "id": "ov32:000ffc",
@@ -418,7 +433,7 @@
   "page": 61,
   "row": 2,
   "with": "ジャンヌは、花組たちの",
-  "en": ""
+  "en": "The Star Division reached Jeanne."
  },
  {
   "id": "ov32:001014",
@@ -426,19 +441,20 @@
   "page": 74,
   "row": 2,
   "with": "ジャンヌは、あたしたちの",
-  "en": ""
+  "en": "She understood it, and yet..."
  },
  {
   "id": "ov32:001034",
   "jp": "どうして、あなたにはそれが",
   "page": 75,
-  "en": ""
+  "en": "So why is it that you don't",
+  "text": "So why is it that you don't understaaand it...!?"
  },
  {
   "id": "ov32:001050",
   "jp": "わからないんですかぁ……!?",
   "page": 75,
-  "en": ""
+  "en": "understaaand it...!?"
  },
  {
   "id": "ov32:00106c",
@@ -446,7 +462,7 @@
   "page": 77,
   "row": 2,
   "with": "ジャンヌは、あたしたちの",
-  "en": ""
+  "en": "She came to understand it..."
  },
  {
   "id": "ov32:001088",
@@ -454,81 +470,85 @@
   "page": 81,
   "row": 2,
   "with": "あなたには……",
-  "en": ""
+  "en": "Don't you understand that!?"
  },
  {
   "id": "ov32:0010a4",
   "jp": "ジャンヌ……？",
   "page": 82,
   "speaker": "c101",
-  "en": ""
+  "en": "Jeanne...? And what of that",
+  "text": "Jeanne...? And what of that good-for-nothing?"
  },
  {
   "id": "ov32:0010b4",
   "jp": "あの役立たずがどうしたって？",
   "page": 82,
   "speaker": "c101",
-  "en": ""
+  "en": "good-for-nothing?"
  },
  {
   "id": "ov32:0010d4",
   "jp": "なんだと……？",
   "page": 83,
-  "en": ""
+  "en": "What...?"
  },
  {
   "id": "ov32:0010e4",
   "jp": "なんだって……？",
   "page": 83,
-  "en": ""
+  "en": "What did you say...?"
  },
  {
   "id": "ov32:0010f8",
   "jp": "どういう意味だ……!?",
   "page": 83,
-  "en": ""
+  "en": "What do you mean by that...!?"
  },
  {
   "id": "ov32:001110",
   "jp": "ヤツを神に仕立てあげ、ワシの",
   "page": 84,
   "speaker": "c101",
-  "en": ""
+  "en": "I set her up as a god, meaning to move",
+  "text": "I set her up as a god, meaning to move her just as I pleased..."
  },
  {
   "id": "ov32:001130",
   "jp": "思い通りに動かすつもりが……",
   "page": 84,
   "speaker": "c101",
-  "en": ""
+  "en": "her just as I pleased..."
  },
  {
   "id": "ov32:001150",
   "jp": "キサマのざれ言に耳を貸すから",
   "page": 85,
   "speaker": "c101",
-  "en": ""
+  "en": "But she lent an ear to your prattle",
+  "text": "But she lent an ear to your prattle and regained her faith in God."
  },
  {
   "id": "ov32:001170",
   "jp": "神への信心を取り戻しよった。",
   "page": 85,
   "speaker": "c101",
-  "en": ""
+  "en": "and regained her faith in God."
  },
  {
   "id": "ov32:001190",
   "jp": "しょせんヤツは他人の言葉に",
   "page": 86,
   "speaker": "c101",
-  "en": ""
+  "en": "In the end, she only ever does as",
+  "text": "In the end, she only ever does as others tell her. A good-for-nothing!"
  },
  {
   "id": "ov32:0011ac",
   "jp": "したがうだけの、役立たずよ！",
   "page": 86,
   "speaker": "c101",
-  "en": ""
+  "en": "others tell her. A good-for-nothing!"
  },
  {
   "id": "ov32:0011cc",
@@ -536,7 +556,7 @@
   "page": 87,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": ""
+  "en": "How awful... You meant to use Jeanne"
  },
  {
   "id": "ov32:0011ec",
@@ -544,7 +564,7 @@
   "page": 88,
   "row": 2,
   "with": "ひどい……ジャンヌを最初から",
-  "en": ""
+  "en": "right from the very start..."
  },
  {
   "id": "ov32:001204",
@@ -552,7 +572,7 @@
   "page": 89,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": ""
+  "en": "You fiend... You meant to use Jeanne"
  },
  {
   "id": "ov32:001220",
@@ -560,7 +580,7 @@
   "page": 90,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": ""
+  "en": "It can't be... You meant to use Jeanne"
  },
  {
   "id": "ov32:001240",
@@ -568,7 +588,7 @@
   "page": 91,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": ""
+  "en": "Why, you... You meant to use Jeanne"
  },
  {
   "id": "ov32:001260",
@@ -576,7 +596,7 @@
   "page": 92,
   "row": 1,
   "with": "ずっとだましてたんだ……",
-  "en": ""
+  "en": "That's awful... You tricked Jeanne"
  },
  {
   "id": "ov32:00127c",
@@ -584,7 +604,7 @@
   "page": 93,
   "row": 2,
   "with": "ひどい……ジャンヌのこと、",
-  "en": ""
+  "en": "this whole time..."
  },
  {
   "id": "ov32:001298",
@@ -592,7 +612,7 @@
   "page": 96,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": ""
+  "en": "I see... You meant to use Jeanne"
  },
  {
   "id": "ov32:0012b8",
@@ -600,19 +620,20 @@
   "page": 98,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": ""
+  "en": "You cur... You meant to use Jeanne"
  },
  {
   "id": "ov32:0012d4",
   "jp": "お前みたいな悪党……",
   "page": 100,
-  "en": ""
+  "en": "A villain like you... That's a first, even",
+  "text": "A villain like you... That's a first, even for me..."
  },
  {
   "id": "ov32:0012ec",
   "jp": "アタシもはじめてだよ……",
   "page": 100,
-  "en": ""
+  "en": "for me..."
  },
  {
   "id": "ov32:001308",
@@ -620,7 +641,7 @@
   "page": 102,
   "row": 1,
   "with": "最初から利用するつもりで……",
-  "en": ""
+  "en": "This guy... He meant to use Jeanne"
  },
  {
   "id": "ov32:001324",
@@ -628,19 +649,20 @@
   "page": 103,
   "row": 2,
   "with": "こいつ……ジャンヌのこと、",
-  "en": ""
+  "en": "from the very beginning..."
  },
  {
   "id": "ov32:001344",
   "jp": "ずるいぞ……ジャンヌのこと、",
   "page": 105,
-  "en": ""
+  "en": "No fair... You were tricking Jeanne",
+  "text": "No fair... You were tricking Jeanne this whole time!!"
  },
  {
   "id": "ov32:001364",
   "jp": "ずっとだましてたんだなっ!!",
   "page": 105,
-  "en": ""
+  "en": "this whole time!!"
  },
  {
   "id": "ov32:001380",
@@ -648,19 +670,20 @@
   "page": 106,
   "row": 1,
   "with": "最初から利用するつもりで……",
-  "en": ""
+  "en": "How cruel... You meant to use Jeanne"
  },
  {
   "id": "ov32:00139c",
   "jp": "ジャンヌのことを……最初から",
   "page": 107,
-  "en": ""
+  "en": "So you intended to use Jeanne... from",
+  "text": "So you intended to use Jeanne... from the very beginning."
  },
  {
   "id": "ov32:0013bc",
   "jp": "利用するつもりだったのか。",
   "page": 107,
-  "en": ""
+  "en": "the very beginning."
  },
  {
   "id": "ov32:0013d8",
@@ -668,7 +691,7 @@
   "page": 108,
   "row": 1,
   "with": "最初から利用するつもりで……",
-  "en": ""
+  "en": "Surely not... You meant to use Jeanne"
  },
  {
   "id": "ov32:0013f4",
@@ -676,7 +699,7 @@
   "page": 110,
   "row": 2,
   "with": "まさか……ジャンヌを最初から",
-  "en": ""
+  "en": "right from the very start...?"
  },
  {
   "id": "ov32:001414",
@@ -684,7 +707,7 @@
   "page": 113,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": ""
+  "en": "You're vile... You meant to use Jeanne"
  },
  {
   "id": "ov32:001430",
@@ -692,7 +715,7 @@
   "page": 114,
   "row": 1,
   "with": "利用するつもりで……",
-  "en": ""
+  "en": "Horrible... You meant to use Jeanne"
  },
  {
   "id": "ov32:001450",
@@ -700,7 +723,7 @@
   "page": 119,
   "row": 1,
   "with": "貴様だけは、絶対に許さん！",
-  "en": ""
+  "en": "Gilles de Rais..."
  },
  {
   "id": "ov32:001464",
@@ -708,7 +731,7 @@
   "page": 120,
   "row": 2,
   "with": "ジル・ド・レイ……",
-  "en": ""
+  "en": "You are the one man I'll never forgive!"
  },
  {
   "id": "ov32:001480",
@@ -716,6 +739,6 @@
   "page": 122,
   "row": 2,
   "with": "ジル・ド・レイ……",
-  "en": ""
+  "en": "I will never, ever forgive you!"
  }
 ]

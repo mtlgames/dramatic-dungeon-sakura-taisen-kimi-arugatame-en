@@ -4,350 +4,371 @@
   "jp": "んん～、よく寝た。",
   "page": 1,
   "speaker": "c2",
-  "en": ""
+  "en": "Mmm, I slept well. Another beautiful",
+  "text": "Mmm, I slept well. Another beautiful day."
  },
  {
   "id": "ov18:002ef4",
   "jp": "今日もいい天気だ。",
   "page": 1,
   "speaker": "c2",
-  "en": ""
+  "en": "day."
  },
  {
   "id": "ov18:002f08",
   "jp": "…………",
   "page": 2,
   "speaker": "c2",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov18:002f14",
   "jp": "紐育を大混乱におとしいれた",
   "page": 3,
   "speaker": "c2",
-  "en": ""
+  "en": "It hasn't been long since the incident",
+  "text": "It hasn't been long since the incident that threw New York into chaos..."
  },
  {
   "id": "ov18:002f30",
   "jp": "あの事件から日も浅いのに……",
   "page": 3,
   "speaker": "c2",
-  "en": ""
+  "en": "that threw New York into chaos..."
  },
  {
   "id": "ov18:002f50",
   "jp": "もうすっかり、元通りだ……",
   "page": 4,
   "speaker": "c2",
-  "en": ""
+  "en": "But it's all back to normal... This city",
+  "text": "But it's all back to normal... This city really is amazing!"
  },
  {
   "id": "ov18:002f6c",
   "jp": "やっぱりすごいな、この街は！",
   "page": 4,
   "speaker": "c2",
-  "en": ""
+  "en": "really is amazing!"
  },
  {
   "id": "ov18:002f8c",
   "jp": "よしっ……",
   "page": 5,
   "speaker": "c2",
-  "en": ""
+  "en": "All right... I'll do my best, too!",
+  "text": "All right... I'll do my best, too!"
  },
  {
   "id": "ov18:002f98",
   "jp": "ぼくも、がんばるぞ！",
   "page": 5,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:002fb0",
   "jp": "（こんな朝早くに……",
   "page": 6,
   "speaker": "c2",
-  "en": ""
+  "en": "(So early in the morning... Who could it",
+  "text": "(So early in the morning... Who could it be?)"
  },
  {
   "id": "ov18:002fc8",
   "jp": "　誰だろう？）",
   "page": 6,
   "speaker": "c2",
-  "en": ""
+  "en": "be?)"
  },
  {
   "id": "ov18:002fd8",
   "jp": "合言葉は……？",
   "page": 7,
   "speaker": "c21",
-  "en": ""
+  "en": "The password is...? 'Yama'!",
+  "text": "The password is...? 'Yama'!"
  },
  {
   "id": "ov18:002fe8",
   "jp": "山っ！",
   "page": 7,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:002ff0",
   "jp": "ぼ、ぼくが答えるのか……？",
   "page": 8,
   "speaker": "c2",
-  "en": ""
+  "en": "I-I have to answer...? Um, the reply to",
+  "text": "I-I have to answer...? Um, the reply to 'yama', the mountain..."
  },
  {
   "id": "ov18:00300c",
   "jp": "えーと、山と言えば……",
   "page": 8,
   "speaker": "c2",
-  "en": ""
+  "en": "'yama', the mountain..."
  },
  {
   "id": "ov18:00302c",
   "jp": "えーと……川っ！",
   "page": 9,
   "speaker": "c2",
-  "en": ""
+  "en": "Um... Kawa!"
  },
  {
   "id": "ov18:003040",
   "jp": "そう、「山」と言えば「川」！",
   "page": 10,
   "speaker": "c21",
-  "en": ""
+  "en": "Yes! The answer to 'yama', the",
+  "text": "Yes! The answer to 'yama', the mountain, is 'kawa', the river! Bingo!"
  },
  {
   "id": "ov18:003060",
   "jp": "大当たり～！",
   "page": 10,
   "speaker": "c21",
-  "en": ""
+  "en": "mountain, is 'kawa', the river! Bingo!"
  },
  {
   "id": "ov18:003070",
   "jp": "さすがは新次郎、",
   "page": 11,
   "speaker": "c21",
-  "en": ""
+  "en": "That's our Shinjiro, a true samurai of",
+  "text": "That's our Shinjiro, a true samurai of Japan!"
  },
  {
   "id": "ov18:003084",
   "jp": "ニッポンのサムライだね！",
   "page": 11,
   "speaker": "c21",
-  "en": ""
+  "en": "Japan!"
  },
  {
   "id": "ov18:0030a0",
   "jp": "ハハハ……ありがとう。",
   "page": 12,
   "speaker": "c2",
-  "en": ""
+  "en": "Hahaha... Thanks."
  },
  {
   "id": "ov18:0030c0",
   "jp": "えーと……加山っ！",
   "page": 13,
   "speaker": "c2",
-  "en": ""
+  "en": "Um... Kayama!"
  },
  {
   "id": "ov18:0030d4",
   "jp": "いよう、新次郎！",
   "page": 14,
   "speaker": "c27",
-  "en": ""
+  "en": "Hey there, Shinjiro! Did you call for",
+  "text": "Hey there, Shinjiro! Did you call for me?"
  },
  {
   "id": "ov18:0030e8",
   "jp": "この俺を呼んだかい？",
   "page": 14,
   "speaker": "c27",
-  "en": ""
+  "en": "me?"
  },
  {
   "id": "ov18:003100",
   "jp": "俺はしあわせだなぁ……",
   "page": 15,
   "speaker": "c27",
-  "en": ""
+  "en": "Ahh, I'm a happy man... To think that",
+  "text": "Ahh, I'm a happy man... To think that you'd call my name..."
  },
  {
   "id": "ov18:003118",
   "jp": "お前に呼ばれるなんて……",
   "page": 15,
   "speaker": "c27",
-  "en": ""
+  "en": "you'd call my name..."
  },
  {
   "id": "ov18:003134",
   "jp": "呼び捨てだったけど……",
   "page": 16,
   "speaker": "c27",
-  "en": ""
+  "en": "You did leave off the '-san', though..."
  },
  {
   "id": "ov18:00314c",
   "jp": "わひゃあっ、加山さん!?",
   "page": 17,
   "speaker": "c2",
-  "en": ""
+  "en": "Eeep! Kayama-san!? Wh-Where did you",
+  "text": "Eeep! Kayama-san!? Wh-Where did you get in!?"
  },
  {
   "id": "ov18:003164",
   "jp": "ど、どこから入ったんですか!?",
   "page": 17,
   "speaker": "c2",
-  "en": ""
+  "en": "get in!?"
  },
  {
   "id": "ov18:003184",
   "jp": "なぁに、ただの通りすがりさ。",
   "page": 18,
   "speaker": "c27",
-  "en": ""
+  "en": "Oh, I'm just passing through. See you",
+  "text": "Oh, I'm just passing through. See you again, Shinjiro!"
  },
  {
   "id": "ov18:0031a4",
   "jp": "シーユーアゲイン、新次郎～！",
   "page": 18,
   "speaker": "c27",
-  "en": ""
+  "en": "again, Shinjiro!"
  },
  {
   "id": "ov18:0031c4",
   "jp": "な、なにしに来たんだろう、",
   "page": 19,
   "speaker": "c2",
-  "en": ""
+  "en": "Wh-What did he come here for, I",
+  "text": "Wh-What did he come here for, I wonder? Kayama-san..."
  },
  {
   "id": "ov18:0031e0",
   "jp": "加山さん……",
   "page": 19,
   "speaker": "c2",
-  "en": ""
+  "en": "wonder? Kayama-san..."
  },
  {
   "id": "ov18:0031f0",
   "jp": "あっ、忘れるところだった……",
   "page": 20,
   "speaker": "c21",
-  "en": ""
+  "en": "Oh, I almost forgot... The answer to",
+  "text": "Oh, I almost forgot... The answer to 'yama' is 'kawa', the river."
  },
  {
   "id": "ov18:003210",
   "jp": "「山」と言えば「川」だよ。",
   "page": 20,
   "speaker": "c21",
-  "en": ""
+  "en": "'yama' is 'kawa', the river."
  },
  {
   "id": "ov18:00322c",
   "jp": "サムライの常識だから、",
   "page": 21,
   "speaker": "c21",
-  "en": ""
+  "en": "Every samurai knows that one, so",
+  "text": "Every samurai knows that one, so don't forget it, okay?"
  },
  {
   "id": "ov18:003244",
   "jp": "覚えておいてね。",
   "page": 21,
   "speaker": "c21",
-  "en": ""
+  "en": "don't forget it, okay?"
  },
  {
   "id": "ov18:003258",
   "jp": "め、めんぼくない……",
   "page": 22,
   "speaker": "c2",
-  "en": ""
+  "en": "I-I am ashamed of myself..."
  },
  {
   "id": "ov18:00327c",
   "jp": "えーと……風林火山！",
   "page": 23,
   "speaker": "c2",
-  "en": ""
+  "en": "Um... Furinkazan!"
  },
  {
   "id": "ov18:003294",
   "jp": "そちは、もしや信玄殿……!?",
   "page": 24,
   "speaker": "c21",
-  "en": ""
+  "en": "Art thou perchance Lord Shingen...!?",
+  "text": "Art thou perchance Lord Shingen...!? Come, come, pray enter."
  },
  {
   "id": "ov18:0032b0",
   "jp": "ささ、どうぞ入られよ。",
   "page": 24,
   "speaker": "c21",
-  "en": ""
+  "en": "Come, come, pray enter."
  },
  {
   "id": "ov18:0032c8",
   "jp": "いや、入ってるのは",
   "page": 25,
   "speaker": "c2",
-  "en": ""
+  "en": "Um, I'm the one who's already inside,",
+  "text": "Um, I'm the one who's already inside, though..."
  },
  {
   "id": "ov18:0032dc",
   "jp": "ぼくのほうなんだけど……",
   "page": 25,
   "speaker": "c2",
-  "en": ""
+  "en": "though..."
  },
  {
   "id": "ov18:0032f8",
   "jp": "あ……あれ？",
   "page": 26,
   "speaker": "c21",
-  "en": ""
+  "en": "H-Huh? You're right... How come?",
+  "text": "H-Huh? You're right... How come?"
  },
  {
   "id": "ov18:003308",
   "jp": "たしかに……なんで？",
   "page": 26,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003328",
   "jp": "えーと……山！",
   "page": 27,
   "speaker": "c2",
-  "en": ""
+  "en": "Um... Yama!"
  },
  {
   "id": "ov18:003338",
   "jp": "山と言えば、山……って、",
   "page": 28,
   "speaker": "c21",
-  "en": ""
+  "en": "'Yama' and... 'yama'? That's the same",
+  "text": "'Yama' and... 'yama'? That's the same word!!"
  },
  {
   "id": "ov18:003354",
   "jp": "そのまんまじゃないか!!",
   "page": 28,
   "speaker": "c21",
-  "en": ""
+  "en": "word!!"
  },
  {
   "id": "ov18:00336c",
   "jp": "もう、「山」と言えば「川」！",
   "page": 29,
   "speaker": "c21",
-  "en": ""
+  "en": "C'mon, the answer to 'yama' is 'kawa',",
+  "text": "C'mon, the answer to 'yama' is 'kawa', the river! Every samurai knows that!"
  },
  {
   "id": "ov18:00338c",
   "jp": "サムライの常識でしょ！",
   "page": 29,
   "speaker": "c21",
-  "en": ""
+  "en": "the river! Every samurai knows that!"
  },
  {
   "id": "ov18:0033a8",
@@ -356,7 +377,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "しんじろう……？",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "ov18:0033b4",
@@ -365,1063 +386,1129 @@
   "speaker": "c2",
   "row": 2,
   "with": "えーと……",
-  "en": ""
+  "en": "Shinjiro...?"
  },
  {
   "id": "ov18:0033cc",
   "jp": "合言葉がわからぬとは……",
   "page": 34,
   "speaker": "c21",
-  "en": ""
+  "en": "Thou knowest not the password...",
+  "text": "Thou knowest not the password... Could it be an enemy raid...!?"
  },
  {
   "id": "ov18:0033e8",
   "jp": "もしや、敵襲……!?",
   "page": 34,
   "speaker": "c21",
-  "en": ""
+  "en": "Could it be an enemy raid...!?"
  },
  {
   "id": "ov18:0033fc",
   "jp": "待っておれ、新次郎どの！",
   "page": 35,
   "speaker": "c21",
-  "en": ""
+  "en": "Hold fast, Lord Shinjiro!"
  },
  {
   "id": "ov18:003024",
   "jp": "川！",
-  "en": ""
+  "en": "KAWA!"
  },
  {
   "id": "ov18:0030b8",
   "jp": "加山！",
-  "en": ""
+  "en": "KAYAMA!"
  },
  {
   "id": "ov18:003270",
   "jp": "風林火山！",
-  "en": ""
+  "en": "FURINKAZAN!"
  },
  {
   "id": "ov18:003320",
   "jp": "山！",
-  "en": ""
+  "en": "YAMA!"
  },
  {
   "id": "ov18:003418",
   "jp": "こんなドアなどぶち破って……",
   "page": 35,
   "speaker": "c21",
-  "en": ""
+  "en": "I shall smash down this door..."
  },
  {
   "id": "ov18:003438",
   "jp": "ま、待ってよジェミニ！",
   "page": 36,
   "speaker": "c2",
-  "en": ""
+  "en": "W-Wait, Gemini! I just don't know the",
+  "text": "W-Wait, Gemini! I just don't know the password, that's all!"
  },
  {
   "id": "ov18:003450",
   "jp": "合言葉が分からないだけだよ！",
   "page": 36,
   "speaker": "c2",
-  "en": ""
+  "en": "password, that's all!"
  },
  {
   "id": "ov18:003470",
   "jp": "ところで、ジェミニ……",
   "page": 39,
   "speaker": "c2",
-  "en": ""
+  "en": "So, Gemini... What brings you here so",
+  "text": "So, Gemini... What brings you here so early in the morning?"
  },
  {
   "id": "ov18:003488",
   "jp": "朝早くから、どうしたの？",
   "page": 39,
   "speaker": "c2",
-  "en": ""
+  "en": "early in the morning?"
  },
  {
   "id": "ov18:0034a4",
   "jp": "あっ、そうだった！",
   "page": 40,
   "speaker": "c21",
-  "en": ""
+  "en": "Oh, that's right!"
  },
  {
   "id": "ov18:0034b8",
   "jp": "ねえ、新次郎！",
   "page": 41,
   "speaker": "c21",
-  "en": ""
+  "en": "Hey, Shinjiro! Did you eat breakfast",
+  "text": "Hey, Shinjiro! Did you eat breakfast already!?"
  },
  {
   "id": "ov18:0034c8",
   "jp": "もう朝ゴハン食べちゃった!?",
   "page": 41,
   "speaker": "c21",
-  "en": ""
+  "en": "already!?"
  },
  {
   "id": "ov18:0034e4",
   "jp": "え？",
   "page": 42,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh? No, not yet...",
+  "text": "Huh? No, not yet..."
  },
  {
   "id": "ov18:0034ec",
   "jp": "いや、まだだけど……",
   "page": 42,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003504",
   "jp": "ホント!?　やった！",
   "page": 43,
   "speaker": "c21",
-  "en": ""
+  "en": "Really!? Yay! Okay, ready, set...",
+  "text": "Really!? Yay! Okay, ready, set..."
  },
  {
   "id": "ov18:003518",
   "jp": "それじゃ、せーの……",
   "page": 43,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003530",
   "jp": "じゃーん！",
   "page": 44,
   "speaker": "c21",
-  "en": ""
+  "en": "Ta-da! Well? Doesn't it look yummy?",
+  "text": "Ta-da! Well? Doesn't it look yummy?"
  },
  {
   "id": "ov18:00353c",
   "jp": "どう？　おいしそうでしょ？",
   "page": 44,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003558",
   "jp": "実は、ちょーっと",
   "page": 45,
   "speaker": "c21",
-  "en": ""
+  "en": "Y'know, I kinda made a teeny bit too",
+  "text": "Y'know, I kinda made a teeny bit too much breakfast..."
  },
  {
   "id": "ov18:00356c",
   "jp": "朝ゴハン作りすぎちゃって……",
   "page": 45,
   "speaker": "c21",
-  "en": ""
+  "en": "much breakfast..."
  },
  {
   "id": "ov18:00358c",
   "jp": "新次郎、よかったら",
   "page": 46,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro, if you like, would you eat it",
+  "text": "Shinjiro, if you like, would you eat it with me?"
  },
  {
   "id": "ov18:0035a0",
   "jp": "一緒に食べてくれない？",
   "page": 46,
   "speaker": "c21",
-  "en": ""
+  "en": "with me?"
  },
  {
   "id": "ov18:0035b8",
   "jp": "うん、いただくよ。",
   "page": 47,
   "speaker": "c2",
-  "en": ""
+  "en": "Sure, thank you. I was starving.",
+  "text": "Sure, thank you. I was starving."
  },
  {
   "id": "ov18:003600",
   "jp": "おなかペコペコだったんだよ。",
   "page": 47,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003620",
   "jp": "やった！",
   "page": 48,
   "speaker": "c21",
-  "en": ""
+  "en": "Yay! Okay then, dig right in!",
+  "text": "Yay! Okay then, dig right in!"
  },
  {
   "id": "ov18:00362c",
   "jp": "それじゃ、さっそくどうぞ！",
   "page": 48,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:0035cc",
   "jp": "ごめん、お腹すいてないよ。",
   "page": 49,
   "speaker": "c2",
-  "en": ""
+  "en": "Sorry, I'm not hungry. I just don't",
+  "text": "Sorry, I'm not hungry. I just don't have any appetite..."
  },
  {
   "id": "ov18:003648",
   "jp": "なんだか食欲なくて……",
   "page": 49,
   "speaker": "c2",
-  "en": ""
+  "en": "have any appetite..."
  },
  {
   "id": "ov18:003660",
   "jp": "もう、だらしないなぁ。",
   "page": 50,
   "speaker": "c21",
-  "en": ""
+  "en": "Jeez, what a wimp. You'll feel better",
+  "text": "Jeez, what a wimp. You'll feel better once you eat!"
  },
  {
   "id": "ov18:003678",
   "jp": "食べれば元気になるよ！",
   "page": 50,
   "speaker": "c21",
-  "en": ""
+  "en": "once you eat!"
  },
  {
   "id": "ov18:003690",
   "jp": "わ、わかったよ……",
   "page": 51,
   "speaker": "c2",
-  "en": ""
+  "en": "A-All right..."
  },
  {
   "id": "ov18:0035e8",
   "jp": "……朝からステーキ？",
   "page": 52,
   "speaker": "c2",
-  "en": ""
+  "en": "...Steak for breakfast?"
  },
  {
   "id": "ov18:0036a4",
   "jp": "うん、朝からステーキ。",
   "page": 53,
   "speaker": "c21",
-  "en": ""
+  "en": "Yep, steak for breakfast. Why...?",
+  "text": "Yep, steak for breakfast. Why...?"
  },
  {
   "id": "ov18:0036bc",
   "jp": "どうして……？",
   "page": 53,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:0036cc",
   "jp": "い、いや……",
   "page": 54,
   "speaker": "c2",
-  "en": ""
+  "en": "N-Nothing... I just thought, wow...",
+  "text": "N-Nothing... I just thought, wow..."
  },
  {
   "id": "ov18:0036dc",
   "jp": "すごいなって思って……",
   "page": 54,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:0036f4",
   "jp": "そう……？",
   "page": 55,
   "speaker": "c21",
-  "en": ""
+  "en": "Really...? Heehee... You're making me",
+  "text": "Really...? Heehee... You're making me blush."
  },
  {
   "id": "ov18:003700",
   "jp": "えへへ……ほめられちゃった。",
   "page": 55,
   "speaker": "c21",
-  "en": ""
+  "en": "blush."
  },
  {
   "id": "ov18:003720",
   "jp": "あれ……どうしたの？",
   "page": 57,
   "speaker": "c21",
-  "en": ""
+  "en": "Huh...? What's wrong? Are you still",
+  "text": "Huh...? What's wrong? Are you still sleepy?"
  },
  {
   "id": "ov18:003738",
   "jp": "まだ眠いの？",
   "page": 57,
   "speaker": "c21",
-  "en": ""
+  "en": "sleepy?"
  },
  {
   "id": "ov18:003748",
   "jp": "さあさあ、ステーキ食べて",
   "page": 58,
   "speaker": "c21",
-  "en": ""
+  "en": "Come on, come on, eat some steak and",
+  "text": "Come on, come on, eat some steak and cheer up!"
  },
  {
   "id": "ov18:003764",
   "jp": "元気を出そうよ！",
   "page": 58,
   "speaker": "c21",
-  "en": ""
+  "en": "cheer up!"
  },
  {
   "id": "ov18:003778",
   "jp": "うーん、いいにおいだ。",
   "page": 59,
   "speaker": "c2",
-  "en": ""
+  "en": "Mmm, it smells good. Well then, if you",
+  "text": "Mmm, it smells good. Well then, if you don't mind..."
  },
  {
   "id": "ov18:003790",
   "jp": "それじゃ、遠慮なく……",
   "page": 59,
   "speaker": "c2",
-  "en": ""
+  "en": "don't mind..."
  },
  {
   "id": "ov18:0037a8",
   "jp": "いっただきまー……",
   "page": 60,
   "speaker": "c2",
-  "en": ""
+  "en": "Thank you for the fo--"
  },
  {
   "id": "ov18:0037bc",
   "jp": "あいたたた……",
   "page": 61,
   "speaker": "c21",
-  "en": ""
+  "en": "Ow, ow, ow..."
  },
  {
   "id": "ov18:0037cc",
   "jp": "う……ん……",
   "page": 62,
   "speaker": "c2",
-  "en": ""
+  "en": "Ngh... Gemini, are you all right?",
+  "text": "Ngh... Gemini, are you all right?"
  },
  {
   "id": "ov18:0037dc",
   "jp": "ジェミニ、大丈夫？",
   "page": 62,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:0037f0",
   "jp": "うん、平気……",
   "page": 63,
   "speaker": "c21",
-  "en": ""
+  "en": "Yeah, I'm fine... That was a big",
+  "text": "Yeah, I'm fine... That was a big earthquake, huh?"
  },
  {
   "id": "ov18:003800",
   "jp": "今の地震、大きかったね。",
   "page": 63,
   "speaker": "c21",
-  "en": ""
+  "en": "earthquake, huh?"
  },
  {
   "id": "ov18:00381c",
   "jp": "部屋は何ともなさそうだけど",
   "page": 64,
   "speaker": "c2",
-  "en": ""
+  "en": "The room looks all right, but I wonder",
+  "text": "The room looks all right, but I wonder how it is outside..."
  },
  {
   "id": "ov18:003838",
   "jp": "外は大丈夫かな……",
   "page": 64,
   "speaker": "c2",
-  "en": ""
+  "en": "how it is outside..."
  },
  {
   "id": "ov18:00384c",
   "jp": "行こう、新次郎！",
   "page": 65,
   "speaker": "c21",
-  "en": ""
+  "en": "Let's go, Shinjiro!"
  },
  {
   "id": "ov18:003860",
   "jp": "うわっ……!?",
   "page": 66,
   "speaker": "c2",
-  "en": ""
+  "en": "Whoa...!?"
  },
  {
   "id": "ov18:003870",
   "jp": "どうしたの、新次郎？",
   "page": 67,
   "speaker": "c21",
-  "en": ""
+  "en": "What's wrong, Shinjiro?"
  },
  {
   "id": "ov18:003888",
   "jp": "いつものビレッジと……",
   "page": 68,
   "speaker": "c2",
-  "en": ""
+  "en": "This isn't... the Village we know...",
+  "text": "This isn't... the Village we know..."
  },
  {
   "id": "ov18:0038a0",
   "jp": "ちがう……",
   "page": 68,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:0038ac",
   "jp": "そう言われてみれば……",
   "page": 69,
   "speaker": "c21",
-  "en": ""
+  "en": "Now that you mention it... Oh!",
+  "text": "Now that you mention it... Oh!"
  },
  {
   "id": "ov18:0038c4",
   "jp": "あっ！",
   "page": 69,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:0038cc",
   "jp": "ボクのアパートが、新次郎の",
   "page": 70,
   "speaker": "c21",
-  "en": ""
+  "en": "My apartment is right next to your",
+  "text": "My apartment is right next to your apartment, Shinjiro!"
  },
  {
   "id": "ov18:0038e8",
   "jp": "アパートのとなりにあるよ！",
   "page": 70,
   "speaker": "c21",
-  "en": ""
+  "en": "apartment, Shinjiro!"
  },
  {
   "id": "ov18:003904",
   "jp": "ほ、本当だ……！",
   "page": 71,
   "speaker": "c2",
-  "en": ""
+  "en": "Y-You're right...! What's going on",
+  "text": "Y-You're right...! What's going on here...!?"
  },
  {
   "id": "ov18:003918",
   "jp": "どうなってるんだ……!?",
   "page": 71,
   "speaker": "c2",
-  "en": ""
+  "en": "here...!?"
  },
  {
   "id": "ov18:003930",
   "jp": "これじゃボクたち……",
   "page": 72,
   "speaker": "c21",
-  "en": ""
+  "en": "So that makes us... next-door",
+  "text": "So that makes us... next-door neighbors!"
  },
  {
   "id": "ov18:003948",
   "jp": "おとなりさんだよ！",
   "page": 72,
   "speaker": "c21",
-  "en": ""
+  "en": "neighbors!"
  },
  {
   "id": "ov18:00395c",
   "jp": "いや、",
   "page": 73,
   "speaker": "c2",
-  "en": ""
+  "en": "Um, I don't think that's the issue",
+  "text": "Um, I don't think that's the issue here..."
  },
  {
   "id": "ov18:003964",
   "jp": "そういう問題じゃなくて……",
   "page": 73,
   "speaker": "c2",
-  "en": ""
+  "en": "here..."
  },
  {
   "id": "ov18:003980",
   "jp": "……ん？",
   "page": 74,
   "speaker": "c2",
-  "en": ""
+  "en": "...Hm? A call on the Cameratron.",
+  "text": "...Hm? A call on the Cameratron."
  },
  {
   "id": "ov18:00398c",
   "jp": "キャメラトロンに通信だ。",
   "page": 74,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:0039a8",
   "jp": "……大河くん、聞こえる？",
   "page": 75,
   "speaker": "c26",
-  "en": ""
+  "en": "...Taiga-kun, can you hear me? It",
+  "text": "...Taiga-kun, can you hear me? It seems you're all right."
  },
  {
   "id": "ov18:0039c4",
   "jp": "無事だったみたいね。",
   "page": 75,
   "speaker": "c26",
-  "en": ""
+  "en": "seems you're all right."
  },
  {
   "id": "ov18:0039dc",
   "jp": "ラチェットさん！",
   "page": 76,
   "speaker": "c2",
-  "en": ""
+  "en": "Ratchet-san! Yes, and Gemini is safe,",
+  "text": "Ratchet-san! Yes, and Gemini is safe, too."
  },
  {
   "id": "ov18:0039f0",
   "jp": "はい、ジェミニも無事です。",
   "page": 76,
   "speaker": "c2",
-  "en": ""
+  "en": "too."
  },
  {
   "id": "ov18:003a0c",
   "jp": "そう、よかったわ。",
   "page": 77,
   "speaker": "c26",
-  "en": ""
+  "en": "I see, that's good. Could you come to",
+  "text": "I see, that's good. Could you come to the Theater right away?"
  },
  {
   "id": "ov18:003a20",
   "jp": "すぐにシアターに来てくれる？",
   "page": 77,
   "speaker": "c26",
-  "en": ""
+  "en": "the Theater right away?"
  },
  {
   "id": "ov18:003a40",
   "jp": "道路がメチャクチャだから、",
   "page": 78,
   "speaker": "c11",
-  "en": ""
+  "en": "The roads are a mess, so I think it will",
+  "text": "The roads are a mess, so I think it will be faster to go underground."
  },
  {
   "id": "ov18:003a5c",
   "jp": "地下を通ると早いと思うわ。",
   "page": 78,
   "speaker": "c11",
-  "en": ""
+  "en": "be faster to go underground."
  },
  {
   "id": "ov18:003a78",
   "jp": "新次郎、このマンホールから",
   "page": 79,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro, we can get underground",
+  "text": "Shinjiro, we can get underground through this manhole!"
  },
  {
   "id": "ov18:003a94",
   "jp": "地下に降りられるよ！",
   "page": 79,
   "speaker": "c21",
-  "en": ""
+  "en": "through this manhole!"
  },
  {
   "id": "ov18:003aac",
   "jp": "よし……",
   "page": 80,
   "speaker": "c2",
-  "en": ""
+  "en": "All right... Let's go, Gemini!",
+  "text": "All right... Let's go, Gemini!"
  },
  {
   "id": "ov18:003ab8",
   "jp": "行こう、ジェミニ！",
   "page": 80,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003acc",
   "jp": "うわぁ……紐育の地下って、",
   "page": 81,
   "speaker": "c21",
-  "en": ""
+  "en": "Wow... So this is what it's like",
+  "text": "Wow... So this is what it's like underneath New York."
  },
  {
   "id": "ov18:003ae8",
   "jp": "こんなふうになってたんだ。",
   "page": 81,
   "speaker": "c21",
-  "en": ""
+  "en": "underneath New York."
  },
  {
   "id": "ov18:003b04",
   "jp": "こんな所で迷ったりしたら……",
   "page": 82,
   "speaker": "c21",
-  "en": ""
+  "en": "If we got lost in a place like this..."
  },
  {
   "id": "ov18:003b24",
   "jp": "大丈夫かい、ジェミニ？",
   "page": 83,
   "speaker": "c21",
-  "en": ""
+  "en": "\"Are you all right, Gemini? Come on,",
+  "text": "\"Are you all right, Gemini? Come on, hold on!\""
  },
  {
   "id": "ov18:003b3c",
   "jp": "さあ、しっかりするんだ！",
   "page": 83,
   "speaker": "c21",
-  "en": ""
+  "en": "hold on!\""
  },
  {
   "id": "ov18:003b58",
   "jp": "足が……もうダメよ……",
   "page": 84,
   "speaker": "c21",
-  "en": ""
+  "en": "\"My legs... I can't go on... Shinjiro,",
+  "text": "\"My legs... I can't go on... Shinjiro, leave me here...\""
  },
  {
   "id": "ov18:003b70",
   "jp": "新次郎、私を置いて行って……",
   "page": 84,
   "speaker": "c21",
-  "en": ""
+  "en": "leave me here...\""
  },
  {
   "id": "ov18:003b90",
   "jp": "バカを言うな、ジェミニ！",
   "page": 85,
   "speaker": "c21",
-  "en": ""
+  "en": "\"Don't be a fool, Gemini! As if I could",
+  "text": "\"Don't be a fool, Gemini! As if I could ever do such a thing!\""
  },
  {
   "id": "ov18:003bac",
   "jp": "そんなこと、できるもんか！",
   "page": 85,
   "speaker": "c21",
-  "en": ""
+  "en": "ever do such a thing!\""
  },
  {
   "id": "ov18:003bc8",
   "jp": "きゃーっ！",
   "page": 86,
   "speaker": "c21",
-  "en": ""
+  "en": "Eeeek! Just kidding, just kidding!!",
+  "text": "Eeeek! Just kidding, just kidding!!"
  },
  {
   "id": "ov18:003bd4",
   "jp": "なんちて、なんちてーっ!!",
   "page": 86,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003bf0",
   "jp": "ジェミニ、また妄想してる……",
   "page": 87,
   "speaker": "c2",
-  "en": ""
+  "en": "Gemini's daydreaming again... Hurry up,",
+  "text": "Gemini's daydreaming again... Hurry up, or I'll leave you behind."
  },
  {
   "id": "ov18:003c10",
   "jp": "はやく来ないと置いて行くよ。",
   "page": 87,
   "speaker": "c2",
-  "en": ""
+  "en": "or I'll leave you behind."
  },
  {
   "id": "ov18:003c30",
   "jp": "あっ……またやっちゃった。",
   "page": 88,
   "speaker": "c21",
-  "en": ""
+  "en": "Oh... I did it again. Wait for me,",
+  "text": "Oh... I did it again. Wait for me, Shinjirooo!"
  },
  {
   "id": "ov18:003c4c",
   "jp": "待ってよ、新次郎ーっ！",
   "page": 88,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjirooo!"
  },
  {
   "id": "ov18:003c64",
   "jp": "わひゃあっ……!?",
   "page": 89,
   "speaker": "c2",
-  "en": ""
+  "en": "Eeep...!? A-Another earthquake...!?",
+  "text": "Eeep...!? A-Another earthquake...!?"
  },
  {
   "id": "ov18:003c78",
   "jp": "ま、また地震……!?",
   "page": 89,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003c8c",
   "jp": "あぶない、新次郎!!",
   "page": 90,
   "speaker": "c21",
-  "en": ""
+  "en": "Look out, Shinjiro!! Get down...!!",
+  "text": "Look out, Shinjiro!! Get down...!!"
  },
  {
   "id": "ov18:003ca0",
   "jp": "ふせてっ……!!",
   "page": 90,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003cb0",
   "jp": "いてて……",
   "page": 91,
   "speaker": "c2",
-  "en": ""
+  "en": "Ow, ow... Gemini, are you all right?",
+  "text": "Ow, ow... Gemini, are you all right?"
  },
  {
   "id": "ov18:003cbc",
   "jp": "ジェミニ、大丈夫だった？",
   "page": 91,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003cd8",
   "jp": "う、うん……",
   "page": 92,
   "speaker": "c21",
-  "en": ""
+  "en": "Y-Yeah... I'm fine, but...",
+  "text": "Y-Yeah... I'm fine, but..."
  },
  {
   "id": "ov18:003ce8",
   "jp": "ボクは大丈夫だけど……",
   "page": 92,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003d00",
   "jp": "わひゃっ……!?",
   "page": 93,
   "speaker": "c2",
-  "en": ""
+  "en": "Eeep...!? Wh-What was that machine...?",
+  "text": "Eeep...!? Wh-What was that machine...?"
  },
  {
   "id": "ov18:003d10",
   "jp": "い、いまのメカは……？",
   "page": 93,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003d28",
   "jp": "いや、それより",
   "page": 94,
   "speaker": "c2",
-  "en": ""
+  "en": "No, more importantly, what on earth",
+  "text": "No, more importantly, what on earth are these items...!?"
  },
  {
   "id": "ov18:003d38",
   "jp": "このアイテムはいったい……!?",
   "page": 94,
   "speaker": "c2",
-  "en": ""
+  "en": "are these items...!?"
  },
  {
   "id": "ov18:003d58",
   "jp": "いまのメカが運んできてくれた",
   "page": 95,
   "speaker": "c21",
-  "en": ""
+  "en": "Looks like that machine brought them",
+  "text": "Looks like that machine brought them for us... and then blew itself up."
  },
  {
   "id": "ov18:003d78",
   "jp": "みたいだね……自爆したけど。",
   "page": 95,
   "speaker": "c21",
-  "en": ""
+  "en": "for us... and then blew itself up."
  },
  {
   "id": "ov18:003d98",
   "jp": "ねえ新次郎、せっかくだから",
   "page": 96,
   "speaker": "c21",
-  "en": ""
+  "en": "Hey, Shinjiro, since they're here, let's",
+  "text": "Hey, Shinjiro, since they're here, let's take them!"
  },
  {
   "id": "ov18:003db4",
   "jp": "もらっておこうよ！",
   "page": 96,
   "speaker": "c21",
-  "en": ""
+  "en": "take them!"
  },
  {
   "id": "ov18:003dc8",
   "jp": "う……うん。",
   "page": 97,
   "speaker": "c2",
-  "en": ""
+  "en": "Y-Yeah... Good idea.",
+  "text": "Y-Yeah... Good idea."
  },
  {
   "id": "ov18:003dd8",
   "jp": "そうだね。",
   "page": 97,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003de4",
   "jp": "ジェミニ？",
   "page": 98,
   "speaker": "c2",
-  "en": ""
+  "en": "Gemini?"
  },
  {
   "id": "ov18:003df0",
   "jp": "えへへ……",
   "page": 99,
   "speaker": "c21",
-  "en": ""
+  "en": "Heehee..."
  },
  {
   "id": "ov18:003dfc",
   "jp": "朝ゴハン、食べそこねたから",
   "page": 100,
   "speaker": "c21",
-  "en": ""
+  "en": "I never got to eat breakfast, so now",
+  "text": "I never got to eat breakfast, so now I'm hungry."
  },
  {
   "id": "ov18:003e18",
   "jp": "おなかすいちゃった。",
   "page": 100,
   "speaker": "c21",
-  "en": ""
+  "en": "I'm hungry."
  },
  {
   "id": "ov18:003e30",
   "jp": "新次郎……",
   "page": 101,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro... Do you have anything to",
+  "text": "Shinjiro... Do you have anything to eat?"
  },
  {
   "id": "ov18:003e3c",
   "jp": "何か食べるもの、持ってない？",
   "page": 101,
   "speaker": "c21",
-  "en": ""
+  "en": "eat?"
  },
  {
   "id": "ov18:003e5c",
   "jp": "え!?",
   "page": 102,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh!? L-Let me think...",
+  "text": "Huh!? L-Let me think..."
  },
  {
   "id": "ov18:003e64",
   "jp": "ど、どうだったかなぁ……",
   "page": 102,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003e80",
   "jp": "ゴハン、ゴハン！",
   "page": 103,
   "speaker": "c23",
-  "en": ""
+  "en": "Food, food!"
  },
  {
   "id": "ov18:003e94",
   "jp": "あれ……",
   "page": 104,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "ov18:003ea0",
   "jp": "この声って……",
   "page": 105,
   "speaker": "c21",
-  "en": ""
+  "en": "That voice..."
  },
  {
   "id": "ov18:003eb0",
   "jp": "いししししーっ！",
   "page": 106,
   "speaker": "c23",
-  "en": ""
+  "en": "Heeheehee! Rika found lots of food!",
+  "text": "Heeheehee! Rika found lots of food!"
  },
  {
   "id": "ov18:003ec4",
   "jp": "ゴハン、いっぱい見つけたぞ！",
   "page": 106,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003ee4",
   "jp": "おっ!!",
   "page": 107,
   "speaker": "c23",
-  "en": ""
+  "en": "Oh!! Rika found Shinjiro and Gemini!",
+  "text": "Oh!! Rika found Shinjiro and Gemini!"
  },
  {
   "id": "ov18:003eec",
   "jp": "しんじろーとジェミニ、発見！",
   "page": 107,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:003f0c",
   "jp": "やっぱり、リカだった。",
   "page": 108,
   "speaker": "c2",
-  "en": ""
+  "en": "I knew it was you, Rika. In a place like",
+  "text": "I knew it was you, Rika. In a place like this..."
  },
  {
   "id": "ov18:003f24",
   "jp": "こんなところで……",
   "page": 108,
   "speaker": "c2",
-  "en": ""
+  "en": "this..."
  },
  {
   "id": "ov18:003f78",
   "jp": "こんなところで、何してるの？",
   "page": 109,
   "speaker": "c2",
-  "en": ""
+  "en": "What are you doing in a place like",
+  "text": "What are you doing in a place like this? You said something about food."
  },
  {
   "id": "ov18:003f98",
   "jp": "ゴハンがどうとか言ってたね。",
   "page": 109,
   "speaker": "c2",
-  "en": ""
+  "en": "this? You said something about food."
  },
  {
   "id": "ov18:003fb8",
   "jp": "リカ、朝ゴハン探してた！",
   "page": 110,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika was looking for breakfast! Rika",
+  "text": "Rika was looking for breakfast! Rika found lots!"
  },
  {
   "id": "ov18:003fd4",
   "jp": "いっぱい見つかったぞ！",
   "page": 110,
   "speaker": "c23",
-  "en": ""
+  "en": "found lots!"
  },
  {
   "id": "ov18:003fec",
   "jp": "ホント……!?",
   "page": 111,
   "speaker": "c21",
-  "en": ""
+  "en": "Really...!? Sh-Share some with me!!",
+  "text": "Really...!? Sh-Share some with me!!"
  },
  {
   "id": "ov18:003ffc",
   "jp": "ぼ、ボクにも分けてっ!!",
   "page": 111,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004014",
   "jp": "こんなところで",
   "page": 112,
   "speaker": "c2",
-  "en": ""
+  "en": "It's dangerous to play around in a",
+  "text": "It's dangerous to play around in a place like this!!"
  },
  {
   "id": "ov18:003f48",
   "jp": "遊んでたら、あぶないよ!!",
   "page": 112,
   "speaker": "c2",
-  "en": ""
+  "en": "place like this!!"
  },
  {
   "id": "ov18:004024",
   "jp": "にぎゃーっ!!",
   "page": 113,
   "speaker": "c23",
-  "en": ""
+  "en": "Nyaaagh!! Why'd you get mad all of a",
+  "text": "Nyaaagh!! Why'd you get mad all of a sudden!?"
  },
  {
   "id": "ov18:004034",
   "jp": "なんでいきなり怒るんだっ!?",
   "page": 113,
   "speaker": "c23",
-  "en": ""
+  "en": "sudden!?"
  },
  {
   "id": "ov18:004050",
   "jp": "リカ、朝ゴハン探してた",
   "page": 114,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika was just looking for breakfast!!",
+  "text": "Rika was just looking for breakfast!!"
  },
  {
   "id": "ov18:004068",
   "jp": "だけなのにーっ!!",
   "page": 114,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:00407c",
   "jp": "こんなところで、",
   "page": 116,
   "speaker": "c2",
-  "en": ""
+  "en": "To think I'd meet you in a place like",
+  "text": "To think I'd meet you in a place like this..."
  },
  {
   "id": "ov18:003f64",
   "jp": "会えるなんて……",
   "page": 116,
   "speaker": "c2",
-  "en": ""
+  "en": "this..."
  },
  {
   "id": "ov18:004090",
   "jp": "あにゃ……？",
   "page": 117,
   "speaker": "c23",
-  "en": ""
+  "en": "Nyah...? Shinjiro, your face is red!!",
+  "text": "Nyah...? Shinjiro, your face is red!!"
  },
  {
   "id": "ov18:0040a0",
   "jp": "しんじろー、カオ赤いぞっ!!",
   "page": 117,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:0040bc",
   "jp": "新次郎……ボクの時と",
   "page": 118,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro... You sure didn't act like that",
+  "text": "Shinjiro... You sure didn't act like that with me."
  },
  {
   "id": "ov18:0040d4",
   "jp": "ずいぶん反応ちがうね。",
   "page": 118,
   "speaker": "c21",
-  "en": ""
+  "en": "with me."
  },
  {
   "id": "ov18:0040ec",
@@ -1430,7 +1517,7 @@
   "speaker": "c23",
   "row": 1,
   "with": "リカのゴハン分けてやろうか？",
-  "en": ""
+  "en": "Shinjiro, are you sick?"
  },
  {
   "id": "ov18:004108",
@@ -1439,14 +1526,14 @@
   "speaker": "c23",
   "row": 2,
   "with": "しんじろー、びょーきか？",
-  "en": ""
+  "en": "Want some of Rika's food?"
  },
  {
   "id": "ov18:004128",
   "jp": "はぁ……",
   "page": 122,
   "speaker": "c2",
-  "en": ""
+  "en": "Haah..."
  },
  {
   "id": "ov18:004134",
@@ -1455,334 +1542,354 @@
   "speaker": "c23",
   "row": 1,
   "with": "リカのゴハン分けてやろうか？",
-  "en": ""
+  "en": "What, are you hungry?"
  },
  {
   "id": "ov18:004150",
   "jp": "これ、リカのぶん。",
   "page": 125,
   "speaker": "c23",
-  "en": ""
+  "en": "This is Rika's share. So you can't have",
+  "text": "This is Rika's share. So you can't have it."
  },
  {
   "id": "ov18:004164",
   "jp": "だからダメだ。",
   "page": 125,
   "speaker": "c23",
-  "en": ""
+  "en": "it."
  },
  {
   "id": "ov18:004174",
   "jp": "でも、ジェミニが子分になれば",
   "page": 126,
   "speaker": "c23",
-  "en": ""
+  "en": "But if Gemini becomes Rika's henchman,",
+  "text": "But if Gemini becomes Rika's henchman, Rika will share a little bit!"
  },
  {
   "id": "ov18:004194",
   "jp": "ちょっとだけ分けてやるー！",
   "page": 126,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika will share a little bit!"
  },
  {
   "id": "ov18:0041b0",
   "jp": "なります！　なります！",
   "page": 127,
   "speaker": "c21",
-  "en": ""
+  "en": "I will! I will! Lord God, Lord Buddha,",
+  "text": "I will! I will! Lord God, Lord Buddha, Lord Rika!"
  },
  {
   "id": "ov18:0041c8",
   "jp": "神様、ホトケ様、リカ様！",
   "page": 127,
   "speaker": "c21",
-  "en": ""
+  "en": "Lord Rika!"
  },
  {
   "id": "ov18:0041e4",
   "jp": "ジェミニ……",
   "page": 128,
   "speaker": "c2",
-  "en": ""
+  "en": "Gemini..."
  },
  {
   "id": "ov18:003f38",
   "jp": "何してるの？",
-  "en": ""
+  "en": "What are you doing?"
  },
  {
   "id": "ov18:0041f4",
   "jp": "しんじろーは、なにしてんだ？",
   "page": 129,
   "speaker": "c23",
-  "en": ""
+  "en": "What are you doing, Shinjiro? Were you",
+  "text": "What are you doing, Shinjiro? Were you looking for food?"
  },
  {
   "id": "ov18:004214",
   "jp": "ゴハン探してたのか？",
   "page": 129,
   "speaker": "c23",
-  "en": ""
+  "en": "looking for food?"
  },
  {
   "id": "ov18:00422c",
   "jp": "シアターに行くところだよ。",
   "page": 130,
   "speaker": "c2",
-  "en": ""
+  "en": "We're on our way to the Theater. Want",
+  "text": "We're on our way to the Theater. Want to come with us, Rika?"
  },
  {
   "id": "ov18:004248",
   "jp": "リカも一緒に行くかい？",
   "page": 130,
   "speaker": "c2",
-  "en": ""
+  "en": "to come with us, Rika?"
  },
  {
   "id": "ov18:004260",
   "jp": "そういえば、リカもよばれた。",
   "page": 131,
   "speaker": "c23",
-  "en": ""
+  "en": "Oh yeah, Rika got called, too. Let's",
+  "text": "Oh yeah, Rika got called, too. Let's go, Shinjiro!!"
  },
  {
   "id": "ov18:004280",
   "jp": "行くぞ、しんじろーっ!!",
   "page": 131,
   "speaker": "c23",
-  "en": ""
+  "en": "go, Shinjiro!!"
  },
  {
   "id": "ov18:004298",
   "jp": "そうだ！",
   "page": 132,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika knows!"
  },
  {
   "id": "ov18:0042a4",
   "jp": "しんじろーとジェミニのために",
   "page": 133,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika will look for food for Shinjiro",
+  "text": "Rika will look for food for Shinjiro and Gemini!"
  },
  {
   "id": "ov18:0042c4",
   "jp": "ゴハンを探してやる！",
   "page": 133,
   "speaker": "c23",
-  "en": ""
+  "en": "and Gemini!"
  },
  {
   "id": "ov18:0042dc",
   "jp": "おなかすいたら、リカに",
   "page": 134,
   "speaker": "c23",
-  "en": ""
+  "en": "When you get hungry, ask Rika to",
+  "text": "When you get hungry, ask Rika to \"Find Food\"!!"
  },
  {
   "id": "ov18:0042f4",
   "jp": "「ゴハン探し」を頼めっ!!",
   "page": 134,
   "speaker": "c23",
-  "en": ""
+  "en": "\"Find Food\"!!"
  },
  {
   "id": "ov18:004310",
   "jp": "わかった……お腹がすいたら",
   "page": 135,
   "speaker": "c2",
-  "en": ""
+  "en": "Got it... When I get hungry, I'll talk to",
+  "text": "Got it... When I get hungry, I'll talk to you, Rika."
  },
  {
   "id": "ov18:00432c",
   "jp": "リカに話しかけるよ。",
   "page": 135,
   "speaker": "c2",
-  "en": ""
+  "en": "you, Rika."
  },
  {
   "id": "ov18:004344",
   "jp": "さあ、いくぞ、子分たち！",
   "page": 136,
   "speaker": "c23",
-  "en": ""
+  "en": "Come on, henchmen, let's go! Spin, spin,",
+  "text": "Come on, henchmen, let's go! Spin, spin, spin!!"
  },
  {
   "id": "ov18:004360",
   "jp": "くるくるくるー!!",
   "page": 136,
   "speaker": "c23",
-  "en": ""
+  "en": "spin!!"
  },
  {
   "id": "ov18:004374",
   "jp": "どうしたの、",
   "page": 137,
   "speaker": "c21",
-  "en": ""
+  "en": "What's the matter, Grandpa?",
+  "text": "What's the matter, Grandpa?"
  },
  {
   "id": "ov18:004384",
   "jp": "おじいちゃん？",
   "page": 137,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004394",
   "jp": "おお、娘さん……",
   "page": 138,
   "speaker": "c130",
-  "en": ""
+  "en": "Ohh, young lady... You see, I have a",
+  "text": "Ohh, young lady... You see, I have a chronic illness."
  },
  {
   "id": "ov18:0043a8",
   "jp": "実は、ワシは持病があってな。",
   "page": 138,
   "speaker": "c130",
-  "en": ""
+  "en": "chronic illness."
  },
  {
   "id": "ov18:0043c8",
   "jp": "薬を飲まねばならんのじゃが、",
   "page": 139,
   "speaker": "c130",
-  "en": ""
+  "en": "I must take my medicine, but as soon",
+  "text": "I must take my medicine, but as soon as I came down here..."
  },
  {
   "id": "ov18:0043e8",
   "jp": "この地下に入ったとたん……",
   "page": 139,
   "speaker": "c130",
-  "en": ""
+  "en": "as I came down here..."
  },
  {
   "id": "ov18:004404",
   "jp": "どれが何の薬か忘れてしまって",
   "page": 140,
   "speaker": "c130",
-  "en": ""
+  "en": "I forgot which medicine is which. I'm at",
+  "text": "I forgot which medicine is which. I'm at my wits' end."
  },
  {
   "id": "ov18:004424",
   "jp": "ほとほと困っておったのじゃ。",
   "page": 140,
   "speaker": "c130",
-  "en": ""
+  "en": "my wits' end."
  },
  {
   "id": "ov18:004444",
   "jp": "ああ、薬が「未識別」に",
   "page": 141,
   "speaker": "c2",
-  "en": ""
+  "en": "Oh, so your medicine became",
+  "text": "Oh, so your medicine became \"unidentified\". That's a problem..."
  },
  {
   "id": "ov18:00445c",
   "jp": "なったんですね。困ったな……",
   "page": 141,
   "speaker": "c2",
-  "en": ""
+  "en": "\"unidentified\". That's a problem..."
  },
  {
   "id": "ov18:00447c",
   "jp": "テキトーに飲んでみろっ！",
   "page": 142,
   "speaker": "c23",
-  "en": ""
+  "en": "Just drink any of them! Then you'll",
+  "text": "Just drink any of them! Then you'll know!!"
  },
  {
   "id": "ov18:004498",
   "jp": "そうすれば、わかるぞ!!",
   "page": 142,
   "speaker": "c23",
-  "en": ""
+  "en": "know!!"
  },
  {
   "id": "ov18:0044b0",
   "jp": "それが、その日ごとに",
   "page": 143,
   "speaker": "c130",
-  "en": ""
+  "en": "But you see, each day has its own",
+  "text": "But you see, each day has its own medicine to take."
  },
  {
   "id": "ov18:0044c8",
   "jp": "飲む薬が決まっておるのじゃ。",
   "page": 143,
   "speaker": "c130",
-  "en": ""
+  "en": "medicine to take."
  },
  {
   "id": "ov18:0044e8",
   "jp": "ちがう薬を飲んで、",
   "page": 144,
   "speaker": "c130",
-  "en": ""
+  "en": "If I took the wrong one and my illness",
+  "text": "If I took the wrong one and my illness got worse..."
  },
  {
   "id": "ov18:0044fc",
   "jp": "病気が悪化でもしたら……",
   "page": 144,
   "speaker": "c130",
-  "en": ""
+  "en": "got worse..."
  },
  {
   "id": "ov18:004518",
   "jp": "それじゃあ、",
   "page": 145,
   "speaker": "c21",
-  "en": ""
+  "en": "Okay then, I'll try drinking them!",
+  "text": "Okay then, I'll try drinking them!"
  },
  {
   "id": "ov18:004528",
   "jp": "ボクが飲んでみるよ！",
   "page": 145,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004540",
   "jp": "いや、そういう問題じゃ……",
   "page": 146,
   "speaker": "c2",
-  "en": ""
+  "en": "No, I don't think that's the issue..."
  },
  {
   "id": "ov18:00455c",
   "jp": "じゃあ、",
   "page": 147,
   "speaker": "c21",
-  "en": ""
+  "en": "Then will you try drinking them,",
+  "text": "Then will you try drinking them, Shinjiro?"
  },
  {
   "id": "ov18:004568",
   "jp": "新次郎が飲んでみる？",
   "page": 147,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro?"
  },
  {
   "id": "ov18:004580",
   "jp": "ええっ!?",
   "page": 148,
   "speaker": "c2",
-  "en": ""
+  "en": "Whaaat!?"
  },
  {
   "id": "ov18:00458c",
   "jp": "よし、まかせてくれ！",
   "page": 149,
   "speaker": "c2",
-  "en": ""
+  "en": "All right, leave it to me!"
  },
  {
   "id": "ov18:0045cc",
   "jp": "がんばれ、しんじろー！",
   "page": 150,
   "speaker": "c23",
-  "en": ""
+  "en": "Go for it, Shinjiro!"
  },
  {
   "id": "ov18:0045e4",
@@ -1791,7 +1898,7 @@
   "speaker": "c24",
   "row": 1,
   "with": "大河さん、飲んではダメです。",
-  "en": ""
+  "en": "No, you mustn't! You mustn't!!"
  },
  {
   "id": "ov18:004600",
@@ -1800,56 +1907,59 @@
   "speaker": "c24",
   "row": 2,
   "with": "ダメですよ！　ダメですよ!!",
-  "en": ""
+  "en": "Taiga-san, you mustn't drink it."
  },
  {
   "id": "ov18:004620",
   "jp": "あ……ダイアナさん。",
   "page": 153,
   "speaker": "c2",
-  "en": ""
+  "en": "Oh... Diana-san. Why mustn't I?",
+  "text": "Oh... Diana-san. Why mustn't I?"
  },
  {
   "id": "ov18:004638",
   "jp": "どうしてダメなんですか？",
   "page": 153,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004654",
   "jp": "薬は、その患者さんに合わせて",
   "page": 154,
   "speaker": "c24",
-  "en": ""
+  "en": "Medicine is prescribed to suit each",
+  "text": "Medicine is prescribed to suit each individual patient."
  },
  {
   "id": "ov18:004674",
   "jp": "処方されているものです。",
   "page": 154,
   "speaker": "c24",
-  "en": ""
+  "en": "individual patient."
  },
  {
   "id": "ov18:004690",
   "jp": "他人が飲むと、体に合わずに",
   "page": 155,
   "speaker": "c24",
-  "en": ""
+  "en": "If someone else takes it, there may be",
+  "text": "If someone else takes it, there may be severe side effects..."
  },
  {
   "id": "ov18:0046ac",
   "jp": "ひどい副作用があることも……",
   "page": 155,
   "speaker": "c24",
-  "en": ""
+  "en": "severe side effects..."
  },
  {
   "id": "ov18:0046cc",
   "jp": "え!?　そうなんですか？",
   "page": 156,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh!? Is that so?"
  },
  {
   "id": "ov18:0046e4",
@@ -1858,7 +1968,7 @@
   "speaker": "c24",
   "row": 1,
   "with": "わたしが識別しましょうか？",
-  "en": ""
+  "en": "Yes... Um, if you don't mind,"
  },
  {
   "id": "ov18:004704",
@@ -1867,35 +1977,37 @@
   "speaker": "c24",
   "row": 2,
   "with": "はい……あの、よろしければ、",
-  "en": ""
+  "en": "shall I identify them for you?"
  },
  {
   "id": "ov18:0045a4",
   "jp": "なんでぼくが……？",
   "page": 159,
   "speaker": "c2",
-  "en": ""
+  "en": "Why me...? It has nothing to do with",
+  "text": "Why me...? It has nothing to do with me."
  },
  {
   "id": "ov18:004720",
   "jp": "関係ないじゃないか。",
   "page": 159,
   "speaker": "c2",
-  "en": ""
+  "en": "me."
  },
  {
   "id": "ov18:004738",
   "jp": "ひどいよ、新次郎！",
   "page": 160,
   "speaker": "c21",
-  "en": ""
+  "en": "That's mean, Shinjiro! Fine, then I'll",
+  "text": "That's mean, Shinjiro! Fine, then I'll drink them!"
  },
  {
   "id": "ov18:00474c",
   "jp": "もういいよ、ボクが飲むから！",
   "page": 160,
   "speaker": "c21",
-  "en": ""
+  "en": "drink them!"
  },
  {
   "id": "ov18:00476c",
@@ -1904,21 +2016,22 @@
   "speaker": "c24",
   "row": 2,
   "with": "ダメですよ！　ダメですよ!!",
-  "en": ""
+  "en": "Gemini-san, don't drink it!"
  },
  {
   "id": "ov18:00478c",
   "jp": "そうなの？　ボク、あまり薬を",
   "page": 166,
   "speaker": "c21",
-  "en": ""
+  "en": "Really? I hardly ever take medicine, so",
+  "text": "Really? I hardly ever take medicine, so I didn't know that."
  },
  {
   "id": "ov18:0047ac",
   "jp": "飲まないから知らなかったよ。",
   "page": 166,
   "speaker": "c21",
-  "en": ""
+  "en": "I didn't know that."
  },
  {
   "id": "ov18:0047cc",
@@ -1927,504 +2040,535 @@
   "speaker": "c24",
   "row": 1,
   "with": "わたしが識別しましょうか？",
-  "en": ""
+  "en": "Um... If you don't mind,"
  },
  {
   "id": "ov18:0045b8",
   "jp": "リカ、飲んでみる？",
   "page": 168,
   "speaker": "c2",
-  "en": ""
+  "en": "Rika, want to try drinking them?"
  },
  {
   "id": "ov18:0047e4",
   "jp": "……ヤダ。",
   "page": 169,
   "speaker": "c23",
-  "en": ""
+  "en": "...No. Rika hates medicine.",
+  "text": "...No. Rika hates medicine."
  },
  {
   "id": "ov18:0047f0",
   "jp": "リカ、薬はキライだ。",
   "page": 169,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004808",
   "jp": "うーん、しかたない……",
   "page": 170,
   "speaker": "c21",
-  "en": ""
+  "en": "Hmm, no choice, then... I guess it's up",
+  "text": "Hmm, no choice, then... I guess it's up to me after all!"
  },
  {
   "id": "ov18:004820",
   "jp": "やっぱりここは、ボクが！",
   "page": 170,
   "speaker": "c21",
-  "en": ""
+  "en": "to me after all!"
  },
  {
   "id": "ov18:00483c",
   "jp": "大丈夫、",
   "page": 177,
   "speaker": "c21",
-  "en": ""
+  "en": "It'll be fine, I'll just go for broke!",
+  "text": "It'll be fine, I'll just go for broke!"
  },
  {
   "id": "ov18:004848",
   "jp": "当たって砕けろだよ！",
   "page": 177,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004860",
   "jp": "砕けたら大丈夫じゃないよ……",
   "page": 178,
   "speaker": "c2",
-  "en": ""
+  "en": "It won't be fine if you end up broken...",
+  "text": "It won't be fine if you end up broken... Do I have to drink them...?"
  },
  {
   "id": "ov18:004880",
   "jp": "ぼくが飲むしかないのか……？",
   "page": 178,
   "speaker": "c2",
-  "en": ""
+  "en": "Do I have to drink them...?"
  },
  {
   "id": "ov18:0048a0",
   "jp": "え!?　ダイアナさん、",
   "page": 185,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh!? Diana-san, you can identify",
+  "text": "Huh!? Diana-san, you can identify medicine?"
  },
  {
   "id": "ov18:0048b8",
   "jp": "薬の識別ができるんですか？",
   "page": 185,
   "speaker": "c2",
-  "en": ""
+  "en": "medicine?"
  },
  {
   "id": "ov18:0048d4",
   "jp": "はい……",
   "page": 186,
   "speaker": "c24",
-  "en": ""
+  "en": "Yes... I am a medical resident, after",
+  "text": "Yes... I am a medical resident, after all."
  },
  {
   "id": "ov18:0048e0",
   "jp": "一応、研修医なので。",
   "page": 186,
   "speaker": "c24",
-  "en": ""
+  "en": "all."
  },
  {
   "id": "ov18:0048f8",
   "jp": "それじゃあ、ダイアナさん、",
   "page": 187,
   "speaker": "c2",
-  "en": ""
+  "en": "In that case, Diana-san, could you",
+  "text": "In that case, Diana-san, could you please do it?"
  },
  {
   "id": "ov18:004914",
   "jp": "お願いできますか？",
   "page": 187,
   "speaker": "c2",
-  "en": ""
+  "en": "please do it?"
  },
  {
   "id": "ov18:004928",
   "jp": "はい。",
   "page": 188,
   "speaker": "c24",
-  "en": ""
+  "en": "Yes."
  },
  {
   "id": "ov18:004930",
   "jp": "……わかりました。",
   "page": 189,
   "speaker": "c24",
-  "en": ""
+  "en": "...I see."
  },
  {
   "id": "ov18:004944",
   "jp": "これとこれは朝晩２回で、",
   "page": 190,
   "speaker": "c24",
-  "en": ""
+  "en": "This one and this one are twice a day,",
+  "text": "This one and this one are twice a day, and this one is for bedtime."
  },
  {
   "id": "ov18:004960",
   "jp": "こちらは寝る前ですよ。",
   "page": 190,
   "speaker": "c24",
-  "en": ""
+  "en": "and this one is for bedtime."
  },
  {
   "id": "ov18:004978",
   "jp": "おお！",
   "page": 191,
   "speaker": "c130",
-  "en": ""
+  "en": "Ohh! Thank you, young lady!",
+  "text": "Ohh! Thank you, young lady!"
  },
  {
   "id": "ov18:004980",
   "jp": "ありがとう、娘さん！",
   "page": 191,
   "speaker": "c130",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004998",
   "jp": "お力になれて何よりです……",
   "page": 192,
   "speaker": "c24",
-  "en": ""
+  "en": "I'm so glad I could be of help... Please",
+  "text": "I'm so glad I could be of help... Please take care of yourself."
  },
  {
   "id": "ov18:0049b4",
   "jp": "お大事にどうぞ。",
   "page": 192,
   "speaker": "c24",
-  "en": ""
+  "en": "take care of yourself."
  },
  {
   "id": "ov18:0049c8",
   "jp": "わたしたちは急ぎますので、",
   "page": 193,
   "speaker": "c24",
-  "en": ""
+  "en": "We're in a hurry, so if you'll excuse",
+  "text": "We're in a hurry, so if you'll excuse us."
  },
  {
   "id": "ov18:0049e4",
   "jp": "これで失礼します。",
   "page": 193,
   "speaker": "c24",
-  "en": ""
+  "en": "us."
  },
  {
   "id": "ov18:0049f8",
   "jp": "ほんに、ありがとうな！",
   "page": 194,
   "speaker": "c130",
-  "en": ""
+  "en": "Thank you, truly!"
  },
  {
   "id": "ov18:004a10",
   "jp": "おじいさん、",
   "page": 195,
   "speaker": "c2",
-  "en": ""
+  "en": "The old man looked happy, didn't he?",
+  "text": "The old man looked happy, didn't he?"
  },
  {
   "id": "ov18:004a20",
   "jp": "喜んでましたね。",
   "page": 195,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004a34",
   "jp": "すごいぞっ、ダイアナ！",
   "page": 196,
   "speaker": "c23",
-  "en": ""
+  "en": "Wow, Diana! Rika praises you!!",
+  "text": "Wow, Diana! Rika praises you!!"
  },
  {
   "id": "ov18:004a4c",
   "jp": "リカ、ほめてやる!!",
   "page": 196,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004a60",
   "jp": "ふふふ……",
   "page": 197,
   "speaker": "c24",
-  "en": ""
+  "en": "Hehehe... Thank you very much.",
+  "text": "Hehehe... Thank you very much."
  },
  {
   "id": "ov18:004a6c",
   "jp": "ありがとうございます。",
   "page": 197,
   "speaker": "c24",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004a84",
   "jp": "みなさん、傷ついた時は",
   "page": 198,
   "speaker": "c24",
-  "en": ""
+  "en": "Everyone, please tell me if you are",
+  "text": "Everyone, please tell me if you are wounded."
  },
  {
   "id": "ov18:004a9c",
   "jp": "おっしゃってくださいね。",
   "page": 198,
   "speaker": "c24",
-  "en": ""
+  "en": "wounded."
  },
  {
   "id": "ov18:004ab8",
   "jp": "わたしが持つ力で、",
   "page": 199,
   "speaker": "c24",
-  "en": ""
+  "en": "I will treat you with the power I have.",
+  "text": "I will treat you with the power I have."
  },
  {
   "id": "ov18:004acc",
   "jp": "治療してさしあげますので。",
   "page": 199,
   "speaker": "c24",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004ae8",
   "jp": "ありがとう、ダイアナさん！",
   "page": 200,
   "speaker": "c2",
-  "en": ""
+  "en": "Thank you, Diana-san!"
  },
  {
   "id": "ov18:004b04",
   "jp": "さて、それじゃ……",
   "page": 201,
   "speaker": "c21",
-  "en": ""
+  "en": "Okay, now then... Off to the Theater",
+  "text": "Okay, now then... Off to the Theater we gooo!!"
  },
  {
   "id": "ov18:004b18",
   "jp": "シアターへ、しゅっぱーつ!!",
   "page": 201,
   "speaker": "c21",
-  "en": ""
+  "en": "we gooo!!"
  },
  {
   "id": "ov18:004b34",
   "jp": "おうっ!!",
   "page": 202,
   "speaker": "c23",
-  "en": ""
+  "en": "Yeah!! Full speed aheaaad!!",
+  "text": "Yeah!! Full speed aheaaad!!"
  },
  {
   "id": "ov18:004b40",
   "jp": "しゅっぱつしんこーっ!!",
   "page": 202,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004b58",
   "jp": "おいて……け……",
   "page": 203,
   "speaker": "c88",
-  "en": ""
+  "en": "Leave... it... ...Leave... it...",
+  "text": "Leave... it... ...Leave... it..."
  },
  {
   "id": "ov18:004b6c",
   "jp": "……おい……て……け……",
   "page": 203,
   "speaker": "c88",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004b88",
   "jp": "……ん？",
   "page": 204,
   "speaker": "c2",
-  "en": ""
+  "en": "...Hm? Gemini, did you say something?",
+  "text": "...Hm? Gemini, did you say something?"
  },
  {
   "id": "ov18:004b94",
   "jp": "ジェミニ、なにか言った？",
   "page": 204,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004bb0",
   "jp": "ええっ!?　お、お腹が",
   "page": 205,
   "speaker": "c21",
-  "en": ""
+  "en": "Whaaat!? D-Did you hear... my stomach",
+  "text": "Whaaat!? D-Did you hear... my stomach growling?"
  },
  {
   "id": "ov18:004bc8",
   "jp": "鳴ったの……聞こえちゃった？",
   "page": 205,
   "speaker": "c21",
-  "en": ""
+  "en": "growling?"
  },
  {
   "id": "ov18:004be8",
   "jp": "いや、そういうのじゃなくて",
   "page": 206,
   "speaker": "c2",
-  "en": ""
+  "en": "No, not that. It was something like a",
+  "text": "No, not that. It was something like a voice..."
  },
  {
   "id": "ov18:004c04",
   "jp": "なにか、声みたいな……",
   "page": 206,
   "speaker": "c2",
-  "en": ""
+  "en": "voice..."
  },
  {
   "id": "ov18:004c1c",
   "jp": "や、やめてください！",
   "page": 207,
   "speaker": "c24",
-  "en": ""
+  "en": "P-Please stop it! I can't bear scary",
+  "text": "P-Please stop it! I can't bear scary stories!"
  },
  {
   "id": "ov18:004c34",
   "jp": "怖い話は、苦手なんです！",
   "page": 207,
   "speaker": "c24",
-  "en": ""
+  "en": "stories!"
  },
  {
   "id": "ov18:004c50",
   "jp": "おいてけーっ！",
   "page": 208,
   "speaker": "c88",
-  "en": ""
+  "en": "Leave iiit! Leeeave iiit!!",
+  "text": "Leave iiit! Leeeave iiit!!"
  },
  {
   "id": "ov18:004c60",
   "jp": "おーいーてーけーっ!!",
   "page": 208,
   "speaker": "c88",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004c78",
   "jp": "な、なんだ、お前たちは！",
   "page": 209,
   "speaker": "c2",
-  "en": ""
+  "en": "Wh-Who are you people!? What are you",
+  "text": "Wh-Who are you people!? What are you doing here!?"
  },
  {
   "id": "ov18:004c94",
   "jp": "ここで何をしている!?",
   "page": 209,
   "speaker": "c2",
-  "en": ""
+  "en": "doing here!?"
  },
  {
   "id": "ov18:004cac",
   "jp": "俺たちはＢＭ団っ……！",
   "page": 210,
   "speaker": "c88",
-  "en": ""
+  "en": "We are... the BM Gang...!"
  },
  {
   "id": "ov18:004cc4",
   "jp": "ブラックマーケットを牛耳る",
   "page": 211,
   "speaker": "c88",
-  "en": ""
+  "en": "The rulers of darkness... who control",
+  "text": "The rulers of darkness... who control the Black Market...!"
  },
  {
   "id": "ov18:004ce0",
   "jp": "闇の支配者だっ……！",
   "page": 211,
   "speaker": "c88",
-  "en": ""
+  "en": "the Black Market...!"
  },
  {
   "id": "ov18:004cf8",
   "jp": "闇の支配者……",
   "page": 212,
   "speaker": "c21",
-  "en": ""
+  "en": "Rulers of darkness... They actually",
+  "text": "Rulers of darkness... They actually said it about themselves."
  },
  {
   "id": "ov18:004d08",
   "jp": "自分で言っちゃったよ。",
   "page": 212,
   "speaker": "c21",
-  "en": ""
+  "en": "said it about themselves."
  },
  {
   "id": "ov18:004d20",
   "jp": "人間たちの身ぐるみをはがして",
   "page": 213,
   "speaker": "c88",
-  "en": ""
+  "en": "We strip people of all they've got...",
+  "text": "We strip people of all they've got... and sell it at the Market!"
  },
  {
   "id": "ov18:004d40",
   "jp": "マーケットに横流しするのさ！",
   "page": 213,
   "speaker": "c88",
-  "en": ""
+  "en": "and sell it at the Market!"
  },
  {
   "id": "ov18:004d60",
   "jp": "ものどもっ、かかれっ……!!",
   "page": 214,
   "speaker": "c88",
-  "en": ""
+  "en": "Men...! Get them...!!"
  },
  {
   "id": "ov18:004d7c",
   "jp": "そう簡単にやられるもんか……",
   "page": 215,
   "speaker": "c2",
-  "en": ""
+  "en": "You won't beat us that easily...",
+  "text": "You won't beat us that easily... Everyone, get ready to fight!"
  },
  {
   "id": "ov18:004d9c",
   "jp": "みんな、戦闘準備だ！",
   "page": 215,
   "speaker": "c2",
-  "en": ""
+  "en": "Everyone, get ready to fight!"
  },
  {
   "id": "ov18:004db4",
   "jp": "おうっ!!　悪い奴は、撃つ！",
   "page": 216,
   "speaker": "c23",
-  "en": ""
+  "en": "Yeah!! Bad guys get shot! That's Rika's",
+  "text": "Yeah!! Bad guys get shot! That's Rika's law!!"
  },
  {
   "id": "ov18:004dd0",
   "jp": "これ、リカの掟!!",
   "page": 216,
   "speaker": "c23",
-  "en": ""
+  "en": "law!!"
  },
  {
   "id": "ov18:004de4",
   "jp": "ま、参ったっ……！",
   "page": 217,
   "speaker": "c88",
-  "en": ""
+  "en": "W-We give up...! We surrender... We",
+  "text": "W-We give up...! We surrender... We surrender...!!"
  },
  {
   "id": "ov18:004df8",
   "jp": "降参っ……降参っ……!!",
   "page": 217,
   "speaker": "c88",
-  "en": ""
+  "en": "surrender...!!"
  },
  {
   "id": "ov18:004e10",
   "jp": "許してくれっ……！",
   "page": 218,
   "speaker": "c88",
-  "en": ""
+  "en": "Forgive us...!"
  },
  {
   "id": "ov18:004e24",
   "jp": "うーん……",
   "page": 219,
   "speaker": "c2",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "ov18:004e30",
@@ -2433,7 +2577,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "ああ言ってるけど。",
-  "en": ""
+  "en": "What should we do, Gemini?"
  },
  {
   "id": "ov18:004e78",
@@ -2442,35 +2586,37 @@
   "speaker": "c2",
   "row": 2,
   "with": "どうしよう、ジェミニ？",
-  "en": ""
+  "en": "That's what they say, but..."
  },
  {
   "id": "ov18:004e8c",
   "jp": "うーん……まあ、あんまり",
   "page": 222,
   "speaker": "c21",
-  "en": ""
+  "en": "Hmm... Well, they don't seem like such",
+  "text": "Hmm... Well, they don't seem like such bad guys..."
  },
  {
   "id": "ov18:004ea8",
   "jp": "悪そうなヤツじゃないし……",
   "page": 222,
   "speaker": "c21",
-  "en": ""
+  "en": "bad guys..."
  },
  {
   "id": "ov18:004ec4",
   "jp": "いいんじゃない？",
   "page": 223,
   "speaker": "c21",
-  "en": ""
+  "en": "Why don't we just forgive them?",
+  "text": "Why don't we just forgive them?"
  },
  {
   "id": "ov18:004ed8",
   "jp": "許してあげても。",
   "page": 223,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004e48",
@@ -2479,307 +2625,327 @@
   "speaker": "c2",
   "row": 1,
   "with": "ああ言ってるけど。",
-  "en": ""
+  "en": "What should we do, Rika?"
  },
  {
   "id": "ov18:004eec",
   "jp": "悪い奴は許さないっ!!",
   "page": 225,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika never forgives bad guys!! That's",
+  "text": "Rika never forgives bad guys!! That's Rika's law!!"
  },
  {
   "id": "ov18:004f04",
   "jp": "これ、リカの掟!!",
   "page": 225,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika's law!!"
  },
  {
   "id": "ov18:004f18",
   "jp": "わーっ!!",
   "page": 226,
   "speaker": "c88",
-  "en": ""
+  "en": "Waaah!! F-Forgive us, pleeease!!",
+  "text": "Waaah!! F-Forgive us, pleeease!!"
  },
  {
   "id": "ov18:004f24",
   "jp": "ゆ、許してくれーっ!!",
   "page": 226,
   "speaker": "c88",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:004f3c",
   "jp": "まぁまぁ、そのくらいにして",
   "page": 227,
   "speaker": "c24",
-  "en": ""
+  "en": "Now, now, that's quite enough. Let's",
+  "text": "Now, now, that's quite enough. Let's forgive them, shall we?"
  },
  {
   "id": "ov18:004f58",
   "jp": "許してあげましょうよ。",
   "page": 227,
   "speaker": "c24",
-  "en": ""
+  "en": "forgive them, shall we?"
  },
  {
   "id": "ov18:004f70",
   "jp": "うむ……ダイアナにめんじて",
   "page": 228,
   "speaker": "c23",
-  "en": ""
+  "en": "Hmm... For Diana's sake, Rika forgives",
+  "text": "Hmm... For Diana's sake, Rika forgives you!!"
  },
  {
   "id": "ov18:004f8c",
   "jp": "許してやる!!",
   "page": 228,
   "speaker": "c23",
-  "en": ""
+  "en": "you!!"
  },
  {
   "id": "ov18:004e5c",
   "jp": "どうしよう、ダイアナさん？",
   "page": 229,
   "speaker": "c2",
-  "en": ""
+  "en": "What should we do, Diana-san? That's",
+  "text": "What should we do, Diana-san? That's what they say, but..."
  },
  {
   "id": "ov18:004f9c",
   "jp": "ああ言ってますけど。",
   "page": 229,
   "speaker": "c2",
-  "en": ""
+  "en": "what they say, but..."
  },
  {
   "id": "ov18:004fb4",
   "jp": "そうですね……まぁ、",
   "page": 230,
   "speaker": "c24",
-  "en": ""
+  "en": "Let me see... Well, they do seem to be",
+  "text": "Let me see... Well, they do seem to be sorry..."
  },
  {
   "id": "ov18:004fcc",
   "jp": "反省しているようですし……",
   "page": 230,
   "speaker": "c24",
-  "en": ""
+  "en": "sorry..."
  },
  {
   "id": "ov18:004fe8",
   "jp": "これにこりたら、もう",
   "page": 231,
   "speaker": "c24",
-  "en": ""
+  "en": "Let this be a lesson to you. You",
+  "text": "Let this be a lesson to you. You mustn't do bad things anymore."
  },
  {
   "id": "ov18:005000",
   "jp": "悪いことをしてはダメですよ。",
   "page": 231,
   "speaker": "c24",
-  "en": ""
+  "en": "mustn't do bad things anymore."
  },
  {
   "id": "ov18:005020",
   "jp": "どうしよう……",
   "page": 232,
   "speaker": "c2",
-  "en": ""
+  "en": "What should I do...? Is it really all",
+  "text": "What should I do...? Is it really all right to forgive them...?"
  },
  {
   "id": "ov18:005030",
   "jp": "許していいものか……",
   "page": 232,
   "speaker": "c2",
-  "en": ""
+  "en": "right to forgive them...?"
  },
  {
   "id": "ov18:005048",
   "jp": "新次郎、悩んでるのか？",
   "page": 233,
   "speaker": "c23",
-  "en": ""
+  "en": "Can't decide, Shinjiro? Rika will just",
+  "text": "Can't decide, Shinjiro? Rika will just shoot them for now!"
  },
  {
   "id": "ov18:005060",
   "jp": "リカ、とりあえず撃っとく！",
   "page": 233,
   "speaker": "c23",
-  "en": ""
+  "en": "shoot them for now!"
  },
  {
   "id": "ov18:00507c",
   "jp": "あ、ありがとうっ……！",
   "page": 237,
   "speaker": "c88",
-  "en": ""
+  "en": "Th-Thank you...! Then, as an apology...",
+  "text": "Th-Thank you...! Then, as an apology..."
  },
  {
   "id": "ov18:005094",
   "jp": "それじゃ、おわびとしてっ……",
   "page": 237,
   "speaker": "c88",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:0050b4",
   "jp": "「ブラックマーケット会員証」",
   "page": 238,
   "speaker": "c2",
-  "en": ""
+  "en": "\"Black Market Membership Card\"",
+  "text": "\"Black Market Membership Card\" ...What's this?"
  },
  {
   "id": "ov18:0050d4",
   "jp": "……なんだ、これ？",
   "page": 238,
   "speaker": "c2",
-  "en": ""
+  "en": "...What's this?"
  },
  {
   "id": "ov18:0050e8",
   "jp": "俺たちのブラックマーケットを",
   "page": 239,
   "speaker": "c88",
-  "en": ""
+  "en": "We'll let you use... our Black Market!",
+  "text": "We'll let you use... our Black Market!"
  },
  {
   "id": "ov18:005108",
   "jp": "使わせてやるっ！",
   "page": 239,
   "speaker": "c88",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:00511c",
   "jp": "いつでも遊びにきてくれっ……",
   "page": 240,
   "speaker": "c88",
-  "en": ""
+  "en": "Come by... any time you like... So",
+  "text": "Come by... any time you like... So long...!!"
  },
  {
   "id": "ov18:00513c",
   "jp": "それじゃっ……!!",
   "page": 240,
   "speaker": "c88",
-  "en": ""
+  "en": "long...!!"
  },
  {
   "id": "ov18:005150",
   "jp": "……なんだったんでしょう。",
   "page": 241,
   "speaker": "c24",
-  "en": ""
+  "en": "...What was that all about?"
  },
  {
   "id": "ov18:00516c",
   "jp": "お、あそこみろ！",
   "page": 242,
   "speaker": "c23",
-  "en": ""
+  "en": "Oh, look over there! Something's",
+  "text": "Oh, look over there! Something's bright!"
  },
  {
   "id": "ov18:005180",
   "jp": "なにか明るいぞ！",
   "page": 242,
   "speaker": "c23",
-  "en": ""
+  "en": "bright!"
  },
  {
   "id": "ov18:005194",
   "jp": "おぉ！　外が見えるぞ！",
   "page": 243,
   "speaker": "c23",
-  "en": ""
+  "en": "Ohh! Rika can see outside! It's the exit!",
+  "text": "Ohh! Rika can see outside! It's the exit!"
  },
  {
   "id": "ov18:0051ac",
   "jp": "出口だ！",
   "page": 243,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:0051b8",
   "jp": "本当だ！",
   "page": 244,
   "speaker": "c21",
-  "en": ""
+  "en": "You're right! We're right underneath",
+  "text": "You're right! We're right underneath the Theater."
  },
  {
   "id": "ov18:0051c4",
   "jp": "シアターの真下だよ、ここ。",
   "page": 244,
   "speaker": "c21",
-  "en": ""
+  "en": "the Theater."
  },
  {
   "id": "ov18:0051e0",
   "jp": "よかった……もう、",
   "page": 245,
   "speaker": "c24",
-  "en": ""
+  "en": "Thank goodness... I thought we might",
+  "text": "Thank goodness... I thought we might never get out."
  },
  {
   "id": "ov18:0051f4",
   "jp": "出られないのかと思いました。",
   "page": 245,
   "speaker": "c24",
-  "en": ""
+  "en": "never get out."
  },
  {
   "id": "ov18:005214",
   "jp": "あっ……",
   "page": 246,
   "speaker": "c23",
-  "en": ""
+  "en": "Ah... Shinjiro, you forgot that thing!",
+  "text": "Ah... Shinjiro, you forgot that thing!"
  },
  {
   "id": "ov18:005220",
   "jp": "しんじろー、アレ忘れてるぞ！",
   "page": 246,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:005240",
   "jp": "あ、そうだよ！",
   "page": 247,
   "speaker": "c21",
-  "en": ""
+  "en": "Oh, right! Let's do the usual!!",
+  "text": "Oh, right! Let's do the usual!!"
  },
  {
   "id": "ov18:005250",
   "jp": "いつものやつ、やろうよ!!",
   "page": 247,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:00526c",
   "jp": "あっ、そうだね。",
   "page": 248,
   "speaker": "c2",
-  "en": ""
+  "en": "Oh, that's right. Okay, here we go...",
+  "text": "Oh, that's right. Okay, here we go..."
  },
  {
   "id": "ov18:005280",
   "jp": "それじゃ、いくよ……",
   "page": 248,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov18:005298",
   "jp": "勝利のポーズ……",
   "page": 249,
   "speaker": "c2",
-  "en": ""
+  "en": "Victory pose..."
  },
  {
   "id": "ov18:0052ac",
   "jp": "決めっ！",
   "page": 250,
   "speaker": "c21",
-  "en": ""
+  "en": "Strike it!"
  }
 ]

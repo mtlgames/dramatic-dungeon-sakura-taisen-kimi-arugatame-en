@@ -5,7 +5,7 @@
   "page": 1,
   "row": 1,
   "with": "揺れは収まったようだな……",
-  "en": ""
+  "en": "...Somehow or other,"
  },
  {
   "id": "ov27:001850",
@@ -13,7 +13,7 @@
   "page": 2,
   "row": 2,
   "with": "……なんとか、",
-  "en": ""
+  "en": "the shaking seems to have stopped..."
  },
  {
   "id": "ov27:00186c",
@@ -21,46 +21,47 @@
   "page": 4,
   "row": 2,
   "with": "……なんとか、",
-  "en": ""
+  "en": "it looks like the shaking stopped..."
  },
  {
   "id": "ov27:001888",
   "jp": "……%s！",
   "page": 5,
-  "en": ""
+  "en": "...%s!"
  },
  {
   "id": "ov27:001894",
   "jp": "%s、大丈夫ですか!?",
   "page": 6,
-  "en": ""
+  "en": "%s, are you all right!?",
+  "text": "%s, are you all right!?[n]%s, are you all right!?"
  },
  {
   "id": "ov27:0018a8",
   "jp": "%s、大丈夫か！",
   "page": 6,
-  "en": ""
+  "en": "%s, are you all right!?"
  },
  {
   "id": "ov27:0018b8",
   "jp": "%s、大丈夫……!?",
   "page": 7,
   "speaker": "c2",
-  "en": ""
+  "en": "%s, are you okay...!?"
  },
  {
   "id": "ov27:0018cc",
   "jp": "%s、",
   "page": 7,
   "speaker": "c2",
-  "en": ""
+  "en": "%s,"
  },
  {
   "id": "ov27:0018d4",
   "jp": "大丈夫ですか……!?",
   "page": 7,
   "speaker": "c2",
-  "en": ""
+  "en": "Are you all right...!?"
  },
  {
   "id": "ov27:0018e8",
@@ -69,7 +70,7 @@
   "speaker": "c8",
   "row": 1,
   "with": "ここはいったい……",
-  "en": ""
+  "en": "Ogami-san..."
  },
  {
   "id": "ov27:0018f8",
@@ -78,7 +79,7 @@
   "speaker": "c8",
   "row": 2,
   "with": "大神さん……",
-  "en": ""
+  "en": "Where on earth are we...?"
  },
  {
   "id": "ov27:00190c",
@@ -87,7 +88,7 @@
   "speaker": "c9",
   "row": 1,
   "with": "ここは……どこですの？",
-  "en": ""
+  "en": "Captain..."
  },
  {
   "id": "ov27:001918",
@@ -96,7 +97,7 @@
   "speaker": "c9",
   "row": 2,
   "with": "隊長……",
-  "en": ""
+  "en": "Wherever... are we?"
  },
  {
   "id": "ov27:001930",
@@ -105,49 +106,52 @@
   "speaker": "c11",
   "row": 2,
   "with": "隊長……",
-  "en": ""
+  "en": "Where the heck... are we?"
  },
  {
   "id": "ov27:001944",
   "jp": "お兄ちゃん……",
   "page": 15,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother... Where... is this?",
+  "text": "Big Brother... Where... is this?"
  },
  {
   "id": "ov27:001954",
   "jp": "ここ……どこ？",
   "page": 15,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov27:001964",
   "jp": "大神はん……",
   "page": 16,
   "speaker": "c13",
-  "en": ""
+  "en": "Ogami-han... Where in blazes... are we?",
+  "text": "Ogami-han... Where in blazes... are we?"
  },
  {
   "id": "ov27:001974",
   "jp": "ここは……どこや？",
   "page": 16,
   "speaker": "c13",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov27:001988",
   "jp": "隊長さん……",
   "page": 17,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-san... Where are weee?",
+  "text": "Captain-san... Where are weee?"
  },
  {
   "id": "ov27:001998",
   "jp": "ここは、どこですかー？",
   "page": 17,
   "speaker": "c14",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov27:0019b0",
@@ -156,7 +160,7 @@
   "speaker": "c15",
   "row": 2,
   "with": "隊長……",
-  "en": ""
+  "en": "This place..."
  },
  {
   "id": "ov27:0019bc",
@@ -165,7 +169,7 @@
   "speaker": "c16",
   "row": 1,
   "with": "それより、ここは……？",
-  "en": ""
+  "en": "Yes... I think I'm all right."
  },
  {
   "id": "ov27:0019d8",
@@ -174,7 +178,7 @@
   "speaker": "c16",
   "row": 2,
   "with": "はい……たぶん大丈夫です。",
-  "en": ""
+  "en": "More importantly, where are we...?"
  },
  {
   "id": "ov27:0019f0",
@@ -183,7 +187,7 @@
   "speaker": "c17",
   "row": 1,
   "with": "それより、ここは……？",
-  "en": ""
+  "en": "Y-Yes... My apologies."
  },
  {
   "id": "ov27:001a08",
@@ -192,7 +196,7 @@
   "speaker": "c18",
   "row": 1,
   "with": "イチローも大丈夫そうだね。",
-  "en": ""
+  "en": "Yeah... I'm okay."
  },
  {
   "id": "ov27:001a20",
@@ -201,21 +205,22 @@
   "speaker": "c18",
   "row": 2,
   "with": "うん……大丈夫だよ。",
-  "en": ""
+  "en": "Looks like you're okay, too, Ichiro."
  },
  {
   "id": "ov27:001a3c",
   "jp": "当たり前だろ……",
   "page": 25,
   "speaker": "c19",
-  "en": ""
+  "en": "Of course I am... Never mind that. What",
+  "text": "Of course I am... Never mind that. What the hell happened?"
  },
  {
   "id": "ov27:001a50",
   "jp": "それより、どうなったんだ？",
   "page": 25,
   "speaker": "c19",
-  "en": ""
+  "en": "the hell happened?"
  },
  {
   "id": "ov27:001a6c",
@@ -224,7 +229,7 @@
   "speaker": "c20",
   "row": 1,
   "with": "ご心配をおかけしました……",
-  "en": ""
+  "en": "Yes... I'm all right."
  },
  {
   "id": "ov27:001a84",
@@ -233,7 +238,7 @@
   "speaker": "c20",
   "row": 2,
   "with": "はい……大丈夫です。",
-  "en": ""
+  "en": "I am sorry to have worried you..."
  },
  {
   "id": "ov27:001aa0",
@@ -242,21 +247,22 @@
   "speaker": "c27",
   "row": 1,
   "with": "ここはいったい……",
-  "en": ""
+  "en": "Ogami..."
  },
  {
   "id": "ov27:001aac",
   "jp": "大神くん……？",
   "page": 29,
   "speaker": "c29",
-  "en": ""
+  "en": "Ogami-kun...? Yes, I'm all right.",
+  "text": "Ogami-kun...? Yes, I'm all right."
  },
  {
   "id": "ov27:001abc",
   "jp": "ええ、私は大丈夫よ。",
   "page": 29,
   "speaker": "c29",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov27:001ad4",
@@ -265,7 +271,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "はい、私は大丈夫です……",
-  "en": ""
+  "en": "Ogami-san...?"
  },
  {
   "id": "ov27:001ae4",
@@ -274,7 +280,7 @@
   "speaker": "c30",
   "row": 2,
   "with": "大神さん……？",
-  "en": ""
+  "en": "Yes, I'm quite all right..."
  },
  {
   "id": "ov27:001b00",
@@ -283,7 +289,7 @@
   "speaker": "c31",
   "row": 2,
   "with": "大神さん……？",
-  "en": ""
+  "en": "Yeah, I think I'm okay..."
  },
  {
   "id": "ov27:001b18",
@@ -292,21 +298,22 @@
   "speaker": "c32",
   "row": 2,
   "with": "大神さん……？",
-  "en": ""
+  "en": "Yes, I think I'm all right..."
  },
  {
   "id": "ov27:001b34",
   "jp": "は、はい……",
   "page": 36,
   "speaker": "c33",
-  "en": ""
+  "en": "Y-Yes... Ogami-san, whatever is this...?",
+  "text": "Y-Yes... Ogami-san, whatever is this...?"
  },
  {
   "id": "ov27:001b44",
   "jp": "大神さん、これはいったい……",
   "page": 36,
   "speaker": "c33",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov27:001b64",
@@ -315,7 +322,7 @@
   "speaker": "c34",
   "row": 2,
   "with": "大神さん……？",
-  "en": ""
+  "en": "Yesss, I'm just fiiine."
  },
  {
   "id": "ov27:001b7c",
@@ -324,35 +331,37 @@
   "speaker": "c21",
   "row": 2,
   "with": "うん……大丈夫だよ。",
-  "en": ""
+  "en": "Looks like you're okay, too, Shinjiro."
  },
  {
   "id": "ov27:001b98",
   "jp": "ああ……大丈夫。",
   "page": 41,
   "speaker": "c22",
-  "en": ""
+  "en": "Yeah... I'm fine. What the heck",
+  "text": "Yeah... I'm fine. What the heck happened to us?"
  },
  {
   "id": "ov27:001bac",
   "jp": "いったい、どうなったんだ？",
   "page": 41,
   "speaker": "c22",
-  "en": ""
+  "en": "happened to us?"
  },
  {
   "id": "ov27:001bc8",
   "jp": "おう……ビックリしたぞっ！",
   "page": 42,
   "speaker": "c23",
-  "en": ""
+  "en": "Yeah... That surprised Rika! What",
+  "text": "Yeah... That surprised Rika! What happened to what...!?"
  },
  {
   "id": "ov27:001be4",
   "jp": "なにがどうなったんだ……!?",
   "page": 42,
   "speaker": "c23",
-  "en": ""
+  "en": "happened to what...!?"
  },
  {
   "id": "ov27:001c00",
@@ -361,21 +370,22 @@
   "speaker": "c24",
   "row": 2,
   "with": "はい……大丈夫です。",
-  "en": ""
+  "en": "What in the world is this...?"
  },
  {
   "id": "ov27:001c18",
   "jp": "問題ない……",
   "page": 45,
   "speaker": "c25",
-  "en": ""
+  "en": "No problem... However, this has become",
+  "text": "No problem... However, this has become troublesome."
  },
  {
   "id": "ov27:001c28",
   "jp": "しかし、面倒なことになった。",
   "page": 45,
   "speaker": "c25",
-  "en": ""
+  "en": "troublesome."
  },
  {
   "id": "ov27:001c48",
@@ -384,7 +394,7 @@
   "speaker": "c26",
   "row": 1,
   "with": "それより、ここは……？",
-  "en": ""
+  "en": "Yes... I'm all right."
  },
  {
   "id": "ov27:001c5c",
@@ -393,21 +403,22 @@
   "speaker": "c27",
   "row": 1,
   "with": "ここはいったい……",
-  "en": ""
+  "en": "Oh... It's you, Shinjiro."
  },
  {
   "id": "ov27:001c70",
   "jp": "タイガー……？",
   "page": 48,
   "speaker": "c35",
-  "en": ""
+  "en": "Tiger...? Yes, I'm all right...",
+  "text": "Tiger...? Yes, I'm all right..."
  },
  {
   "id": "ov27:001c80",
   "jp": "ええ、大丈夫よ……",
   "page": 48,
   "speaker": "c35",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov27:001c94",
@@ -416,7 +427,7 @@
   "speaker": "c36",
   "row": 1,
   "with": "あれ……大河さんだけ？",
-  "en": ""
+  "en": "Y-Yeah..."
  },
  {
   "id": "ov27:001ca4",
@@ -425,7 +436,7 @@
   "speaker": "c36",
   "row": 2,
   "with": "う、うん……",
-  "en": ""
+  "en": "Huh... Is it just you, Taiga-san?"
  },
  {
   "id": "ov27:001cbc",
@@ -434,7 +445,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "閉じこめられたようだな。",
-  "en": ""
+  "en": "The glacier split open..."
  },
  {
   "id": "ov27:001cd0",
@@ -443,126 +454,132 @@
   "speaker": "c1",
   "row": 2,
   "with": "氷河が割れて……",
-  "en": ""
+  "en": "and it looks like we're trapped."
  },
  {
   "id": "ov27:001cec",
   "jp": "そんな……どこかから",
   "page": 53,
   "speaker": "c8",
-  "en": ""
+  "en": "Oh, no... Isn't there some way we can",
+  "text": "Oh, no... Isn't there some way we can get outside?"
  },
  {
   "id": "ov27:001d04",
   "jp": "外に出られないんですか？",
   "page": 53,
   "speaker": "c8",
-  "en": ""
+  "en": "get outside?"
  },
  {
   "id": "ov27:001d20",
   "jp": "せっかく、ジャンヌたちを",
   "page": 54,
   "speaker": "c8",
-  "en": ""
+  "en": "And we'd finally managed to save",
+  "text": "And we'd finally managed to save Jeanne and the others, too..."
  },
  {
   "id": "ov27:001d3c",
   "jp": "助けることができたのに……",
   "page": 54,
   "speaker": "c8",
-  "en": ""
+  "en": "Jeanne and the others, too..."
  },
  {
   "id": "ov27:001d58",
   "jp": "あきらめるにはまだ早い……",
   "page": 55,
   "speaker": "c1",
-  "en": ""
+  "en": "It's too early to give up..."
  },
  {
   "id": "ov27:001d74",
   "jp": "上を目指して歩いていけば、",
   "page": 56,
   "speaker": "c1",
-  "en": ""
+  "en": "If we keep heading up, we might be",
+  "text": "If we keep heading up, we might be able to get outside."
  },
  {
   "id": "ov27:001d90",
   "jp": "外に出られるかもしれない。",
   "page": 56,
   "speaker": "c1",
-  "en": ""
+  "en": "able to get outside."
  },
  {
   "id": "ov27:001dac",
   "jp": "行こう、さくらくん！",
   "page": 57,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Sakura-kun!"
  },
  {
   "id": "ov27:001dc4",
   "jp": "はい……！",
   "page": 58,
   "speaker": "c8",
-  "en": ""
+  "en": "Yes...!"
  },
  {
   "id": "ov27:001dd0",
   "jp": "そんな……どこかに",
   "page": 60,
   "speaker": "c9",
-  "en": ""
+  "en": "Oh, no... Is there no way out",
+  "text": "Oh, no... Is there no way out anywhere?"
  },
  {
   "id": "ov27:001de4",
   "jp": "出口はありませんの？",
   "page": 60,
   "speaker": "c9",
-  "en": ""
+  "en": "anywhere?"
  },
  {
   "id": "ov27:001dfc",
   "jp": "このまま氷づけになるなんて",
   "page": 61,
   "speaker": "c9",
-  "en": ""
+  "en": "I absolutely refuse to be frozen solid",
+  "text": "I absolutely refuse to be frozen solid in a place like this!"
  },
  {
   "id": "ov27:001e18",
   "jp": "ごめんですわ！",
   "page": 61,
   "speaker": "c9",
-  "en": ""
+  "en": "in a place like this!"
  },
  {
   "id": "ov27:001e28",
   "jp": "行こう、すみれくん！",
   "page": 64,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Sumire-kun!"
  },
  {
   "id": "ov27:001e40",
   "jp": "ええ……！",
   "page": 65,
   "speaker": "c9",
-  "en": ""
+  "en": "Of course...!"
  },
  {
   "id": "ov27:001e4c",
   "jp": "なんてこと……",
   "page": 67,
   "speaker": "c10",
-  "en": ""
+  "en": "How could this happen... Are you hurt?",
+  "text": "How could this happen... Are you hurt?"
  },
  {
   "id": "ov27:001e5c",
   "jp": "お怪我はありませんか？",
   "page": 67,
   "speaker": "c10",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov27:001e74",
@@ -571,7 +588,7 @@
   "speaker": "c10",
   "row": 1,
   "with": "あまり時間はなさそうです。",
-  "en": ""
+  "en": "Let's hurry and find a way out."
  },
  {
   "id": "ov27:001e90",
@@ -580,21 +597,21 @@
   "speaker": "c10",
   "row": 2,
   "with": "急いで出口を探しましょう。",
-  "en": ""
+  "en": "We don't seem to have much time."
  },
  {
   "id": "ov27:001eac",
   "jp": "ああ、そうだな……",
   "page": 70,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah, you're right..."
  },
  {
   "id": "ov27:001ec0",
   "jp": "行こう、マリア！",
   "page": 72,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Maria!"
  },
  {
   "id": "ov27:001ed4",
@@ -603,7 +620,7 @@
   "speaker": "c11",
   "row": 1,
   "with": "せっかくここまで来たのに……",
-  "en": ""
+  "en": "Say what...!?"
  },
  {
   "id": "ov27:001ee8",
@@ -612,329 +629,344 @@
   "speaker": "c11",
   "row": 2,
   "with": "なんだって……!?",
-  "en": ""
+  "en": "And after we came all this way..."
  },
  {
   "id": "ov27:001f08",
   "jp": "いや、あきらめるのは早いな。",
   "page": 77,
   "speaker": "c11",
-  "en": ""
+  "en": "Nah, it's too soon to give up. We're",
+  "text": "Nah, it's too soon to give up. We're gonna make it back up there!"
  },
  {
   "id": "ov27:001f28",
   "jp": "絶対地上にもどってやるぜ！",
   "page": 77,
   "speaker": "c11",
-  "en": ""
+  "en": "gonna make it back up there!"
  },
  {
   "id": "ov27:001f44",
   "jp": "行こう、カンナ！",
   "page": 80,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Kanna!"
  },
  {
   "id": "ov27:001f58",
   "jp": "ああ……！",
   "page": 81,
   "speaker": "c11",
-  "en": ""
+  "en": "Yeah...!"
  },
  {
   "id": "ov27:001f64",
   "jp": "そんな……アイリスたち、",
   "page": 83,
   "speaker": "c12",
-  "en": ""
+  "en": "Oh, no... What's going to happen to Iris",
+  "text": "Oh, no... What's going to happen to Iris and you?"
  },
  {
   "id": "ov27:001f80",
   "jp": "どうなっちゃうの？",
   "page": 83,
   "speaker": "c12",
-  "en": ""
+  "en": "and you?"
  },
  {
   "id": "ov27:001f94",
   "jp": "行こう、アイリス！",
   "page": 87,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Iris!"
  },
  {
   "id": "ov27:001fa8",
   "jp": "うん……！",
   "page": 88,
   "speaker": "c12",
-  "en": ""
+  "en": "Okay...!"
  },
  {
   "id": "ov27:001fb4",
   "jp": "なんてことや……",
   "page": 90,
   "speaker": "c13",
-  "en": ""
+  "en": "What a mess... I reckon we",
+  "text": "What a mess... I reckon we underestimated Mother Nature."
  },
  {
   "id": "ov27:001fc8",
   "jp": "大自然をなめとったな。",
   "page": 90,
   "speaker": "c13",
-  "en": ""
+  "en": "underestimated Mother Nature."
  },
  {
   "id": "ov27:001fe0",
   "jp": "このままここにおったら、",
   "page": 91,
   "speaker": "c13",
-  "en": ""
+  "en": "If we just stay put here, we'll freeze",
+  "text": "If we just stay put here, we'll freeze to death, y'know..."
  },
  {
   "id": "ov27:001ffc",
   "jp": "凍え死んでしまうで……",
   "page": 91,
   "speaker": "c13",
-  "en": ""
+  "en": "to death, y'know..."
  },
  {
   "id": "ov27:002014",
   "jp": "行こう、紅蘭！",
   "page": 94,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Kohran!"
  },
  {
   "id": "ov27:002024",
   "jp": "はいな……！",
   "page": 95,
   "speaker": "c13",
-  "en": ""
+  "en": "You got it...!"
  },
  {
   "id": "ov27:002034",
   "jp": "オーマイガーっでーす！",
   "page": 97,
   "speaker": "c14",
-  "en": ""
+  "en": "Oh my gaaawd! At this rate, we become",
+  "text": "Oh my gaaawd! At this rate, we become ice sculptures!"
  },
  {
   "id": "ov27:00204c",
   "jp": "このままじゃ氷の彫刻でーす！",
   "page": 97,
   "speaker": "c14",
-  "en": ""
+  "en": "ice sculptures!"
  },
  {
   "id": "ov27:00206c",
   "jp": "隊長さん、外に出る方法を",
   "page": 98,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-san, we must find a way",
+  "text": "Captain-san, we must find a way outside, no matter whaaat!"
  },
  {
   "id": "ov27:002088",
   "jp": "なんとしても探すのでーす！",
   "page": 98,
   "speaker": "c14",
-  "en": ""
+  "en": "outside, no matter whaaat!"
  },
  {
   "id": "ov27:0020a4",
   "jp": "行こう、織姫くん！",
   "page": 101,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Orihime-kun!"
  },
  {
   "id": "ov27:0020b8",
   "jp": "……風を感じる。",
   "page": 104,
   "speaker": "c15",
-  "en": ""
+  "en": "...I feel wind. There's a passage out",
+  "text": "...I feel wind. There's a passage out somewhere."
  },
  {
   "id": "ov27:0020cc",
   "jp": "どこかに抜け道があるよ。",
   "page": 104,
   "speaker": "c15",
-  "en": ""
+  "en": "somewhere."
  },
  {
   "id": "ov27:0020e8",
   "jp": "隊長、先に進もう。",
   "page": 105,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain, let's move on. We don't seem",
+  "text": "Captain, let's move on. We don't seem to have much time."
  },
  {
   "id": "ov27:0020fc",
   "jp": "あまり時間はなさそうだよ。",
   "page": 105,
   "speaker": "c15",
-  "en": ""
+  "en": "to have much time."
  },
  {
   "id": "ov27:002118",
   "jp": "行こう、レニ！",
   "page": 108,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Reni!"
  },
  {
   "id": "ov27:002128",
   "jp": "了解……！",
   "page": 109,
   "speaker": "c15",
-  "en": ""
+  "en": "Roger...!"
  },
  {
   "id": "ov27:002134",
   "jp": "そんな……ここまで来て",
   "page": 111,
   "speaker": "c16",
-  "en": ""
+  "en": "Oh, no... We came all this way, and now",
+  "text": "Oh, no... We came all this way, and now we're trapped..."
  },
  {
   "id": "ov27:00214c",
   "jp": "閉じこめられちゃうなんて……",
   "page": 111,
   "speaker": "c16",
-  "en": ""
+  "en": "we're trapped..."
  },
  {
   "id": "ov27:00216c",
   "jp": "行こう、エリカくん！",
   "page": 115,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Erica-kun!"
  },
  {
   "id": "ov27:002184",
   "jp": "なるほど……",
   "page": 118,
   "speaker": "c17",
-  "en": ""
+  "en": "I see... This has become a troublesome",
+  "text": "I see... This has become a troublesome affair."
  },
  {
   "id": "ov27:002194",
   "jp": "やっかいなことになったな。",
   "page": 118,
   "speaker": "c17",
-  "en": ""
+  "en": "affair."
  },
  {
   "id": "ov27:0021b0",
   "jp": "どこかに、外へとつながる",
   "page": 119,
   "speaker": "c17",
-  "en": ""
+  "en": "I can but hope that there is a path",
+  "text": "I can but hope that there is a path that leads outside..."
  },
  {
   "id": "ov27:0021cc",
   "jp": "道があればいいが……",
   "page": 119,
   "speaker": "c17",
-  "en": ""
+  "en": "that leads outside..."
  },
  {
   "id": "ov27:0021e4",
   "jp": "行こう、グリシーヌ！",
   "page": 122,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Glycine!"
  },
  {
   "id": "ov27:0021fc",
   "jp": "うむ……！",
   "page": 123,
   "speaker": "c17",
-  "en": ""
+  "en": "Indeed...!"
  },
  {
   "id": "ov27:002208",
   "jp": "うわぁ……",
   "page": 125,
   "speaker": "c18",
-  "en": ""
+  "en": "Uh-oh... We can't go any farther like",
+  "text": "Uh-oh... We can't go any farther like this."
  },
  {
   "id": "ov27:002214",
   "jp": "これじゃ、進めないね。",
   "page": 125,
   "speaker": "c18",
-  "en": ""
+  "en": "this."
  },
  {
   "id": "ov27:00222c",
   "jp": "イチロー、どこかに抜け道が",
   "page": 126,
   "speaker": "c18",
-  "en": ""
+  "en": "Hey, Ichiro, let's look around for a",
+  "text": "Hey, Ichiro, let's look around for a secret way out!"
  },
  {
   "id": "ov27:002248",
   "jp": "ないか、探してみようよ！",
   "page": 126,
   "speaker": "c18",
-  "en": ""
+  "en": "secret way out!"
  },
  {
   "id": "ov27:002264",
   "jp": "行こう、コクリコ！",
   "page": 129,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Coquelicot!"
  },
  {
   "id": "ov27:002278",
   "jp": "やれやれ……",
   "page": 132,
   "speaker": "c19",
-  "en": ""
+  "en": "Good grief... Out of the frying pan",
+  "text": "Good grief... Out of the frying pan and into the fire."
  },
  {
   "id": "ov27:002288",
   "jp": "一難去ってまた一難だね。",
   "page": 132,
   "speaker": "c19",
-  "en": ""
+  "en": "and into the fire."
  },
  {
   "id": "ov27:0022a4",
   "jp": "いざとなれば、アタシの炎で",
   "page": 133,
   "speaker": "c19",
-  "en": ""
+  "en": "If worst comes to worst, I'll melt the",
+  "text": "If worst comes to worst, I'll melt the whole place with my flames."
  },
  {
   "id": "ov27:0022c0",
   "jp": "全部溶かしてやるよ。",
   "page": 133,
   "speaker": "c19",
-  "en": ""
+  "en": "whole place with my flames."
  },
  {
   "id": "ov27:0022d8",
   "jp": "そ、それは待ってくれ……",
   "page": 134,
   "speaker": "c1",
-  "en": ""
+  "en": "P-Please, hold off on that..."
  },
  {
   "id": "ov27:0022f4",
   "jp": "行こう、ロベリア！",
   "page": 136,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Lobelia!"
  },
  {
   "id": "ov27:002308",
   "jp": "はいはい……",
   "page": 137,
   "speaker": "c19",
-  "en": ""
+  "en": "Yeah, yeah..."
  },
  {
   "id": "ov27:002318",
@@ -943,7 +975,7 @@
   "speaker": "c20",
   "row": 1,
   "with": "ここまで来たのに……",
-  "en": ""
+  "en": "Oh, no..."
  },
  {
   "id": "ov27:002324",
@@ -952,7 +984,7 @@
   "speaker": "c20",
   "row": 2,
   "with": "そんな……",
-  "en": ""
+  "en": "And we had come this far..."
  },
  {
   "id": "ov27:00233c",
@@ -961,56 +993,58 @@
   "speaker": "c20",
   "row": 2,
   "with": "大神さん……",
-  "en": ""
+  "en": "Is it... all over for us?"
  },
  {
   "id": "ov27:00235c",
   "jp": "行こう、花火くん！",
   "page": 145,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Hanabi-kun!"
  },
  {
   "id": "ov27:002370",
   "jp": "くそっ、ここまで来て……",
   "page": 148,
   "speaker": "c27",
-  "en": ""
+  "en": "Damn, we come this far... and now",
+  "text": "Damn, we come this far... and now we've got trouble on our hands."
  },
  {
   "id": "ov27:00238c",
   "jp": "面倒なことになったな。",
   "page": 148,
   "speaker": "c27",
-  "en": ""
+  "en": "we've got trouble on our hands."
  },
  {
   "id": "ov27:0023a4",
   "jp": "だが、あきらめるのは早いぞ。",
   "page": 149,
   "speaker": "c27",
-  "en": ""
+  "en": "But it's too soon to give up. There's",
+  "text": "But it's too soon to give up. There's bound to be a way out."
  },
  {
   "id": "ov27:0023c4",
   "jp": "出口はかならずあるはずだ。",
   "page": 149,
   "speaker": "c27",
-  "en": ""
+  "en": "bound to be a way out."
  },
  {
   "id": "ov27:0023e0",
   "jp": "行こう、加山！",
   "page": 152,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Kayama!"
  },
  {
   "id": "ov27:0023f0",
   "jp": "おう……！",
   "page": 153,
   "speaker": "c27",
-  "en": ""
+  "en": "Right...!"
  },
  {
   "id": "ov27:0023fc",
@@ -1019,21 +1053,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "氷河が割れて……",
-  "en": ""
+  "en": "and it seems that we're trapped."
  },
  {
   "id": "ov27:002418",
   "jp": "そう……",
   "page": 156,
   "speaker": "c29",
-  "en": ""
+  "en": "I see... Now we're in a bit of a fix,",
+  "text": "I see... Now we're in a bit of a fix, aren't we...?"
  },
  {
   "id": "ov27:002424",
   "jp": "困ったことになったわね……",
   "page": 156,
   "speaker": "c29",
-  "en": ""
+  "en": "aren't we...?"
  },
  {
   "id": "ov27:002440",
@@ -1042,7 +1077,7 @@
   "speaker": "c29",
   "row": 1,
   "with": "探してみましょう。",
-  "en": ""
+  "en": "There may be a way out somewhere."
  },
  {
   "id": "ov27:002458",
@@ -1051,21 +1086,21 @@
   "speaker": "c29",
   "row": 2,
   "with": "どこかに出口がないか、",
-  "en": ""
+  "en": "Let's try and look for it."
  },
  {
   "id": "ov27:00246c",
   "jp": "そうですね……",
   "page": 159,
   "speaker": "c1",
-  "en": ""
+  "en": "You're right..."
  },
  {
   "id": "ov27:00247c",
   "jp": "行きましょう、かえでさん！",
   "page": 161,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Kaede-san!"
  },
  {
   "id": "ov27:002498",
@@ -1074,7 +1109,7 @@
   "speaker": "c30",
   "row": 2,
   "with": "そんな……",
-  "en": ""
+  "en": "Can we never get out of here?"
  },
  {
   "id": "ov27:0024b4",
@@ -1083,91 +1118,95 @@
   "speaker": "c30",
   "row": 2,
   "with": "せっかくここまで来たのに……",
-  "en": ""
+  "en": "I never thought it would come to this..."
  },
  {
   "id": "ov27:0024d0",
   "jp": "あきらめるのはまだ早い……",
   "page": 168,
   "speaker": "c1",
-  "en": ""
+  "en": "It's too early to give up..."
  },
  {
   "id": "ov27:0024ec",
   "jp": "行こう、かすみくん！",
   "page": 170,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Kasumi-kun!"
  },
  {
   "id": "ov27:002504",
   "jp": "えーっ、もしかして……",
   "page": 173,
   "speaker": "c31",
-  "en": ""
+  "en": "Whaaat, don't tell me... We can't get",
+  "text": "Whaaat, don't tell me... We can't get out of here?"
  },
  {
   "id": "ov27:00251c",
   "jp": "出られないんですか？",
   "page": 173,
   "speaker": "c31",
-  "en": ""
+  "en": "out of here?"
  },
  {
   "id": "ov27:002534",
   "jp": "あとは帰るだけだったのに、",
   "page": 174,
   "speaker": "c31",
-  "en": ""
+  "en": "All we had left to do was go home.",
+  "text": "All we had left to do was go home. Talk about rotten luck..."
  },
  {
   "id": "ov27:002550",
   "jp": "ツイてないわね……",
   "page": 174,
   "speaker": "c31",
-  "en": ""
+  "en": "Talk about rotten luck..."
  },
  {
   "id": "ov27:002564",
   "jp": "行こう、由里くん！",
   "page": 177,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Yuri-kun!"
  },
  {
   "id": "ov27:002578",
   "jp": "えーっ!?",
   "page": 180,
   "speaker": "c32",
-  "en": ""
+  "en": "Whaaat!? Isn't there a way out",
+  "text": "Whaaat!? Isn't there a way out somewhere?"
  },
  {
   "id": "ov27:002584",
   "jp": "どこかに出口はないんですか？",
   "page": 180,
   "speaker": "c32",
-  "en": ""
+  "en": "somewhere?"
  },
  {
   "id": "ov27:0025a4",
   "jp": "こんな寒いとこに閉じこめられ",
   "page": 181,
   "speaker": "c32",
-  "en": ""
+  "en": "If we're trapped in a cold place like",
+  "text": "If we're trapped in a cold place like this, we'll die!"
  },
  {
   "id": "ov27:0025c4",
   "jp": "たら、死んじゃいますよ！",
   "page": 181,
   "speaker": "c32",
-  "en": ""
+  "en": "this, we'll die!"
  },
  {
   "id": "ov27:0025e0",
   "jp": "行こう、椿ちゃん！",
   "page": 184,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Tsubaki-chan!"
  },
  {
   "id": "ov27:0025f4",
@@ -1176,77 +1215,80 @@
   "speaker": "c33",
   "row": 2,
   "with": "そんな……",
-  "en": ""
+  "en": "We had come so far, and now..."
  },
  {
   "id": "ov27:002608",
   "jp": "大神さん……どうにかして",
   "page": 189,
   "speaker": "c33",
-  "en": ""
+  "en": "Ogami-san... Is there no way for us to",
+  "text": "Ogami-san... Is there no way for us to get outside?"
  },
  {
   "id": "ov27:002624",
   "jp": "外に出られないでしょうか？",
   "page": 189,
   "speaker": "c33",
-  "en": ""
+  "en": "get outside?"
  },
  {
   "id": "ov27:002640",
   "jp": "そうだな……",
   "page": 190,
   "speaker": "c1",
-  "en": ""
+  "en": "That's true..."
  },
  {
   "id": "ov27:002650",
   "jp": "行こう、メルくん！",
   "page": 192,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Mell-kun!"
  },
  {
   "id": "ov27:002664",
   "jp": "えーっ、このままじゃ",
   "page": 195,
   "speaker": "c34",
-  "en": ""
+  "en": "Whaaat? We'll freeze to death at this",
+  "text": "Whaaat? We'll freeze to death at this raaate!"
  },
  {
   "id": "ov27:00267c",
   "jp": "凍え死んじゃいますぅ！",
   "page": 195,
   "speaker": "c34",
-  "en": ""
+  "en": "raaate!"
  },
  {
   "id": "ov27:002694",
   "jp": "大神さん、はやく出口を",
   "page": 196,
   "speaker": "c34",
-  "en": ""
+  "en": "Ogami-san, let's hurry up and go look",
+  "text": "Ogami-san, let's hurry up and go look for a way ooout!"
  },
  {
   "id": "ov27:0026ac",
   "jp": "探しに行きましょうよぅ！",
   "page": 196,
   "speaker": "c34",
-  "en": ""
+  "en": "for a way ooout!"
  },
  {
   "id": "ov27:0026c8",
   "jp": "行こう、シーくん！",
   "page": 199,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go, Ci-kun!"
  },
  {
   "id": "ov27:0026dc",
   "jp": "はぁい……！",
   "page": 200,
   "speaker": "c34",
-  "en": ""
+  "en": "Yesss...!"
  },
  {
   "id": "ov27:0026ec",
@@ -1255,126 +1297,132 @@
   "speaker": "c2",
   "row": 2,
   "with": "氷河が割れて……",
-  "en": ""
+  "en": "and now we're trapped, aren't we?"
  },
  {
   "id": "ov27:002704",
   "jp": "ううっ、寒っ……！",
   "page": 203,
   "speaker": "c21",
-  "en": ""
+  "en": "Brrr, it's freezing...! We'll turn to ice if",
+  "text": "Brrr, it's freezing...! We'll turn to ice if we stay here."
  },
  {
   "id": "ov27:002718",
   "jp": "このままじゃ凍えちゃうよ。",
   "page": 203,
   "speaker": "c21",
-  "en": ""
+  "en": "we stay here."
  },
  {
   "id": "ov27:002734",
   "jp": "新次郎、とりあえず",
   "page": 204,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro, let's try and find a way",
+  "text": "Shinjiro, let's try and find a way through, okay?"
  },
  {
   "id": "ov27:002748",
   "jp": "抜け道を探してみようよ！",
   "page": 204,
   "speaker": "c21",
-  "en": ""
+  "en": "through, okay?"
  },
  {
   "id": "ov27:002764",
   "jp": "うん、そうだね……",
   "page": 205,
   "speaker": "c2",
-  "en": ""
+  "en": "Yeah, you're right..."
  },
  {
   "id": "ov27:002778",
   "jp": "行こう、ジェミニ！",
   "page": 207,
   "speaker": "c2",
-  "en": ""
+  "en": "Let's go, Gemini!"
  },
  {
   "id": "ov27:00278c",
   "jp": "まったく、ツイてないね……",
   "page": 210,
   "speaker": "c22",
-  "en": ""
+  "en": "Man, what lousy luck... This cold is",
+  "text": "Man, what lousy luck... This cold is unbearable."
  },
  {
   "id": "ov27:0027a8",
   "jp": "寒くてかなわないよ。",
   "page": 210,
   "speaker": "c22",
-  "en": ""
+  "en": "unbearable."
  },
  {
   "id": "ov27:0027c0",
   "jp": "さあ新次郎、さっさと",
   "page": 211,
   "speaker": "c22",
-  "en": ""
+  "en": "Come on, Shinjiro. Let's hurry up and",
+  "text": "Come on, Shinjiro. Let's hurry up and go find the exit."
  },
  {
   "id": "ov27:0027d8",
   "jp": "出口を探しに行くよ。",
   "page": 211,
   "speaker": "c22",
-  "en": ""
+  "en": "go find the exit."
  },
  {
   "id": "ov27:0027f0",
   "jp": "行きましょう、サジータさん！",
   "page": 214,
   "speaker": "c2",
-  "en": ""
+  "en": "Let's go, Sagitta-san!"
  },
  {
   "id": "ov27:002810",
   "jp": "閉じ込められたのか？",
   "page": 217,
   "speaker": "c23",
-  "en": ""
+  "en": "Are we trapped? Can't Rika and",
+  "text": "Are we trapped? Can't Rika and Shinjiro get out?"
  },
  {
   "id": "ov27:002828",
   "jp": "リカたち、出られないのか？",
   "page": 217,
   "speaker": "c23",
-  "en": ""
+  "en": "Shinjiro get out?"
  },
  {
   "id": "ov27:002844",
   "jp": "せっかくジャンヌを助けたのに",
   "page": 218,
   "speaker": "c23",
-  "en": ""
+  "en": "But we just saved Jeanne... Can we...",
+  "text": "But we just saved Jeanne... Can we... never go back?"
  },
  {
   "id": "ov27:002864",
   "jp": "……もう、もどれないのか？",
   "page": 218,
   "speaker": "c23",
-  "en": ""
+  "en": "never go back?"
  },
  {
   "id": "ov27:002880",
   "jp": "まだ、あきらめるのは早い……",
   "page": 219,
   "speaker": "c2",
-  "en": ""
+  "en": "It's still too early to give up..."
  },
  {
   "id": "ov27:0028a0",
   "jp": "行こう、リカ！",
   "page": 221,
   "speaker": "c2",
-  "en": ""
+  "en": "Let's go, Rika!"
  },
  {
   "id": "ov27:0028b0",
@@ -1383,77 +1431,81 @@
   "speaker": "c24",
   "row": 1,
   "with": "急いで出口を探しましょう。",
-  "en": ""
+  "en": "Oh dear, this is terrible..."
  },
  {
   "id": "ov27:0028c0",
   "jp": "きっと、どこかから",
   "page": 225,
   "speaker": "c24",
-  "en": ""
+  "en": "I'm certain there must be a way to get",
+  "text": "I'm certain there must be a way to get outside somewhere...!"
  },
  {
   "id": "ov27:0028d4",
   "jp": "外に出られるはずです……！",
   "page": 225,
   "speaker": "c24",
-  "en": ""
+  "en": "outside somewhere...!"
  },
  {
   "id": "ov27:0028f0",
   "jp": "行きましょう、ダイアナさん！",
   "page": 228,
   "speaker": "c2",
-  "en": ""
+  "en": "Let's go, Diana-san!"
  },
  {
   "id": "ov27:002910",
   "jp": "昴は感じる……",
   "page": 231,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru senses it... Wind, blowing from",
+  "text": "Subaru senses it... Wind, blowing from somewhere."
  },
  {
   "id": "ov27:002920",
   "jp": "どこかから吹く、風を。",
   "page": 231,
   "speaker": "c25",
-  "en": ""
+  "en": "somewhere."
  },
  {
   "id": "ov27:002938",
   "jp": "出口は、かならずある……",
   "page": 232,
   "speaker": "c25",
-  "en": ""
+  "en": "There must be a way out... Taiga, let",
+  "text": "There must be a way out... Taiga, let us go."
  },
  {
   "id": "ov27:002954",
   "jp": "大河、行こう。",
   "page": 232,
   "speaker": "c25",
-  "en": ""
+  "en": "us go."
  },
  {
   "id": "ov27:002964",
   "jp": "行きましょう、昴さん！",
   "page": 235,
   "speaker": "c2",
-  "en": ""
+  "en": "Let's go, Subaru-san!"
  },
  {
   "id": "ov27:00297c",
   "jp": "困ったわね……",
   "page": 238,
   "speaker": "c26",
-  "en": ""
+  "en": "Well, this is a problem... In a place like",
+  "text": "Well, this is a problem... In a place like this..."
  },
  {
   "id": "ov27:00298c",
   "jp": "こんなところで……",
   "page": 238,
   "speaker": "c26",
-  "en": ""
+  "en": "this..."
  },
  {
   "id": "ov27:0029a0",
@@ -1462,7 +1514,7 @@
   "speaker": "c26",
   "row": 1,
   "with": "探してみましょう。",
-  "en": ""
+  "en": "At any rate, we need a way out."
  },
  {
   "id": "ov27:0029b4",
@@ -1471,7 +1523,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "ラチェットさん！",
-  "en": ""
+  "en": "Let's go,"
  },
  {
   "id": "ov27:0029c4",
@@ -1480,42 +1532,44 @@
   "speaker": "c2",
   "row": 2,
   "with": "行きましょう、",
-  "en": ""
+  "en": "Ratchet-san!"
  },
  {
   "id": "ov27:0029d8",
   "jp": "行きましょう、加山さん！",
   "page": 250,
   "speaker": "c2",
-  "en": ""
+  "en": "Let's go, Kayama-san!"
  },
  {
   "id": "ov27:0029f4",
   "jp": "きゃふ～ん！　こんな場所で、",
   "page": 253,
   "speaker": "c35",
-  "en": ""
+  "en": "Kya-hoo! In a place like this, all alone",
+  "text": "Kya-hoo! In a place like this, all alone with Tiger..."
  },
  {
   "id": "ov27:002a14",
   "jp": "タイガーとふたりきり……",
   "page": 253,
   "speaker": "c35",
-  "en": ""
+  "en": "with Tiger..."
  },
  {
   "id": "ov27:002a30",
   "jp": "なんて言ってる場合じゃ",
   "page": 254,
   "speaker": "c35",
-  "en": ""
+  "en": "Oh, but now's not the time for that.",
+  "text": "Oh, but now's not the time for that. Let's find a way out, honey!"
  },
  {
   "id": "ov27:002a48",
   "jp": "ないわね。出口を探すわよん！",
   "page": 254,
   "speaker": "c35",
-  "en": ""
+  "en": "Let's find a way out, honey!"
  },
  {
   "id": "ov27:002a68",
@@ -1524,48 +1578,50 @@
   "speaker": "c2",
   "row": 2,
   "with": "行きましょう、",
-  "en": ""
+  "en": "Plum-san!"
  },
  {
   "id": "ov27:002a78",
   "jp": "オッケェ～ン！",
   "page": 259,
   "speaker": "c35",
-  "en": ""
+  "en": "Okaaay, honey!"
  },
  {
   "id": "ov27:002a88",
   "jp": "にゃうっ!?",
   "page": 261,
   "speaker": "c36",
-  "en": ""
+  "en": "Nyah!? W-What do you mean, we're",
+  "text": "Nyah!? W-What do you mean, we're trapped...?"
  },
  {
   "id": "ov27:002a94",
   "jp": "と、閉じこめられたって……",
   "page": 261,
   "speaker": "c36",
-  "en": ""
+  "en": "trapped...?"
  },
  {
   "id": "ov27:002ab0",
   "jp": "もう、ここから……",
   "page": 262,
   "speaker": "c36",
-  "en": ""
+  "en": "You mean we'll never get out of here",
+  "text": "You mean we'll never get out of here again!?"
  },
  {
   "id": "ov27:002ac4",
   "jp": "出られないってことですかっ!?",
   "page": 262,
   "speaker": "c36",
-  "en": ""
+  "en": "again!?"
  },
  {
   "id": "ov27:002ae4",
   "jp": "行こう、杏里くん！",
   "page": 265,
   "speaker": "c2",
-  "en": ""
+  "en": "Let's go, Anri-kun!"
  }
 ]

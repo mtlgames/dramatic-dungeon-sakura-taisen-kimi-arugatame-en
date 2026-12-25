@@ -1,0 +1,12 @@
+# cinema/top_screen_title_<code>.bin	Japanese	English
+# 00 is a blank plate and 02 already reads "MAP": both stay as they are.
+01	詳細情報	Details
+03	履歴	Message History
+04	アイテム詳細	Item Details
+05	隊長命令	Captain's Orders
+06	パーティー情報	Party Information
+07	プロフィール	Profile
+08	モンスタープロフィール	Monster Profile
+09	対戦状況	Battle Status
+10	モンスター情報	Monster Information
+11	ワナ情報	Trap Information

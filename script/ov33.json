@@ -4,98 +4,104 @@
   "jp": "ガハッ……!!",
   "page": 1,
   "speaker": "c101",
-  "en": ""
+  "en": "Gahah...!! Wh-What is this power...?",
+  "text": "Gahah...!! Wh-What is this power...?"
  },
  {
   "id": "ov33:004ad0",
   "jp": "こ、この力は……",
   "page": 1,
   "speaker": "c101",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:004ae4",
   "jp": "お前は……",
   "page": 2,
-  "en": ""
+  "en": "You're...",
+  "text": "You're..."
  },
  {
   "id": "ov33:004af0",
   "jp": "あんたは……",
   "page": 2,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:004b00",
   "jp": "あっ……！",
   "page": 3,
-  "en": ""
+  "en": "Ah...! You're...",
+  "text": "Ah...! You're..."
  },
  {
   "id": "ov33:004b0c",
   "jp": "おまえは……",
   "page": 3,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:004b1c",
   "jp": "あなたは……",
   "page": 4,
-  "en": ""
+  "en": "You are..."
  },
  {
   "id": "ov33:004b2c",
   "jp": "ジャンヌ……!?",
   "page": 5,
-  "en": ""
+  "en": "Jeanne...!?"
  },
  {
   "id": "ov33:004b3c",
   "jp": "この者は私が責任を持って",
   "page": 6,
   "speaker": "c28",
-  "en": ""
+  "en": "I shall take it upon myself to deliver",
+  "text": "I shall take it upon myself to deliver this man to the side of God."
  },
  {
   "id": "ov33:004b58",
   "jp": "神の御許に送り届けます。",
   "page": 6,
   "speaker": "c28",
-  "en": ""
+  "en": "this man to the side of God."
  },
  {
   "id": "ov33:004b74",
   "jp": "色々とありましたが……",
   "page": 7,
   "speaker": "c28",
-  "en": ""
+  "en": "Much has happened... But once, he",
+  "text": "Much has happened... But once, he was a comrade who fought beside us."
  },
  {
   "id": "ov33:004b8c",
   "jp": "かつては共に戦った仲間。",
   "page": 7,
   "speaker": "c28",
-  "en": ""
+  "en": "was a comrade who fought beside us."
  },
  {
   "id": "ov33:004ba8",
   "jp": "このまま地獄へゆかせるのは",
   "page": 8,
   "speaker": "c28",
-  "en": ""
+  "en": "I cannot bear to let him go to Hell as",
+  "text": "I cannot bear to let him go to Hell as he is..."
  },
  {
   "id": "ov33:004bc4",
   "jp": "忍びないのです……",
   "page": 8,
   "speaker": "c28",
-  "en": ""
+  "en": "he is..."
  },
  {
   "id": "ov33:004bd8",
   "jp": "……",
   "page": 9,
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov33:004be0",
@@ -103,7 +109,7 @@
   "page": 10,
   "row": 1,
   "with": "ああ……わかった。",
-  "en": ""
+  "en": "All right... Do as you like."
  },
  {
   "id": "ov33:004c34",
@@ -111,7 +117,7 @@
   "page": 11,
   "row": 2,
   "with": "わかった……好きにしろ。",
-  "en": ""
+  "en": "Yeah... All right."
  },
  {
   "id": "ov33:004c7c",
@@ -119,20 +125,20 @@
   "page": 12,
   "row": 3,
   "with": "ああ……わかった。",
-  "en": ""
+  "en": "You can take him with you."
  },
  {
   "id": "ov33:004c94",
   "jp": "ありがとうございます……",
   "page": 13,
   "speaker": "c28",
-  "en": ""
+  "en": "Thank you very much..."
  },
  {
   "id": "ov33:004cb0",
   "jp": "%s……",
   "page": 14,
-  "en": ""
+  "en": "%s..."
  },
  {
   "id": "ov33:004bfc",
@@ -140,7 +146,7 @@
   "page": 15,
   "row": 1,
   "with": "許すわけにはいかない！",
-  "en": ""
+  "en": "No... Hand him over!"
  },
  {
   "id": "ov33:004c48",
@@ -148,7 +154,7 @@
   "page": 16,
   "row": 2,
   "with": "ダメだ……そいつを渡せ！",
-  "en": ""
+  "en": "I can't let him be forgiven!"
  },
  {
   "id": "ov33:004cb8",
@@ -156,7 +162,7 @@
   "page": 17,
   "row": 1,
   "with": "許すわけにはいかない！",
-  "en": ""
+  "en": "No..."
  },
  {
   "id": "ov33:004cc4",
@@ -164,7 +170,7 @@
   "page": 18,
   "row": 1,
   "with": "あたしからもお願いします。",
-  "en": ""
+  "en": "Ogami-san..."
  },
  {
   "id": "ov33:004cd4",
@@ -172,7 +178,7 @@
   "page": 19,
   "row": 2,
   "with": "大神さん……",
-  "en": ""
+  "en": "I'm asking you, too. Please."
  },
  {
   "id": "ov33:004cf0",
@@ -180,7 +186,7 @@
   "page": 20,
   "row": 1,
   "with": "わかる気がするんです。",
-  "en": ""
+  "en": "The way Jeanne feels..."
  },
  {
   "id": "ov33:004d08",
@@ -188,7 +194,7 @@
   "page": 21,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I think I understand it."
  },
  {
   "id": "ov33:004d20",
@@ -196,7 +202,7 @@
   "page": 22,
   "row": 1,
   "with": "さくらくんがそう言うなら……",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "ov33:004d2c",
@@ -204,7 +210,7 @@
   "page": 23,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Sakura-kun..."
  },
  {
   "id": "ov33:004d4c",
@@ -212,7 +218,7 @@
   "page": 24,
   "row": 1,
   "with": "そいつを連れていくといい。",
-  "en": ""
+  "en": "All right."
  },
  {
   "id": "ov33:004d58",
@@ -220,7 +226,7 @@
   "page": 25,
   "row": 2,
   "with": "わかった。",
-  "en": ""
+  "en": "Take him with you."
  },
  {
   "id": "ov33:004d74",
@@ -228,7 +234,7 @@
   "page": 26,
   "row": 3,
   "with": "そいつを連れていくといい。",
-  "en": ""
+  "en": "Captain..."
  },
  {
   "id": "ov33:004d80",
@@ -236,7 +242,7 @@
   "page": 27,
   "row": 4,
   "with": "隊長……",
-  "en": ""
+  "en": "I must ask it of you as well."
  },
  {
   "id": "ov33:004d9c",
@@ -244,7 +250,7 @@
   "page": 29,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I do believe I understand it."
  },
  {
   "id": "ov33:004db8",
@@ -252,7 +258,7 @@
   "page": 31,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Sumire-kun..."
  },
  {
   "id": "ov33:004dd8",
@@ -260,7 +266,7 @@
   "page": 33,
   "row": 4,
   "with": "隊長……",
-  "en": ""
+  "en": "I ask this of you as well."
  },
  {
   "id": "ov33:004df0",
@@ -268,7 +274,7 @@
   "page": 36,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Maria..."
  },
  {
   "id": "ov33:004e0c",
@@ -276,7 +282,7 @@
   "page": 38,
   "row": 4,
   "with": "隊長……",
-  "en": ""
+  "en": "I'm askin' ya, too."
  },
  {
   "id": "ov33:004e24",
@@ -284,7 +290,7 @@
   "page": 40,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I think I kinda get it, y'know."
  },
  {
   "id": "ov33:004e44",
@@ -292,7 +298,7 @@
   "page": 42,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Kanna..."
  },
  {
   "id": "ov33:004e60",
@@ -300,7 +306,7 @@
   "page": 44,
   "row": 3,
   "with": "そいつを連れていくといい。",
-  "en": ""
+  "en": "Big Brother..."
  },
  {
   "id": "ov33:004e70",
@@ -308,7 +314,7 @@
   "page": 45,
   "row": 4,
   "with": "お兄ちゃん……",
-  "en": ""
+  "en": "Iris is asking, too. Please..."
  },
  {
   "id": "ov33:004e90",
@@ -316,7 +322,7 @@
   "page": 47,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "Iris kind of understands it."
  },
  {
   "id": "ov33:004eb0",
@@ -324,7 +330,7 @@
   "page": 49,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Iris..."
  },
  {
   "id": "ov33:004ecc",
@@ -332,7 +338,7 @@
   "page": 51,
   "row": 3,
   "with": "そいつを連れていくといい。",
-  "en": ""
+  "en": "Ogami-han..."
  },
  {
   "id": "ov33:004edc",
@@ -340,7 +346,7 @@
   "page": 52,
   "row": 4,
   "with": "大神はん……",
-  "en": ""
+  "en": "I'm beggin' you an' all, please."
  },
  {
   "id": "ov33:004efc",
@@ -348,7 +354,7 @@
   "page": 54,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I reckon I sort of understand it."
  },
  {
   "id": "ov33:004f1c",
@@ -356,19 +362,20 @@
   "page": 56,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Kohran..."
  },
  {
   "id": "ov33:004f34",
   "jp": "隊長さん……",
   "page": 58,
-  "en": ""
+  "en": "Captain-san... I am asking you, too,",
+  "text": "Captain-san... I am asking you, too, pleeease."
  },
  {
   "id": "ov33:004f44",
   "jp": "わたしからもお願いしまーす。",
   "page": 58,
-  "en": ""
+  "en": "pleeease."
  },
  {
   "id": "ov33:004f64",
@@ -376,7 +383,7 @@
   "page": 60,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I think I am understanding iiit."
  },
  {
   "id": "ov33:004f80",
@@ -384,7 +391,7 @@
   "page": 62,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Orihime-kun..."
  },
  {
   "id": "ov33:004f9c",
@@ -392,7 +399,7 @@
   "page": 65,
   "row": 2,
   "with": "隊長……",
-  "en": ""
+  "en": "I'm asking you, too."
  },
  {
   "id": "ov33:004fb8",
@@ -400,7 +407,7 @@
   "page": 67,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I feel like I understand it."
  },
  {
   "id": "ov33:004fd0",
@@ -408,7 +415,7 @@
   "page": 69,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Reni..."
  },
  {
   "id": "ov33:004fe8",
@@ -416,7 +423,7 @@
   "page": 72,
   "row": 2,
   "with": "大神さん……",
-  "en": ""
+  "en": "Please, I'm asking you, too!"
  },
  {
   "id": "ov33:005004",
@@ -424,7 +431,7 @@
   "page": 75,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Erica-kun..."
  },
  {
   "id": "ov33:005024",
@@ -432,7 +439,7 @@
   "page": 78,
   "row": 2,
   "with": "隊長……",
-  "en": ""
+  "en": "I, too, ask it of you."
  },
  {
   "id": "ov33:005038",
@@ -440,7 +447,7 @@
   "page": 80,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I believe that I, too, understand it."
  },
  {
   "id": "ov33:005058",
@@ -448,7 +455,7 @@
   "page": 82,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Glycine..."
  },
  {
   "id": "ov33:005078",
@@ -456,7 +463,7 @@
   "page": 84,
   "row": 1,
   "with": "ボクからも、お願いだよ。",
-  "en": ""
+  "en": "Ichiro..."
  },
  {
   "id": "ov33:005088",
@@ -464,7 +471,7 @@
   "page": 85,
   "row": 2,
   "with": "イチロー……",
-  "en": ""
+  "en": "Do it for me, too. Please!"
  },
  {
   "id": "ov33:0050a4",
@@ -472,7 +479,7 @@
   "page": 88,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Coquelicot..."
  },
  {
   "id": "ov33:0050c0",
@@ -480,7 +487,7 @@
   "page": 90,
   "row": 1,
   "with": "燃やしつくしてやるよ。",
-  "en": ""
+  "en": "Sure... I'll burn him up so good,"
  },
  {
   "id": "ov33:0050dc",
@@ -488,31 +495,33 @@
   "page": 91,
   "row": 2,
   "with": "ああ……消しズミも残さずに",
-  "en": ""
+  "en": "there won't even be cinders left."
  },
  {
   "id": "ov33:0050f4",
   "jp": "隊長、それでいいんだな？",
   "page": 92,
-  "en": ""
+  "en": "That's what you want, right, Captain?",
+  "text": "That's what you want, right, Captain? You just can't forgive him, can you?"
  },
  {
   "id": "ov33:005110",
   "jp": "絶対に許せないんだろう？",
   "page": 92,
-  "en": ""
+  "en": "You just can't forgive him, can you?"
  },
  {
   "id": "ov33:00512c",
   "jp": "……ロベリア。",
   "page": 93,
-  "en": ""
+  "en": "...Lobelia. I get what you're trying to",
+  "text": "...Lobelia. I get what you're trying to say."
  },
  {
   "id": "ov33:00513c",
   "jp": "言いたいことはわかった。",
   "page": 93,
-  "en": ""
+  "en": "say."
  },
  {
   "id": "ov33:005158",
@@ -520,7 +529,7 @@
   "page": 94,
   "row": 1,
   "with": "そいつを連れていくといい。",
-  "en": ""
+  "en": "Jeanne..."
  },
  {
   "id": "ov33:005168",
@@ -528,7 +537,7 @@
   "page": 96,
   "row": 2,
   "with": "大神さん……",
-  "en": ""
+  "en": "I would ask this of you, too..."
  },
  {
   "id": "ov33:005184",
@@ -536,7 +545,7 @@
   "page": 99,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Hanabi-kun..."
  },
  {
   "id": "ov33:0051a0",
@@ -544,7 +553,7 @@
   "page": 101,
   "row": 1,
   "with": "ボクからも、お願いだよ。",
-  "en": ""
+  "en": "Shinjiro..."
  },
  {
   "id": "ov33:0051ac",
@@ -552,7 +561,7 @@
   "page": 104,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Gemini..."
  },
  {
   "id": "ov33:0051c8",
@@ -560,7 +569,7 @@
   "page": 105,
   "row": 1,
   "with": "連れていっていいよ。",
-  "en": ""
+  "en": "All right..."
  },
  {
   "id": "ov33:0051d8",
@@ -568,7 +577,7 @@
   "page": 107,
   "row": 2,
   "with": "新次郎……",
-  "en": ""
+  "en": "I'm asking, too... Come on."
  },
  {
   "id": "ov33:0051f4",
@@ -576,7 +585,7 @@
   "page": 109,
   "row": 1,
   "with": "そう言うなら……",
-  "en": ""
+  "en": "I see... If that's how Sagitta-san"
  },
  {
   "id": "ov33:005214",
@@ -584,19 +593,20 @@
   "page": 110,
   "row": 2,
   "with": "そうですか……サジータさんが",
-  "en": ""
+  "en": "feels about it..."
  },
  {
   "id": "ov33:005228",
   "jp": "しんじろー……",
   "page": 112,
-  "en": ""
+  "en": "Shinjiro... Rika's asking you, too...",
+  "text": "Shinjiro... Rika's asking you, too..."
  },
  {
   "id": "ov33:005238",
   "jp": "リカからも、お願い……",
   "page": 112,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:005250",
@@ -604,7 +614,7 @@
   "page": 114,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "Rika kinda gets it, somehow."
  },
  {
   "id": "ov33:00526c",
@@ -612,7 +622,7 @@
   "page": 116,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Rika..."
  },
  {
   "id": "ov33:005284",
@@ -620,7 +630,7 @@
   "page": 118,
   "row": 1,
   "with": "私からも……お願いします。",
-  "en": ""
+  "en": "Taiga-san..."
  },
  {
   "id": "ov33:005294",
@@ -628,7 +638,7 @@
   "page": 119,
   "row": 2,
   "with": "大河さん……",
-  "en": ""
+  "en": "I'd like to ask you, too... Please."
  },
  {
   "id": "ov33:0052b0",
@@ -636,55 +646,59 @@
   "page": 121,
   "row": 1,
   "with": "そう言うなら……",
-  "en": ""
+  "en": "I see... If that's how Diana-san"
  },
  {
   "id": "ov33:0052d0",
   "jp": "大河……",
   "page": 123,
-  "en": ""
+  "en": "Taiga... You heard what Jeanne said.",
+  "text": "Taiga... You heard what Jeanne said."
  },
  {
   "id": "ov33:0052dc",
   "jp": "ジャンヌがああ言ってるんだ。",
   "page": 123,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:0052fc",
   "jp": "君が許さないという理由が、",
   "page": 124,
-  "en": ""
+  "en": "Then what reason do you have for",
+  "text": "Then what reason do you have for not forgiving him...?"
  },
  {
   "id": "ov33:005318",
   "jp": "どこにある……？",
   "page": 124,
-  "en": ""
+  "en": "not forgiving him...?"
  },
  {
   "id": "ov33:00532c",
   "jp": "そ……そうですね……",
   "page": 125,
-  "en": ""
+  "en": "Y... You're right... If you say so,",
+  "text": "Y... You're right... If you say so, Subaru-san..."
  },
  {
   "id": "ov33:005344",
   "jp": "昴さんがそう言うなら……",
   "page": 125,
-  "en": ""
+  "en": "Subaru-san..."
  },
  {
   "id": "ov33:005360",
   "jp": "大河くん……",
   "page": 127,
-  "en": ""
+  "en": "Taiga-kun... Please, I'm asking you,",
+  "text": "Taiga-kun... Please, I'm asking you, too."
  },
  {
   "id": "ov33:005370",
   "jp": "私からも、お願いよ。",
   "page": 127,
-  "en": ""
+  "en": "too."
  },
  {
   "id": "ov33:005388",
@@ -692,7 +706,7 @@
   "page": 129,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "Somehow, I think I understand it."
  },
  {
   "id": "ov33:0053a8",
@@ -700,7 +714,7 @@
   "page": 130,
   "row": 1,
   "with": "そう言うなら……",
-  "en": ""
+  "en": "Hmm... If that's how Ratchet-san"
  },
  {
   "id": "ov33:0053c4",
@@ -708,7 +722,7 @@
   "page": 132,
   "row": 1,
   "with": "新次郎……",
-  "en": ""
+  "en": "Ogami..."
  },
  {
   "id": "ov33:0053d0",
@@ -716,7 +730,7 @@
   "page": 133,
   "row": 3,
   "with": "新次郎……",
-  "en": ""
+  "en": "I'm asking you, too..."
  },
  {
   "id": "ov33:0053e4",
@@ -724,7 +738,7 @@
   "page": 136,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so..."
  },
  {
   "id": "ov33:0053fc",
@@ -732,19 +746,20 @@
   "page": 138,
   "row": 1,
   "with": "そう言うなら……",
-  "en": ""
+  "en": "Hmm... If that's how Kayama-san"
  },
  {
   "id": "ov33:005414",
   "jp": "大神くん……",
   "page": 140,
-  "en": ""
+  "en": "Ogami-kun... I'm asking you, too.",
+  "text": "Ogami-kun... I'm asking you, too."
  },
  {
   "id": "ov33:005424",
   "jp": "私からもお願いよ。",
   "page": 140,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:005438",
@@ -752,19 +767,20 @@
   "page": 142,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I feel I understand it."
  },
  {
   "id": "ov33:00544c",
   "jp": "そうですか……",
   "page": 143,
-  "en": ""
+  "en": "I see... If you say so, Kaede-san...",
+  "text": "I see... If you say so, Kaede-san..."
  },
  {
   "id": "ov33:00545c",
   "jp": "かえでさんがそう言うなら……",
   "page": 143,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:00547c",
@@ -772,7 +788,7 @@
   "page": 148,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Kasumi-kun..."
  },
  {
   "id": "ov33:00549c",
@@ -780,7 +796,7 @@
   "page": 151,
   "row": 2,
   "with": "大神さん……",
-  "en": ""
+  "en": "Do it for me, too... Please..."
  },
  {
   "id": "ov33:0054b8",
@@ -788,7 +804,7 @@
   "page": 153,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I think I get it, you know."
  },
  {
   "id": "ov33:0054d0",
@@ -796,7 +812,7 @@
   "page": 155,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Yuri-kun..."
  },
  {
   "id": "ov33:0054ec",
@@ -804,7 +820,7 @@
   "page": 158,
   "row": 2,
   "with": "大神さん……",
-  "en": ""
+  "en": "Please! I'm asking you, too."
  },
  {
   "id": "ov33:00550c",
@@ -812,7 +828,7 @@
   "page": 161,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Tsubaki-chan..."
  },
  {
   "id": "ov33:005528",
@@ -820,19 +836,20 @@
   "page": 166,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Mell-kun..."
  },
  {
   "id": "ov33:005544",
   "jp": "大神さぁん……",
   "page": 168,
-  "en": ""
+  "en": "Ogami-saaan... Pretty please, from me,",
+  "text": "Ogami-saaan... Pretty please, from me, too."
  },
  {
   "id": "ov33:005554",
   "jp": "あたしからもお願いですぅ。",
   "page": 168,
-  "en": ""
+  "en": "too."
  },
  {
   "id": "ov33:005570",
@@ -840,7 +857,7 @@
   "page": 170,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I think I understaaand it."
  },
  {
   "id": "ov33:00558c",
@@ -848,19 +865,20 @@
   "page": 172,
   "row": 2,
   "with": "そうか……",
-  "en": ""
+  "en": "If you say so, Ci-kun..."
  },
  {
   "id": "ov33:0055a8",
   "jp": "タイガー……",
   "page": 174,
-  "en": ""
+  "en": "Tiger... Do it for me, too, honey...",
+  "text": "Tiger... Do it for me, too, honey..."
  },
  {
   "id": "ov33:0055b8",
   "jp": "あたしからも、お願いよ……",
   "page": 174,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:0055d4",
@@ -868,7 +886,7 @@
   "page": 176,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I kind of understand it, honey..."
  },
  {
   "id": "ov33:0055f4",
@@ -876,7 +894,7 @@
   "page": 177,
   "row": 1,
   "with": "そう言うなら……",
-  "en": ""
+  "en": "Hmm... If that's how Plum-san"
  },
  {
   "id": "ov33:00560c",
@@ -884,7 +902,7 @@
   "page": 180,
   "row": 2,
   "with": "大河さん……",
-  "en": ""
+  "en": "Please. I'm asking you, too."
  },
  {
   "id": "ov33:00562c",
@@ -892,7 +910,7 @@
   "page": 182,
   "row": 2,
   "with": "ジャンヌの気持ち……",
-  "en": ""
+  "en": "I feel like I might understand it."
  },
  {
   "id": "ov33:00564c",
@@ -900,77 +918,81 @@
   "page": 183,
   "row": 1,
   "with": "そう言うなら……",
-  "en": ""
+  "en": "Hmm... If that's how Anri-kun"
  },
  {
   "id": "ov33:004c18",
   "jp": "ジャンヌ、君は許せるのか？",
   "page": 186,
-  "en": ""
+  "en": "Jeanne, can you forgive him?"
  },
  {
   "id": "ov33:004c60",
   "jp": "あなたは……許せるのか？",
   "page": 186,
-  "en": ""
+  "en": "Can you... forgive him?"
  },
  {
   "id": "ov33:005664",
   "jp": "そいつはずっと……",
   "page": 186,
-  "en": ""
+  "en": "All this time, that man..."
  },
  {
   "id": "ov33:005678",
   "jp": "君たちをだまし、自分のために",
   "page": 187,
-  "en": ""
+  "en": "was deceiving you all and using you",
+  "text": "was deceiving you all and using you for his own ends!!"
  },
  {
   "id": "ov33:005698",
   "jp": "利用していたんだぞ!!",
   "page": 187,
-  "en": ""
+  "en": "for his own ends!!"
  },
  {
   "id": "ov33:0056b0",
   "jp": "あなたたちをだまし、自分の",
   "page": 188,
-  "en": ""
+  "en": "was deceiving all of you and using you",
+  "text": "was deceiving all of you and using you for his own sake!!"
  },
  {
   "id": "ov33:0056cc",
   "jp": "ために利用していたんだぞ!!",
   "page": 188,
-  "en": ""
+  "en": "for his own sake!!"
  },
  {
   "id": "ov33:0056e8",
   "jp": "許します……",
   "page": 189,
   "speaker": "c28",
-  "en": ""
+  "en": "I forgive him... And I am certain that",
+  "text": "I forgive him... And I am certain that God will forgive him as well."
  },
  {
   "id": "ov33:0056f8",
   "jp": "きっと神もお許しになります。",
   "page": 189,
   "speaker": "c28",
-  "en": ""
+  "en": "God will forgive him as well."
  },
  {
   "id": "ov33:005718",
   "jp": "それに、私も悪かったのです。",
   "page": 190,
   "speaker": "c28",
-  "en": ""
+  "en": "Besides, I was at fault, too. I cannot",
+  "text": "Besides, I was at fault, too. I cannot lay all the blame on him..."
  },
  {
   "id": "ov33:005738",
   "jp": "彼ばかりを責められない……",
   "page": 190,
   "speaker": "c28",
-  "en": ""
+  "en": "lay all the blame on him..."
  },
  {
   "id": "ov33:005754",
@@ -978,7 +1000,7 @@
   "page": 191,
   "row": 1,
   "with": "そいつを連れていくといい。",
-  "en": ""
+  "en": "I see... If you can forgive him..."
  },
  {
   "id": "ov33:005774",
@@ -986,13 +1008,13 @@
   "page": 192,
   "row": 1,
   "with": "連れていっていいよ。",
-  "en": ""
+  "en": "If you say you forgive him..."
  },
  {
   "id": "ov33:005790",
   "jp": "…………",
   "page": 194,
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov33:00579c",
@@ -1000,140 +1022,149 @@
   "page": 234,
   "row": 1,
   "with": "燃やしつくしてやるよ。",
-  "en": ""
+  "en": "Come on... I'll burn him up so good,"
  },
  {
   "id": "ov33:0057b8",
   "jp": "ジル……ゆきましょう。",
   "page": 305,
   "speaker": "c28",
-  "en": ""
+  "en": "Gilles... Let us go. To the side of",
+  "text": "Gilles... Let us go. To the side of God..."
  },
  {
   "id": "ov33:0057d0",
   "jp": "神のもとへ……",
   "page": 305,
   "speaker": "c28",
-  "en": ""
+  "en": "God..."
  },
  {
   "id": "ov33:0057e0",
   "jp": "ことわる！　ワシは",
   "page": 306,
   "speaker": "c101",
-  "en": ""
+  "en": "I refuse! I am a man who has given his",
+  "text": "I refuse! I am a man who has given his all to alchemy!"
  },
  {
   "id": "ov33:0057f4",
   "jp": "錬金術にすべてを捧げた身！",
   "page": 306,
   "speaker": "c101",
-  "en": ""
+  "en": "all to alchemy!"
  },
  {
   "id": "ov33:005810",
   "jp": "神など、もう信じぬ……！",
   "page": 307,
   "speaker": "c101",
-  "en": ""
+  "en": "I no longer believe in God...! Not in the",
+  "text": "I no longer believe in God...! Not in the God who had you executed...!!"
  },
  {
   "id": "ov33:00582c",
   "jp": "お前を処刑した神など……!!",
   "page": 307,
   "speaker": "c101",
-  "en": ""
+  "en": "God who had you executed...!!"
  },
  {
   "id": "ov33:005848",
   "jp": "ジル……わかっています。",
   "page": 308,
   "speaker": "c28",
-  "en": ""
+  "en": "Gilles... I understand. But it is all right",
+  "text": "Gilles... I understand. But it is all right this way..."
  },
  {
   "id": "ov33:005864",
   "jp": "でも、これで良いのです……",
   "page": 308,
   "speaker": "c28",
-  "en": ""
+  "en": "this way..."
  },
  {
   "id": "ov33:005880",
   "jp": "もどりましょう……みんなを",
   "page": 309,
   "speaker": "c28",
-  "en": ""
+  "en": "Let us go back... to those days when",
+  "text": "Let us go back... to those days when we could all believe in each other."
  },
  {
   "id": "ov33:00589c",
   "jp": "信じあえた、あの頃のように。",
   "page": 309,
   "speaker": "c28",
-  "en": ""
+  "en": "we could all believe in each other."
  },
  {
   "id": "ov33:0058bc",
   "jp": "みんなを……信じあえた……",
   "page": 310,
   "speaker": "c101",
-  "en": ""
+  "en": "When we could all... believe in each",
+  "text": "When we could all... believe in each other... Back to those days..."
  },
  {
   "id": "ov33:0058d8",
   "jp": "あの頃のように……",
   "page": 310,
   "speaker": "c101",
-  "en": ""
+  "en": "other... Back to those days..."
  },
  {
   "id": "ov33:0058ec",
   "jp": "もどることができるのか……？",
   "page": 311,
   "speaker": "c101",
-  "en": ""
+  "en": "Can I go back...? Even one such as I...",
+  "text": "Can I go back...? Even one such as I..."
  },
  {
   "id": "ov33:00590c",
   "jp": "このワシも……",
   "page": 311,
   "speaker": "c101",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:00591c",
   "jp": "ええ……もちろんです。",
   "page": 312,
   "speaker": "c28",
-  "en": ""
+  "en": "Yes... Of course you can. Gilles, you",
+  "text": "Yes... Of course you can. Gilles, you are..."
  },
  {
   "id": "ov33:005934",
   "jp": "ジル、あなたは……",
   "page": 312,
   "speaker": "c28",
-  "en": ""
+  "en": "are..."
  },
  {
   "id": "ov33:005948",
   "jp": "５００年をともに過ごした、",
   "page": 313,
   "speaker": "c28",
-  "en": ""
+  "en": "an irreplaceable comrade, one I have",
+  "text": "an irreplaceable comrade, one I have spent 500 years with..."
  },
  {
   "id": "ov33:005964",
   "jp": "かけがえのない仲間です……",
   "page": 313,
   "speaker": "c28",
-  "en": ""
+  "en": "spent 500 years with..."
  },
  {
   "id": "ov33:005980",
   "jp": "くっ……ワシは……",
   "page": 314,
   "speaker": "c101",
-  "en": ""
+  "en": "Ngh... I..."
  },
  {
   "id": "ov33:005994",
@@ -1142,13 +1173,13 @@
   "speaker": "c101",
   "row": 1,
   "with": "ジャンヌ……",
-  "en": ""
+  "en": "I am sorry..."
  },
  {
   "id": "ov33:0059a8",
   "jp": "終わった……な。",
   "page": 316,
-  "en": ""
+  "en": "It's over... isn't it."
  },
  {
   "id": "ov33:0059bc",
@@ -1156,7 +1187,7 @@
   "page": 317,
   "row": 1,
   "with": "みんなのもとに帰らないと。",
-  "en": ""
+  "en": "Not yet it isn't, Ogami-san."
  },
  {
   "id": "ov33:0059d4",
@@ -1164,7 +1195,7 @@
   "page": 318,
   "row": 2,
   "with": "大神さん、まだですよ。",
-  "en": ""
+  "en": "We have to get back to everyone."
  },
  {
   "id": "ov33:0059f0",
@@ -1172,7 +1203,7 @@
   "page": 319,
   "row": 1,
   "with": "隊長、まだですわ。",
-  "en": ""
+  "en": "Now, let's be on our way!"
  },
  {
   "id": "ov33:005a08",
@@ -1180,7 +1211,7 @@
   "page": 320,
   "row": 2,
   "with": "さあ、行きましょう！",
-  "en": ""
+  "en": "Not quite yet, Captain."
  },
  {
   "id": "ov33:005a1c",
@@ -1188,7 +1219,7 @@
   "page": 321,
   "row": 1,
   "with": "隊長、まだですよ。",
-  "en": ""
+  "en": "Come now, off we go!"
  },
  {
   "id": "ov33:005a34",
@@ -1196,7 +1227,7 @@
   "page": 322,
   "row": 2,
   "with": "さあ、行きますわよ！",
-  "en": ""
+  "en": "Not yet, Captain."
  },
  {
   "id": "ov33:005a48",
@@ -1204,7 +1235,7 @@
   "page": 324,
   "row": 2,
   "with": "さあ、行きましょう！",
-  "en": ""
+  "en": "It ain't over yet, Captain."
  },
  {
   "id": "ov33:005a64",
@@ -1212,7 +1243,7 @@
   "page": 325,
   "row": 3,
   "with": "隊長、まだ終わってないぜ。",
-  "en": ""
+  "en": "We gotta get back to everyone!"
  },
  {
   "id": "ov33:005a84",
@@ -1220,7 +1251,7 @@
   "page": 326,
   "row": 1,
   "with": "お兄ちゃん、まだだよ。",
-  "en": ""
+  "en": "C'mon, let's get goin'!"
  },
  {
   "id": "ov33:005a98",
@@ -1228,7 +1259,7 @@
   "page": 327,
   "row": 2,
   "with": "さあ、行こうぜ！",
-  "en": ""
+  "en": "Not yet, Big Brother!"
  },
  {
   "id": "ov33:005ab0",
@@ -1236,7 +1267,7 @@
   "page": 328,
   "row": 3,
   "with": "お兄ちゃん、まだだよ。",
-  "en": ""
+  "en": "We've got to get back to everyone!"
  },
  {
   "id": "ov33:005acc",
@@ -1244,7 +1275,7 @@
   "page": 329,
   "row": 1,
   "with": "大神はん、まだやで。",
-  "en": ""
+  "en": "C'mon, let's go!"
  },
  {
   "id": "ov33:005ae0",
@@ -1252,25 +1283,25 @@
   "page": 330,
   "row": 2,
   "with": "さあ、行こうよ！",
-  "en": ""
+  "en": "Not yet it's not, Ogami-han."
  },
  {
   "id": "ov33:005af8",
   "jp": "さあ、行こ！",
   "page": 331,
-  "en": ""
+  "en": "Right, off we go!"
  },
  {
   "id": "ov33:005b08",
   "jp": "隊長さん、まだでーす。",
   "page": 331,
-  "en": ""
+  "en": "Not yet, Captain-san!"
  },
  {
   "id": "ov33:005b20",
   "jp": "みんなのもとに帰るのでーす！",
   "page": 331,
-  "en": ""
+  "en": "We are going back to everyoooone!"
  },
  {
   "id": "ov33:005b40",
@@ -1278,7 +1309,7 @@
   "page": 333,
   "row": 2,
   "with": "さあ、行きましょう！",
-  "en": ""
+  "en": "Not yet, Captain."
  },
  {
   "id": "ov33:005b54",
@@ -1286,7 +1317,7 @@
   "page": 334,
   "row": 1,
   "with": "大神さん、まだですよ。",
-  "en": ""
+  "en": "Let's go, Captain."
  },
  {
   "id": "ov33:005b64",
@@ -1294,7 +1325,7 @@
   "page": 336,
   "row": 2,
   "with": "さあ、行きましょう！",
-  "en": ""
+  "en": "Surely not yet, Captain?"
  },
  {
   "id": "ov33:005b78",
@@ -1302,7 +1333,7 @@
   "page": 337,
   "row": 3,
   "with": "隊長、まだだろう？",
-  "en": ""
+  "en": "We must return to the others."
  },
  {
   "id": "ov33:005b94",
@@ -1310,7 +1341,7 @@
   "page": 338,
   "row": 1,
   "with": "イチロー、まだだよ。",
-  "en": ""
+  "en": "Come on, let's go!"
  },
  {
   "id": "ov33:005ba4",
@@ -1318,7 +1349,7 @@
   "page": 339,
   "row": 2,
   "with": "さあ、行こう！",
-  "en": ""
+  "en": "Not yet, Ichiro!"
  },
  {
   "id": "ov33:005bbc",
@@ -1326,7 +1357,7 @@
   "page": 340,
   "row": 3,
   "with": "イチロー、まだだよ。",
-  "en": ""
+  "en": "We have to get back to everybody!"
  },
  {
   "id": "ov33:005bdc",
@@ -1334,7 +1365,7 @@
   "page": 342,
   "row": 2,
   "with": "さあ、行こうよ！",
-  "en": ""
+  "en": "Hah... Save that for when we're back"
  },
  {
   "id": "ov33:005bf4",
@@ -1342,7 +1373,7 @@
   "page": 343,
   "row": 3,
   "with": "ふん……そいつは無事に",
-  "en": ""
+  "en": "on the surface in one piece."
  },
  {
   "id": "ov33:005c14",
@@ -1350,7 +1381,7 @@
   "page": 344,
   "row": 1,
   "with": "大神さん、まだですよ……",
-  "en": ""
+  "en": "Come on... Let's go."
  },
  {
   "id": "ov33:005c28",
@@ -1358,7 +1389,7 @@
   "page": 345,
   "row": 2,
   "with": "さあ……行こうぜ。",
-  "en": ""
+  "en": "Not just yet, Ogami-san..."
  },
  {
   "id": "ov33:005c44",
@@ -1366,7 +1397,7 @@
   "page": 346,
   "row": 1,
   "with": "新次郎、まだだよ。",
-  "en": ""
+  "en": "Now then... Shall we go?"
  },
  {
   "id": "ov33:005c5c",
@@ -1374,7 +1405,7 @@
   "page": 347,
   "row": 2,
   "with": "さあ……参りましょう。",
-  "en": ""
+  "en": "Not yet, Shinjiro!"
  },
  {
   "id": "ov33:005c70",
@@ -1382,7 +1413,7 @@
   "page": 349,
   "row": 2,
   "with": "さあ、行こう！",
-  "en": ""
+  "en": "Not yet, right, Shinjiro?"
  },
  {
   "id": "ov33:005c88",
@@ -1390,43 +1421,43 @@
   "page": 350,
   "row": 3,
   "with": "新次郎、まだだろう？",
-  "en": ""
+  "en": "We've got to get back to everybody."
  },
  {
   "id": "ov33:005ca8",
   "jp": "さあ、行くよ！",
   "page": 351,
-  "en": ""
+  "en": "All right, let's go!"
  },
  {
   "id": "ov33:005cb8",
   "jp": "しんじろー、まだだぞっ！",
   "page": 351,
-  "en": ""
+  "en": "Not yet it's not, Shinjiro!"
  },
  {
   "id": "ov33:005cd4",
   "jp": "みんなのところに帰るんだっ!!",
   "page": 351,
-  "en": ""
+  "en": "Rika's going back to everybody!!"
  },
  {
   "id": "ov33:005cf4",
   "jp": "よーし、しゅっぱーつ……!!",
   "page": 352,
-  "en": ""
+  "en": "Okaaay, let's gooo...!!"
  },
  {
   "id": "ov33:005d10",
   "jp": "大河さん、まだですよ。",
   "page": 352,
-  "en": ""
+  "en": "Not yet, Taiga-san."
  },
  {
   "id": "ov33:005d28",
   "jp": "みなさんのもとに帰らないと。",
   "page": 352,
-  "en": ""
+  "en": "We have to get back to the others."
  },
  {
   "id": "ov33:005d48",
@@ -1434,7 +1465,7 @@
   "page": 354,
   "row": 2,
   "with": "さあ、行きましょう！",
-  "en": ""
+  "en": "Subaru said..."
  },
  {
   "id": "ov33:005d58",
@@ -1442,25 +1473,25 @@
   "page": 355,
   "row": 3,
   "with": "昴は言った……",
-  "en": ""
+  "en": "that it is not over yet."
  },
  {
   "id": "ov33:005d74",
   "jp": "さあ……帰ろう。",
   "page": 356,
-  "en": ""
+  "en": "Now... let's go home."
  },
  {
   "id": "ov33:005d88",
   "jp": "大河くん、まだでしょう？",
   "page": 356,
-  "en": ""
+  "en": "Not yet, is it, Taiga-kun?"
  },
  {
   "id": "ov33:005da4",
   "jp": "みんなのもとに帰るまではね。",
   "page": 356,
-  "en": ""
+  "en": "Not until we're back with everyone."
  },
  {
   "id": "ov33:005dc4",
@@ -1468,7 +1499,7 @@
   "page": 358,
   "row": 2,
   "with": "さあ、行きましょう！",
-  "en": ""
+  "en": "Not yet it isn't, right, Ogami?"
  },
  {
   "id": "ov33:005dd8",
@@ -1476,7 +1507,7 @@
   "page": 361,
   "row": 2,
   "with": "さあ、行こう！",
-  "en": ""
+  "en": "Not yet, Ogami-kun."
  },
  {
   "id": "ov33:005dec",
@@ -1484,7 +1515,7 @@
   "page": 364,
   "row": 3,
   "with": "大神さん、まだですよ。",
-  "en": ""
+  "en": "We need to get back to everyone!"
  },
  {
   "id": "ov33:005e08",
@@ -1492,7 +1523,7 @@
   "page": 366,
   "row": 2,
   "with": "さあ、行きましょう！",
-  "en": ""
+  "en": "Not yet, Ogami-san, remember?"
  },
  {
   "id": "ov33:005e20",
@@ -1500,7 +1531,7 @@
   "page": 367,
   "row": 1,
   "with": "大神さん、まだですよぅ。",
-  "en": ""
+  "en": "Okay, here we go!"
  },
  {
   "id": "ov33:005e34",
@@ -1508,61 +1539,63 @@
   "page": 368,
   "row": 2,
   "with": "さあ、行くわよ！",
-  "en": ""
+  "en": "Not yeeet, Ogami-san."
  },
  {
   "id": "ov33:005e50",
   "jp": "さあ、そうと決まったら",
   "page": 369,
-  "en": ""
+  "en": "Okay! Now that that's settled, let's",
+  "text": "Okay! Now that that's settled, let's go, let's go!"
  },
  {
   "id": "ov33:005e68",
   "jp": "行きましょう行きましょう！",
   "page": 369,
-  "en": ""
+  "en": "go, let's go!"
  },
  {
   "id": "ov33:005e84",
   "jp": "タイガー、まだよ……",
   "page": 370,
-  "en": ""
+  "en": "Not yet, Tiger... Not until we're back",
+  "text": "Not yet, Tiger... Not until we're back with everyone!"
  },
  {
   "id": "ov33:005e9c",
   "jp": "みんなのもとに帰るまではね！",
   "page": 370,
-  "en": ""
+  "en": "with everyone!"
  },
  {
   "id": "ov33:005ebc",
   "jp": "さっ、行くわよぉん！",
   "page": 371,
-  "en": ""
+  "en": "Come on, let's gooo!"
  },
  {
   "id": "ov33:005ed4",
   "jp": "大河さん、まだでしょ。",
   "page": 371,
-  "en": ""
+  "en": "Not yet, Taiga-san, right?"
  },
  {
   "id": "ov33:005eec",
   "jp": "みんなのとこに帰らなくちゃ。",
   "page": 371,
-  "en": ""
+  "en": "We've got to get back to everybody."
  },
  {
   "id": "ov33:005f0c",
   "jp": "さっ、行きましょっ！",
   "page": 372,
-  "en": ""
+  "en": "Come on, let's go!"
  },
  {
   "id": "ov33:005f24",
   "jp": "……%s？",
   "page": 373,
-  "en": ""
+  "en": "...%s?"
  },
  {
   "id": "ov33:005f30",
@@ -1570,7 +1603,7 @@
   "page": 374,
   "row": 1,
   "with": "本当に「異端者」だったのか？",
-  "en": ""
+  "en": "Jeanne d'Arc... Was she"
  },
  {
   "id": "ov33:005f50",
@@ -1578,7 +1611,7 @@
   "page": 375,
   "row": 2,
   "with": "ジャンヌ・ダルク……彼女は、",
-  "en": ""
+  "en": "truly a \"heretic\"?"
  },
  {
   "id": "ov33:005f70",
@@ -1586,7 +1619,7 @@
   "page": 376,
   "row": 1,
   "with": "強い力を持っていたために……",
-  "en": ""
+  "en": "Just like the Flower Division,"
  },
  {
   "id": "ov33:005f8c",
@@ -1594,19 +1627,20 @@
   "page": 377,
   "row": 2,
   "with": "花組のみんなと同じように、",
-  "en": ""
+  "en": "she held a great power, and so..."
  },
  {
   "id": "ov33:005fac",
   "jp": "神の言葉のもとに戦い、最期は",
   "page": 378,
-  "en": ""
+  "en": "She fought by the word of God, and in",
+  "text": "She fought by the word of God, and in the end was executed as a \"heretic\"."
  },
  {
   "id": "ov33:005fcc",
   "jp": "「異端者」として処刑された。",
   "page": 378,
-  "en": ""
+  "en": "the end was executed as a \"heretic\"."
  },
  {
   "id": "ov33:005fec",
@@ -1614,7 +1648,7 @@
   "page": 379,
   "row": 1,
   "with": "ジャンヌ・ダルクのように……",
-  "en": ""
+  "en": "Then the Flower Division, too..."
  },
  {
   "id": "ov33:006008",
@@ -1622,7 +1656,7 @@
   "page": 380,
   "row": 2,
   "with": "ならば……花組も、いつかは",
-  "en": ""
+  "en": "Someday, just like Jeanne d'Arc..."
  },
  {
   "id": "ov33:006028",
@@ -1630,7 +1664,7 @@
   "page": 381,
   "row": 1,
   "with": "無いと……言い切れるのか？",
-  "en": ""
+  "en": "they may be called \"heretics\"."
  },
  {
   "id": "ov33:006048",
@@ -1638,7 +1672,7 @@
   "page": 382,
   "row": 2,
   "with": "「異端者」と非難されることが",
-  "en": ""
+  "en": "Can I say for sure... they won't?"
  },
  {
   "id": "ov33:006064",
@@ -1646,7 +1680,7 @@
   "page": 383,
   "row": 1,
   "with": "あたしたちは、大丈夫です。",
-  "en": ""
+  "en": "...Ogami-san."
  },
  {
   "id": "ov33:006074",
@@ -1654,7 +1688,7 @@
   "page": 384,
   "row": 2,
   "with": "……大神さん。",
-  "en": ""
+  "en": "We'll be all right."
  },
  {
   "id": "ov33:006090",
@@ -1662,7 +1696,7 @@
   "page": 385,
   "row": 1,
   "with": "ジャンヌ・ダルク……彼女は、",
-  "en": ""
+  "en": "After all..."
  },
  {
   "id": "ov33:00609c",
@@ -1670,7 +1704,7 @@
   "page": 390,
   "row": 1,
   "with": "私たちは、大丈夫ですわ。",
-  "en": ""
+  "en": "...Captain."
  },
  {
   "id": "ov33:0060a8",
@@ -1678,7 +1712,7 @@
   "page": 391,
   "row": 2,
   "with": "……隊長。",
-  "en": ""
+  "en": "We shall be quite all right."
  },
  {
   "id": "ov33:0060c4",
@@ -1686,7 +1720,7 @@
   "page": 398,
   "row": 2,
   "with": "……隊長。",
-  "en": ""
+  "en": "We will be all right."
  },
  {
   "id": "ov33:0060e0",
@@ -1694,7 +1728,7 @@
   "page": 405,
   "row": 2,
   "with": "……隊長。",
-  "en": ""
+  "en": "We're gonna be just fine."
  },
  {
   "id": "ov33:0060fc",
@@ -1702,43 +1736,46 @@
   "page": 406,
   "row": 1,
   "with": "ジャンヌ・ダルク……彼女は、",
-  "en": ""
+  "en": "I mean, c'mon..."
  },
  {
   "id": "ov33:00610c",
   "jp": "……お兄ちゃん。",
   "page": 411,
-  "en": ""
+  "en": "...Big Brother. Iris and everyone will be",
+  "text": "...Big Brother. Iris and everyone will be all right!"
  },
  {
   "id": "ov33:006120",
   "jp": "アイリスたちは、大丈夫だよ。",
   "page": 411,
-  "en": ""
+  "en": "all right!"
  },
  {
   "id": "ov33:006140",
   "jp": "……大神はん。",
   "page": 417,
-  "en": ""
+  "en": "...Ogami-han. Our lot'll be all right,",
+  "text": "...Ogami-han. Our lot'll be all right, y'know."
  },
  {
   "id": "ov33:006150",
   "jp": "ウチらなら、大丈夫やで。",
   "page": 417,
-  "en": ""
+  "en": "y'know."
  },
  {
   "id": "ov33:00616c",
   "jp": "……隊長さん。",
   "page": 423,
-  "en": ""
+  "en": "...Captain-san. We will be all riiight.",
+  "text": "...Captain-san. We will be all riiight."
  },
  {
   "id": "ov33:00617c",
   "jp": "わたしたちは、大丈夫でーす。",
   "page": 423,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:00619c",
@@ -1746,7 +1783,7 @@
   "page": 431,
   "row": 2,
   "with": "……隊長。",
-  "en": ""
+  "en": "We'll be fine."
  },
  {
   "id": "ov33:0061b4",
@@ -1754,7 +1791,7 @@
   "page": 438,
   "row": 2,
   "with": "……大神さん。",
-  "en": ""
+  "en": "We'll be all right!"
  },
  {
   "id": "ov33:0061d0",
@@ -1762,7 +1799,7 @@
   "page": 445,
   "row": 2,
   "with": "……隊長。",
-  "en": ""
+  "en": "We shall be all right."
  },
  {
   "id": "ov33:0061e8",
@@ -1770,7 +1807,7 @@
   "page": 446,
   "row": 1,
   "with": "ジャンヌ・ダルク……彼女は、",
-  "en": ""
+  "en": "Because..."
  },
  {
   "id": "ov33:0061f8",
@@ -1778,7 +1815,7 @@
   "page": 451,
   "row": 1,
   "with": "ボクたちなら、大丈夫だよ。",
-  "en": ""
+  "en": "...Ichiro."
  },
  {
   "id": "ov33:006208",
@@ -1786,31 +1823,33 @@
   "page": 452,
   "row": 2,
   "with": "……イチロー。",
-  "en": ""
+  "en": "We'll be okay!"
  },
  {
   "id": "ov33:006224",
   "jp": "アンタ、本当にバカだな……",
   "page": 458,
-  "en": ""
+  "en": "You really are an idiot... That's what's",
+  "text": "You really are an idiot... That's what's been eating you?"
  },
  {
   "id": "ov33:006240",
   "jp": "そんなこと悩んでたのか。",
   "page": 458,
-  "en": ""
+  "en": "been eating you?"
  },
  {
   "id": "ov33:00625c",
   "jp": "つくづく、あきれるね……",
   "page": 459,
-  "en": ""
+  "en": "You never fail to amaze me... You still",
+  "text": "You never fail to amaze me... You still don't get it?"
  },
  {
   "id": "ov33:006278",
   "jp": "まだ分かってないのか？",
   "page": 459,
-  "en": ""
+  "en": "don't get it?"
  },
  {
   "id": "ov33:006290",
@@ -1818,7 +1857,7 @@
   "page": 466,
   "row": 2,
   "with": "……大神さん。",
-  "en": ""
+  "en": "We will be all right..."
  },
  {
   "id": "ov33:0062ac",
@@ -1826,7 +1865,7 @@
   "page": 468,
   "row": 1,
   "with": "強い力を持っていたために……",
-  "en": ""
+  "en": "Just like the Star Division,"
  },
  {
   "id": "ov33:0062c8",
@@ -1834,7 +1873,7 @@
   "page": 470,
   "row": 1,
   "with": "ジャンヌ・ダルクのように……",
-  "en": ""
+  "en": "Then the Star Division, too..."
  },
  {
   "id": "ov33:0062e4",
@@ -1842,7 +1881,7 @@
   "page": 472,
   "row": 2,
   "with": "「異端者」と非難されることが",
-  "en": ""
+  "en": "Can I really say... they won't?"
  },
  {
   "id": "ov33:006304",
@@ -1850,7 +1889,7 @@
   "page": 473,
   "row": 1,
   "with": "ボクたちなら、大丈夫だよ。",
-  "en": ""
+  "en": "...Shinjiro."
  },
  {
   "id": "ov33:006314",
@@ -1858,19 +1897,20 @@
   "page": 480,
   "row": 2,
   "with": "……新次郎。",
-  "en": ""
+  "en": "We'll be just fine."
  },
  {
   "id": "ov33:006334",
   "jp": "……しんじろー。",
   "page": 487,
-  "en": ""
+  "en": "...Shinjiro. Rika and everybody'll be",
+  "text": "...Shinjiro. Rika and everybody'll be fine!"
  },
  {
   "id": "ov33:006348",
   "jp": "リカたちなら、大丈夫だぞっ。",
   "page": 487,
-  "en": ""
+  "en": "fine!"
  },
  {
   "id": "ov33:006368",
@@ -1878,19 +1918,20 @@
   "page": 493,
   "row": 1,
   "with": "私たちなら、大丈夫です。",
-  "en": ""
+  "en": "...Taiga-san."
  },
  {
   "id": "ov33:006378",
   "jp": "……大河。",
   "page": 499,
-  "en": ""
+  "en": "...Taiga. There is no need for",
+  "text": "...Taiga. There is no need for concern..."
  },
  {
   "id": "ov33:006384",
   "jp": "心配にはおよばない……",
   "page": 499,
-  "en": ""
+  "en": "concern..."
  },
  {
   "id": "ov33:00639c",
@@ -1898,7 +1939,7 @@
   "page": 505,
   "row": 1,
   "with": "彼女たちなら、大丈夫よ。",
-  "en": ""
+  "en": "...Taiga-kun."
  },
  {
   "id": "ov33:0063ac",
@@ -1906,7 +1947,7 @@
   "page": 506,
   "row": 2,
   "with": "……大河くん。",
-  "en": ""
+  "en": "They'll be all right."
  },
  {
   "id": "ov33:0063c8",
@@ -1914,7 +1955,7 @@
   "page": 514,
   "row": 1,
   "with": "……新次郎。",
-  "en": ""
+  "en": "...Ogami."
  },
  {
   "id": "ov33:0063d4",
@@ -1922,7 +1963,7 @@
   "page": 515,
   "row": 3,
   "with": "……新次郎。",
-  "en": ""
+  "en": "No need to worry about those girls."
  },
  {
   "id": "ov33:0063f0",
@@ -1930,7 +1971,7 @@
   "page": 521,
   "row": 1,
   "with": "彼女たちなら、大丈夫よ。",
-  "en": ""
+  "en": "...Ogami-kun."
  },
  {
   "id": "ov33:006400",
@@ -1938,7 +1979,7 @@
   "page": 528,
   "row": 2,
   "with": "……大神さん。",
-  "en": ""
+  "en": "The Flower Division will be fine."
  },
  {
   "id": "ov33:00641c",
@@ -1946,7 +1987,7 @@
   "page": 535,
   "row": 2,
   "with": "……大神さん。",
-  "en": ""
+  "en": "The Flower Division will be okay."
  },
  {
   "id": "ov33:00643c",
@@ -1954,19 +1995,20 @@
   "page": 542,
   "row": 2,
   "with": "……大神さん。",
-  "en": ""
+  "en": "Everyone will be juuust fine."
  },
  {
   "id": "ov33:006458",
   "jp": "……タイガー。",
   "page": 548,
-  "en": ""
+  "en": "...Tiger. Those girls will be just fine,",
+  "text": "...Tiger. Those girls will be just fine, honey."
  },
  {
   "id": "ov33:006468",
   "jp": "あの子たちなら、大丈夫よん。",
   "page": 548,
-  "en": ""
+  "en": "honey."
  },
  {
   "id": "ov33:006488",
@@ -1974,7 +2016,7 @@
   "page": 555,
   "row": 2,
   "with": "……大河さん。",
-  "en": ""
+  "en": "Everyone will be all right."
  },
  {
   "id": "ov33:0064a8",
@@ -1982,7 +2024,7 @@
   "page": 557,
   "row": 1,
   "with": "絶対に守ってくれますから。",
-  "en": ""
+  "en": "If the worst happens, Ogami-san,"
  },
  {
   "id": "ov33:0064c4",
@@ -1990,7 +2032,7 @@
   "page": 558,
   "row": 2,
   "with": "もしもの時は、大神さんが",
-  "en": ""
+  "en": "I know you'll protect us."
  },
  {
   "id": "ov33:0064e0",
@@ -1998,7 +2040,7 @@
   "page": 559,
   "row": 1,
   "with": "絶対大神さんが助けてくれる。",
-  "en": ""
+  "en": "No matter how hopeless things get,"
  },
  {
   "id": "ov33:006500",
@@ -2006,7 +2048,7 @@
   "page": 560,
   "row": 2,
   "with": "どんなに絶望的な状態だって、",
-  "en": ""
+  "en": "Ogami-san, you'd be sure to save us."
  },
  {
   "id": "ov33:006520",
@@ -2014,7 +2056,7 @@
   "page": 561,
   "row": 1,
   "with": "がんばることができる……",
-  "en": ""
+  "en": "And because we believe that, we"
  },
  {
   "id": "ov33:006540",
@@ -2022,7 +2064,7 @@
   "page": 562,
   "row": 2,
   "with": "そう思えるから、あたしたちは",
-  "en": ""
+  "en": "can keep fighting on..."
  },
  {
   "id": "ov33:00655c",
@@ -2030,7 +2072,7 @@
   "page": 563,
   "row": 1,
   "with": "がんばることができるんです。",
-  "en": ""
+  "en": "Because you're here, Ogami-san..."
  },
  {
   "id": "ov33:006574",
@@ -2038,7 +2080,7 @@
   "page": 564,
   "row": 2,
   "with": "大神さんがいるから……",
-  "en": ""
+  "en": "we can give it our all."
  },
  {
   "id": "ov33:006594",
@@ -2046,7 +2088,7 @@
   "page": 565,
   "row": 1,
   "with": "君あるがため、です。ふふっ。",
-  "en": ""
+  "en": "To borrow Dunois' words..."
  },
  {
   "id": "ov33:0065b4",
@@ -2054,14 +2096,14 @@
   "page": 566,
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\". Hehe."
  },
  {
   "id": "ov33:0065d4",
   "jp": "さくらくん……",
   "page": 567,
   "speaker": "c1",
-  "en": ""
+  "en": "Sakura-kun..."
  },
  {
   "id": "ov33:0065e4",
@@ -2069,7 +2111,7 @@
   "page": 568,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Come on, Ogami-san..."
  },
  {
   "id": "ov33:0065f8",
@@ -2077,7 +2119,7 @@
   "page": 569,
   "row": 2,
   "with": "大神さん、ほら……",
-  "en": ""
+  "en": "Smile, smile!"
  },
  {
   "id": "ov33:00660c",
@@ -2085,7 +2127,7 @@
   "page": 570,
   "row": 1,
   "with": "みんなが心配しますよ……！",
-  "en": ""
+  "en": "With a face like that,"
  },
  {
   "id": "ov33:006620",
@@ -2093,7 +2135,7 @@
   "page": 571,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll have everyone worried...!"
  },
  {
   "id": "ov33:00663c",
@@ -2102,7 +2144,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "もしもの時は、隊長が絶対に",
-  "en": ""
+  "en": "Hahaha... All right, all right."
  },
  {
   "id": "ov33:006654",
@@ -2111,7 +2153,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": ""
+  "en": "If the worst happens, Captain,"
  },
  {
   "id": "ov33:006670",
@@ -2120,7 +2162,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、隊長が絶対に",
-  "en": ""
+  "en": "you are certain to protect us."
  },
  {
   "id": "ov33:00668c",
@@ -2129,7 +2171,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "どんなに絶望的な状態だって、",
-  "en": ""
+  "en": "Captain, you would surely save us."
  },
  {
   "id": "ov33:0066ac",
@@ -2138,7 +2180,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばることができる……",
-  "en": ""
+  "en": "And as we believe that, we"
  },
  {
   "id": "ov33:0066c8",
@@ -2147,7 +2189,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばることができるんです。",
-  "en": ""
+  "en": "Because you're here, Captain..."
  },
  {
   "id": "ov33:0066dc",
@@ -2156,14 +2198,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it is \"because of you\", naturally."
  },
  {
   "id": "ov33:0066f8",
   "jp": "すみれくん……",
   "page": 581,
   "speaker": "c1",
-  "en": ""
+  "en": "Sumire-kun..."
  },
  {
   "id": "ov33:006708",
@@ -2171,7 +2213,7 @@
   "page": 582,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Oh, Captain... Come now,"
  },
  {
   "id": "ov33:006720",
@@ -2179,7 +2221,7 @@
   "page": 584,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you shall have everyone worried...!"
  },
  {
   "id": "ov33:00673c",
@@ -2188,7 +2230,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、隊長が絶対に",
-  "en": ""
+  "en": "you will be sure to protect us."
  },
  {
   "id": "ov33:006758",
@@ -2197,7 +2239,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "どんなに絶望的な状態だって、",
-  "en": ""
+  "en": "Captain, you'll save us, I'm certain."
  },
  {
   "id": "ov33:006774",
@@ -2206,14 +2248,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it is \"because of you\", isn't it?"
  },
  {
   "id": "ov33:00678c",
   "jp": "マリア……",
   "page": 593,
   "speaker": "c1",
-  "en": ""
+  "en": "Maria..."
  },
  {
   "id": "ov33:006798",
@@ -2221,7 +2263,7 @@
   "page": 594,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Honestly... Captain!"
  },
  {
   "id": "ov33:0067a8",
@@ -2230,7 +2272,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、隊長が絶対に",
-  "en": ""
+  "en": "you're gonna protect us, for sure."
  },
  {
   "id": "ov33:0067c0",
@@ -2239,7 +2281,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばることができる……",
-  "en": ""
+  "en": "And 'cause we believe that, we"
  },
  {
   "id": "ov33:0067e0",
@@ -2248,7 +2290,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "隊長がいるから……",
-  "en": ""
+  "en": "we can go all out, y'know!"
  },
  {
   "id": "ov33:006800",
@@ -2257,26 +2299,27 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\", huh?"
  },
  {
   "id": "ov33:006818",
   "jp": "カンナ……",
   "page": 604,
   "speaker": "c1",
-  "en": ""
+  "en": "Kanna..."
  },
  {
   "id": "ov33:006824",
   "jp": "しけたツラしないでくれよ。",
   "page": 605,
-  "en": ""
+  "en": "Don't gimme that gloomy mug. C'mon...",
+  "text": "Don't gimme that gloomy mug. C'mon... Smile, smile!"
  },
  {
   "id": "ov33:006840",
   "jp": "ほら……笑って、笑って！",
   "page": 605,
-  "en": ""
+  "en": "Smile, smile!"
  },
  {
   "id": "ov33:00685c",
@@ -2284,7 +2327,7 @@
   "page": 607,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you're gonna worry everyone...!"
  },
  {
   "id": "ov33:006878",
@@ -2293,7 +2336,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": ""
+  "en": "If the worst happens, Big Brother,"
  },
  {
   "id": "ov33:006894",
@@ -2302,21 +2345,22 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、お兄ちゃんが",
-  "en": ""
+  "en": "you'll protect Iris and everyone!"
  },
  {
   "id": "ov33:0068b0",
   "jp": "どんなにピンチのときでも",
   "page": 611,
   "speaker": "c1",
-  "en": ""
+  "en": "No matter how bad things get, Big",
+  "text": "No matter how bad things get, Big Brother will always, always come."
  },
  {
   "id": "ov33:0068cc",
   "jp": "お兄ちゃんが絶対きてくれる。",
   "page": 611,
   "speaker": "c1",
-  "en": ""
+  "en": "Brother will always, always come."
  },
  {
   "id": "ov33:0068ec",
@@ -2325,7 +2369,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "アイリスたちは、がんばれる。",
-  "en": ""
+  "en": "And because we believe that..."
  },
  {
   "id": "ov33:006900",
@@ -2334,7 +2378,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そう思えるから……",
-  "en": ""
+  "en": "Iris and everyone can do their best."
  },
  {
   "id": "ov33:006920",
@@ -2343,7 +2387,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばれるんだよ！",
-  "en": ""
+  "en": "Because you're here, Big Brother..."
  },
  {
   "id": "ov33:00693c",
@@ -2352,28 +2396,29 @@
   "speaker": "c1",
   "row": 2,
   "with": "お兄ちゃんがいるから……",
-  "en": ""
+  "en": "we can do our best!"
  },
  {
   "id": "ov33:006950",
   "jp": "えへへ、デュノアが言ってた",
   "page": 616,
   "speaker": "c1",
-  "en": ""
+  "en": "Ehehe, is this what Dunois said?",
+  "text": "Ehehe, is this what Dunois said? \"Because of you\"...?"
  },
  {
   "id": "ov33:00696c",
   "jp": "君あるがため……なのかな？",
   "page": 616,
   "speaker": "c1",
-  "en": ""
+  "en": "\"Because of you\"...?"
  },
  {
   "id": "ov33:006988",
   "jp": "アイリス……",
   "page": 617,
   "speaker": "c1",
-  "en": ""
+  "en": "Iris..."
  },
  {
   "id": "ov33:006998",
@@ -2381,7 +2426,7 @@
   "page": 618,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Come ooon... Big Brother!"
  },
  {
   "id": "ov33:0069b0",
@@ -2389,7 +2434,7 @@
   "page": 620,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll make everyone worry...!"
  },
  {
   "id": "ov33:0069d0",
@@ -2398,7 +2443,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": ""
+  "en": "If the worst happens, Ogami-han,"
  },
  {
   "id": "ov33:0069ec",
@@ -2407,7 +2452,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、大神はんが",
-  "en": ""
+  "en": "you'll protect us, 'course you will."
  },
  {
   "id": "ov33:006a08",
@@ -2416,7 +2461,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "どんなに絶望的な状態だって、",
-  "en": ""
+  "en": "Ogami-han, you'd come an' save us."
  },
  {
   "id": "ov33:006a28",
@@ -2425,21 +2470,22 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばることができる……",
-  "en": ""
+  "en": "An' since we believe that, our lot"
  },
  {
   "id": "ov33:006a44",
   "jp": "大神はんがいるから……",
   "page": 627,
   "speaker": "c1",
-  "en": ""
+  "en": "Because you're here, Ogami-han... we",
+  "text": "Because you're here, Ogami-han... we can keep pluggin' away."
  },
  {
   "id": "ov33:006a5c",
   "jp": "がんばることができるんや。",
   "page": 627,
   "speaker": "c1",
-  "en": ""
+  "en": "can keep pluggin' away."
  },
  {
   "id": "ov33:006a78",
@@ -2448,14 +2494,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\", I reckon."
  },
  {
   "id": "ov33:006a90",
   "jp": "紅蘭……",
   "page": 630,
   "speaker": "c1",
-  "en": ""
+  "en": "Kohran..."
  },
  {
   "id": "ov33:006a9c",
@@ -2463,7 +2509,7 @@
   "page": 631,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "C'mon, Ogami-han..."
  },
  {
   "id": "ov33:006ab0",
@@ -2471,7 +2517,7 @@
   "page": 633,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll worry everyone, y'know...?"
  },
  {
   "id": "ov33:006acc",
@@ -2480,7 +2526,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": ""
+  "en": "If the worst happens, Captain-san,"
  },
  {
   "id": "ov33:006ae8",
@@ -2489,7 +2535,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "どんなに絶望的な状態だって、",
-  "en": ""
+  "en": "Captain-san, you will save us, yes!"
  },
  {
   "id": "ov33:006b08",
@@ -2498,21 +2544,22 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばることができる……",
-  "en": ""
+  "en": "And because we believe this, we"
  },
  {
   "id": "ov33:006b28",
   "jp": "隊長さんがいるから……",
   "page": 639,
   "speaker": "c1",
-  "en": ""
+  "en": "Because you are here, Captain-san...",
+  "text": "Because you are here, Captain-san... we can do our beeest!"
  },
  {
   "id": "ov33:006b40",
   "jp": "がんばれるのでーす！",
   "page": 639,
   "speaker": "c1",
-  "en": ""
+  "en": "we can do our beeest!"
  },
  {
   "id": "ov33:006b58",
@@ -2521,14 +2568,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it is \"because of you\", yesss."
  },
  {
   "id": "ov33:006b74",
   "jp": "織姫くん……",
   "page": 642,
   "speaker": "c1",
-  "en": ""
+  "en": "Orihime-kun..."
  },
  {
   "id": "ov33:006b84",
@@ -2536,7 +2583,7 @@
   "page": 643,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Come now, Captain-san..."
  },
  {
   "id": "ov33:006b98",
@@ -2544,7 +2591,7 @@
   "page": 645,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you are making everyone worryyy...!"
  },
  {
   "id": "ov33:006bb8",
@@ -2553,7 +2600,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": ""
+  "en": "If the worst happens, Captain..."
  },
  {
   "id": "ov33:006bd0",
@@ -2562,7 +2609,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、隊長が",
-  "en": ""
+  "en": "you'll protect us. Always."
  },
  {
   "id": "ov33:006bec",
@@ -2571,7 +2618,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばることができる……",
-  "en": ""
+  "en": "And because we believe it, we"
  },
  {
   "id": "ov33:006c08",
@@ -2580,7 +2627,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "隊長がいるから……",
-  "en": ""
+  "en": "that's the reason to fight on."
  },
  {
   "id": "ov33:006c24",
@@ -2589,14 +2636,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\"... I guess."
  },
  {
   "id": "ov33:006c40",
   "jp": "レニ……",
   "page": 655,
   "speaker": "c1",
-  "en": ""
+  "en": "Reni..."
  },
  {
   "id": "ov33:006c4c",
@@ -2604,7 +2651,7 @@
   "page": 657,
   "row": 2,
   "with": "隊長……",
-  "en": ""
+  "en": "Smile, smile."
  },
  {
   "id": "ov33:006c60",
@@ -2612,7 +2659,7 @@
   "page": 659,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll worry everyone."
  },
  {
   "id": "ov33:006c78",
@@ -2621,7 +2668,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、大神さんが",
-  "en": ""
+  "en": "you're always sure to protect us!"
  },
  {
   "id": "ov33:006c94",
@@ -2630,14 +2677,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\", wasn't it?"
  },
  {
   "id": "ov33:006cb0",
   "jp": "エリカくん……",
   "page": 667,
   "speaker": "c1",
-  "en": ""
+  "en": "Erica-kun..."
  },
  {
   "id": "ov33:006cc0",
@@ -2645,7 +2692,7 @@
   "page": 670,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll get everyone all worried!"
  },
  {
   "id": "ov33:006cdc",
@@ -2654,7 +2701,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そう思えるから、私たちは",
-  "en": ""
+  "en": "can fight without fear..."
  },
  {
   "id": "ov33:006cfc",
@@ -2663,7 +2710,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "隊長がいるから……",
-  "en": ""
+  "en": "we are able to give our all."
  },
  {
   "id": "ov33:006d18",
@@ -2672,38 +2719,40 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it is \"because of you\"."
  },
  {
   "id": "ov33:006d30",
   "jp": "グリシーヌ……",
   "page": 679,
   "speaker": "c1",
-  "en": ""
+  "en": "Glycine..."
  },
  {
   "id": "ov33:006d40",
   "jp": "フッ、エリカならこう言うな。",
   "page": 680,
-  "en": ""
+  "en": "Heh. Erica would put it like this: Smile,",
+  "text": "Heh. Erica would put it like this: Smile, smile..."
  },
  {
   "id": "ov33:006d60",
   "jp": "笑って、笑って……と。",
   "page": 680,
-  "en": ""
+  "en": "smile..."
  },
  {
   "id": "ov33:006d78",
   "jp": "貴公がそんな顔をしていたら、",
   "page": 681,
-  "en": ""
+  "en": "If you wear a face like that, will you",
+  "text": "If you wear a face like that, will you not worry everyone?"
  },
  {
   "id": "ov33:006d98",
   "jp": "みなが心配するではないか。",
   "page": 681,
-  "en": ""
+  "en": "not worry everyone?"
  },
  {
   "id": "ov33:006db4",
@@ -2712,21 +2761,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": ""
+  "en": "If the worst happens, Ichiro,"
  },
  {
   "id": "ov33:006dd0",
   "jp": "どんなに絶望的なときでも、",
   "page": 684,
   "speaker": "c1",
-  "en": ""
+  "en": "No matter how hopeless it looks,",
+  "text": "No matter how hopeless it looks, Ichiro, you'd always protect us."
  },
  {
   "id": "ov33:006dec",
   "jp": "イチローが絶対守ってくれる。",
   "page": 684,
   "speaker": "c1",
-  "en": ""
+  "en": "Ichiro, you'd always protect us."
  },
  {
   "id": "ov33:006e0c",
@@ -2735,7 +2785,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そう思えるから……",
-  "en": ""
+  "en": "we can give it our all."
  },
  {
   "id": "ov33:006e2c",
@@ -2744,28 +2794,29 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばれるんだよ！",
-  "en": ""
+  "en": "Because you're here, Ichiro..."
  },
  {
   "id": "ov33:006e44",
   "jp": "へへへ、デュノアが言ってた",
   "page": 688,
   "speaker": "c1",
-  "en": ""
+  "en": "Hehehe, maybe this is what Dunois",
+  "text": "Hehehe, maybe this is what Dunois said: \"Because of you\"..."
  },
  {
   "id": "ov33:006e60",
   "jp": "君あるがため……なのかな。",
   "page": 688,
   "speaker": "c1",
-  "en": ""
+  "en": "said: \"Because of you\"..."
  },
  {
   "id": "ov33:006e7c",
   "jp": "コクリコ……",
   "page": 689,
   "speaker": "c1",
-  "en": ""
+  "en": "Coquelicot..."
  },
  {
   "id": "ov33:006e8c",
@@ -2773,7 +2824,7 @@
   "page": 690,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Hey, Ichiro, come on..."
  },
  {
   "id": "ov33:006ea8",
@@ -2781,7 +2832,7 @@
   "page": 692,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll make everybody worry!"
  },
  {
   "id": "ov33:006ec4",
@@ -2790,7 +2841,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": ""
+  "en": "You, when things turn ugly..."
  },
  {
   "id": "ov33:006ee4",
@@ -2799,49 +2850,52 @@
   "speaker": "c1",
   "row": 3,
   "with": "アンタは、ヤバくなったら……",
-  "en": ""
+  "en": "You always come to protect us."
  },
  {
   "id": "ov33:006f04",
   "jp": "どんなに絶望的な状況だって、",
   "page": 696,
   "speaker": "c1",
-  "en": ""
+  "en": "However hopeless it gets, you'd never",
+  "text": "However hopeless it gets, you'd never leave us behind, now would you?"
  },
  {
   "id": "ov33:006f24",
   "jp": "決して見捨てたりしないだろ？",
   "page": 696,
   "speaker": "c1",
-  "en": ""
+  "en": "leave us behind, now would you?"
  },
  {
   "id": "ov33:006f44",
   "jp": "だからアタシたちは、無茶な",
   "page": 697,
   "speaker": "c1",
-  "en": ""
+  "en": "That's why we can pull off any job,",
+  "text": "That's why we can pull off any job, even the crazy ones."
  },
  {
   "id": "ov33:006f60",
   "jp": "任務だって、何だってできる。",
   "page": 697,
   "speaker": "c1",
-  "en": ""
+  "en": "even the crazy ones."
  },
  {
   "id": "ov33:006f80",
   "jp": "アンタに背中をあずけて……",
   "page": 698,
   "speaker": "c1",
-  "en": ""
+  "en": "We can leave our backs to you... and",
+  "text": "We can leave our backs to you... and just fight."
  },
  {
   "id": "ov33:006f9c",
   "jp": "戦うことができるのさ。",
   "page": 698,
   "speaker": "c1",
-  "en": ""
+  "en": "just fight."
  },
  {
   "id": "ov33:006fb4",
@@ -2850,14 +2904,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\", or some such."
  },
  {
   "id": "ov33:006fd4",
   "jp": "ロベリア……",
   "page": 701,
   "speaker": "c1",
-  "en": ""
+  "en": "Lobelia..."
  },
  {
   "id": "ov33:006fe4",
@@ -2865,7 +2919,7 @@
   "page": 702,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Come ooon, now... Captain-san..."
  },
  {
   "id": "ov33:007004",
@@ -2873,7 +2927,7 @@
   "page": 704,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll have everyone so worriiied!"
  },
  {
   "id": "ov33:007020",
@@ -2882,7 +2936,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、大神さんが",
-  "en": ""
+  "en": "I am certain you will protect us..."
  },
  {
   "id": "ov33:007040",
@@ -2891,7 +2945,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そう思えるから、私たちは",
-  "en": ""
+  "en": "can give it our all..."
  },
  {
   "id": "ov33:00705c",
@@ -2900,26 +2954,27 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it is, indeed, \"because of you\"."
  },
  {
   "id": "ov33:007074",
   "jp": "花火くん……",
   "page": 713,
   "speaker": "c1",
-  "en": ""
+  "en": "Hanabi-kun..."
  },
  {
   "id": "ov33:007084",
   "jp": "そんな顔をしていては……",
   "page": 715,
-  "en": ""
+  "en": "If you wear a face like that...",
+  "text": "If you wear a face like that... everyone will be worried."
  },
  {
   "id": "ov33:0070a0",
   "jp": "みんなが心配しますわ。",
   "page": 715,
-  "en": ""
+  "en": "everyone will be worried."
  },
  {
   "id": "ov33:0070b8",
@@ -2928,7 +2983,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": ""
+  "en": "Shinjiro, you and all of us"
  },
  {
   "id": "ov33:0070d4",
@@ -2937,7 +2992,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "新次郎とボクたちの間には、",
-  "en": ""
+  "en": "have this bond called trust, so..."
  },
  {
   "id": "ov33:0070f4",
@@ -2946,7 +3001,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "新次郎なら、あきらめない……",
-  "en": ""
+  "en": "However hopeless things may look,"
  },
  {
   "id": "ov33:007110",
@@ -2955,7 +3010,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "どんなに絶望的な状況でも、",
-  "en": ""
+  "en": "Shinjiro, you'd never give up..."
  },
  {
   "id": "ov33:007130",
@@ -2964,7 +3019,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "ボクたちは、がんばれるんだ。",
-  "en": ""
+  "en": "I know you'll come through, so..."
  },
  {
   "id": "ov33:00714c",
@@ -2973,7 +3028,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばれるんだよ！",
-  "en": ""
+  "en": "Because you're here, Shinjiro..."
  },
  {
   "id": "ov33:007164",
@@ -2982,14 +3037,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\"... Just kidding!"
  },
  {
   "id": "ov33:007180",
   "jp": "ジェミニ……",
   "page": 725,
   "speaker": "c2",
-  "en": ""
+  "en": "Gemini..."
  },
  {
   "id": "ov33:007190",
@@ -2997,7 +3052,7 @@
   "page": 726,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Come on, Shinjiro..."
  },
  {
   "id": "ov33:0071a4",
@@ -3006,7 +3061,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "新次郎とあたしたちの間には、",
-  "en": ""
+  "en": "Hahaha... You're right."
  },
  {
   "id": "ov33:0071bc",
@@ -3015,7 +3070,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "ハハハ……そうだね。",
-  "en": ""
+  "en": "Shinjiro, you and our whole team"
  },
  {
   "id": "ov33:0071dc",
@@ -3024,7 +3079,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "守ってくれると思うから……",
-  "en": ""
+  "en": "we can fight."
  },
  {
   "id": "ov33:0071f4",
@@ -3033,7 +3088,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "新次郎がいるから……",
-  "en": ""
+  "en": "we can give it all we've got."
  },
  {
   "id": "ov33:007210",
@@ -3042,14 +3097,14 @@
   "speaker": "c2",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\"... right?"
  },
  {
   "id": "ov33:007228",
   "jp": "サジータさん……",
   "page": 737,
   "speaker": "c2",
-  "en": ""
+  "en": "Sagitta-san..."
  },
  {
   "id": "ov33:00723c",
@@ -3057,7 +3112,7 @@
   "page": 740,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll have everyone worried, see?"
  },
  {
   "id": "ov33:007254",
@@ -3066,7 +3121,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "リカたちは、しんじろーのこと",
-  "en": ""
+  "en": "Hahaha... I suppose you're right."
  },
  {
   "id": "ov33:00726c",
@@ -3075,7 +3130,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "ハハハ……そうですね。",
-  "en": ""
+  "en": "Shinjiro, Rika and everybody"
  },
  {
   "id": "ov33:00728c",
@@ -3084,70 +3139,74 @@
   "speaker": "c2",
   "row": 3,
   "with": "リカたちは、しんじろーのこと",
-  "en": ""
+  "en": "believe in you...!"
  },
  {
   "id": "ov33:0072a4",
   "jp": "もうダメだって思っても、",
   "page": 744,
   "speaker": "c2",
-  "en": ""
+  "en": "Even when it looks like we're done for,",
+  "text": "Even when it looks like we're done for, Shinjiro doesn't give up."
  },
  {
   "id": "ov33:0072c0",
   "jp": "しんじろーは、あきらめない。",
   "page": 744,
   "speaker": "c2",
-  "en": ""
+  "en": "Shinjiro doesn't give up."
  },
  {
   "id": "ov33:0072e0",
   "jp": "いつも守ってくれるから……",
   "page": 745,
   "speaker": "c2",
-  "en": ""
+  "en": "Shinjiro always protects us... So Rika",
+  "text": "Shinjiro always protects us... So Rika and everybody can do their best!"
  },
  {
   "id": "ov33:0072fc",
   "jp": "リカたちは、がんばれるんだ！",
   "page": 745,
   "speaker": "c2",
-  "en": ""
+  "en": "and everybody can do their best!"
  },
  {
   "id": "ov33:00731c",
   "jp": "しんじろーがいるから……",
   "page": 746,
   "speaker": "c2",
-  "en": ""
+  "en": "Because Shinjiro's here... we can do",
+  "text": "Because Shinjiro's here... we can do our best!"
  },
  {
   "id": "ov33:007338",
   "jp": "がんばれるんだぞっ！",
   "page": 746,
   "speaker": "c2",
-  "en": ""
+  "en": "our best!"
  },
  {
   "id": "ov33:007350",
   "jp": "デュノアも言ってただろ？",
   "page": 747,
   "speaker": "c2",
-  "en": ""
+  "en": "Dunois said it too, right? \"Because of",
+  "text": "Dunois said it too, right? \"Because of you\"... That's it!!"
  },
  {
   "id": "ov33:00736c",
   "jp": "君あるがため……だぞっ!!",
   "page": 747,
   "speaker": "c2",
-  "en": ""
+  "en": "you\"... That's it!!"
  },
  {
   "id": "ov33:007388",
   "jp": "リカ……",
   "page": 748,
   "speaker": "c2",
-  "en": ""
+  "en": "Rika..."
  },
  {
   "id": "ov33:007394",
@@ -3155,7 +3214,7 @@
   "page": 749,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Hey, Shinjiro..."
  },
  {
   "id": "ov33:0073ac",
@@ -3163,7 +3222,7 @@
   "page": 751,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll make everybody worry, dummy!!"
  },
  {
   "id": "ov33:0073c8",
@@ -3172,7 +3231,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "ハハハ……そうだね。",
-  "en": ""
+  "en": "Taiga-san, you and the rest of us"
  },
  {
   "id": "ov33:0073e4",
@@ -3181,7 +3240,7 @@
   "speaker": "c2",
   "row": 3,
   "with": "大河さんと私たちの間には、",
-  "en": ""
+  "en": "share a bond called trust, so..."
  },
  {
   "id": "ov33:007400",
@@ -3190,7 +3249,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "どんなに絶望的な状況でも、",
-  "en": ""
+  "en": "Taiga-san, you would never give up."
  },
  {
   "id": "ov33:007420",
@@ -3199,7 +3258,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "守ってくれると思うから……",
-  "en": ""
+  "en": "we can do our best."
  },
  {
   "id": "ov33:007438",
@@ -3208,7 +3267,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "がんばることができるんです。",
-  "en": ""
+  "en": "Because you're here, Taiga-san..."
  },
  {
   "id": "ov33:007450",
@@ -3217,14 +3276,14 @@
   "speaker": "c2",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it is \"because of you\"... isn't it?"
  },
  {
   "id": "ov33:00746c",
   "jp": "ダイアナさん……",
   "page": 762,
   "speaker": "c2",
-  "en": ""
+  "en": "Diana-san..."
  },
  {
   "id": "ov33:007480",
@@ -3232,7 +3291,7 @@
   "page": 763,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Come now, Taiga-san..."
  },
  {
   "id": "ov33:007494",
@@ -3240,7 +3299,7 @@
   "page": 765,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "won't you have everyone worried?"
  },
  {
   "id": "ov33:0074ac",
@@ -3249,7 +3308,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "ハハハ……そうですね。",
-  "en": ""
+  "en": "Taiga, you and all the Star Division"
  },
  {
   "id": "ov33:0074cc",
@@ -3258,7 +3317,7 @@
   "speaker": "c2",
   "row": 3,
   "with": "大河と星組のみんなの間には、",
-  "en": ""
+  "en": "share a bond called trust."
  },
  {
   "id": "ov33:0074e8",
@@ -3267,7 +3326,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "どんなに絶望的な状況でも、",
-  "en": ""
+  "en": "Taiga, you would never give up..."
  },
  {
   "id": "ov33:007504",
@@ -3276,7 +3335,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "守ってくれると思うから……",
-  "en": ""
+  "en": "we can fight without fear."
  },
  {
   "id": "ov33:007520",
@@ -3285,14 +3344,14 @@
   "speaker": "c2",
   "row": 1,
   "with": "がんばることができる……",
-  "en": ""
+  "en": "Because you are here, Taiga, we"
  },
  {
   "id": "ov33:007534",
   "jp": "昴さん……",
   "page": 775,
   "speaker": "c2",
-  "en": ""
+  "en": "Subaru-san..."
  },
  {
   "id": "ov33:007540",
@@ -3300,7 +3359,7 @@
   "page": 776,
   "row": 1,
   "with": "笑って、笑って。",
-  "en": ""
+  "en": "Come, Taiga..."
  },
  {
   "id": "ov33:007550",
@@ -3308,7 +3367,7 @@
   "page": 777,
   "row": 1,
   "with": "みんなが心配するだろう？",
-  "en": ""
+  "en": "If you wear a face like that,"
  },
  {
   "id": "ov33:007568",
@@ -3316,7 +3375,7 @@
   "page": 778,
   "row": 2,
   "with": "そんな顔をしていたら、",
-  "en": ""
+  "en": "will you not worry everyone?"
  },
  {
   "id": "ov33:007584",
@@ -3325,7 +3384,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "ハハハ……そうですね。",
-  "en": ""
+  "en": "Taiga-kun, you and the Star Division"
  },
  {
   "id": "ov33:0075a0",
@@ -3334,7 +3393,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "どんなに絶望的な状況でも、",
-  "en": ""
+  "en": "Taiga-kun, you'd never give up."
  },
  {
   "id": "ov33:0075c0",
@@ -3343,7 +3402,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "守ってくれると思うから……",
-  "en": ""
+  "en": "they can fight."
  },
  {
   "id": "ov33:0075d8",
@@ -3352,7 +3411,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "がんばることができるのよ。",
-  "en": ""
+  "en": "Because you're here, Taiga-kun..."
  },
  {
   "id": "ov33:0075f0",
@@ -3361,7 +3420,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "大河くんがいるから……",
-  "en": ""
+  "en": "they can give it their all."
  },
  {
   "id": "ov33:00760c",
@@ -3370,14 +3429,14 @@
   "speaker": "c2",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\"... isn't it?"
  },
  {
   "id": "ov33:007624",
   "jp": "ラチェットさん……",
   "page": 789,
   "speaker": "c2",
-  "en": ""
+  "en": "Ratchet-san..."
  },
  {
   "id": "ov33:007638",
@@ -3385,7 +3444,7 @@
   "page": 790,
   "row": 1,
   "with": "笑って、笑って。",
-  "en": ""
+  "en": "Come on, Taiga-kun..."
  },
  {
   "id": "ov33:00764c",
@@ -3393,7 +3452,7 @@
   "page": 791,
   "row": 1,
   "with": "みんなが心配するわよ。",
-  "en": ""
+  "en": "If you make a face like that,"
  },
  {
   "id": "ov33:007664",
@@ -3401,7 +3460,7 @@
   "page": 792,
   "row": 2,
   "with": "そんな顔をしてたら、",
-  "en": ""
+  "en": "you'll have everyone worried."
  },
  {
   "id": "ov33:00767c",
@@ -3410,7 +3469,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "ハハハ……そうですね。",
-  "en": ""
+  "en": "If the worst happens, you're the one"
  },
  {
   "id": "ov33:007698",
@@ -3419,7 +3478,7 @@
   "speaker": "c2",
   "row": 3,
   "with": "もしもの時は、お前が絶対に",
-  "en": ""
+  "en": "who'll run to protect them, right?"
  },
  {
   "id": "ov33:0076b8",
@@ -3428,7 +3487,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "どんなに絶望的な状態だって、",
-  "en": ""
+  "en": "you'd be there to save them, always."
  },
  {
   "id": "ov33:0076d4",
@@ -3437,7 +3496,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "がんばることができる……",
-  "en": ""
+  "en": "And because they believe that, they"
  },
  {
   "id": "ov33:0076f0",
@@ -3446,7 +3505,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "がんばることができるんだ。",
-  "en": ""
+  "en": "Because you're here..."
  },
  {
   "id": "ov33:007704",
@@ -3455,14 +3514,14 @@
   "speaker": "c2",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's that \"because of you\" thing."
  },
  {
   "id": "ov33:007724",
   "jp": "加山……",
   "page": 802,
   "speaker": "c1",
-  "en": ""
+  "en": "Kayama..."
  },
  {
   "id": "ov33:007730",
@@ -3470,7 +3529,7 @@
   "page": 803,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Come on, come on, Ogamiii..."
  },
  {
   "id": "ov33:007748",
@@ -3478,7 +3537,7 @@
   "page": 805,
   "row": 2,
   "with": "そんな顔をしていたら、",
-  "en": ""
+  "en": "you'll have the girls worried...!"
  },
  {
   "id": "ov33:007764",
@@ -3487,7 +3546,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": ""
+  "en": "You see, you and those girls"
  },
  {
   "id": "ov33:007780",
@@ -3496,7 +3555,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "お前と彼女たちとの間には、",
-  "en": ""
+  "en": "share a bond called trust."
  },
  {
   "id": "ov33:00779c",
@@ -3505,14 +3564,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "どんなに絶望的な状況でも、",
-  "en": ""
+  "en": "you'd never give up, would you?"
  },
  {
   "id": "ov33:0077bc",
   "jp": "加山さん……",
   "page": 814,
   "speaker": "c2",
-  "en": ""
+  "en": "Kayama-san..."
  },
  {
   "id": "ov33:0077cc",
@@ -3520,7 +3579,7 @@
   "page": 815,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Hey, what's this, Shinjirooo!"
  },
  {
   "id": "ov33:0077e4",
@@ -3529,7 +3588,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "ハハハ……そうですね。",
-  "en": ""
+  "en": "If the worst happens, Ogami-kun,"
  },
  {
   "id": "ov33:007800",
@@ -3538,7 +3597,7 @@
   "speaker": "c2",
   "row": 3,
   "with": "もしもの時は、大神くんが",
-  "en": ""
+  "en": "you'll protect them, won't you?"
  },
  {
   "id": "ov33:007820",
@@ -3547,21 +3606,22 @@
   "speaker": "c2",
   "row": 2,
   "with": "どんなに絶望的な状態だって、",
-  "en": ""
+  "en": "Ogami-kun, you'd come and save them."
  },
  {
   "id": "ov33:007840",
   "jp": "大神くんがいるから……",
   "page": 823,
   "speaker": "c2",
-  "en": ""
+  "en": "Because you're here, Ogami-kun...",
+  "text": "Because you're here, Ogami-kun... they can give it their all."
  },
  {
   "id": "ov33:007858",
   "jp": "がんばることができるの。",
   "page": 823,
   "speaker": "c2",
-  "en": ""
+  "en": "they can give it their all."
  },
  {
   "id": "ov33:007874",
@@ -3570,14 +3630,14 @@
   "speaker": "c2",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\", hm?"
  },
  {
   "id": "ov33:007888",
   "jp": "かえでさん……",
   "page": 826,
   "speaker": "c1",
-  "en": ""
+  "en": "Kaede-san..."
  },
  {
   "id": "ov33:007898",
@@ -3585,7 +3645,7 @@
   "page": 827,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Oh, honestly... Ogami-kun."
  },
  {
   "id": "ov33:0078b4",
@@ -3593,7 +3653,7 @@
   "page": 829,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll have everyone worried, dear...!"
  },
  {
   "id": "ov33:0078d0",
@@ -3602,7 +3662,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、大神さんが",
-  "en": ""
+  "en": "you'll surely protect them, won't you?"
  },
  {
   "id": "ov33:0078f0",
@@ -3611,7 +3671,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばることができる……",
-  "en": ""
+  "en": "So believing, the Flower Division"
  },
  {
   "id": "ov33:00790c",
@@ -3620,7 +3680,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "大神さんがいるから……",
-  "en": ""
+  "en": "they can do their best."
  },
  {
   "id": "ov33:007920",
@@ -3628,7 +3688,7 @@
   "page": 840,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll make everyone worried!"
  },
  {
   "id": "ov33:007938",
@@ -3637,7 +3697,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、大神さんが",
-  "en": ""
+  "en": "you'd protect them for sure, right?"
  },
  {
   "id": "ov33:007954",
@@ -3646,14 +3706,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "大神さんがいるから……",
-  "en": ""
+  "en": "they can do their best, see?"
  },
  {
   "id": "ov33:007964",
   "jp": "由里くん……",
   "page": 848,
   "speaker": "c1",
-  "en": ""
+  "en": "Yuri-kun..."
  },
  {
   "id": "ov33:007974",
@@ -3661,7 +3721,7 @@
   "page": 851,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you're going to worry everyone!"
  },
  {
   "id": "ov33:00798c",
@@ -3670,14 +3730,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\", right?"
  },
  {
   "id": "ov33:0079a8",
   "jp": "椿ちゃん……",
   "page": 858,
   "speaker": "c1",
-  "en": ""
+  "en": "Tsubaki-chan..."
  },
  {
   "id": "ov33:0079b8",
@@ -3685,7 +3745,7 @@
   "page": 861,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you will have everyone worried."
  },
  {
   "id": "ov33:0079d0",
@@ -3694,7 +3754,7 @@
   "speaker": "c1",
   "row": 3,
   "with": "もしもの時は、大神さんが",
-  "en": ""
+  "en": "you'll protect them, for suuure."
  },
  {
   "id": "ov33:0079ec",
@@ -3703,7 +3763,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばることができる……",
-  "en": ""
+  "en": "And because they believe that, all"
  },
  {
   "id": "ov33:007a04",
@@ -3712,7 +3772,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "大神さんがいるから……",
-  "en": ""
+  "en": "they can do their beeest."
  },
  {
   "id": "ov33:007a1c",
@@ -3721,14 +3781,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\", yesss."
  },
  {
   "id": "ov33:007a34",
   "jp": "シーくん……",
   "page": 870,
   "speaker": "c1",
-  "en": ""
+  "en": "Ci-kun..."
  },
  {
   "id": "ov33:007a44",
@@ -3736,7 +3796,7 @@
   "page": 871,
   "row": 1,
   "with": "笑って、笑って！",
-  "en": ""
+  "en": "Come ooon, Ogami-san..."
  },
  {
   "id": "ov33:007a5c",
@@ -3744,7 +3804,7 @@
   "page": 873,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll have everyone so worrieeed!"
  },
  {
   "id": "ov33:007a7c",
@@ -3753,7 +3813,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ハハハ……わかったよ。",
-  "en": ""
+  "en": "Tiger, honey, you and those girls"
  },
  {
   "id": "ov33:007a9c",
@@ -3762,7 +3822,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "どんなに絶望的な状況でも、",
-  "en": ""
+  "en": "Tiger, you'd never give up."
  },
  {
   "id": "ov33:007abc",
@@ -3771,7 +3831,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "守ってくれると思うから……",
-  "en": ""
+  "en": "those girls can fight."
  },
  {
   "id": "ov33:007ad8",
@@ -3780,7 +3840,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "がんばることができるのよ。",
-  "en": ""
+  "en": "Because you're here, Tiger..."
  },
  {
   "id": "ov33:007af0",
@@ -3789,14 +3849,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's \"because of you\"... honey."
  },
  {
   "id": "ov33:007b08",
   "jp": "プラムさん……",
   "page": 883,
   "speaker": "c2",
-  "en": ""
+  "en": "Plum-san..."
  },
  {
   "id": "ov33:007b18",
@@ -3804,7 +3864,7 @@
   "page": 884,
   "row": 1,
   "with": "笑って、笑って。",
-  "en": ""
+  "en": "Come on, Tiger..."
  },
  {
   "id": "ov33:007b2c",
@@ -3812,7 +3872,7 @@
   "page": 886,
   "row": 2,
   "with": "そんな顔をしてたら、",
-  "en": ""
+  "en": "you'll have everybody worried, honey."
  },
  {
   "id": "ov33:007b48",
@@ -3821,7 +3881,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "ハハハ……そうですね。",
-  "en": ""
+  "en": "Taiga-san, you and the others"
  },
  {
   "id": "ov33:007b68",
@@ -3830,21 +3890,22 @@
   "speaker": "c2",
   "row": 2,
   "with": "守ってくれると思うから……",
-  "en": ""
+  "en": "everyone can fight, you know."
  },
  {
   "id": "ov33:007b84",
   "jp": "大河さんがいるから、",
   "page": 892,
   "speaker": "c2",
-  "en": ""
+  "en": "Because you're here, Taiga-san, they",
+  "text": "Because you're here, Taiga-san, they can do their best... I think."
  },
  {
   "id": "ov33:007b9c",
   "jp": "がんばれるんです……きっと。",
   "page": 892,
   "speaker": "c2",
-  "en": ""
+  "en": "can do their best... I think."
  },
  {
   "id": "ov33:007bbc",
@@ -3853,14 +3914,14 @@
   "speaker": "c2",
   "row": 2,
   "with": "デュノアの言葉を借りれば……",
-  "en": ""
+  "en": "it's... \"because of you\"."
  },
  {
   "id": "ov33:007bd8",
   "jp": "杏里くん……",
   "page": 895,
   "speaker": "c2",
-  "en": ""
+  "en": "Anri-kun..."
  },
  {
   "id": "ov33:007be8",
@@ -3868,7 +3929,7 @@
   "page": 898,
   "row": 2,
   "with": "そんな顔してたら、",
-  "en": ""
+  "en": "you'll worry everybody, won't you?"
  },
  {
   "id": "ov33:007c00",
@@ -3876,7 +3937,7 @@
   "page": 900,
   "row": 1,
   "with": "みんな、待ってますよ！",
-  "en": ""
+  "en": "Now, let's hurry and get out of here."
  },
  {
   "id": "ov33:007c1c",
@@ -3884,7 +3945,7 @@
   "page": 901,
   "row": 2,
   "with": "さあ、早く脱出しましょう。",
-  "en": ""
+  "en": "Everyone's waiting for us!"
  },
  {
   "id": "ov33:007c34",
@@ -3892,7 +3953,7 @@
   "page": 902,
   "row": 1,
   "with": "こっちだ、さくらくん……！",
-  "en": ""
+  "en": "All right, let's go!"
  },
  {
   "id": "ov33:007c44",
@@ -3900,7 +3961,7 @@
   "page": 903,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Sakura-kun...!"
  },
  {
   "id": "ov33:007c60",
@@ -3908,7 +3969,7 @@
   "page": 905,
   "row": 2,
   "with": "さあ、早く脱出しましょう。",
-  "en": ""
+  "en": "The others are waiting, you know."
  },
  {
   "id": "ov33:007c78",
@@ -3916,7 +3977,7 @@
   "page": 907,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Sumire-kun...!"
  },
  {
   "id": "ov33:007c94",
@@ -3924,7 +3985,7 @@
   "page": 909,
   "row": 2,
   "with": "さあ、早く脱出しましょう。",
-  "en": ""
+  "en": "Everyone is waiting for us."
  },
  {
   "id": "ov33:007cac",
@@ -3932,19 +3993,20 @@
   "page": 911,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Maria...!"
  },
  {
   "id": "ov33:007cc4",
   "jp": "さあ、早く脱出しようぜ！",
   "page": 912,
-  "en": ""
+  "en": "C'mon, let's hurry on outta here!",
+  "text": "C'mon, let's hurry on outta here! They'll get tired of waitin'!"
  },
  {
   "id": "ov33:007ce0",
   "jp": "みんなが待ちくたびれちまう！",
   "page": 912,
-  "en": ""
+  "en": "They'll get tired of waitin'!"
  },
  {
   "id": "ov33:007d00",
@@ -3952,19 +4014,20 @@
   "page": 914,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Kanna...!"
  },
  {
   "id": "ov33:007d18",
   "jp": "さあ、早くいこっ！",
   "page": 915,
-  "en": ""
+  "en": "Come on, let's hurry! I bet everybody's",
+  "text": "Come on, let's hurry! I bet everybody's waiting for us!"
  },
  {
   "id": "ov33:007d2c",
   "jp": "きっとみんな、待ってるよ！",
   "page": 915,
-  "en": ""
+  "en": "waiting for us!"
  },
  {
   "id": "ov33:007d48",
@@ -3972,19 +4035,20 @@
   "page": 917,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Iris...!"
  },
  {
   "id": "ov33:007d64",
   "jp": "さ、早く脱出しよ。",
   "page": 918,
-  "en": ""
+  "en": "Right, let's get out of here, quick.",
+  "text": "Right, let's get out of here, quick. Everyone's waitin' for us!"
  },
  {
   "id": "ov33:007d78",
   "jp": "みんな、待ってるで！",
   "page": 918,
-  "en": ""
+  "en": "Everyone's waitin' for us!"
  },
  {
   "id": "ov33:007d90",
@@ -3992,19 +4056,20 @@
   "page": 920,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Kohran...!"
  },
  {
   "id": "ov33:007da8",
   "jp": "さあ、脱出でーす！　みんな",
   "page": 921,
-  "en": ""
+  "en": "Now, we escaaape! Everyone waits for",
+  "text": "Now, we escaaape! Everyone waits for us with long, long faces!"
  },
  {
   "id": "ov33:007dc4",
   "jp": "顔を長くして待ってるでーす！",
   "page": 921,
-  "en": ""
+  "en": "us with long, long faces!"
  },
  {
   "id": "ov33:007de4",
@@ -4012,7 +4077,7 @@
   "page": 923,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Orihime-kun...!"
  },
  {
   "id": "ov33:007e00",
@@ -4020,7 +4085,7 @@
   "page": 924,
   "row": 1,
   "with": "みんなが待ってるよ。",
-  "en": ""
+  "en": "Now, let's get out of here, quickly."
  },
  {
   "id": "ov33:007e18",
@@ -4028,7 +4093,7 @@
   "page": 925,
   "row": 2,
   "with": "さあ、早く脱出しよう。",
-  "en": ""
+  "en": "Everyone's waiting for us."
  },
  {
   "id": "ov33:007e30",
@@ -4036,7 +4101,7 @@
   "page": 927,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Reni...!"
  },
  {
   "id": "ov33:007e48",
@@ -4044,7 +4109,7 @@
   "page": 928,
   "row": 1,
   "with": "みんなが待ってますよ！",
-  "en": ""
+  "en": "Now, let's hurry and get out of here!"
  },
  {
   "id": "ov33:007e64",
@@ -4052,7 +4117,7 @@
   "page": 929,
   "row": 2,
   "with": "さあ、早く脱出しましょう！",
-  "en": ""
+  "en": "Everybody's waiting for us!"
  },
  {
   "id": "ov33:007e7c",
@@ -4060,19 +4125,20 @@
   "page": 931,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Erica-kun...!"
  },
  {
   "id": "ov33:007e98",
   "jp": "さあ、早く脱出するぞ。",
   "page": 932,
-  "en": ""
+  "en": "Now, let us make our escape at once.",
+  "text": "Now, let us make our escape at once. Everyone is waiting for us."
  },
  {
   "id": "ov33:007eb0",
   "jp": "みなが待っているからな。",
   "page": 932,
-  "en": ""
+  "en": "Everyone is waiting for us."
  },
  {
   "id": "ov33:007ecc",
@@ -4080,7 +4146,7 @@
   "page": 934,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Glycine...!"
  },
  {
   "id": "ov33:007ee8",
@@ -4088,7 +4154,7 @@
   "page": 935,
   "row": 1,
   "with": "みんなが待ってるよ！",
-  "en": ""
+  "en": "Let's go, Ichiro!"
  },
  {
   "id": "ov33:007efc",
@@ -4096,7 +4162,7 @@
   "page": 936,
   "row": 2,
   "with": "行こう、イチロー！",
-  "en": ""
+  "en": "Everybody's waiting!"
  },
  {
   "id": "ov33:007f14",
@@ -4104,19 +4170,20 @@
   "page": 938,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Coquelicot...!"
  },
  {
   "id": "ov33:007f30",
   "jp": "さあ、こんな寒い場所とは",
   "page": 939,
-  "en": ""
+  "en": "Right. Let's kiss this freezing dump",
+  "text": "Right. Let's kiss this freezing dump goodbye, and make it quick."
  },
  {
   "id": "ov33:007f4c",
   "jp": "さっさとオサラバしようぜ。",
   "page": 939,
-  "en": ""
+  "en": "goodbye, and make it quick."
  },
  {
   "id": "ov33:007f68",
@@ -4124,7 +4191,7 @@
   "page": 941,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Lobelia...!"
  },
  {
   "id": "ov33:007f84",
@@ -4132,7 +4199,7 @@
   "page": 944,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Hanabi-kun...!"
  },
  {
   "id": "ov33:007fa0",
@@ -4140,7 +4207,7 @@
   "page": 945,
   "row": 1,
   "with": "みんなが待ってるよ！",
-  "en": ""
+  "en": "Let's go, Shinjiro!"
  },
  {
   "id": "ov33:007fb4",
@@ -4148,7 +4215,7 @@
   "page": 947,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Gemini...!"
  },
  {
   "id": "ov33:007fd0",
@@ -4156,7 +4223,7 @@
   "page": 949,
   "row": 1,
   "with": "サジータさん……！",
-  "en": ""
+  "en": "Yes, let's go!"
  },
  {
   "id": "ov33:007fe8",
@@ -4164,19 +4231,20 @@
   "page": 950,
   "row": 2,
   "with": "はい、行きましょう！",
-  "en": ""
+  "en": "Sagitta-san...!"
  },
  {
   "id": "ov33:007ffc",
   "jp": "いくぞ、しんじろー！",
   "page": 951,
-  "en": ""
+  "en": "Let's go, Shinjiro! Everybody's",
+  "text": "Let's go, Shinjiro! Everybody's waiiiting!!"
  },
  {
   "id": "ov33:008014",
   "jp": "みんなが待ってるぞーっ!!",
   "page": 951,
-  "en": ""
+  "en": "waiiiting!!"
  },
  {
   "id": "ov33:008030",
@@ -4184,19 +4252,20 @@
   "page": 953,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Rika...!"
  },
  {
   "id": "ov33:008048",
   "jp": "行きましょう、大河さん！",
   "page": 954,
-  "en": ""
+  "en": "Let's go, Taiga-san! Everyone is",
+  "text": "Let's go, Taiga-san! Everyone is waiting for us!"
  },
  {
   "id": "ov33:008064",
   "jp": "みなさんが待っていますよ！",
   "page": 954,
-  "en": ""
+  "en": "waiting for us!"
  },
  {
   "id": "ov33:008080",
@@ -4204,19 +4273,20 @@
   "page": 956,
   "row": 2,
   "with": "はい、行きましょう！",
-  "en": ""
+  "en": "Diana-san...!"
  },
  {
   "id": "ov33:008094",
   "jp": "行こう、大河！",
   "page": 957,
-  "en": ""
+  "en": "Let us go, Taiga! Everyone is waiting.",
+  "text": "Let us go, Taiga! Everyone is waiting."
  },
  {
   "id": "ov33:0080a4",
   "jp": "みんなが待っている。",
   "page": 957,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:0080bc",
@@ -4224,19 +4294,20 @@
   "page": 959,
   "row": 2,
   "with": "はい、行きましょう！",
-  "en": ""
+  "en": "Subaru-san...!"
  },
  {
   "id": "ov33:0080cc",
   "jp": "行きましょう、大河くん。",
   "page": 960,
-  "en": ""
+  "en": "Let's go, Taiga-kun. Everyone's",
+  "text": "Let's go, Taiga-kun. Everyone's waiting for us."
  },
  {
   "id": "ov33:0080e8",
   "jp": "みんなが待ってるわよ。",
   "page": 960,
-  "en": ""
+  "en": "waiting for us."
  },
  {
   "id": "ov33:008100",
@@ -4244,7 +4315,7 @@
   "page": 962,
   "row": 2,
   "with": "はい、行きましょう！",
-  "en": ""
+  "en": "Ratchet-san...!"
  },
  {
   "id": "ov33:008118",
@@ -4252,7 +4323,7 @@
   "page": 964,
   "row": 2,
   "with": "さあ、早く脱出しよう。",
-  "en": ""
+  "en": "They're all waiting for us!"
  },
  {
   "id": "ov33:008130",
@@ -4260,7 +4331,7 @@
   "page": 966,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Kayama...!"
  },
  {
   "id": "ov33:008148",
@@ -4268,7 +4339,7 @@
   "page": 968,
   "row": 2,
   "with": "はい、行きましょう！",
-  "en": ""
+  "en": "Kayama-san...!"
  },
  {
   "id": "ov33:008158",
@@ -4276,19 +4347,20 @@
   "page": 970,
   "row": 2,
   "with": "さあ、早く脱出しましょう。",
-  "en": ""
+  "en": "They're all waiting for us, you know!"
  },
  {
   "id": "ov33:008170",
   "jp": "よし、行きましょう！",
   "page": 971,
-  "en": ""
+  "en": "All right, let's go! Kaede-san...!",
+  "text": "All right, let's go! Kaede-san...!"
  },
  {
   "id": "ov33:008188",
   "jp": "かえでさん……！",
   "page": 971,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov33:00819c",
@@ -4296,7 +4368,7 @@
   "page": 972,
   "row": 1,
   "with": "みんなが待ってますよ！",
-  "en": ""
+  "en": "Now, let's get out of here."
  },
  {
   "id": "ov33:0081b4",
@@ -4304,7 +4376,7 @@
   "page": 974,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Kasumi-kun...!"
  },
  {
   "id": "ov33:0081d0",
@@ -4312,7 +4384,7 @@
   "page": 975,
   "row": 1,
   "with": "みんなが待ってますよ。",
-  "en": ""
+  "en": "Okay, let's get out of here!"
  },
  {
   "id": "ov33:0081e8",
@@ -4320,7 +4392,7 @@
   "page": 976,
   "row": 2,
   "with": "さあ、脱出しましょ！",
-  "en": ""
+  "en": "Everyone's waiting, you know."
  },
  {
   "id": "ov33:008200",
@@ -4328,19 +4400,20 @@
   "page": 978,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Yuri-kun...!"
  },
  {
   "id": "ov33:00821c",
   "jp": "さあ、脱出しましょう！",
   "page": 979,
-  "en": ""
+  "en": "Come on, let's get out of here!",
+  "text": "Come on, let's get out of here! Everyone's waiting for us."
  },
  {
   "id": "ov33:008234",
   "jp": "みんな、待ってますよ。",
   "page": 979,
-  "en": ""
+  "en": "Everyone's waiting for us."
  },
  {
   "id": "ov33:00824c",
@@ -4348,7 +4421,7 @@
   "page": 981,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Tsubaki-chan...!"
  },
  {
   "id": "ov33:008268",
@@ -4356,7 +4429,7 @@
   "page": 983,
   "row": 2,
   "with": "さあ、脱出しましょう。",
-  "en": ""
+  "en": "Everyone is waiting for us!"
  },
  {
   "id": "ov33:008280",
@@ -4364,7 +4437,7 @@
   "page": 985,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Mell-kun...!"
  },
  {
   "id": "ov33:00829c",
@@ -4372,7 +4445,7 @@
   "page": 987,
   "row": 2,
   "with": "さあ、脱出しましょ！",
-  "en": ""
+  "en": "Everyone's waaaiting for us!"
  },
  {
   "id": "ov33:0082b8",
@@ -4380,19 +4453,20 @@
   "page": 989,
   "row": 2,
   "with": "よし、行こう！",
-  "en": ""
+  "en": "This way, Ci-kun...!"
  },
  {
   "id": "ov33:0082d4",
   "jp": "さあ、行くわよタイガー。",
   "page": 990,
-  "en": ""
+  "en": "Come on, let's go, Tiger. Everybody's",
+  "text": "Come on, let's go, Tiger. Everybody's waiiiting!"
  },
  {
   "id": "ov33:0082f0",
   "jp": "みんなが待ってるわぁん！",
   "page": 990,
-  "en": ""
+  "en": "waiiiting!"
  },
  {
   "id": "ov33:00830c",
@@ -4400,7 +4474,7 @@
   "page": 992,
   "row": 2,
   "with": "はい、行きましょう！",
-  "en": ""
+  "en": "Plum-san...!"
  },
  {
   "id": "ov33:008320",
@@ -4408,18 +4482,19 @@
   "page": 993,
   "row": 1,
   "with": "みんなが待ってますよ。",
-  "en": ""
+  "en": "Let's go, Taiga-san."
  },
  {
   "id": "ov33:00833c",
   "jp": "よし、行こう……！",
   "page": 994,
-  "en": ""
+  "en": "All right, let's go...! This way,",
+  "text": "All right, let's go...! This way, Anri-kun...!"
  },
  {
   "id": "ov33:008350",
   "jp": "こっちだ、杏里くん……！",
   "page": 994,
-  "en": ""
+  "en": "Anri-kun...!"
  }
 ]

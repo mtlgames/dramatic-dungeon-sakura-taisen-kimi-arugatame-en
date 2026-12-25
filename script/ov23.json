@@ -4,812 +4,866 @@
   "jp": "や、やられたのですー!!",
   "page": 1,
   "speaker": "c56",
-  "en": ""
+  "en": "I-I am the defeated one, is it nooot!!"
  },
  {
   "id": "ov23:004038",
   "jp": "プ、プリンをあげるから",
   "page": 2,
   "speaker": "c56",
-  "en": ""
+  "en": "P-Pudding, I will give it! So please, you",
+  "text": "P-Pudding, I will give it! So please, you will overlook me!!"
  },
  {
   "id": "ov23:004050",
   "jp": "見のがしてほしいです!!",
   "page": 2,
   "speaker": "c56",
-  "en": ""
+  "en": "will overlook me!!"
  },
  {
   "id": "ov23:004068",
   "jp": "……神様は申されました。",
   "page": 3,
   "speaker": "c16",
-  "en": ""
+  "en": "...The Lord has said: Love thy",
+  "text": "...The Lord has said: Love thy neighbor..."
  },
  {
   "id": "ov23:004084",
   "jp": "なんじの隣人を愛せ、と……",
   "page": 3,
   "speaker": "c16",
-  "en": ""
+  "en": "neighbor..."
  },
  {
   "id": "ov23:0040a0",
   "jp": "あなたの反省をみとめ、",
   "page": 4,
   "speaker": "c16",
-  "en": ""
+  "en": "He sees that you are sorry, and I'm",
+  "text": "He sees that you are sorry, and I'm sure He will forgive you!"
  },
  {
   "id": "ov23:0040b8",
   "jp": "きっとお許しくださいます！",
   "page": 4,
   "speaker": "c16",
-  "en": ""
+  "en": "sure He will forgive you!"
  },
  {
   "id": "ov23:0040d4",
   "jp": "あーん!!",
   "page": 5,
   "speaker": "c16",
-  "en": ""
+  "en": "Waaah! Erica is in big trouble!",
+  "text": "Waaah! Erica is in big trouble!"
  },
  {
   "id": "ov23:0040e0",
   "jp": "エリカ、大ピンチですぅ！",
   "page": 5,
   "speaker": "c16",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:0040fc",
   "jp": "エ、エリカくん……!!",
   "page": 6,
   "speaker": "c1",
-  "en": ""
+  "en": "E-Erica-kun...!!"
  },
  {
   "id": "ov23:004114",
   "jp": "このスキに……",
   "page": 7,
   "speaker": "c56",
-  "en": ""
+  "en": "While they are not looking... I make the",
+  "text": "While they are not looking... I make the escape!!"
  },
  {
   "id": "ov23:004124",
   "jp": "逃げるです!!",
   "page": 7,
   "speaker": "c56",
-  "en": ""
+  "en": "escape!!"
  },
  {
   "id": "ov23:004134",
   "jp": "もう、エリカったら……",
   "page": 8,
   "speaker": "c18",
-  "en": ""
+  "en": "Geez, Erica... You really are a",
+  "text": "Geez, Erica... You really are a pushover for pudding, huh."
  },
  {
   "id": "ov23:00414c",
   "jp": "ホントにプリンに弱いんだから。",
   "page": 8,
   "speaker": "c18",
-  "en": ""
+  "en": "pushover for pudding, huh."
  },
  {
   "id": "ov23:00416c",
   "jp": "やれやれ、逃げられたか……",
   "page": 9,
   "speaker": "c1",
-  "en": ""
+  "en": "Well, well, it got away... Nothing for it.",
+  "text": "Well, well, it got away... Nothing for it. Let's go."
  },
  {
   "id": "ov23:004188",
   "jp": "しかたない、行こう。",
   "page": 9,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's go."
  },
  {
   "id": "ov23:0041a0",
   "jp": "あっ、イチロー！",
   "page": 10,
   "speaker": "c18",
-  "en": ""
+  "en": "Hey, Ichiro! I can see the exit over",
+  "text": "Hey, Ichiro! I can see the exit over there!!"
  },
  {
   "id": "ov23:0041b4",
   "jp": "あっちに出口が見えるよ!!",
   "page": 10,
   "speaker": "c18",
-  "en": ""
+  "en": "there!!"
  },
  {
   "id": "ov23:0041d0",
   "jp": "あーん！　エリカを",
   "page": 11,
   "speaker": "c16",
-  "en": ""
+  "en": "Waaah! Please don't leave Erica",
+  "text": "Waaah! Please don't leave Erica behiiind!!"
  },
  {
   "id": "ov23:0041e4",
   "jp": "置いていかないでくださ～い!!",
   "page": 11,
   "speaker": "c16",
-  "en": ""
+  "en": "behiiind!!"
  },
  {
   "id": "ov23:004204",
   "jp": "さあ、着きました！",
   "page": 12,
   "speaker": "c16",
-  "en": ""
+  "en": "And here we are! This is our very own",
+  "text": "And here we are! This is our very own theater..."
  },
  {
   "id": "ov23:004218",
   "jp": "ここが、わたしたちのお店……",
   "page": 12,
   "speaker": "c16",
-  "en": ""
+  "en": "theater..."
  },
  {
   "id": "ov23:004238",
   "jp": "テアトル・シャノワールです！",
   "page": 13,
   "speaker": "c16",
-  "en": ""
+  "en": "the Chattes Noires! You remember it,",
+  "text": "the Chattes Noires! You remember it, don't you?"
  },
  {
   "id": "ov23:004258",
   "jp": "覚えてますよね？",
   "page": 13,
   "speaker": "c16",
-  "en": ""
+  "en": "don't you?"
  },
  {
   "id": "ov23:00426c",
   "jp": "ああ、もちろんだとも。",
   "page": 14,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah, of course I do. This takes me",
+  "text": "Yeah, of course I do. This takes me back..."
  },
  {
   "id": "ov23:004284",
   "jp": "懐かしいな……",
   "page": 14,
   "speaker": "c1",
-  "en": ""
+  "en": "back..."
  },
  {
   "id": "ov23:004294",
   "jp": "さ、入って入って！",
   "page": 15,
   "speaker": "c18",
-  "en": ""
+  "en": "Come on in, come on in! Everybody's",
+  "text": "Come on in, come on in! Everybody's waiting!!"
  },
  {
   "id": "ov23:0042a8",
   "jp": "みんな、待ってるよ!!",
   "page": 15,
   "speaker": "c18",
-  "en": ""
+  "en": "waiting!!"
  },
  {
   "id": "ov23:0042c0",
   "jp": "あーっ、大神さんだぁ!!",
   "page": 16,
   "speaker": "c34",
-  "en": ""
+  "en": "Ahh, it's Ogami-san!! Welcome baaack!!",
+  "text": "Ahh, it's Ogami-san!! Welcome baaack!!"
  },
  {
   "id": "ov23:0042d8",
   "jp": "お帰りなさぁい!!",
   "page": 16,
   "speaker": "c34",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:0042ec",
   "jp": "大神さぁん！",
   "page": 17,
   "speaker": "c34",
-  "en": ""
+  "en": "Ogami-saaan! You're all right!",
+  "text": "Ogami-saaan! You're all right!"
  },
  {
   "id": "ov23:0042fc",
   "jp": "無事だったんですねぇ！",
   "page": 17,
   "speaker": "c34",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:004314",
   "jp": "みんな、心配してたんです。",
   "page": 18,
   "speaker": "c33",
-  "en": ""
+  "en": "Everyone was worried about you. Ah...",
+  "text": "Everyone was worried about you. Ah... I am so relieved..."
  },
  {
   "id": "ov23:004330",
   "jp": "ああ……よかった……",
   "page": 18,
   "speaker": "c33",
-  "en": ""
+  "en": "I am so relieved..."
  },
  {
   "id": "ov23:004348",
   "jp": "やあ……",
   "page": 19,
   "speaker": "c1",
-  "en": ""
+  "en": "Hey..."
  },
  {
   "id": "ov23:004354",
   "jp": "ひさしぶりだね、メルくん。",
   "page": 20,
   "speaker": "c1",
-  "en": ""
+  "en": "It's been a while, Mell-kun. Have you",
+  "text": "It's been a while, Mell-kun. Have you been well?"
  },
  {
   "id": "ov23:0043a4",
   "jp": "元気にしていたかい？",
   "page": 20,
   "speaker": "c1",
-  "en": ""
+  "en": "been well?"
  },
  {
   "id": "ov23:0043bc",
   "jp": "おひさしぶりです。",
   "page": 21,
   "speaker": "c33",
-  "en": ""
+  "en": "It has been a while. I am relieved to",
+  "text": "It has been a while. I am relieved to see you safe."
  },
  {
   "id": "ov23:0043d0",
   "jp": "ご無事そうで安心しました。",
   "page": 21,
   "speaker": "c33",
-  "en": ""
+  "en": "see you safe."
  },
  {
   "id": "ov23:004370",
   "jp": "ひさしぶりだね、シーくん。",
   "page": 22,
   "speaker": "c1",
-  "en": ""
+  "en": "It's been a while, Ci-kun. You look",
+  "text": "It's been a while, Ci-kun. You look well."
  },
  {
   "id": "ov23:0043ec",
   "jp": "元気そうだね。",
   "page": 22,
   "speaker": "c1",
-  "en": ""
+  "en": "well."
  },
  {
   "id": "ov23:0043fc",
   "jp": "はぁい。大神さんも相変わらず",
   "page": 23,
   "speaker": "c34",
-  "en": ""
+  "en": "Yesss! And your face is as dull as",
+  "text": "Yesss! And your face is as dull as ever, Ogami-san!"
  },
  {
   "id": "ov23:00441c",
   "jp": "さえない顔してますねぇ！",
   "page": 23,
   "speaker": "c34",
-  "en": ""
+  "en": "ever, Ogami-san!"
  },
  {
   "id": "ov23:004438",
   "jp": "ハハハ……",
   "page": 24,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha... That's quite a greeting.",
+  "text": "Hahaha... That's quite a greeting."
  },
  {
   "id": "ov23:004444",
   "jp": "まったく、ごあいさつだな。",
   "page": 24,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:00438c",
   "jp": "どちらさまでしたっけ？",
   "page": 25,
   "speaker": "c1",
-  "en": ""
+  "en": "Who might you be again?"
  },
  {
   "id": "ov23:004460",
   "jp": "なに言ってるんですかぁ！",
   "page": 26,
   "speaker": "c34",
-  "en": ""
+  "en": "What are you talking abouuut! I'm Ci",
+  "text": "What are you talking abouuut! I'm Ci Caprice, from the shop!"
  },
  {
   "id": "ov23:00447c",
   "jp": "売店のシー・カプリスですぅ！",
   "page": 26,
   "speaker": "c34",
-  "en": ""
+  "en": "Caprice, from the shop!"
  },
  {
   "id": "ov23:00449c",
   "jp": "秘書のメル・レゾンです……",
   "page": 27,
   "speaker": "c33",
-  "en": ""
+  "en": "I am Mell Raison, the secretary... You",
+  "text": "I am Mell Raison, the secretary... You have not changed, Ogami-san."
  },
  {
   "id": "ov23:0044b8",
   "jp": "大神さん、相変わらずですね。",
   "page": 27,
   "speaker": "c33",
-  "en": ""
+  "en": "have not changed, Ogami-san."
  },
  {
   "id": "ov23:0044d8",
   "jp": "えーと……",
   "page": 28,
   "speaker": "c1",
-  "en": ""
+  "en": "Umm..."
  },
  {
   "id": "ov23:0044e4",
   "jp": "大神さん、どうしたんですぅ？",
   "page": 29,
   "speaker": "c34",
-  "en": ""
+  "en": "What's wrong, Ogami-san? You keep",
+  "text": "What's wrong, Ogami-san? You keep looking back and forth at usss..."
  },
  {
   "id": "ov23:004504",
   "jp": "あたしたちを交互に見てぇ……",
   "page": 29,
   "speaker": "c34",
-  "en": ""
+  "en": "looking back and forth at usss..."
  },
  {
   "id": "ov23:004524",
   "jp": "まさか、どっちに声をかけるか",
   "page": 30,
   "speaker": "c34",
-  "en": ""
+  "en": "Don't tell me you couldn't decide which",
+  "text": "Don't tell me you couldn't decide which of us to say hello to?"
  },
  {
   "id": "ov23:004544",
   "jp": "悩んでたんじゃないですよね？",
   "page": 30,
   "speaker": "c34",
-  "en": ""
+  "en": "of us to say hello to?"
  },
  {
   "id": "ov23:004564",
   "jp": "い、いや……",
   "page": 31,
   "speaker": "c1",
-  "en": ""
+  "en": "N-No... I wasn't thinking that...",
+  "text": "N-No... I wasn't thinking that..."
  },
  {
   "id": "ov23:004574",
   "jp": "そんなつもりは……",
   "page": 31,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:004588",
   "jp": "そうだ、ところで……",
   "page": 32,
   "speaker": "c1",
-  "en": ""
+  "en": "Oh, right, by the way... Is everyone",
+  "text": "Oh, right, by the way... Is everyone else safe?"
  },
  {
   "id": "ov23:0045a0",
   "jp": "ほかのみんなは、無事なのか？",
   "page": 32,
   "speaker": "c1",
-  "en": ""
+  "en": "else safe?"
  },
  {
   "id": "ov23:0045c0",
   "jp": "くわしくは、作戦指令室で。",
   "page": 33,
   "speaker": "c33",
-  "en": ""
+  "en": "You will hear the details in the",
+  "text": "You will hear the details in the Command Room. The Owner is waiting."
  },
  {
   "id": "ov23:0045dc",
   "jp": "オーナーがお待ちです。",
   "page": 33,
   "speaker": "c33",
-  "en": ""
+  "en": "Command Room. The Owner is waiting."
  },
  {
   "id": "ov23:0045f4",
   "jp": "わかった……行こう。",
   "page": 34,
   "speaker": "c1",
-  "en": ""
+  "en": "Understood... Let's go."
  },
  {
   "id": "ov23:00460c",
   "jp": "ひさしぶりだね、ムッシュ。",
   "page": 35,
   "speaker": "c122",
-  "en": ""
+  "en": "It's been a while, Monsieur. You look",
+  "text": "It's been a while, Monsieur. You look livelier than I expected."
  },
  {
   "id": "ov23:004628",
   "jp": "案外元気そうじゃないか。",
   "page": 35,
   "speaker": "c122",
-  "en": ""
+  "en": "livelier than I expected."
  },
  {
   "id": "ov23:004644",
   "jp": "おひさしぶりです、支配人。",
   "page": 36,
   "speaker": "c1",
-  "en": ""
+  "en": "It's been a while, Manager. I'm sorry to",
+  "text": "It's been a while, Manager. I'm sorry to have worried you."
  },
  {
   "id": "ov23:004660",
   "jp": "ご心配おかけしました。",
   "page": 36,
   "speaker": "c1",
-  "en": ""
+  "en": "have worried you."
  },
  {
   "id": "ov23:004678",
   "jp": "なに、心配なんてしてないさ。",
   "page": 37,
   "speaker": "c122",
-  "en": ""
+  "en": "Oh, I wasn't worried. As if you would",
+  "text": "Oh, I wasn't worried. As if you would ever die."
  },
  {
   "id": "ov23:004698",
   "jp": "あんたが死ぬわけないだろ。",
   "page": 37,
   "speaker": "c122",
-  "en": ""
+  "en": "ever die."
  },
  {
   "id": "ov23:0046b4",
   "jp": "またまた、グラン・マったら。",
   "page": 38,
   "speaker": "c16",
-  "en": ""
+  "en": "There you go again, Grand Mere. And",
+  "text": "There you go again, Grand Mere. And you were worried the whole time!"
  },
  {
   "id": "ov23:0046d4",
   "jp": "ずっと心配していたくせに！",
   "page": 38,
   "speaker": "c16",
-  "en": ""
+  "en": "you were worried the whole time!"
  },
  {
   "id": "ov23:0046f0",
   "jp": "エリカ、余計なことを",
   "page": 39,
   "speaker": "c122",
-  "en": ""
+  "en": "Erica, there's no need to say more",
+  "text": "Erica, there's no need to say more than you must."
  },
  {
   "id": "ov23:004708",
   "jp": "お言いでないよ。",
   "page": 39,
   "speaker": "c122",
-  "en": ""
+  "en": "than you must."
  },
  {
   "id": "ov23:00471c",
   "jp": "それより、メル、シー。",
   "page": 40,
   "speaker": "c122",
-  "en": ""
+  "en": "Never mind that. Mell, Ci, explain the",
+  "text": "Never mind that. Mell, Ci, explain the situation to us."
  },
  {
   "id": "ov23:004734",
   "jp": "現状の説明をしておくれ。",
   "page": 40,
   "speaker": "c122",
-  "en": ""
+  "en": "situation to us."
  },
  {
   "id": "ov23:004750",
   "jp": "ウィ、オーナー。",
   "page": 41,
   "speaker": "c34",
-  "en": ""
+  "en": "Oui, Owner."
  },
  {
   "id": "ov23:004764",
   "jp": "エイハブは、昨日未明……",
   "page": 42,
   "speaker": "c33",
-  "en": ""
+  "en": "Early yesterday, the Ahab... crashed",
+  "text": "Early yesterday, the Ahab... crashed on the coast northwest of Paris."
  },
  {
   "id": "ov23:004780",
   "jp": "巴里北西の海岸に墜落。",
   "page": 42,
   "speaker": "c33",
-  "en": ""
+  "en": "on the coast northwest of Paris."
  },
  {
   "id": "ov23:004798",
   "jp": "搭乗者の安否は……",
   "page": 43,
   "speaker": "c33",
-  "en": ""
+  "en": "As for the safety of those aboard...",
+  "text": "As for the safety of those aboard... regrettably, it is unknown..."
  },
  {
   "id": "ov23:0047ac",
   "jp": "残念ながら、不明です……",
   "page": 43,
   "speaker": "c33",
-  "en": ""
+  "en": "regrettably, it is unknown..."
  },
  {
   "id": "ov23:0047c8",
   "jp": "現在、巴里華撃団・花組の",
   "page": 44,
   "speaker": "c34",
-  "en": ""
+  "en": "The Paris Combat Revue's Flower",
+  "text": "The Paris Combat Revue's Flower Division is out searching right nooow."
  },
  {
   "id": "ov23:0047e4",
   "jp": "みなさんが捜索中ですぅ。",
   "page": 44,
   "speaker": "c34",
-  "en": ""
+  "en": "Division is out searching right nooow."
  },
  {
   "id": "ov23:004800",
   "jp": "でも巴里の街が迷宮みたいに",
   "page": 45,
   "speaker": "c34",
-  "en": ""
+  "en": "But the streets of Paris have gone",
+  "text": "But the streets of Paris have gone and turned into a maaaze..."
  },
  {
   "id": "ov23:00481c",
   "jp": "なっちゃっててぇ……",
   "page": 45,
   "speaker": "c34",
-  "en": ""
+  "en": "and turned into a maaaze..."
  },
  {
   "id": "ov23:004834",
   "jp": "そうか……やっぱり、",
   "page": 46,
   "speaker": "c1",
-  "en": ""
+  "en": "I see... So Paris has become a maze,",
+  "text": "I see... So Paris has become a maze, too, after all..."
  },
  {
   "id": "ov23:00484c",
   "jp": "巴里も迷宮化していたのか……",
   "page": 46,
   "speaker": "c1",
-  "en": ""
+  "en": "too, after all..."
  },
  {
   "id": "ov23:00486c",
   "jp": "エイハブの墜落地点を",
   "page": 47,
   "speaker": "c33",
-  "en": ""
+  "en": "We have investigated the site of the",
+  "text": "We have investigated the site of the Ahab's crash..."
  },
  {
   "id": "ov23:004884",
   "jp": "調査した結果……",
   "page": 47,
   "speaker": "c33",
-  "en": ""
+  "en": "Ahab's crash..."
  },
  {
   "id": "ov23:004898",
   "jp": "エイハブ本体の損壊はそれほど",
   "page": 48,
   "speaker": "c33",
-  "en": ""
+  "en": "and it is reported that the Ahab",
+  "text": "and it is reported that the Ahab herself did not suffer much damage."
  },
  {
   "id": "ov23:0048b8",
   "jp": "大きくなかったとのことです。",
   "page": 48,
   "speaker": "c33",
-  "en": ""
+  "en": "herself did not suffer much damage."
  },
  {
   "id": "ov23:0048d8",
   "jp": "また、内部および付近に",
   "page": 49,
   "speaker": "c33",
-  "en": ""
+  "en": "In addition, there was no sign of",
+  "text": "In addition, there was no sign of anyone, either inside or nearby."
  },
  {
   "id": "ov23:0048f0",
   "jp": "人の気配はありませんでした。",
   "page": 49,
   "speaker": "c33",
-  "en": ""
+  "en": "anyone, either inside or nearby."
  },
  {
   "id": "ov23:004910",
   "jp": "みんな……",
   "page": 50,
   "speaker": "c1",
-  "en": ""
+  "en": "Everyone... Where are you now...",
+  "text": "Everyone... Where are you now..."
  },
  {
   "id": "ov23:00491c",
   "jp": "いま、どこにいるんだ……",
   "page": 50,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:004938",
   "jp": "オーナー、霊力レーダーに",
   "page": 51,
   "speaker": "c34",
-  "en": ""
+  "en": "Owner, we've got a spirit power",
+  "text": "Owner, we've got a spirit power reading on the radaaar!"
  },
  {
   "id": "ov23:004954",
   "jp": "反応がありましたぁ！",
   "page": 51,
   "speaker": "c34",
-  "en": ""
+  "en": "reading on the radaaar!"
  },
  {
   "id": "ov23:00496c",
   "jp": "ルーブル美術館の地下に……",
   "page": 52,
   "speaker": "c34",
-  "en": ""
+  "en": "Below the Louvre... There's a huge",
+  "text": "Below the Louvre... There's a huge reading, it's huuuge!"
  },
  {
   "id": "ov23:004988",
   "jp": "大きな反応がありますぅ！",
   "page": 52,
   "speaker": "c34",
-  "en": ""
+  "en": "reading, it's huuuge!"
  },
  {
   "id": "ov23:0049a4",
   "jp": "しまった、ジャンヌたちか!?",
   "page": 53,
   "speaker": "c1",
-  "en": ""
+  "en": "Oh no, is it Jeanne and her men!?",
+  "text": "Oh no, is it Jeanne and her men!? They're after the Emerald Tablet..."
  },
  {
   "id": "ov23:0049c0",
   "jp": "エメラルド碑文を狙って……",
   "page": 53,
   "speaker": "c1",
-  "en": ""
+  "en": "They're after the Emerald Tablet..."
  },
  {
   "id": "ov23:0049dc",
   "jp": "ムッシュ、ジャンヌより先に",
   "page": 54,
   "speaker": "c122",
-  "en": ""
+  "en": "Monsieur, find the Tablet before",
+  "text": "Monsieur, find the Tablet before Jeanne does."
  },
  {
   "id": "ov23:0049f8",
   "jp": "碑文を見つけるんだ。",
   "page": 54,
   "speaker": "c122",
-  "en": ""
+  "en": "Jeanne does."
  },
  {
   "id": "ov23:004a10",
   "jp": "そして、見つけたら……",
   "page": 55,
   "speaker": "c122",
-  "en": ""
+  "en": "And once you've found it... destroy it.",
+  "text": "And once you've found it... destroy it. Understood?"
  },
  {
   "id": "ov23:004a28",
   "jp": "破壊するんだ。いいね？",
   "page": 55,
   "speaker": "c122",
-  "en": ""
+  "en": "Understood?"
  },
  {
   "id": "ov23:004a40",
   "jp": "破壊……ですか？",
   "page": 56,
   "speaker": "c1",
-  "en": ""
+  "en": "Destroy it... ma'am?"
  },
  {
   "id": "ov23:004a54",
   "jp": "『賢者の石』なんて物騒なモノ",
   "page": 57,
   "speaker": "c122",
-  "en": ""
+  "en": "It beats letting them make a nasty",
+  "text": "It beats letting them make a nasty thing like the Philosopher's Stone, no?"
  },
  {
   "id": "ov23:004a74",
   "jp": "作られるより、全然ましだろ？",
   "page": 57,
   "speaker": "c122",
-  "en": ""
+  "en": "thing like the Philosopher's Stone, no?"
  },
  {
   "id": "ov23:004a94",
   "jp": "わたしも行きます！",
   "page": 58,
   "speaker": "c16",
-  "en": ""
+  "en": "I'm going, too! I'd be worried with just",
+  "text": "I'm going, too! I'd be worried with just you, Ogami-san!"
  },
  {
   "id": "ov23:004aa8",
   "jp": "大神さんだけじゃ不安です！",
   "page": 58,
   "speaker": "c16",
-  "en": ""
+  "en": "you, Ogami-san!"
  },
  {
   "id": "ov23:004ac4",
   "jp": "エリカが行くなら、",
   "page": 59,
   "speaker": "c18",
-  "en": ""
+  "en": "If Erica's going, I'm going, too!",
+  "text": "If Erica's going, I'm going, too!"
  },
  {
   "id": "ov23:004ad8",
   "jp": "ボクも行くよ！",
   "page": 59,
   "speaker": "c18",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:004ae8",
   "jp": "お待ち！　ムッシュ、",
   "page": 60,
   "speaker": "c122",
-  "en": ""
+  "en": "Wait! Monsieur, this time I want you to",
+  "text": "Wait! Monsieur, this time I want you to go alone."
  },
  {
   "id": "ov23:004b00",
   "jp": "今回はひとりで行っとくれ。",
   "page": 60,
   "speaker": "c122",
-  "en": ""
+  "en": "go alone."
  },
  {
   "id": "ov23:004b1c",
   "jp": "ちょうどグリシーヌたちが、",
   "page": 61,
   "speaker": "c122",
-  "en": ""
+  "en": "As it happens, Glycine and the others",
+  "text": "As it happens, Glycine and the others are out surveying the damage..."
  },
  {
   "id": "ov23:004b38",
   "jp": "被害状況の調査のために……",
   "page": 61,
   "speaker": "c122",
-  "en": ""
+  "en": "are out surveying the damage..."
  },
  {
   "id": "ov23:004b54",
   "jp": "ルーブルに行ってるんだよ。",
   "page": 62,
   "speaker": "c122",
-  "en": ""
+  "en": "at the Louvre. Go after them and join",
+  "text": "at the Louvre. Go after them and join up."
  },
  {
   "id": "ov23:004b70",
   "jp": "追いかけて合流しとくれ。",
   "page": 62,
   "speaker": "c122",
-  "en": ""
+  "en": "up."
  },
  {
   "id": "ov23:004b8c",
@@ -818,7 +872,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "では……",
-  "en": ""
+  "en": "R-Right..."
  },
  {
   "id": "ov23:004b9c",
@@ -827,105 +881,111 @@
   "speaker": "c1",
   "row": 2,
   "with": "は、はい……",
-  "en": ""
+  "en": "Well then..."
  },
  {
   "id": "ov23:004ba8",
   "jp": "大神一郎、出撃します！",
   "page": 65,
   "speaker": "c1",
-  "en": ""
+  "en": "Ichiro Ogami, moving out!"
  },
  {
   "id": "ov23:004bf4",
   "jp": "大神さんに、神様のご加護が",
   "page": 66,
   "speaker": "c16",
-  "en": ""
+  "en": "May the Lord watch over you,",
+  "text": "May the Lord watch over you, Ogami-san..."
  },
  {
   "id": "ov23:004c10",
   "jp": "ありますように……",
   "page": 66,
   "speaker": "c16",
-  "en": ""
+  "en": "Ogami-san..."
  },
  {
   "id": "ov23:004c24",
   "jp": "イチロー、がんばってね！",
   "page": 67,
   "speaker": "c18",
-  "en": ""
+  "en": "Good luck, Ichiro!"
  },
  {
   "id": "ov23:004c40",
   "jp": "エリカくんとコクリコも",
   "page": 68,
   "speaker": "c1",
-  "en": ""
+  "en": "Erica-kun, Coquelicot, come along with",
+  "text": "Erica-kun, Coquelicot, come along with me!"
  },
  {
   "id": "ov23:004c58",
   "jp": "いっしょに行こうよ！",
   "page": 68,
   "speaker": "c1",
-  "en": ""
+  "en": "me!"
  },
  {
   "id": "ov23:004c70",
   "jp": "はい！　やっぱり大神さん",
   "page": 69,
   "speaker": "c16",
-  "en": ""
+  "en": "Yes! It really is a worry with just you,",
+  "text": "Yes! It really is a worry with just you, isn't it, Ogami-san!"
  },
  {
   "id": "ov23:004c8c",
   "jp": "だけじゃ不安ですもんね！",
   "page": 69,
   "speaker": "c16",
-  "en": ""
+  "en": "isn't it, Ogami-san!"
  },
  {
   "id": "ov23:004ca8",
   "jp": "イチロー、うれしいけど……",
   "page": 70,
   "speaker": "c18",
-  "en": ""
+  "en": "I'm happy you asked, Ichiro, but...",
+  "text": "I'm happy you asked, Ichiro, but... Grand Mere's glaring at you."
  },
  {
   "id": "ov23:004cc4",
   "jp": "グラン・マが、にらんでるよ。",
   "page": 70,
   "speaker": "c18",
-  "en": ""
+  "en": "Grand Mere's glaring at you."
  },
  {
   "id": "ov23:004ce4",
   "jp": "ムッシュ、あたしの話を",
   "page": 71,
   "speaker": "c122",
-  "en": ""
+  "en": "Monsieur, were you not listening to",
+  "text": "Monsieur, were you not listening to what I said...?"
  },
  {
   "id": "ov23:004cfc",
   "jp": "聞いてなかったのかい……？",
   "page": 71,
   "speaker": "c122",
-  "en": ""
+  "en": "what I said...?"
  },
  {
   "id": "ov23:004d18",
   "jp": "ふたりには別の任務がある。",
   "page": 72,
   "speaker": "c122",
-  "en": ""
+  "en": "Those two have a different mission.",
+  "text": "Those two have a different mission. Don't talk like a spoiled child!"
  },
  {
   "id": "ov23:004d34",
   "jp": "甘えたことをお言いでないよ！",
   "page": 72,
   "speaker": "c122",
-  "en": ""
+  "en": "Don't talk like a spoiled child!"
  },
  {
   "id": "ov23:004d54",
@@ -934,236 +994,248 @@
   "speaker": "c1",
   "row": 2,
   "with": "は、はい……",
-  "en": ""
+  "en": "I understand."
  },
  {
   "id": "ov23:004bdc",
   "jp": "支配人も来てください！",
   "page": 75,
   "speaker": "c1",
-  "en": ""
+  "en": "Please come too, Manager! I'm nervous",
+  "text": "Please come too, Manager! I'm nervous on my own!"
  },
  {
   "id": "ov23:004d64",
   "jp": "俺ひとりじゃ不安です！",
   "page": 75,
   "speaker": "c1",
-  "en": ""
+  "en": "on my own!"
  },
  {
   "id": "ov23:004d7c",
   "jp": "バカお言いでないよ。人には",
   "page": 76,
   "speaker": "c122",
-  "en": ""
+  "en": "Don't be silly. To each their own work.",
+  "text": "Don't be silly. To each their own work."
  },
  {
   "id": "ov23:004d98",
   "jp": "人の仕事ってものがあるのさ。",
   "page": 76,
   "speaker": "c122",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:004db8",
   "jp": "そ、そうですか……",
   "page": 77,
   "speaker": "c1",
-  "en": ""
+  "en": "I-I see..."
  },
  {
   "id": "ov23:004dcc",
   "jp": "…………",
   "page": 78,
   "speaker": "c1",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov23:004dd8",
   "jp": "聞いてるのかい……!?",
   "page": 79,
   "speaker": "c122",
-  "en": ""
+  "en": "Are you listening to me...!? Honestly,",
+  "text": "Are you listening to me...!? Honestly, you do make a person nervous."
  },
  {
   "id": "ov23:004df0",
   "jp": "まったく、不安にさせるねぇ。",
   "page": 79,
   "speaker": "c122",
-  "en": ""
+  "en": "you do make a person nervous."
  },
  {
   "id": "ov23:004e10",
   "jp": "それじゃ、よろしく頼んだよ。",
   "page": 80,
   "speaker": "c122",
-  "en": ""
+  "en": "Well then, I'm counting on you. As for",
+  "text": "Well then, I'm counting on you. As for the missing members..."
  },
  {
   "id": "ov23:004e30",
   "jp": "行方不明の隊員のことは……",
   "page": 80,
   "speaker": "c122",
-  "en": ""
+  "en": "the missing members..."
  },
  {
   "id": "ov23:004e4c",
   "jp": "エリカたちにも探してもらう。",
   "page": 81,
   "speaker": "c122",
-  "en": ""
+  "en": "I'll have Erica and the others search,",
+  "text": "I'll have Erica and the others search, too. If we learn anything, I'll call."
  },
  {
   "id": "ov23:004e6c",
   "jp": "何かわかったら連絡するよ。",
   "page": 81,
   "speaker": "c122",
-  "en": ""
+  "en": "too. If we learn anything, I'll call."
  },
  {
   "id": "ov23:004e88",
   "jp": "はい、了解しました！",
   "page": 82,
   "speaker": "c1",
-  "en": ""
+  "en": "Yes, ma'am! Understood!"
  },
  {
   "id": "ov23:004bc0",
   "jp": "エリカくんたちも行こうよ！",
-  "en": ""
+  "en": "Erica-kun, Coquelicot, you come too!"
  },
  {
   "id": "ov23:004ea0",
   "jp": "着いたぞ……",
   "page": 83,
   "speaker": "c1",
-  "en": ""
+  "en": "I'm here... So this is the Louvre.",
+  "text": "I'm here... So this is the Louvre."
  },
  {
   "id": "ov23:004eb0",
   "jp": "ここが、ルーブル美術館だ。",
   "page": 83,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:004ecc",
   "jp": "このあたりには……",
   "page": 84,
   "speaker": "c1",
-  "en": ""
+  "en": "There doesn't seem to be anyone...",
+  "text": "There doesn't seem to be anyone... around here."
  },
  {
   "id": "ov23:004ee0",
   "jp": "誰もいないようだな。",
   "page": 84,
   "speaker": "c1",
-  "en": ""
+  "en": "around here."
  },
  {
   "id": "ov23:004ef8",
   "jp": "くっ、たしかに強い霊力を",
   "page": 85,
   "speaker": "c1",
-  "en": ""
+  "en": "Kh, I do sense strong spirit power... Is",
+  "text": "Kh, I do sense strong spirit power... Is it Jeanne and her men?"
  },
  {
   "id": "ov23:004f14",
   "jp": "感じる……ジャンヌたちか？",
   "page": 85,
   "speaker": "c1",
-  "en": ""
+  "en": "it Jeanne and her men?"
  },
  {
   "id": "ov23:004f30",
   "jp": "何としても、エメラルド碑文を",
   "page": 86,
   "speaker": "c1",
-  "en": ""
+  "en": "Whatever it takes, I have to find the",
+  "text": "Whatever it takes, I have to find the Emerald Tablet first..."
  },
  {
   "id": "ov23:004f50",
   "jp": "先に見つけなくては……",
   "page": 86,
   "speaker": "c1",
-  "en": ""
+  "en": "Emerald Tablet first..."
  },
  {
   "id": "ov23:004f68",
   "jp": "よし……",
   "page": 87,
   "speaker": "c1",
-  "en": ""
+  "en": "All right... Time to move out into the",
+  "text": "All right... Time to move out into the Louvre!!"
  },
  {
   "id": "ov23:004f74",
   "jp": "ルーブル美術館に出撃だ!!",
   "page": 87,
   "speaker": "c1",
-  "en": ""
+  "en": "Louvre!!"
  },
  {
   "id": "ov23:004f90",
   "jp": "くっ……しまった！",
   "page": 88,
   "speaker": "c1",
-  "en": ""
+  "en": "Kh... Oh no!"
  },
  {
   "id": "ov23:004fa4",
   "jp": "大いなる荒波の力を……",
   "page": 89,
   "speaker": "c132",
-  "en": ""
+  "en": "Power of the great raging waves...",
+  "text": "Power of the great raging waves... come to my hand!"
  },
  {
   "id": "ov23:004fbc",
   "jp": "我が手に！",
   "page": 89,
   "speaker": "c132",
-  "en": ""
+  "en": "come to my hand!"
  },
  {
   "id": "ov23:004fc8",
   "jp": "グロース・ヴァーグ!!",
   "page": 90,
   "speaker": "c132",
-  "en": ""
+  "en": "Grosse Vague!!"
  },
  {
   "id": "ov23:004fe0",
   "jp": "グ……グリシーヌ……！",
   "page": 91,
   "speaker": "c1",
-  "en": ""
+  "en": "G... Glycine...!"
  },
  {
   "id": "ov23:004ff8",
   "jp": "会いたかったよ……!!",
   "page": 92,
   "speaker": "c1",
-  "en": ""
+  "en": "I've missed you...!!"
  },
  {
   "id": "ov23:005040",
   "jp": "ああ、私も会いたかったぞ。",
   "page": 93,
   "speaker": "c17",
-  "en": ""
+  "en": "Yes, and I have missed you. All this",
+  "text": "Yes, and I have missed you. All this time... all this while."
  },
  {
   "id": "ov23:00505c",
   "jp": "ずっと……ずっとな。",
   "page": 93,
   "speaker": "c17",
-  "en": ""
+  "en": "time... all this while."
  },
  {
   "id": "ov23:005010",
   "jp": "無事だったのか……!!",
   "page": 94,
   "speaker": "c1",
-  "en": ""
+  "en": "You're safe...!!"
  },
  {
   "id": "ov23:005074",
@@ -1172,7 +1244,7 @@
   "speaker": "c17",
   "row": 1,
   "with": "それは私のセリフだ。",
-  "en": ""
+  "en": "Heh... Captain..."
  },
  {
   "id": "ov23:005084",
@@ -1181,42 +1253,44 @@
   "speaker": "c17",
   "row": 2,
   "with": "フッ……隊長、",
-  "en": ""
+  "en": "That is my line."
  },
  {
   "id": "ov23:005028",
   "jp": "びしょぬれだよ……!!",
   "page": 97,
   "speaker": "c1",
-  "en": ""
+  "en": "I'm soaking wet...!! Using a special",
+  "text": "I'm soaking wet...!! Using a special attack out of nowhere..."
  },
  {
   "id": "ov23:00509c",
   "jp": "いきなり必殺攻撃なんて……",
   "page": 97,
   "speaker": "c1",
-  "en": ""
+  "en": "attack out of nowhere..."
  },
  {
   "id": "ov23:0050b8",
   "jp": "すまぬな……",
   "page": 98,
   "speaker": "c17",
-  "en": ""
+  "en": "Forgive me... It was done to save you.",
+  "text": "Forgive me... It was done to save you."
  },
  {
   "id": "ov23:0050c8",
   "jp": "貴公を救うためだったのだ。",
   "page": 98,
   "speaker": "c17",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:0050e4",
   "jp": "…………",
   "page": 99,
   "speaker": "c1",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov23:0050f0",
@@ -1225,497 +1299,527 @@
   "speaker": "c17",
   "row": 2,
   "with": "フッ……隊長、",
-  "en": ""
+  "en": "Are you too moved for words?"
  },
  {
   "id": "ov23:00510c",
   "jp": "エイハブが墜落したと聞き",
   "page": 102,
   "speaker": "c17",
-  "en": ""
+  "en": "When I heard the Ahab had crashed, I",
+  "text": "When I heard the Ahab had crashed, I could not rest easy, but..."
  },
  {
   "id": "ov23:005128",
   "jp": "気が気でなかったが……",
   "page": 102,
   "speaker": "c17",
-  "en": ""
+  "en": "could not rest easy, but..."
  },
  {
   "id": "ov23:005140",
   "jp": "貴公のことだ、",
   "page": 103,
   "speaker": "c17",
-  "en": ""
+  "en": "It is you, after all. I never doubted",
+  "text": "It is you, after all. I never doubted you were safe."
  },
  {
   "id": "ov23:005150",
   "jp": "必ず無事だと信じておった。",
   "page": 103,
   "speaker": "c17",
-  "en": ""
+  "en": "you were safe."
  },
  {
   "id": "ov23:00516c",
   "jp": "グリシーヌ……",
   "page": 104,
   "speaker": "c1",
-  "en": ""
+  "en": "Glycine... I'm sorry I made you worry.",
+  "text": "Glycine... I'm sorry I made you worry."
  },
  {
   "id": "ov23:00517c",
   "jp": "心配かけてすまなかった。",
   "page": 104,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:005198",
   "jp": "それと、さっきはありがとう。",
   "page": 105,
   "speaker": "c1",
-  "en": ""
+  "en": "And thank you for just now. You",
+  "text": "And thank you for just now. You saved me."
  },
  {
   "id": "ov23:0051b8",
   "jp": "助かったよ。",
   "page": 105,
   "speaker": "c1",
-  "en": ""
+  "en": "saved me."
  },
  {
   "id": "ov23:0051c8",
   "jp": "気にするな。",
   "page": 106,
   "speaker": "c17",
-  "en": ""
+  "en": "It is of no consequence. With my",
+  "text": "It is of no consequence. With my special attack..."
  },
  {
   "id": "ov23:0051d8",
   "jp": "私の必殺攻撃ならば……",
   "page": 106,
   "speaker": "c17",
-  "en": ""
+  "en": "special attack..."
  },
  {
   "id": "ov23:0051f0",
   "jp": "あのような炎の魔物など、",
   "page": 107,
   "speaker": "c17",
-  "en": ""
+  "en": "I shall scatter such monsters of",
+  "text": "I shall scatter such monsters of flame with ease."
  },
  {
   "id": "ov23:00520c",
   "jp": "たやすく蹴散らしてくれよう。",
   "page": 107,
   "speaker": "c17",
-  "en": ""
+  "en": "flame with ease."
  },
  {
   "id": "ov23:00522c",
   "jp": "さあ、グズグズするでない。",
   "page": 108,
   "speaker": "c17",
-  "en": ""
+  "en": "Now, do not dawdle. Let us go,",
+  "text": "Now, do not dawdle. Let us go, Captain!"
  },
  {
   "id": "ov23:005248",
   "jp": "ゆくぞ、隊長！",
   "page": 108,
   "speaker": "c17",
-  "en": ""
+  "en": "Captain!"
  },
  {
   "id": "ov23:005258",
   "jp": "よし……行こう!!",
   "page": 109,
   "speaker": "c1",
-  "en": ""
+  "en": "All right... Let's go!!"
  },
  {
   "id": "ov23:00526c",
   "jp": "くっ、数が多いな……",
   "page": 110,
   "speaker": "c1",
-  "en": ""
+  "en": "Kh, there are so many... Glycine, are",
+  "text": "Kh, there are so many... Glycine, are you all right!?"
  },
  {
   "id": "ov23:005284",
   "jp": "グリシーヌ、無事か!?",
   "page": 110,
   "speaker": "c1",
-  "en": ""
+  "en": "you all right!?"
  },
  {
   "id": "ov23:00529c",
   "jp": "ああ、今のところはな……",
   "page": 111,
   "speaker": "c17",
-  "en": ""
+  "en": "Yes, for the moment... But how long I",
+  "text": "Yes, for the moment... But how long I can hold, I do not know..."
  },
  {
   "id": "ov23:0052b8",
   "jp": "しかし、いつまで持つか……",
   "page": 111,
   "speaker": "c17",
-  "en": ""
+  "en": "can hold, I do not know..."
  },
  {
   "id": "ov23:0052d4",
   "jp": "大神さん、グリシーヌ……！",
   "page": 112,
   "speaker": "c20",
-  "en": ""
+  "en": "Ogami-san, Glycine...!"
  },
  {
   "id": "ov23:0052f0",
   "jp": "花火くん！",
   "page": 113,
   "speaker": "c1",
-  "en": ""
+  "en": "Hanabi-kun! It's dangerous, run!!",
+  "text": "Hanabi-kun! It's dangerous, run!!"
  },
  {
   "id": "ov23:0052fc",
   "jp": "危ない、逃げるんだ!!",
   "page": 113,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:005314",
   "jp": "いいえ、そうは参りません。",
   "page": 114,
   "speaker": "c20",
-  "en": ""
+  "en": "No, I am afraid I cannot do that.",
+  "text": "No, I am afraid I cannot do that. Hanabi Kitaoji, here I come...!!"
  },
  {
   "id": "ov23:005330",
   "jp": "北大路花火、参ります……!!",
   "page": 114,
   "speaker": "c20",
-  "en": ""
+  "en": "Hanabi Kitaoji, here I come...!!"
  },
  {
   "id": "ov23:00534c",
   "jp": "北大路花火・一の舞……",
   "page": 115,
   "speaker": "c20",
-  "en": ""
+  "en": "Hanabi Kitaoji, First Dance..."
  },
  {
   "id": "ov23:005364",
   "jp": "金枝玉葉!!",
   "page": 116,
   "speaker": "c20",
-  "en": ""
+  "en": "Kinshi Gyokuyo!!"
  },
  {
   "id": "ov23:005370",
   "jp": "す、すごい……!!",
   "page": 117,
   "speaker": "c1",
-  "en": ""
+  "en": "I-Incredible...!! You can attack every",
+  "text": "I-Incredible...!! You can attack every enemy in the room!!"
  },
  {
   "id": "ov23:005384",
   "jp": "部屋中の敵に攻撃できるのか!!",
   "page": 117,
   "speaker": "c1",
-  "en": ""
+  "en": "enemy in the room!!"
  },
  {
   "id": "ov23:0053a4",
   "jp": "さすがは花火だ。ウデに",
   "page": 118,
   "speaker": "c17",
-  "en": ""
+  "en": "As one expects of Hanabi. Your skill",
+  "text": "As one expects of Hanabi. Your skill has been polished further still."
  },
  {
   "id": "ov23:0053bc",
   "jp": "ますます磨きがかかったな。",
   "page": 118,
   "speaker": "c17",
-  "en": ""
+  "en": "has been polished further still."
  },
  {
   "id": "ov23:0053d8",
   "jp": "い、いえ……そんな……",
   "page": 119,
   "speaker": "c20",
-  "en": ""
+  "en": "N-No... Not at all... I am so",
+  "text": "N-No... Not at all... I am so embarrassed... Oh, my..."
  },
  {
   "id": "ov23:0053f0",
   "jp": "恥ずかしいです……ぽっ。",
   "page": 119,
   "speaker": "c20",
-  "en": ""
+  "en": "embarrassed... Oh, my..."
  },
  {
   "id": "ov23:00540c",
   "jp": "花火くん……",
   "page": 120,
   "speaker": "c1",
-  "en": ""
+  "en": "Hanabi-kun..."
  },
  {
   "id": "ov23:00541c",
   "jp": "……かわいいよ。",
   "page": 121,
   "speaker": "c1",
-  "en": ""
+  "en": "...You're so cute."
  },
  {
   "id": "ov23:00545c",
   "jp": "お、大神さん……このような",
   "page": 122,
   "speaker": "c20",
-  "en": ""
+  "en": "O-Ogami-san... To say such a thing, in",
+  "text": "O-Ogami-san... To say such a thing, in such a place..."
  },
  {
   "id": "ov23:005478",
   "jp": "ところで、そのような……",
   "page": 122,
   "speaker": "c20",
-  "en": ""
+  "en": "such a place..."
  },
  {
   "id": "ov23:005494",
   "jp": "…………",
   "page": 123,
   "speaker": "c20",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov23:0054a0",
   "jp": "……ぽっ。",
   "page": 124,
   "speaker": "c20",
-  "en": ""
+  "en": "...Oh, my..."
  },
  {
   "id": "ov23:0054ac",
   "jp": "……隊長、戦闘中だと",
   "page": 125,
   "speaker": "c17",
-  "en": ""
+  "en": "...Captain. Do not forget that we are",
+  "text": "...Captain. Do not forget that we are in battle."
  },
  {
   "id": "ov23:0054c4",
   "jp": "言うことを忘れるでないぞ。",
   "page": 125,
   "speaker": "c17",
-  "en": ""
+  "en": "in battle."
  },
  {
   "id": "ov23:005430",
   "jp": "無事でよかったよ。",
   "page": 126,
   "speaker": "c1",
-  "en": ""
+  "en": "I'm glad you're safe. Were you all",
+  "text": "I'm glad you're safe. Were you all right on your own?"
  },
  {
   "id": "ov23:0054e0",
   "jp": "一人で大丈夫だったかい？",
   "page": 126,
   "speaker": "c1",
-  "en": ""
+  "en": "right on your own?"
  },
  {
   "id": "ov23:0054fc",
   "jp": "はい……魔物に遭わないよう",
   "page": 127,
   "speaker": "c20",
-  "en": ""
+  "en": "Yes... I took care not to meet with any",
+  "text": "Yes... I took care not to meet with any monsters on my way..."
  },
  {
   "id": "ov23:005518",
   "jp": "気をつけて参りましたから……",
   "page": 127,
   "speaker": "c20",
-  "en": ""
+  "en": "monsters on my way..."
  },
  {
   "id": "ov23:005538",
   "jp": "フッ、さすが花火……",
   "page": 128,
   "speaker": "c17",
-  "en": ""
+  "en": "Heh, that is Hanabi for you... Most",
+  "text": "Heh, that is Hanabi for you... Most impressive."
  },
  {
   "id": "ov23:005550",
   "jp": "大したものだ。",
   "page": 128,
   "speaker": "c17",
-  "en": ""
+  "en": "impressive."
  },
  {
   "id": "ov23:005444",
   "jp": "俺にも１本刺さったよ。",
   "page": 129,
   "speaker": "c1",
-  "en": ""
+  "en": "One of your arrows hit me, too. Could",
+  "text": "One of your arrows hit me, too. Could you pull it out?"
  },
  {
   "id": "ov23:005560",
   "jp": "抜いてくれないか。",
   "page": 129,
   "speaker": "c1",
-  "en": ""
+  "en": "you pull it out?"
  },
  {
   "id": "ov23:005574",
   "jp": "えっ……ほ、本当ですか？",
   "page": 130,
   "speaker": "c20",
-  "en": ""
+  "en": "Oh... I-Is that true? How terrible... To",
+  "text": "Oh... I-Is that true? How terrible... To a hospital, at once...!!"
  },
  {
   "id": "ov23:005590",
   "jp": "大変……すぐ病院に……!!",
   "page": 130,
   "speaker": "c20",
-  "en": ""
+  "en": "a hospital, at once...!!"
  },
  {
   "id": "ov23:0055ac",
   "jp": "花火、だまされるでない。",
   "page": 131,
   "speaker": "c17",
-  "en": ""
+  "en": "Hanabi, do not be fooled. The Captain",
+  "text": "Hanabi, do not be fooled. The Captain means it as a joke."
  },
  {
   "id": "ov23:0055c8",
   "jp": "隊長は冗談のつもりなのだ。",
   "page": 131,
   "speaker": "c17",
-  "en": ""
+  "en": "means it as a joke."
  },
  {
   "id": "ov23:0055e4",
   "jp": "まあ……大神さん、そのような",
   "page": 132,
   "speaker": "c20",
-  "en": ""
+  "en": "My... Ogami-san, please do not make",
+  "text": "My... Ogami-san, please do not make jokes of that sort!"
  },
  {
   "id": "ov23:005604",
   "jp": "冗談はおやめください！",
   "page": 132,
   "speaker": "c20",
-  "en": ""
+  "en": "jokes of that sort!"
  },
  {
   "id": "ov23:00561c",
   "jp": "す、すまない……",
   "page": 133,
   "speaker": "c1",
-  "en": ""
+  "en": "S-Sorry..."
  },
  {
   "id": "ov23:005630",
   "jp": "……大神さん？",
   "page": 135,
   "speaker": "c20",
-  "en": ""
+  "en": "...Ogami-san? Are you all right...?",
+  "text": "...Ogami-san? Are you all right...?"
  },
  {
   "id": "ov23:005640",
   "jp": "大丈夫ですか……？",
   "page": 135,
   "speaker": "c20",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:005654",
   "jp": "……花火、霊力反応の正体は",
   "page": 136,
   "speaker": "c17",
-  "en": ""
+  "en": "...Hanabi, have you learned what is",
+  "text": "...Hanabi, have you learned what is behind the spirit power reading...?"
  },
  {
   "id": "ov23:005670",
   "jp": "なにか分かったか……？",
   "page": 136,
   "speaker": "c17",
-  "en": ""
+  "en": "behind the spirit power reading...?"
  },
  {
   "id": "ov23:005688",
   "jp": "いいえ……もっと",
   "page": 137,
   "speaker": "c20",
-  "en": ""
+  "en": "No... But I believe it is on one of the",
+  "text": "No... But I believe it is on one of the lower floors."
  },
  {
   "id": "ov23:00569c",
   "jp": "下のほうの階だと思いますわ。",
   "page": 137,
   "speaker": "c20",
-  "en": ""
+  "en": "lower floors."
  },
  {
   "id": "ov23:0056bc",
   "jp": "ロベリアさんは、先に行くと",
   "page": 138,
   "speaker": "c20",
-  "en": ""
+  "en": "Lobelia-san said she would go on",
+  "text": "Lobelia-san said she would go on ahead, and left all alone..."
  },
  {
   "id": "ov23:0056d8",
   "jp": "一人で行ってしまいました……",
   "page": 138,
   "speaker": "c20",
-  "en": ""
+  "en": "ahead, and left all alone..."
  },
  {
   "id": "ov23:0056f8",
   "jp": "そうか……",
   "page": 139,
   "speaker": "c1",
-  "en": ""
+  "en": "I see... All right... Let's go!!",
+  "text": "I see... All right... Let's go!!"
  },
  {
   "id": "ov23:005704",
   "jp": "よし……行くぞ!!",
   "page": 139,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:005718",
   "jp": "よう、隊長じゃないか。",
   "page": 140,
   "speaker": "c19",
-  "en": ""
+  "en": "Yo, if it isn't the Captain. Fine place",
+  "text": "Yo, if it isn't the Captain. Fine place to run into you."
  },
  {
   "id": "ov23:005730",
   "jp": "いいところで会ったね。",
   "page": 140,
   "speaker": "c19",
-  "en": ""
+  "en": "to run into you."
  },
  {
   "id": "ov23:005748",
   "jp": "アタシのこと……",
   "page": 141,
   "speaker": "c19",
-  "en": ""
+  "en": "You do... remember me, don't you?",
+  "text": "You do... remember me, don't you?"
  },
  {
   "id": "ov23:00575c",
   "jp": "おぼえてるだろうね？",
   "page": 141,
   "speaker": "c19",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:005774",
   "jp": "ああ……",
   "page": 142,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "ov23:005780",
@@ -1724,7 +1828,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "忘れるわけないだろ。",
-  "en": ""
+  "en": "Of course... Lobelia."
  },
  {
   "id": "ov23:0057d4",
@@ -1733,21 +1837,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "もちろんだ……ロベリア。",
-  "en": ""
+  "en": "How could I forget?"
  },
  {
   "id": "ov23:0057ec",
   "jp": "ほう……墜落したらしいが、",
   "page": 145,
   "speaker": "c19",
-  "en": ""
+  "en": "Hoh... I hear you crashed, but your",
+  "text": "Hoh... I hear you crashed, but your head seems to be in one piece."
  },
  {
   "id": "ov23:005808",
   "jp": "アタマの方は大丈夫らしいな。",
   "page": 145,
   "speaker": "c19",
-  "en": ""
+  "en": "head seems to be in one piece."
  },
  {
   "id": "ov23:00579c",
@@ -1756,532 +1861,563 @@
   "speaker": "c1",
   "row": 1,
   "with": "忘れるわけないだろ。",
-  "en": ""
+  "en": "Of course... Saphir."
  },
  {
   "id": "ov23:005828",
   "jp": "やだぁ、大神さんったらぁ。",
   "page": 147,
   "speaker": "c19",
-  "en": ""
+  "en": "Ooh, Ogami-san, you! You make me sooo",
+  "text": "Ooh, Ogami-san, you! You make me sooo happyyy..."
  },
  {
   "id": "ov23:005844",
   "jp": "うれしいですわぁ……",
   "page": 147,
   "speaker": "c19",
-  "en": ""
+  "en": "happyyy..."
  },
  {
   "id": "ov23:00585c",
   "jp": "ハハハ……",
   "page": 148,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha..."
  },
  {
   "id": "ov23:005868",
   "jp": "って言ってほしいのか？",
   "page": 149,
   "speaker": "c19",
-  "en": ""
+  "en": "Is that what you want to hear? Give",
+  "text": "Is that what you want to hear? Give me a break... What, are you stupid?"
  },
  {
   "id": "ov23:005880",
   "jp": "まったく……バカだからか？",
   "page": 149,
   "speaker": "c19",
-  "en": ""
+  "en": "me a break... What, are you stupid?"
  },
  {
   "id": "ov23:0057b8",
   "jp": "もちろんだ……だれだっけ？",
   "page": 150,
   "speaker": "c1",
-  "en": ""
+  "en": "Of course... Wait, who are you? You",
+  "text": "Of course... Wait, who are you? You look like a shady one..."
  },
  {
   "id": "ov23:00589c",
   "jp": "悪そうなヤツだな……",
   "page": 150,
   "speaker": "c1",
-  "en": ""
+  "en": "look like a shady one..."
  },
  {
   "id": "ov23:0058b4",
   "jp": "ほう……本気で言ってるのなら",
   "page": 151,
   "speaker": "c19",
-  "en": ""
+  "en": "Hoh... If you're serious, you've got",
+  "text": "Hoh... If you're serious, you've got some nerve, don't you?"
  },
  {
   "id": "ov23:0058d4",
   "jp": "たいした度胸じゃないか？",
   "page": 151,
   "speaker": "c19",
-  "en": ""
+  "en": "some nerve, don't you?"
  },
  {
   "id": "ov23:0058f0",
   "jp": "それとも墜落のショックで",
   "page": 152,
   "speaker": "c19",
-  "en": ""
+  "en": "Or did you bang your head in the",
+  "text": "Or did you bang your head in the shock of the crash?"
  },
  {
   "id": "ov23:00590c",
   "jp": "アタマ打っちまったのか？",
   "page": 152,
   "speaker": "c19",
-  "en": ""
+  "en": "shock of the crash?"
  },
  {
   "id": "ov23:005928",
   "jp": "…………",
   "page": 153,
   "speaker": "c1",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov23:005934",
   "jp": "なにマヌケづらしてるんだ？",
   "page": 154,
   "speaker": "c19",
-  "en": ""
+  "en": "What's with that dumb look? What, are",
+  "text": "What's with that dumb look? What, are you stupid?"
  },
  {
   "id": "ov23:005950",
   "jp": "バカだからか？",
   "page": 154,
   "speaker": "c19",
-  "en": ""
+  "en": "you stupid?"
  },
  {
   "id": "ov23:005960",
   "jp": "ああ、そうだ……",
   "page": 155,
   "speaker": "c19",
-  "en": ""
+  "en": "Oh, right... I've brought you something",
+  "text": "Oh, right... I've brought you something nice."
  },
  {
   "id": "ov23:005974",
   "jp": "いいモノを持ってきたぜ。",
   "page": 155,
   "speaker": "c19",
-  "en": ""
+  "en": "nice."
  },
  {
   "id": "ov23:005990",
   "jp": "まあ、すごい数のアイテム！",
   "page": 156,
   "speaker": "c20",
-  "en": ""
+  "en": "My, what an amazing number of items!"
  },
  {
   "id": "ov23:0059ac",
   "jp": "集めるのに苦労しただろう？",
   "page": 157,
   "speaker": "c17",
-  "en": ""
+  "en": "Was it not hard work to gather them?"
  },
  {
   "id": "ov23:0059c8",
   "jp": "それほどでもないさ……",
   "page": 158,
   "speaker": "c19",
-  "en": ""
+  "en": "Nah, nothing to it... Not when it's",
+  "text": "Nah, nothing to it... Not when it's these hands of mine."
  },
  {
   "id": "ov23:0059e0",
   "jp": "このアタシの手にかかればね。",
   "page": 158,
   "speaker": "c19",
-  "en": ""
+  "en": "these hands of mine."
  },
  {
   "id": "ov23:005a00",
   "jp": "え……？",
   "page": 159,
   "speaker": "c1",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "ov23:005a0c",
   "jp": "じゃあな、隊長！",
   "page": 160,
   "speaker": "c19",
-  "en": ""
+  "en": "So long, Captain!"
  },
  {
   "id": "ov23:005a20",
   "jp": "マテー！",
   "page": 161,
   "speaker": "c132",
-  "en": ""
+  "en": "HAAALT!"
  },
  {
   "id": "ov23:005a2c",
   "jp": "ん……？",
   "page": 162,
   "speaker": "c1",
-  "en": ""
+  "en": "Hm...?"
  },
  {
   "id": "ov23:005a38",
   "jp": "声が……すごいスピードで",
   "page": 163,
   "speaker": "c17",
-  "en": ""
+  "en": "That voice... It approaches at",
+  "text": "That voice... It approaches at tremendous speed...!!"
  },
  {
   "id": "ov23:005a54",
   "jp": "近づいてくるぞ……!!",
   "page": 163,
   "speaker": "c17",
-  "en": ""
+  "en": "tremendous speed...!!"
  },
  {
   "id": "ov23:005a6c",
   "jp": "ドロボー！",
   "page": 165,
   "speaker": "c40",
-  "en": ""
+  "en": "THIIIEF!"
  },
  {
   "id": "ov23:005a78",
   "jp": "マテ！　ドロボー！",
   "page": 166,
   "speaker": "c41",
-  "en": ""
+  "en": "HALT! THIIIEF!"
  },
  {
   "id": "ov23:005a8c",
   "jp": "いいっ……!?",
   "page": 167,
   "speaker": "c1",
-  "en": ""
+  "en": "Whaaat...!? R-Rose Division Robots...!?",
+  "text": "Whaaat...!? R-Rose Division Robots...!?"
  },
  {
   "id": "ov23:005a9c",
   "jp": "ば、薔薇組ロボ……!?",
   "page": 167,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:005ab4",
   "jp": "まさか、このアイテム……",
   "page": 168,
   "speaker": "c1",
-  "en": ""
+  "en": "Don't tell me these items... Did you",
+  "text": "Don't tell me these items... Did you steal them from the shop, Lobelia!?"
  },
  {
   "id": "ov23:005ad0",
   "jp": "店から盗んだのか、ロベリア!?",
   "page": 168,
   "speaker": "c1",
-  "en": ""
+  "en": "steal them from the shop, Lobelia!?"
  },
  {
   "id": "ov23:005af0",
   "jp": "さあ、アンタも急ぐんだ！",
   "page": 169,
   "speaker": "c19",
-  "en": ""
+  "en": "Come on, you hurry up, too! If we get",
+  "text": "Come on, you hurry up, too! If we get away, it's all ours!!"
  },
  {
   "id": "ov23:005b0c",
   "jp": "逃げ切ればこっちのモンだよ!!",
   "page": 169,
   "speaker": "c19",
-  "en": ""
+  "en": "away, it's all ours!!"
  },
  {
   "id": "ov23:005b2c",
   "jp": "お、おい！",
   "page": 170,
   "speaker": "c1",
-  "en": ""
+  "en": "H-Hey! Wait, Lobelia...!!",
+  "text": "H-Hey! Wait, Lobelia...!!"
  },
  {
   "id": "ov23:005b38",
   "jp": "待て、ロベリア……!!",
   "page": 170,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:005b50",
   "jp": "薔薇組ロボを怒らせたら、",
   "page": 171,
   "speaker": "c17",
-  "en": ""
+  "en": "Once Rose Division Robots are",
+  "text": "Once Rose Division Robots are angered, one can only flee!"
  },
  {
   "id": "ov23:005b6c",
   "jp": "もう逃げるしかない！",
   "page": 171,
   "speaker": "c17",
-  "en": ""
+  "en": "angered, one can only flee!"
  },
  {
   "id": "ov23:005b84",
   "jp": "ゆくぞ、隊長！　花火！",
   "page": 172,
   "speaker": "c17",
-  "en": ""
+  "en": "Let us go, Captain! Hanabi!"
  },
  {
   "id": "ov23:005b9c",
   "jp": "み、みんな……",
   "page": 173,
   "speaker": "c1",
-  "en": ""
+  "en": "E-Everyone... Wait for me!",
+  "text": "E-Everyone... Wait for me!"
  },
  {
   "id": "ov23:005bac",
   "jp": "待ってくれよ！",
   "page": 173,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:005bbc",
   "jp": "ん、ここは美術品の展示室か？",
   "page": 175,
   "speaker": "c19",
-  "en": ""
+  "en": "Hm, is this where they show off the",
+  "text": "Hm, is this where they show off the art? Pretty fine goods, these."
  },
  {
   "id": "ov23:005bdc",
   "jp": "なかなかのシロモノだね。",
   "page": 175,
   "speaker": "c19",
-  "en": ""
+  "en": "art? Pretty fine goods, these."
  },
  {
   "id": "ov23:005bf8",
   "jp": "大神さん、この奥の部屋から",
   "page": 176,
   "speaker": "c20",
-  "en": ""
+  "en": "Ogami-san, I sense strong spirit power",
+  "text": "Ogami-san, I sense strong spirit power from the room beyond this one..."
  },
  {
   "id": "ov23:005c14",
   "jp": "強い霊力を感じますが……",
   "page": 176,
   "speaker": "c20",
-  "en": ""
+  "en": "from the room beyond this one..."
  },
  {
   "id": "ov23:005c30",
   "jp": "通路をふさいでいる、",
   "page": 177,
   "speaker": "c1",
-  "en": ""
+  "en": "That golden statue is blocking the",
+  "text": "That golden statue is blocking the passage. It's in our way."
  },
  {
   "id": "ov23:005c48",
   "jp": "あの金色の像がジャマだな。",
   "page": 177,
   "speaker": "c1",
-  "en": ""
+  "en": "passage. It's in our way."
  },
  {
   "id": "ov23:005c64",
   "jp": "あれ……純金じゃないか？",
   "page": 178,
   "speaker": "c19",
-  "en": ""
+  "en": "That thing... Isn't it pure gold? While I'm",
+  "text": "That thing... Isn't it pure gold? While I'm here, maybe a souvenir..."
  },
  {
   "id": "ov23:005c80",
   "jp": "せっかくだから、みやげに……",
   "page": 178,
   "speaker": "c19",
-  "en": ""
+  "en": "here, maybe a souvenir..."
  },
  {
   "id": "ov23:005ca0",
   "jp": "なにがせっかくだからだ！",
   "page": 179,
   "speaker": "c17",
-  "en": ""
+  "en": "What do you mean, \"while I'm here\"!? I",
+  "text": "What do you mean, \"while I'm here\"!? I shall permit no thievery!!"
  },
  {
   "id": "ov23:005cbc",
   "jp": "盗みをはたらくなど、許さん!!",
   "page": 179,
   "speaker": "c17",
-  "en": ""
+  "en": "shall permit no thievery!!"
  },
  {
   "id": "ov23:005cdc",
   "jp": "ハイハイ、わかってるよ……",
   "page": 180,
   "speaker": "c19",
-  "en": ""
+  "en": "Yeah, yeah, I get it... Hm?",
+  "text": "Yeah, yeah, I get it... Hm?"
  },
  {
   "id": "ov23:005cf8",
   "jp": "……ん？",
   "page": 180,
   "speaker": "c19",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:005d04",
   "jp": "大神さん……",
   "page": 181,
   "speaker": "c20",
-  "en": ""
+  "en": "Ogami-san... What might that be?",
+  "text": "Ogami-san... What might that be?"
  },
  {
   "id": "ov23:005d14",
   "jp": "あれは、なんでしょうか？",
   "page": 181,
   "speaker": "c20",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:005d30",
   "jp": "くっ……こんなにゴーレムが",
   "page": 182,
   "speaker": "c1",
-  "en": ""
+  "en": "Kh... I never thought this many golems",
+  "text": "Kh... I never thought this many golems would show up..."
  },
  {
   "id": "ov23:005d4c",
   "jp": "大量に出現するとは……",
   "page": 182,
   "speaker": "c1",
-  "en": ""
+  "en": "would show up..."
  },
  {
   "id": "ov23:005d64",
   "jp": "ふん、どれだけ現れようが",
   "page": 183,
   "speaker": "c17",
-  "en": ""
+  "en": "Hmph, however many may appear, small",
+  "text": "Hmph, however many may appear, small fry are but small fry..."
  },
  {
   "id": "ov23:005d80",
   "jp": "しょせんザコはザコ……",
   "page": 183,
   "speaker": "c17",
-  "en": ""
+  "en": "fry are but small fry..."
  },
  {
   "id": "ov23:005d98",
   "jp": "グリシーヌ・ブルーメールの",
   "page": 184,
   "speaker": "c17",
-  "en": ""
+  "en": "I shall make them rust upon the axe",
+  "text": "I shall make them rust upon the axe of Glycine Bleumer!!"
  },
  {
   "id": "ov23:005db4",
   "jp": "斧のサビにしてくれよう!!",
   "page": 184,
   "speaker": "c17",
-  "en": ""
+  "en": "of Glycine Bleumer!!"
  },
  {
   "id": "ov23:005dd0",
   "jp": "よし、行くぞ……!!",
   "page": 185,
   "speaker": "c1",
-  "en": ""
+  "en": "All right, let's go...!!"
  },
  {
   "id": "ov23:005de4",
   "jp": "よし……",
   "page": 186,
   "speaker": "c1",
-  "en": ""
+  "en": "All right... That should take care of",
+  "text": "All right... That should take care of things."
  },
  {
   "id": "ov23:005df0",
   "jp": "これでもう大丈夫だろう。",
   "page": 186,
   "speaker": "c1",
-  "en": ""
+  "en": "things."
  },
  {
   "id": "ov23:005e0c",
   "jp": "お、大神さん……",
   "page": 187,
   "speaker": "c20",
-  "en": ""
+  "en": "O-Ogami-san... Was it truly all right to",
+  "text": "O-Ogami-san... Was it truly all right to do that?"
  },
  {
   "id": "ov23:005e20",
   "jp": "よろしかったのでしょうか？",
   "page": 187,
   "speaker": "c20",
-  "en": ""
+  "en": "do that?"
  },
  {
   "id": "ov23:005e3c",
   "jp": "魔物に変化したとは言え、",
   "page": 188,
   "speaker": "c20",
-  "en": ""
+  "en": "They had turned into monsters, yes,",
+  "text": "They had turned into monsters, yes, but were they not works of art..."
  },
  {
   "id": "ov23:005e58",
   "jp": "もとは美術品だったのでは……",
   "page": 188,
   "speaker": "c20",
-  "en": ""
+  "en": "but were they not works of art..."
  },
  {
   "id": "ov23:005e78",
   "jp": "たしかにねぇ……",
   "page": 189,
   "speaker": "c19",
-  "en": ""
+  "en": "She's got a point... Think you can pay",
+  "text": "She's got a point... Think you can pay for all this?"
  },
  {
   "id": "ov23:005e8c",
   "jp": "アンタに弁償できるのかい？",
   "page": 189,
   "speaker": "c19",
-  "en": ""
+  "en": "for all this?"
  },
  {
   "id": "ov23:005ea8",
   "jp": "え……そんな……",
   "page": 190,
   "speaker": "c1",
-  "en": ""
+  "en": "Huh... No way..."
  },
  {
   "id": "ov23:005ebc",
   "jp": "グリシーヌが払ってくれるさ！",
   "page": 191,
   "speaker": "c1",
-  "en": ""
+  "en": "Glycine will pay for it! No, please, pay",
+  "text": "Glycine will pay for it! No, please, pay for it!!"
  },
  {
   "id": "ov23:005f18",
   "jp": "いや、払ってくれ!!",
   "page": 191,
   "speaker": "c1",
-  "en": ""
+  "en": "for it!!"
  },
  {
   "id": "ov23:005f2c",
   "jp": "アッハッハ……!!",
   "page": 192,
   "speaker": "c19",
-  "en": ""
+  "en": "Ahaha...!! That look on your face is",
+  "text": "Ahaha...!! That look on your face is priceless."
  },
  {
   "id": "ov23:005f40",
   "jp": "アンタのその顔、最高だね。",
   "page": 192,
   "speaker": "c19",
-  "en": ""
+  "en": "priceless."
  },
  {
   "id": "ov23:005f5c",
@@ -2290,7 +2426,7 @@
   "speaker": "c17",
   "row": 1,
   "with": "正々堂々と戦ったのだぞ!!",
-  "en": ""
+  "en": "Captain, in the name of justice, we"
  },
  {
   "id": "ov23:005f78",
@@ -2299,49 +2435,52 @@
   "speaker": "c17",
   "row": 2,
   "with": "隊長、我々は正義のために",
-  "en": ""
+  "en": "fought fair and square!!"
  },
  {
   "id": "ov23:005edc",
   "jp": "花火くんも謝ってくれるかい？",
   "page": 195,
   "speaker": "c1",
-  "en": ""
+  "en": "Hanabi-kun, will you apologize with",
+  "text": "Hanabi-kun, will you apologize with me? I'm nervous on my own..."
  },
  {
   "id": "ov23:005f94",
   "jp": "俺ひとりじゃ不安で……",
   "page": 195,
   "speaker": "c1",
-  "en": ""
+  "en": "me? I'm nervous on my own..."
  },
  {
   "id": "ov23:005fac",
   "jp": "ええ、私でよろしいのなら……",
   "page": 196,
   "speaker": "c20",
-  "en": ""
+  "en": "Yes, if you would have me... I shall go",
+  "text": "Yes, if you would have me... I shall go with you."
  },
  {
   "id": "ov23:005fcc",
   "jp": "おともいたします。",
   "page": 196,
   "speaker": "c20",
-  "en": ""
+  "en": "with you."
  },
  {
   "id": "ov23:005fe0",
   "jp": "はぁ……？",
   "page": 197,
   "speaker": "c19",
-  "en": ""
+  "en": "Hah...? Honestly, what a pathetic",
+  "text": "Hah...? Honestly, what a pathetic man..."
  },
  {
   "id": "ov23:005fec",
   "jp": "まったく、情けない男だ……",
   "page": 197,
   "speaker": "c19",
-  "en": ""
+  "en": "man..."
  },
  {
   "id": "ov23:006008",
@@ -2350,49 +2489,52 @@
   "speaker": "c17",
   "row": 2,
   "with": "隊長、我々は正義のために",
-  "en": ""
+  "en": "fought fair and square."
  },
  {
   "id": "ov23:005efc",
   "jp": "ロベリアが壊したことに……",
   "page": 200,
   "speaker": "c1",
-  "en": ""
+  "en": "Let's say Lobelia broke it all... That",
+  "text": "Let's say Lobelia broke it all... That actually feels natural!"
  },
  {
   "id": "ov23:006020",
   "jp": "それなら自然な気がする！",
   "page": 200,
   "speaker": "c1",
-  "en": ""
+  "en": "actually feels natural!"
  },
  {
   "id": "ov23:00603c",
   "jp": "クックック……正義の味方が",
   "page": 201,
   "speaker": "c19",
-  "en": ""
+  "en": "Heh heh heh... And you call yourself a",
+  "text": "Heh heh heh... And you call yourself a champion of justice..."
  },
  {
   "id": "ov23:006058",
   "jp": "聞いてあきれるねぇ……",
   "page": 201,
   "speaker": "c19",
-  "en": ""
+  "en": "champion of justice..."
  },
  {
   "id": "ov23:006070",
   "jp": "フッ、それはいい考えだ。",
   "page": 202,
   "speaker": "c17",
-  "en": ""
+  "en": "Heh, that is a fine idea. Indeed, no",
+  "text": "Heh, that is a fine idea. Indeed, no one would doubt it."
  },
  {
   "id": "ov23:00608c",
   "jp": "たしかに誰も疑わぬだろう。",
   "page": 202,
   "speaker": "c17",
-  "en": ""
+  "en": "one would doubt it."
  },
  {
   "id": "ov23:0060a8",
@@ -2401,161 +2543,171 @@
   "speaker": "c17",
   "row": 1,
   "with": "正々堂々と戦ったのだ。",
-  "en": ""
+  "en": "However, in the name of justice, we"
  },
  {
   "id": "ov23:0060c4",
   "jp": "くっ……お、俺は……",
   "page": 204,
   "speaker": "c1",
-  "en": ""
+  "en": "Kh... Wh-What... am I supposed to do...",
+  "text": "Kh... Wh-What... am I supposed to do..."
  },
  {
   "id": "ov23:0060dc",
   "jp": "どうすればいいんだ……",
   "page": 204,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:0060f4",
   "jp": "あの……すみません、",
   "page": 205,
   "speaker": "c20",
-  "en": ""
+  "en": "Um... I am sorry, I did not mean it in",
+  "text": "Um... I am sorry, I did not mean it in that way..."
  },
  {
   "id": "ov23:00610c",
   "jp": "私、そのようなつもりでは……",
   "page": 205,
   "speaker": "c20",
-  "en": ""
+  "en": "that way..."
  },
  {
   "id": "ov23:00612c",
   "jp": "悪いことをしたわけではない。",
   "page": 207,
   "speaker": "c17",
-  "en": ""
+  "en": "We have done nothing wrong. You need",
+  "text": "We have done nothing wrong. You need only hold your head high."
  },
  {
   "id": "ov23:00614c",
   "jp": "堂々としておれば良い。",
   "page": 207,
   "speaker": "c17",
-  "en": ""
+  "en": "only hold your head high."
  },
  {
   "id": "ov23:006164",
   "jp": "そ、そうだな……",
   "page": 208,
   "speaker": "c1",
-  "en": ""
+  "en": "Y-Yeah, I guess so..."
  },
  {
   "id": "ov23:006178",
   "jp": "携帯キネマトロン改に",
   "page": 209,
   "speaker": "c1",
-  "en": ""
+  "en": "A call on the Portable Kinematron",
+  "text": "A call on the Portable Kinematron Kai... What could it be?"
  },
  {
   "id": "ov23:006190",
   "jp": "通信だ……なんだろう？",
   "page": 209,
   "speaker": "c1",
-  "en": ""
+  "en": "Kai... What could it be?"
  },
  {
   "id": "ov23:0061a8",
   "jp": "大神さぁん、その辺りですぅ！",
   "page": 210,
   "speaker": "c13",
-  "en": ""
+  "en": "Ogami-saaan, it's right around there! A",
+  "text": "Ogami-saaan, it's right around there! A big spirit power reading!"
  },
  {
   "id": "ov23:0061c8",
   "jp": "大きな霊力反応ですよぅ！",
   "page": 210,
   "speaker": "c13",
-  "en": ""
+  "en": "big spirit power reading!"
  },
  {
   "id": "ov23:0061e4",
   "jp": "きっと、この先の部屋だ……",
   "page": 211,
   "speaker": "c1",
-  "en": ""
+  "en": "It must be the next room... Let's go!",
+  "text": "It must be the next room... Let's go!"
  },
  {
   "id": "ov23:006200",
   "jp": "行くぞ！",
   "page": 211,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:00620c",
   "jp": "了解だ……!!",
   "page": 212,
   "speaker": "c17",
-  "en": ""
+  "en": "Understood...!!"
  },
  {
   "id": "ov23:00621c",
   "jp": "あれが、エメラルド碑文か……",
   "page": 213,
   "speaker": "c1",
-  "en": ""
+  "en": "So that's the Emerald Tablet... It looks",
+  "text": "So that's the Emerald Tablet... It looks like no one's here."
  },
  {
   "id": "ov23:00623c",
   "jp": "誰もいないようだな。",
   "page": 213,
   "speaker": "c1",
-  "en": ""
+  "en": "like no one's here."
  },
  {
   "id": "ov23:006254",
   "jp": "こいつが何だって言うんだ？",
   "page": 214,
   "speaker": "c19",
-  "en": ""
+  "en": "What's so special about this thing? Is",
+  "text": "What's so special about this thing? Is it really that big a deal?"
  },
  {
   "id": "ov23:006270",
   "jp": "そんなに大そうなモノなのか？",
   "page": 214,
   "speaker": "c19",
-  "en": ""
+  "en": "it really that big a deal?"
  },
  {
   "id": "ov23:006290",
   "jp": "この文字が、『賢者の石』の",
   "page": 215,
   "speaker": "c17",
-  "en": ""
+  "en": "So these letters tell the method of",
+  "text": "So these letters tell the method of making the Philosopher's Stone..."
  },
  {
   "id": "ov23:0062ac",
   "jp": "錬成方法を記しているのか……",
   "page": 215,
   "speaker": "c17",
-  "en": ""
+  "en": "making the Philosopher's Stone..."
  },
  {
   "id": "ov23:0062cc",
   "jp": "ジャンヌたちは、これを探しに",
   "page": 216,
   "speaker": "c20",
-  "en": ""
+  "en": "Jeanne and her men came to Paris in",
+  "text": "Jeanne and her men came to Paris in search of this, did they not?"
  },
  {
   "id": "ov23:0062ec",
   "jp": "巴里へ来たんですよね？",
   "page": 216,
   "speaker": "c20",
-  "en": ""
+  "en": "search of this, did they not?"
  },
  {
   "id": "ov23:006304",
@@ -2564,7 +2716,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "とりあえず先手は打てたが……",
-  "en": ""
+  "en": "Ah..."
  },
  {
   "id": "ov23:006310",
@@ -2573,147 +2725,156 @@
   "speaker": "c1",
   "row": 2,
   "with": "ああ……",
-  "en": ""
+  "en": "We've beaten them to it, for now..."
  },
  {
   "id": "ov23:006330",
   "jp": "ごきげんよう、諸君……",
   "page": 219,
   "speaker": "c101",
-  "en": ""
+  "en": "Good day to you, one and all... I do",
+  "text": "Good day to you, one and all... I do not believe we have met."
  },
  {
   "id": "ov23:006348",
   "jp": "お初にお目にかかる。",
   "page": 219,
   "speaker": "c101",
-  "en": ""
+  "en": "not believe we have met."
  },
  {
   "id": "ov23:006360",
   "jp": "な、何者だ……!?",
   "page": 220,
   "speaker": "c1",
-  "en": ""
+  "en": "Wh-Who are you...!?"
  },
  {
   "id": "ov23:006374",
   "jp": "ワシの名は、ジル……",
   "page": 221,
   "speaker": "c101",
-  "en": ""
+  "en": "My name is Gilles... Gilles de Rais, if",
+  "text": "My name is Gilles... Gilles de Rais, if you please."
  },
  {
   "id": "ov23:00638c",
   "jp": "ジル・ド・レイと申す。",
   "page": 221,
   "speaker": "c101",
-  "en": ""
+  "en": "you please."
  },
  {
   "id": "ov23:0063a4",
   "jp": "錬金術などをたしなんでおる。",
   "page": 222,
   "speaker": "c101",
-  "en": ""
+  "en": "I dabble in alchemy, among other",
+  "text": "I dabble in alchemy, among other things. Do remember me from now on..."
  },
  {
   "id": "ov23:0063c4",
   "jp": "以後、お見知りおきを……",
   "page": 222,
   "speaker": "c101",
-  "en": ""
+  "en": "things. Do remember me from now on..."
  },
  {
   "id": "ov23:0063e0",
   "jp": "錬金術だと……？",
   "page": 223,
   "speaker": "c1",
-  "en": ""
+  "en": "Alchemy, you say...? You're one of",
+  "text": "Alchemy, you say...? You're one of Jeanne's allies...!!"
  },
  {
   "id": "ov23:0063f4",
   "jp": "ジャンヌの仲間か……!!",
   "page": 223,
   "speaker": "c1",
-  "en": ""
+  "en": "Jeanne's allies...!!"
  },
  {
   "id": "ov23:00640c",
   "jp": "さよう……",
   "page": 224,
   "speaker": "c101",
-  "en": ""
+  "en": "Quite so... Now then, you will kindly",
+  "text": "Quite so... Now then, you will kindly step aside."
  },
  {
   "id": "ov23:006418",
   "jp": "さあ、そこをどいてもらうぞ。",
   "page": 224,
   "speaker": "c101",
-  "en": ""
+  "en": "step aside."
  },
  {
   "id": "ov23:006438",
   "jp": "くっ……エメラルド碑文を",
   "page": 225,
   "speaker": "c1",
-  "en": ""
+  "en": "Kh... I can't let you decipher the",
+  "text": "Kh... I can't let you decipher the Emerald Tablet!"
  },
  {
   "id": "ov23:006454",
   "jp": "解読させるわけにはいかない！",
   "page": 225,
   "speaker": "c1",
-  "en": ""
+  "en": "Emerald Tablet!"
  },
  {
   "id": "ov23:006474",
   "jp": "グラン・マは破壊しろと",
   "page": 226,
   "speaker": "c1",
-  "en": ""
+  "en": "Grand Mere told me to destroy it...",
+  "text": "Grand Mere told me to destroy it... What do I do!?"
  },
  {
   "id": "ov23:00648c",
   "jp": "言っていたが……どうする!?",
   "page": 226,
   "speaker": "c1",
-  "en": ""
+  "en": "What do I do!?"
  },
  {
   "id": "ov23:0064c4",
   "jp": "でやあぁぁっ……!!",
   "page": 227,
   "speaker": "c1",
-  "en": ""
+  "en": "Raaaaaagh...!!"
  },
  {
   "id": "ov23:0064d8",
   "jp": "しかし……破壊していいのか？",
   "page": 228,
   "speaker": "c1",
-  "en": ""
+  "en": "But... should I really destroy it? I... I",
+  "text": "But... should I really destroy it? I... I don't know...!"
  },
  {
   "id": "ov23:0064f8",
   "jp": "俺には……わからない……！",
   "page": 228,
   "speaker": "c1",
-  "en": ""
+  "en": "don't know...!"
  },
  {
   "id": "ov23:006514",
   "jp": "ゆっくり悩んでおれ……",
   "page": 229,
   "speaker": "c101",
-  "en": ""
+  "en": "Take your time and agonize over it...",
+  "text": "Take your time and agonize over it... Hee hee hee..."
  },
  {
   "id": "ov23:00652c",
   "jp": "ヒッヒッヒッ……",
   "page": 229,
   "speaker": "c101",
-  "en": ""
+  "en": "Hee hee hee..."
  },
  {
   "id": "ov23:006540",
@@ -2722,320 +2883,338 @@
   "speaker": "c1",
   "row": 1,
   "with": "でやあぁぁっ……!!",
-  "en": ""
+  "en": "Ngh... I've got no choice!"
  },
  {
   "id": "ov23:006558",
   "jp": "隊長……!!",
   "page": 231,
   "speaker": "c17",
-  "en": ""
+  "en": "Captain...!!"
  },
  {
   "id": "ov23:006564",
   "jp": "どうだ……!!",
   "page": 232,
   "speaker": "c1",
-  "en": ""
+  "en": "How's that...!? Now you'll never",
+  "text": "How's that...!? Now you'll never decipher it!!"
  },
  {
   "id": "ov23:006574",
   "jp": "これでもう解読はできまい!!",
   "page": 232,
   "speaker": "c1",
-  "en": ""
+  "en": "decipher it!!"
  },
  {
   "id": "ov23:006590",
   "jp": "なんということだ……",
   "page": 233,
   "speaker": "c101",
-  "en": ""
+  "en": "What have you done... You have",
+  "text": "What have you done... You have destroyed the Tablet..."
  },
  {
   "id": "ov23:0065a8",
   "jp": "碑文を破壊するとは……",
   "page": 233,
   "speaker": "c101",
-  "en": ""
+  "en": "destroyed the Tablet..."
  },
  {
   "id": "ov23:0065c0",
   "jp": "やむをえまい……",
   "page": 234,
   "speaker": "c101",
-  "en": ""
+  "en": "Then I have no choice... I shall",
+  "text": "Then I have no choice... I shall withdraw for now..."
  },
  {
   "id": "ov23:0065d4",
   "jp": "ここは引き上げようぞ……",
   "page": 234,
   "speaker": "c101",
-  "en": ""
+  "en": "withdraw for now..."
  },
  {
   "id": "ov23:0065f0",
   "jp": "……ずいぶん、あっさりと",
   "page": 235,
   "speaker": "c1",
-  "en": ""
+  "en": "...He sure gave up and left without",
+  "text": "...He sure gave up and left without much of a fight..."
  },
  {
   "id": "ov23:00660c",
   "jp": "引き上げたな……",
   "page": 235,
   "speaker": "c1",
-  "en": ""
+  "en": "much of a fight..."
  },
  {
   "id": "ov23:006620",
   "jp": "そりゃまあ、しかたないだろ。",
   "page": 236,
   "speaker": "c19",
-  "en": ""
+  "en": "Well, what else could he do? You went",
+  "text": "Well, what else could he do? You went and smashed the thing."
  },
  {
   "id": "ov23:006640",
   "jp": "アンタが壊しちまったんだ。",
   "page": 236,
   "speaker": "c19",
-  "en": ""
+  "en": "and smashed the thing."
  },
  {
   "id": "ov23:00665c",
   "jp": "大神さんの決断力……",
   "page": 237,
   "speaker": "c20",
-  "en": ""
+  "en": "Ogami-san, how decisive you were... It",
+  "text": "Ogami-san, how decisive you were... It was wonderful... Oh, my..."
  },
  {
   "id": "ov23:006674",
   "jp": "すてきでした……ぽっ。",
   "page": 237,
   "speaker": "c20",
-  "en": ""
+  "en": "was wonderful... Oh, my..."
  },
  {
   "id": "ov23:00668c",
   "jp": "これで、もう『賢者の石』を",
   "page": 238,
   "speaker": "c17",
-  "en": ""
+  "en": "Then the Philosopher's Stone can no",
+  "text": "Then the Philosopher's Stone can no longer be made. Is that so?"
  },
  {
   "id": "ov23:0066a8",
   "jp": "作ることはできぬのだな？",
   "page": 238,
   "speaker": "c17",
-  "en": ""
+  "en": "longer be made. Is that so?"
  },
  {
   "id": "ov23:0066c4",
   "jp": "ああ、そうだな……",
   "page": 239,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah, you're right..."
  },
  {
   "id": "ov23:0064a8",
   "jp": "エメラルド碑文を破壊する!!",
-  "en": ""
+  "en": "Destroy the Emerald Tablet!!"
  },
  {
   "id": "ov23:0066d8",
   "jp": "ん？　なんか声がしないか？",
   "page": 239,
   "speaker": "c1",
-  "en": ""
+  "en": "Hm? Did you hear a voice just now?"
  },
  {
   "id": "ov23:0066f4",
   "jp": "なんか、すごい音がしたよ！",
   "page": 240,
   "speaker": "c132",
-  "en": ""
+  "en": "There was a really loud noise! Isn't it",
+  "text": "There was a really loud noise! Isn't it just up ahead!?"
  },
  {
   "id": "ov23:006710",
   "jp": "この先じゃない!?",
   "page": 240,
   "speaker": "c132",
-  "en": ""
+  "en": "just up ahead!?"
  },
  {
   "id": "ov23:006724",
   "jp": "みなさん、下がってください！",
   "page": 241,
   "speaker": "c132",
-  "en": ""
+  "en": "Everyone, please stand back! Here I",
+  "text": "Everyone, please stand back! Here I go..."
  },
  {
   "id": "ov23:006744",
   "jp": "行きますよ……",
   "page": 241,
   "speaker": "c132",
-  "en": ""
+  "en": "go..."
  },
  {
   "id": "ov23:006754",
   "jp": "破邪剣征……",
   "page": 242,
   "speaker": "c132",
-  "en": ""
+  "en": "Hajakensei..."
  },
  {
   "id": "ov23:006764",
   "jp": "ミフネ流剣法……",
   "page": 243,
   "speaker": "c132",
-  "en": ""
+  "en": "Mifune-ryu Kenpo..."
  },
  {
   "id": "ov23:006778",
   "jp": "桜花放神……!!",
   "page": 244,
   "speaker": "c132",
-  "en": ""
+  "en": "Oka Hoshin...!!"
  },
  {
   "id": "ov23:006788",
   "jp": "ランブリング・ホイールッ!!",
   "page": 245,
   "speaker": "c132",
-  "en": ""
+  "en": "Rambling Wheeeel!!"
  },
  {
   "id": "ov23:0067a4",
   "jp": "こ、この声は……!?",
   "page": 246,
   "speaker": "c1",
-  "en": ""
+  "en": "Th-Those voices...!?"
  },
  {
   "id": "ov23:0067b8",
   "jp": "あっ……大神さん!!",
   "page": 247,
   "speaker": "c8",
-  "en": ""
+  "en": "Ah... Ogami-san!! You're all right...!!",
+  "text": "Ah... Ogami-san!! You're all right...!!"
  },
  {
   "id": "ov23:0067cc",
   "jp": "ご無事だったんですね……!!",
   "page": 247,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov23:0067e8",
   "jp": "さ……さくらくん、ジェミニ！",
   "page": 248,
   "speaker": "c1",
-  "en": ""
+  "en": "S-Sakura-kun, Gemini! You're both",
+  "text": "S-Sakura-kun, Gemini! You're both safe!!"
  },
  {
   "id": "ov23:006808",
   "jp": "ふたりとも、無事だったか!!",
   "page": 248,
   "speaker": "c1",
-  "en": ""
+  "en": "safe!!"
  },
  {
   "id": "ov23:006824",
   "jp": "ふたりだけじゃないよ。",
   "page": 249,
   "speaker": "c21",
-  "en": ""
+  "en": "It's not just the two of us. Heeey!",
+  "text": "It's not just the two of us. Heeey! Everybody, hurry up!"
  },
  {
   "id": "ov23:00683c",
   "jp": "おーい！　みんな、はやくー！",
   "page": 249,
   "speaker": "c21",
-  "en": ""
+  "en": "Everybody, hurry up!"
  },
  {
   "id": "ov23:00685c",
   "jp": "み……みんな!!",
   "page": 250,
   "speaker": "c1",
-  "en": ""
+  "en": "E-Everyone!! So you were all safe,",
+  "text": "E-Everyone!! So you were all safe, just as I thought!!"
  },
  {
   "id": "ov23:00686c",
   "jp": "やはり、無事だったんだな!!",
   "page": 250,
   "speaker": "c1",
-  "en": ""
+  "en": "just as I thought!!"
  },
  {
   "id": "ov23:006888",
   "jp": "一郎叔父……",
   "page": 251,
   "speaker": "c2",
-  "en": ""
+  "en": "Uncle Ichiro... I'm so glad you're",
+  "text": "Uncle Ichiro... I'm so glad you're unharmed."
  },
  {
   "id": "ov23:006898",
   "jp": "ご無事でなによりでした。",
   "page": 251,
   "speaker": "c2",
-  "en": ""
+  "en": "unharmed."
  },
  {
   "id": "ov23:0068b4",
   "jp": "目がさめたら、お兄ちゃんだけ",
   "page": 252,
   "speaker": "c12",
-  "en": ""
+  "en": "When Iris woke up, Big Brother was the",
+  "text": "When Iris woke up, Big Brother was the only one gone... Sniff..."
  },
  {
   "id": "ov23:0068d4",
   "jp": "いないんだもん……グスッ……",
   "page": 252,
   "speaker": "c12",
-  "en": ""
+  "en": "only one gone... Sniff..."
  },
  {
   "id": "ov23:0068f4",
   "jp": "泣かないで、アイリスさん……",
   "page": 253,
   "speaker": "c20",
-  "en": ""
+  "en": "Please don't cry, Iris-san... Everything",
+  "text": "Please don't cry, Iris-san... Everything is all right now."
  },
  {
   "id": "ov23:006914",
   "jp": "もう大丈夫ですわ。",
   "page": 253,
   "speaker": "c20",
-  "en": ""
+  "en": "is all right now."
  },
  {
   "id": "ov23:006928",
   "jp": "北大路家の令嬢、花火さんか。",
   "page": 254,
   "speaker": "c125",
-  "en": ""
+  "en": "So you're Hanabi-san, the Kitaoji",
+  "text": "So you're Hanabi-san, the Kitaoji family's daughter? My, how lovely..."
  },
  {
   "id": "ov23:006948",
   "jp": "いやぁ、可憐だねぇ……",
   "page": 254,
   "speaker": "c125",
-  "en": ""
+  "en": "family's daughter? My, how lovely..."
  },
  {
   "id": "ov23:006960",
   "jp": "……隊長、あの軽薄そうな男は",
   "page": 255,
   "speaker": "c17",
-  "en": ""
+  "en": "...Captain, who in the world is that",
+  "text": "...Captain, who in the world is that frivolous-looking man?"
  },
  {
   "id": "ov23:006980",
   "jp": "いったい何者なのだ？",
   "page": 255,
   "speaker": "c17",
-  "en": ""
+  "en": "frivolous-looking man?"
  },
  {
   "id": "ov23:006998",
@@ -3044,55 +3223,58 @@
   "speaker": "c1",
   "row": 2,
   "with": "ああ……",
-  "en": ""
+  "en": "This is getting out of hand..."
  },
  {
   "id": "ov23:0069b4",
   "jp": "大神さぁん、みなさんと",
   "page": 258,
   "speaker": "c13",
-  "en": ""
+  "en": "Ogami-saaan, you've met up with",
+  "text": "Ogami-saaan, you've met up with everyone safe and sound!"
  },
  {
   "id": "ov23:0069cc",
   "jp": "無事に合流できたんですねぇ！",
   "page": 258,
   "speaker": "c13",
-  "en": ""
+  "en": "everyone safe and sound!"
  },
  {
   "id": "ov23:0069ec",
   "jp": "いったん、シャノワールまで",
   "page": 259,
   "speaker": "c33",
-  "en": ""
+  "en": "Would you please return to Chattes",
+  "text": "Would you please return to Chattes Noires for the moment?"
  },
  {
   "id": "ov23:006a08",
   "jp": "お戻りいただけますか？",
   "page": 259,
   "speaker": "c33",
-  "en": ""
+  "en": "Noires for the moment?"
  },
  {
   "id": "ov23:006a20",
   "jp": "ああ……わかった。",
   "page": 260,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah... Got it. Everyone, let's head",
+  "text": "Yeah... Got it. Everyone, let's head back to the surface!"
  },
  {
   "id": "ov23:006a34",
   "jp": "みんな、地上に戻るぞ！",
   "page": 260,
   "speaker": "c1",
-  "en": ""
+  "en": "back to the surface!"
  },
  {
   "id": "ov23:006a4c",
   "jp": "はい！",
   "page": 261,
   "speaker": "c8",
-  "en": ""
+  "en": "Yes!"
  }
 ]

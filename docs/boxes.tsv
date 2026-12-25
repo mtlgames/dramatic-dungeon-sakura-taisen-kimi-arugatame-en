@@ -19,11 +19,11 @@ save_warning	px	232	work/qa/shots/box_save_warning.png	1 line; opened by calling
 help_chapter	px	140	work/qa/shots/box_help_chapter.png	1 line; after "%2d."
 help_title	px	184	work/qa/shots/box_help_title.png	1 line
 help_page	px	200	work/qa/shots/box_help_page.png	1 line; 8 lines a page
-item_name	px	124	work/qa/shots/box_item_name.png	1 line; item book list, after the icon
+item_name	px	140	work/qa/shots/box_item_name.png	1 line; item book list, after the icon; the 136 px list grows (engine.FIT_CODE) up to the category window
 item_desc	px	208	work/qa/shots/box_item_desc.png	item window 216, top screen 208
 item_effect	px	176	work/qa/shots/box_item_effect.png	1 line; second page of the item window, after the icon
-effect_icon	px	36	work/qa/shots/box_effect_icon.png	1 line; coloured tag, next tag 36 px on
-effect_label	px	28	work/qa/shots/box_effect_label.png	1 line; the first tag is at x 36
+effect_icon	px	112	work/qa/shots/box_effect_icon.png	1 line; coloured tag, as wide as its text (engine.TAGS_CODE)
+effect_label	px	52	work/qa/shots/box_effect_label.png	1 line; not drawn in the item window any more (engine.TAG_HEADING)
 insert_word	px	48	work/qa/shots/box_insert_word.png	1 line; put into another line
 msg_name	px	124	work/qa/shots/box_msg_name.png	1 line; monster book list, after the icon
 keyboard	px	44	work/qa/shots/box_keyboard.png	1 line; password keyboard's tabs, 45 px apart
@@ -31,16 +31,16 @@ key_ok	px	24	work/qa/shots/box_keyboard.png	1 line; at the window's right edge
 pause	px	64	work/qa/shots/box_pause.png	1 line; dungeon pause list
 verb	px	40	work/qa/shots/box_verb.png	1 line; item command window; 6 bytes in the table
 debug	px	184	work/qa/shots/box_debug.png	leftover debug menus, never shown to a player
-w40	px	40	work/qa/shots/box_w40.png	1 line
-w48	px	48	work/qa/shots/box_w48.png	1 line
-w56	px	56	work/qa/shots/box_w56.png	1 line
+w40	px	80	work/qa/shots/box_w40.png	1 line; window of 40 px that grows to its text (engine.FIT_CODE)
+w48	px	72	work/qa/shots/box_w48.png	1 line; window of 48 px that grows to its text (engine.FIT_CODE), up to the list on its right
+w56	px	110	work/qa/shots/box_w56.png	1 line; window of 56 px that grows to its text (engine.FIT_CODE)
 w64	px	66	work/qa/shots/box_w64.png	1 line
-w72	px	72	work/qa/shots/box_w72.png	1 line
-w96	px	96	work/qa/shots/box_w96.png	1 line
-w112	px	112	work/qa/shots/box_w112.png	1 line
+w72	px	110	work/qa/shots/box_w72.png	1 line; window of 72 px that grows to its text (engine.FIT_CODE)
+w96	px	130	work/qa/shots/box_w96.png	1 line; window of 96 px that grows to its text (engine.FIT_CODE)
+w112	px	180	work/qa/shots/box_w112.png	1 line; window of 112 px that grows to its text (engine.FIT_CODE)
 w120	px	120	work/qa/shots/box_w120.png	1 line; opened by calling 0x207A464
 w128	px	128	work/qa/shots/box_w128.png	1 line
-w144	px	144	work/qa/shots/box_w144.png	x
+w144	px	196	work/qa/shots/box_w144.png	2 lines; window of 144 px that grows to its text (engine.FIT_CODE)
 w152	px	152	work/qa/shots/box_w152.png	x
 w160	px	160	work/qa/shots/box_w160.png	x
 w176	px	176	work/qa/shots/box_w176.png	x

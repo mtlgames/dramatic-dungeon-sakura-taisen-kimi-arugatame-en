@@ -2,62 +2,63 @@
  {
   "id": "campdata:00000",
   "jp": "操作方法のヒント",
-  "en": ""
+  "en": "Control Hints"
  },
  {
   "id": "campdata:00001",
   "jp": "画面の見かた",
-  "en": ""
+  "en": "Reading the Screens"
  },
  {
   "id": "campdata:00002",
   "jp": "アイテムについて",
-  "en": ""
+  "en": "About Items"
  },
  {
   "id": "campdata:00003",
   "jp": "装備品を強化するには",
-  "en": ""
+  "en": "Strengthening Your Gear"
  },
  {
   "id": "campdata:00004",
   "jp": "仲間について",
-  "en": ""
+  "en": "About Allies"
  },
  {
   "id": "campdata:00005",
   "jp": "魔物について",
-  "en": ""
+  "en": "About Monsters"
  },
  {
   "id": "campdata:00006",
   "jp": "状態異常について",
-  "en": ""
+  "en": "About Status Ailments"
  },
  {
   "id": "campdata:00007",
   "jp": "便利な操作のヒント",
-  "en": ""
+  "en": "Handy Control Hints"
  },
  {
   "id": "campdata:00008",
   "jp": "セーブについて",
-  "en": ""
+  "en": "About Saving"
  },
  {
   "id": "campdata:00009",
   "jp": "ダンジョンの歩き方",
-  "en": ""
+  "en": "Dungeon Travel Guide"
  },
  {
   "id": "campdata:00010",
   "jp": "移動方法について",
-  "en": ""
+  "en": "How to Move"
  },
  {
   "id": "campdata:00011",
   "jp": "[c:05]■移動方法について　　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]How to Move[c:02]",
+  "text": "[c:05]How to Move[c:02][n][n]- +Control Pad: Move the hero one step in the direction you press.[n][c:03]- R Button: Hold it and press the[n][c:03]+Control Pad to move diagonally.[n]- B Button: Hold it and press the[n]+Control Pad to dash."
  },
  {
   "id": "campdata:00012",
@@ -67,42 +68,43 @@
  {
   "id": "campdata:00013",
   "jp": "・十字ボタン　押した方向に主人公",
-  "en": ""
+  "en": "- +Control Pad: Move the hero one"
  },
  {
   "id": "campdata:00014",
   "jp": "　　　　　　　を１歩移動させる　",
-  "en": ""
+  "en": "step in the direction you press."
  },
  {
   "id": "campdata:00015",
   "jp": "[c:03]・Ｒボタン　　さらに十字ボタンで",
-  "en": ""
+  "en": "[c:03]- R Button: Hold it and press the"
  },
  {
   "id": "campdata:00016",
   "jp": "[c:03]　　　　　　　ナナメ移動モードに",
-  "en": ""
+  "en": "[c:03]+Control Pad to move diagonally."
  },
  {
   "id": "campdata:00017",
   "jp": "・Ｂボタン　　さらに十字ボタンで",
-  "en": ""
+  "en": "- B Button: Hold it and press the"
  },
  {
   "id": "campdata:00018",
   "jp": "　　　　　　　ダッシュ移動　　　",
-  "en": ""
+  "en": "+Control Pad to dash."
  },
  {
   "id": "campdata:00019",
   "jp": "Ｘボタンでコマンド表示",
-  "en": ""
+  "en": "X Button: Show Commands"
  },
  {
   "id": "campdata:00020",
   "jp": "[c:05]■Ｘボタンで表示されるコマンド　[c:02]",
-  "en": ""
+  "en": "[c:05]Commands Shown with the X Button[c:02]",
+  "text": "[c:05]Commands Shown with the X Button[c:02][n][n]- Items: view them, use them and more[n]- Ground: see what is under you[n]- Special Attack: use it or set it[n]- Captain's Orders: direct your allies[n]- Show Map: map display settings[n]- Other: other handy features"
  },
  {
   "id": "campdata:00021",
@@ -112,42 +114,43 @@
  {
   "id": "campdata:00022",
   "jp": "・アイテム　　一覧を見る・使う等",
-  "en": ""
+  "en": "- Items: view them, use them and more"
  },
  {
   "id": "campdata:00023",
   "jp": "・足もと　　　真下にある物を見る",
-  "en": ""
+  "en": "- Ground: see what is under you"
  },
  {
   "id": "campdata:00024",
   "jp": "・必殺攻撃　　使う・セットする　",
-  "en": ""
+  "en": "- Special Attack: use it or set it"
  },
  {
   "id": "campdata:00025",
   "jp": "・隊長命令　　仲間への指示など　",
-  "en": ""
+  "en": "- Captain's Orders: direct your allies"
  },
  {
   "id": "campdata:00026",
   "jp": "・地図表示　　マップ表示の設定　",
-  "en": ""
+  "en": "- Show Map: map display settings"
  },
  {
   "id": "campdata:00027",
   "jp": "・その他　　　その他の便利機能　",
-  "en": ""
+  "en": "- Other: other handy features"
  },
  {
   "id": "campdata:00028",
   "jp": "Ｙボタンで自動サーチ",
-  "en": ""
+  "en": "Y Button: Auto-Search"
  },
  {
   "id": "campdata:00029",
   "jp": "[c:05]■Ｙボタンで方向を自動サーチ　　[c:02]",
-  "en": ""
+  "en": "[c:05]Auto-Search with the Y Button[c:02]",
+  "text": "[c:05]Auto-Search with the Y Button[c:02][n][n]Each press of the [c:03]Y Button[c:02] automatically turns you to face a monster or ally next to you.[n][n]Use it when a monster to attack or an ally to talk to is right beside you."
  },
  {
   "id": "campdata:00030",
@@ -157,17 +160,17 @@
  {
   "id": "campdata:00031",
   "jp": "[c:03]Ｙボタン[c:02]を押すたびに、自分の方向",
-  "en": ""
+  "en": "Each press of the [c:03]Y Button[c:02]"
  },
  {
   "id": "campdata:00032",
   "jp": "が隣接する魔物や仲間がいる方向に",
-  "en": ""
+  "en": "automatically turns you to face a"
  },
  {
   "id": "campdata:00033",
   "jp": "自動的に変わります。　　　　　　",
-  "en": ""
+  "en": "monster or ally next to you."
  },
  {
   "id": "campdata:00034",
@@ -177,22 +180,23 @@
  {
   "id": "campdata:00035",
   "jp": "攻撃したい魔物や、話したい仲間が",
-  "en": ""
+  "en": "Use it when a monster to attack or an"
  },
  {
   "id": "campdata:00036",
   "jp": "隣接している時に使いましょう。　",
-  "en": ""
+  "en": "ally to talk to is right beside you."
  },
  {
   "id": "campdata:00037",
   "jp": "STARTボタンで見わたす",
-  "en": ""
+  "en": "START Button: Look Around"
  },
  {
   "id": "campdata:00038",
   "jp": "[c:05]■ＳＴＡＲＴボタンで「みわたす」[c:02]",
-  "en": ""
+  "en": "[c:05]\"Look Around\" with the START Button[c:02]",
+  "text": "[c:05]\"Look Around\" with the START Button[c:02][n][n]In a dungeon, press the [c:03]START Button[c:02] to enter \"Look Around\" mode.[n]Move the cursor with the [c:03]+Control Pad[c:02] to a nearby item, monster or ally, and the upper screen shows its name and details."
  },
  {
   "id": "campdata:00039",
@@ -202,42 +206,43 @@
  {
   "id": "campdata:00040",
   "jp": "ダンジョン内で[c:03]ＳＴＡＲＴボタン[c:02]を",
-  "en": ""
+  "en": "In a dungeon, press the [c:03]START Button[c:02]"
  },
  {
   "id": "campdata:00041",
   "jp": "押すと「みわたす」モードに。　　",
-  "en": ""
+  "en": "to enter \"Look Around\" mode."
  },
  {
   "id": "campdata:00042",
   "jp": "",
-  "en": ""
+  "en": "Move the cursor with the [c:03]+Control Pad[c:02]"
  },
  {
   "id": "campdata:00043",
   "jp": "[c:03]十字ボタン[c:02]でカーソルを近くにある",
-  "en": ""
+  "en": "to a nearby item, monster or ally, and"
  },
  {
   "id": "campdata:00044",
   "jp": "アイテムや魔物、仲間に合わせると",
-  "en": ""
+  "en": "the upper screen shows its name and"
  },
  {
   "id": "campdata:00045",
   "jp": "名前や情報を上画面に表示します。",
-  "en": ""
+  "en": "details."
  },
  {
   "id": "campdata:00046",
   "jp": "SELECTボタンで地図表示",
-  "en": ""
+  "en": "SELECT Button: Show Map"
  },
  {
   "id": "campdata:00047",
   "jp": "[c:05]■ＳＥＬＥＣＴボタンで地図表示　[c:02]",
-  "en": ""
+  "en": "[c:05]Show Map with the SELECT Button[c:02]",
+  "text": "[c:05]Show Map with the SELECT Button[c:02][n][n]In a dungeon, press the [c:03]SELECT Button[c:02] to change how the map is shown on screen.[n][n]Each press switches between \"Upper Screen\", \"Lower Screen\" and \"Hide\"."
  },
  {
   "id": "campdata:00048",
@@ -247,17 +252,17 @@
  {
   "id": "campdata:00049",
   "jp": "ダンジョン内で[c:03]ＳＥＬＥＣＴボタン[c:02]",
-  "en": ""
+  "en": "In a dungeon, press the [c:03]SELECT Button[c:02]"
  },
  {
   "id": "campdata:00050",
   "jp": "を押すと、画面に地図を表示させる",
-  "en": ""
+  "en": "to change how the map is shown on"
  },
  {
   "id": "campdata:00051",
   "jp": "方法を切り替えることができます。",
-  "en": ""
+  "en": "screen."
  },
  {
   "id": "campdata:00052",
@@ -267,22 +272,23 @@
  {
   "id": "campdata:00053",
   "jp": "押すたびに、「上画面」「下画面」",
-  "en": ""
+  "en": "Each press switches between \"Upper"
  },
  {
   "id": "campdata:00054",
   "jp": "「非表示」に切り替えられます。　",
-  "en": ""
+  "en": "Screen\", \"Lower Screen\" and \"Hide\"."
  },
  {
   "id": "campdata:00055",
   "jp": "Ｌボタンショートカット（１）",
-  "en": ""
+  "en": "L Button Shortcuts (1)"
  },
  {
   "id": "campdata:00056",
   "jp": "[c:05]■Ｌボタンでショートカット（１）[c:02]",
-  "en": ""
+  "en": "[c:05]Shortcuts with the L Button (1)[c:02]",
+  "text": "[c:05]Shortcuts with the L Button (1)[c:02][n][n]Handy functions in a dungeon: hold the [c:03]L Button[c:02] and press another button.[n][c:05]<1> Change the Upper Screen[c:02][n]Hold [c:03]L[c:02] and press the [c:03]+Control Pad[c:02][n][c:03]left or right[c:02] to change the page,[n][c:03]up or down[c:02] to change what it shows."
  },
  {
   "id": "campdata:00057",
@@ -292,42 +298,43 @@
  {
   "id": "campdata:00058",
   "jp": "ダンジョン内で[c:03]Ｌボタン[c:02]を押しつつ",
-  "en": ""
+  "en": "Handy functions in a dungeon: hold the"
  },
  {
   "id": "campdata:00059",
   "jp": "他のボタンを押した時の便利な機能",
-  "en": ""
+  "en": "[c:03]L Button[c:02] and press another button."
  },
  {
   "id": "campdata:00060",
   "jp": "",
-  "en": ""
+  "en": "[c:05]<1> Change the Upper Screen[c:02]"
  },
  {
   "id": "campdata:00061",
   "jp": "[c:05]【１】上画面の表示内容の変更[c:02]",
-  "en": ""
+  "en": "Hold [c:03]L[c:02] and press the [c:03]+Control Pad[c:02]"
  },
  {
   "id": "campdata:00062",
   "jp": "[c:03]Ｌボタン[c:02]を押しながら[c:03]十字ボタン[c:02]の",
-  "en": ""
+  "en": "[c:03]left or right[c:02] to change the page,"
  },
  {
   "id": "campdata:00063",
   "jp": "[c:03]左右[c:02]でページを、[c:03]上下[c:02]で内容を変更",
-  "en": ""
+  "en": "[c:03]up or down[c:02] to change what it shows."
  },
  {
   "id": "campdata:00064",
   "jp": "Ｌボタンショートカット（２）",
-  "en": ""
+  "en": "L Button Shortcuts (2)"
  },
  {
   "id": "campdata:00065",
   "jp": "[c:05]■Ｌボタンでショートカット（２）[c:02]",
-  "en": ""
+  "en": "[c:05]Shortcuts with the L Button (2)[c:02]",
+  "text": "[c:05]Shortcuts with the L Button (2)[c:02][n][n][c:05]<2> Shoot Equipped Bullet or Invention[c:02][n]- Hold [c:03]L[c:02] and press the [c:03]A Button[c:02][n][n][c:05]<3> Use the Special Attack You Set[c:02][n]- Hold [c:03]L[c:02] and press the [c:03]X Button[c:02]"
  },
  {
   "id": "campdata:00066",
@@ -337,12 +344,12 @@
  {
   "id": "campdata:00067",
   "jp": "[c:05]【２】装備中の弾丸や発明品を撃つ[c:02]",
-  "en": ""
+  "en": "[c:05]<2> Shoot Equipped Bullet or Invention[c:02]"
  },
  {
   "id": "campdata:00068",
   "jp": "・[c:03]Ｌボタン[c:02]を押しながら[c:03]Ａボタン[c:02]　",
-  "en": ""
+  "en": "- Hold [c:03]L[c:02] and press the [c:03]A Button[c:02]"
  },
  {
   "id": "campdata:00069",
@@ -352,27 +359,28 @@
  {
   "id": "campdata:00070",
   "jp": "[c:05]【３】セットした必殺攻撃を使う　[c:02]",
-  "en": ""
+  "en": "[c:05]<3> Use the Special Attack You Set[c:02]"
  },
  {
   "id": "campdata:00071",
   "jp": "・[c:03]Ｌボタン[c:02]を押しながら[c:03]Ｘボタン　[c:02]",
-  "en": ""
+  "en": "- Hold [c:03]L[c:02] and press the [c:03]X Button[c:02]"
  },
  {
   "id": "campdata:00072",
   "jp": "",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00073",
   "jp": "Ｌボタンショートカット（３）",
-  "en": ""
+  "en": "L Button Shortcuts (3)"
  },
  {
   "id": "campdata:00074",
   "jp": "[c:05]■Ｌボタンでショートカット（３）[c:02]",
-  "en": ""
+  "en": "[c:05]Shortcuts with the L Button (3)[c:02]",
+  "text": "[c:05]Shortcuts with the L Button (3)[c:02][n][n][c:05]<4> Recover HP and SP Automatically[c:02][n]- Hold [c:03]L[c:02] and press the [c:03]Y Button[c:02][n][n][c:05]<5> Enter Microphone Input Mode[c:02][n]- Hold [c:03]L[c:02] and press the [c:03]R Button[c:02]"
  },
  {
   "id": "campdata:00075",
@@ -382,12 +390,12 @@
  {
   "id": "campdata:00076",
   "jp": "[c:05]【４】ＨＰ、ＳＰの自動回復　　　[c:02]",
-  "en": ""
+  "en": "[c:05]<4> Recover HP and SP Automatically[c:02]"
  },
  {
   "id": "campdata:00077",
   "jp": "・[c:03]Ｌボタン[c:02]を押しながら[c:03]Ｙボタン　[c:02]",
-  "en": ""
+  "en": "- Hold [c:03]L[c:02] and press the [c:03]Y Button[c:02]"
  },
  {
   "id": "campdata:00078",
@@ -397,27 +405,28 @@
  {
   "id": "campdata:00079",
   "jp": "[c:05]【５】マイク入力モードへ　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]<5> Enter Microphone Input Mode[c:02]"
  },
  {
   "id": "campdata:00080",
   "jp": "・[c:03]Ｌボタン[c:02]を押しながら[c:03]Ｒボタン　[c:02]",
-  "en": ""
+  "en": "- Hold [c:03]L[c:02] and press the [c:03]R Button[c:02]"
  },
  {
   "id": "campdata:00081",
   "jp": "",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00082",
   "jp": "上画面の見かたと切り替え方法",
-  "en": ""
+  "en": "Upper Screen: Reading and Switching"
  },
  {
   "id": "campdata:00083",
   "jp": "[c:05]■上画面の見かたと切り替え方法　[c:02]",
-  "en": ""
+  "en": "[c:05]Upper Screen: Reading and Switching[c:02]",
+  "text": "[c:05]Upper Screen: Reading and Switching[c:02][n][n]The upper screen can show all sorts of information, such as details on the hero and allies, or a small map.[n][n]To switch it, hold the [c:03]L Button[c:02] and press the [c:03]+Control Pad[c:02] [c:03]left or right[c:02]."
  },
  {
   "id": "campdata:00084",
@@ -427,17 +436,17 @@
  {
   "id": "campdata:00085",
   "jp": "上画面には色々な情報を表示させる",
-  "en": ""
+  "en": "The upper screen can show all sorts"
  },
  {
   "id": "campdata:00086",
   "jp": "ことができます。たとえば主人公や",
-  "en": ""
+  "en": "of information, such as details on the"
  },
  {
   "id": "campdata:00087",
   "jp": "仲間の情報や、縮小マップ等です。",
-  "en": ""
+  "en": "hero and allies, or a small map."
  },
  {
   "id": "campdata:00088",
@@ -447,22 +456,23 @@
  {
   "id": "campdata:00089",
   "jp": "[c:03]Ｌボタン[c:02]を押しながら[c:03]十字ボタン[c:02]の",
-  "en": ""
+  "en": "To switch it, hold the [c:03]L Button[c:02] and"
  },
  {
   "id": "campdata:00090",
   "jp": "[c:03]左右[c:02]で表示内容を切り替えます。　",
-  "en": ""
+  "en": "press the [c:03]+Control Pad[c:02] [c:03]left or right[c:02]."
  },
  {
   "id": "campdata:00091",
   "jp": "ＭＡＰの見かた",
-  "en": ""
+  "en": "Reading the MAP"
  },
  {
   "id": "campdata:00092",
   "jp": "[c:05]■上画面「ＭＡＰ」の見かた　　　",
-  "en": ""
+  "en": "[c:05]Upper Screen: Reading the \"MAP\"",
+  "text": "[c:05]Upper Screen: Reading the \"MAP\"[n][n][c:0E]Yellow dot: hero (blinking)[n][c:06]Blue dot: ally[n][c:07]Red dot: monster[n][c:02]White dot: item[n][n][c:02]White square: stairs"
  },
  {
   "id": "campdata:00093",
@@ -472,22 +482,22 @@
  {
   "id": "campdata:00094",
   "jp": "[c:0E]　黄色の点：主人公（点滅表示）　",
-  "en": ""
+  "en": "[c:0E]Yellow dot: hero (blinking)"
  },
  {
   "id": "campdata:00095",
   "jp": "[c:06]　青い点　：仲間　　　　　　　　",
-  "en": ""
+  "en": "[c:06]Blue dot: ally"
  },
  {
   "id": "campdata:00096",
   "jp": "[c:07]　赤い点　：魔物　　　　　　　　",
-  "en": ""
+  "en": "[c:07]Red dot: monster"
  },
  {
   "id": "campdata:00097",
   "jp": "[c:02]　白い点　：アイテム　　　　　　",
-  "en": ""
+  "en": "[c:02]White dot: item"
  },
  {
   "id": "campdata:00098",
@@ -497,17 +507,18 @@
  {
   "id": "campdata:00099",
   "jp": "[c:02]　白い四角：階段　　　　　　　　",
-  "en": ""
+  "en": "[c:02]White square: stairs"
  },
  {
   "id": "campdata:00100",
   "jp": "詳細情報の見かた",
-  "en": ""
+  "en": "Reading the Details"
  },
  {
   "id": "campdata:00101",
   "jp": "[c:05]■上画面「詳細情報」の見かた　　[c:02]",
-  "en": ""
+  "en": "[c:05]Upper Screen: Reading the \"Details\"[c:02]",
+  "text": "[c:05]Upper Screen: Reading the \"Details\"[c:02][n][n]Check the full status of the hero and your allies.[n][n]If you have allies with you, you can switch to them: hold [c:03]L[c:02] and press the[n][c:03]+Control Pad up or down[c:02]."
  },
  {
   "id": "campdata:00102",
@@ -517,12 +528,12 @@
  {
   "id": "campdata:00103",
   "jp": "主人公や仲間の詳しいステータスを",
-  "en": ""
+  "en": "Check the full status of the hero and"
  },
  {
   "id": "campdata:00104",
   "jp": "確認することができます。　　　　",
-  "en": ""
+  "en": "your allies."
  },
  {
   "id": "campdata:00105",
@@ -532,27 +543,28 @@
  {
   "id": "campdata:00106",
   "jp": "仲間がいる場合は、[c:03]Ｌボタン[c:02]を押し",
-  "en": ""
+  "en": "If you have allies with you, you can"
  },
  {
   "id": "campdata:00107",
   "jp": "ながら[c:03]十字ボタンの上下[c:02]を押すと、",
-  "en": ""
+  "en": "switch to them: hold [c:03]L[c:02] and press the"
  },
  {
   "id": "campdata:00108",
   "jp": "仲間に切り替えることができます。",
-  "en": ""
+  "en": "[c:03]+Control Pad up or down[c:02]."
  },
  {
   "id": "campdata:00109",
   "jp": "パーティ情報の見かた",
-  "en": ""
+  "en": "Reading the Party Information"
  },
  {
   "id": "campdata:00110",
   "jp": "[c:05]■上画面「パーティー情報」とは　[c:02]",
-  "en": ""
+  "en": "[c:05]Upper Screen: \"Party Information\"[c:02]",
+  "text": "[c:05]Upper Screen: \"Party Information\"[c:02][n][n]See a simple status list of the hero and the allies with you.[n][n]Allies who have lost HP wear a pained look. Be kind and heal them soon."
  },
  {
   "id": "campdata:00111",
@@ -562,12 +574,12 @@
  {
   "id": "campdata:00112",
   "jp": "主人公および連れている仲間の簡単",
-  "en": ""
+  "en": "See a simple status list of the hero"
  },
  {
   "id": "campdata:00113",
   "jp": "なステータス一覧を確認できます。",
-  "en": ""
+  "en": "and the allies with you."
  },
  {
   "id": "campdata:00114",
@@ -577,27 +589,28 @@
  {
   "id": "campdata:00115",
   "jp": "ＨＰが減っている仲間は、苦しそう",
-  "en": ""
+  "en": "Allies who have lost HP wear a pained"
  },
  {
   "id": "campdata:00116",
   "jp": "な表情をしています。早めに回復を",
-  "en": ""
+  "en": "look. Be kind and heal them soon."
  },
  {
   "id": "campdata:00117",
   "jp": "してあげましょう。　　　　　　　",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00118",
   "jp": "履歴の見かた",
-  "en": ""
+  "en": "Reading the Message History"
  },
  {
   "id": "campdata:00119",
   "jp": "[c:05]■上画面「履歴」の見かた　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Upper Screen: \"Message History\"[c:02]",
+  "text": "[c:05]Upper Screen: \"Message History\"[c:02][n][n]Check the messages that have been shown so far in the dungeon.[n][n]Hold the [c:03]L Button[c:02] and press the [c:03]+Control Pad[c:02] [c:03]up or down[c:02] to scroll even further back through the history."
  },
  {
   "id": "campdata:00120",
@@ -607,12 +620,12 @@
  {
   "id": "campdata:00121",
   "jp": "ダンジョン内で過去に表示された　",
-  "en": ""
+  "en": "Check the messages that have been"
  },
  {
   "id": "campdata:00122",
   "jp": "メッセージの履歴を確認できます。",
-  "en": ""
+  "en": "shown so far in the dungeon."
  },
  {
   "id": "campdata:00123",
@@ -622,27 +635,28 @@
  {
   "id": "campdata:00124",
   "jp": "[c:03]Ｌボタン[c:02]を押しながら[c:03]十字ボタンの[c:02]",
-  "en": ""
+  "en": "Hold the [c:03]L Button[c:02] and press the"
  },
  {
   "id": "campdata:00125",
   "jp": "[c:03]上下[c:02]で、履歴をさらにさかのぼって",
-  "en": ""
+  "en": "[c:03]+Control Pad[c:02] [c:03]up or down[c:02] to scroll even"
  },
  {
   "id": "campdata:00126",
   "jp": "スクロールさせることができます。",
-  "en": ""
+  "en": "further back through the history."
  },
  {
   "id": "campdata:00127",
   "jp": "上画面のヒント表示に注目！",
-  "en": ""
+  "en": "Watch the Upper Screen for Hints!"
  },
  {
   "id": "campdata:00128",
   "jp": "[c:05]■上画面のヒント表示に注目！　　[c:02]",
-  "en": ""
+  "en": "[c:05]Watch the Upper Screen for Hints![c:02]",
+  "text": "[c:05]Watch the Upper Screen for Hints![c:02][n][n]Besides this, the upper screen often explains whatever the cursor is on in the lower screen.[n][n]When in doubt, check the upper screen to see if there is a hint."
  },
  {
   "id": "campdata:00129",
@@ -652,17 +666,17 @@
  {
   "id": "campdata:00130",
   "jp": "この他にも、上画面には何かにつけ",
-  "en": ""
+  "en": "Besides this, the upper screen often"
  },
  {
   "id": "campdata:00131",
   "jp": "現在下画面でカーソルがあっている",
-  "en": ""
+  "en": "explains whatever the cursor is on in"
  },
  {
   "id": "campdata:00132",
   "jp": "項目の説明が表示されたりします。",
-  "en": ""
+  "en": "the lower screen."
  },
  {
   "id": "campdata:00133",
@@ -672,22 +686,23 @@
  {
   "id": "campdata:00134",
   "jp": "悩んだ時は、上画面をチェックして",
-  "en": ""
+  "en": "When in doubt, check the upper screen"
  },
  {
   "id": "campdata:00135",
   "jp": "ヒントがないか確認しましょう。　",
-  "en": ""
+  "en": "to see if there is a hint."
  },
  {
   "id": "campdata:00136",
   "jp": "下画面の見かた（パラメータ）",
-  "en": ""
+  "en": "Reading the Lower Screen (Status)"
  },
  {
   "id": "campdata:00137",
   "jp": "[c:05]■ダンジョン内での下画面の見かた[c:02]",
-  "en": ""
+  "en": "[c:05]Reading the Lower Screen in Dungeons[c:02]",
+  "text": "[c:05]Reading the Lower Screen in Dungeons[c:02][n][n]The top shows a simple status of the hero and your allies. (The letters change color when you are hungry.)[n][c:06]Blue bar[c:02]: [c:06]HP / max HP[c:02][n][c:07]Red bar[c:02]: [c:07]SP / max SP[c:02][n]Upper right: the money you have now"
  },
  {
   "id": "campdata:00138",
@@ -697,87 +712,89 @@
  {
   "id": "campdata:00139",
   "jp": "画面上部には主人公や仲間の簡単な",
-  "en": ""
+  "en": "The top shows a simple status of the"
  },
  {
   "id": "campdata:00140",
   "jp": "ステータスが表示されています。　",
-  "en": ""
+  "en": "hero and your allies. (The letters"
  },
  {
   "id": "campdata:00141",
   "jp": "（空腹時は文字の色が変わります）",
-  "en": ""
+  "en": "change color when you are hungry.)"
  },
  {
   "id": "campdata:00142",
   "jp": "[c:06]青いバー[c:02]は[c:06]ＨＰ／最大ＨＰ[c:02]、　　　",
-  "en": ""
+  "en": "[c:06]Blue bar[c:02]: [c:06]HP / max HP[c:02]"
  },
  {
   "id": "campdata:00143",
   "jp": "[c:07]赤いバー[c:02]は[c:07]ＳＰ／最大ＳＰ[c:02]です。　",
-  "en": ""
+  "en": "[c:07]Red bar[c:02]: [c:07]SP / max SP[c:02]"
  },
  {
   "id": "campdata:00144",
   "jp": "画面右上は現在の所持金です。　　",
-  "en": ""
+  "en": "Upper right: the money you have now"
  },
  {
   "id": "campdata:00145",
   "jp": "アイテムの種類",
-  "en": ""
+  "en": "Kinds of Items"
  },
  {
   "id": "campdata:00146",
   "jp": "[c:05]■アイテムの種類について　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Kinds of Items[c:02]",
+  "text": "[c:05]Kinds of Items[c:02][n][c:03]- \"Equip\" them to use them[n]Weapons, armor, rings, bullets and inventions[n][c:03]- \"Drink\", \"Read\" or \"Eat\" for effects[n]Medicine, Seals, bentos[n][c:03]- \"Put In\" other items for effects[n]Bags"
  },
  {
   "id": "campdata:00147",
   "jp": "",
-  "en": ""
+  "en": "[c:03]- \"Equip\" them to use them"
  },
  {
   "id": "campdata:00148",
   "jp": "[c:03]・「装備」して使うもの　　　　　",
-  "en": ""
+  "en": "Weapons, armor, rings, bullets and"
  },
  {
   "id": "campdata:00149",
   "jp": "　武器、防具、指輪、弾丸、発明品",
-  "en": ""
+  "en": "inventions"
  },
  {
   "id": "campdata:00150",
   "jp": "[c:03]・「飲む、読む、食べる」と効果　",
-  "en": ""
+  "en": "[c:03]- \"Drink\", \"Read\" or \"Eat\" for effects"
  },
  {
   "id": "campdata:00151",
   "jp": "　薬、封紙、お弁当　　　　　　　",
-  "en": ""
+  "en": "Medicine, Seals, bentos"
  },
  {
   "id": "campdata:00152",
   "jp": "[c:03]・「入れる」と効果　　　　　　　",
-  "en": ""
+  "en": "[c:03]- \"Put In\" other items for effects"
  },
  {
   "id": "campdata:00153",
   "jp": "　袋　　　　　　　　　　　　　　",
-  "en": ""
+  "en": "Bags"
  },
  {
   "id": "campdata:00154",
   "jp": "武器と防具と指輪",
-  "en": ""
+  "en": "Weapons, Armor and Rings"
  },
  {
   "id": "campdata:00155",
   "jp": "[c:05]■「武器と防具と指輪」について　[c:02]",
-  "en": ""
+  "en": "[c:05]Weapons, Armor and Rings[c:02]",
+  "text": "[c:05]Weapons, Armor and Rings[c:02][n][n][c:03]Weapons and armor[c:02] raise your Attack and Defense when you \"Equip\" them. Some have special effects too.[n][c:03]Rings[c:02] work the effect hidden in them when you \"Equip\" them.[n][c:05]Only the hero can \"Equip\" items."
  },
  {
   "id": "campdata:00156",
@@ -787,42 +804,43 @@
  {
   "id": "campdata:00157",
   "jp": "[c:03]武器や防具[c:02]は「装備」することで、",
-  "en": ""
+  "en": "[c:03]Weapons and armor[c:02] raise your Attack"
  },
  {
   "id": "campdata:00158",
   "jp": "攻撃力や防御力が上昇します。また",
-  "en": ""
+  "en": "and Defense when you \"Equip\" them."
  },
  {
   "id": "campdata:00159",
   "jp": "特別な効果があるものもあります。",
-  "en": ""
+  "en": "Some have special effects too."
  },
  {
   "id": "campdata:00160",
   "jp": "[c:03]指輪[c:02]は「装備」することで、その　",
-  "en": ""
+  "en": "[c:03]Rings[c:02] work the effect hidden in them"
  },
  {
   "id": "campdata:00161",
   "jp": "指輪が秘める効果が発生します。　",
-  "en": ""
+  "en": "when you \"Equip\" them."
  },
  {
   "id": "campdata:00162",
   "jp": "[c:05]「装備」は主人公のみ可能です。　",
-  "en": ""
+  "en": "[c:05]Only the hero can \"Equip\" items."
  },
  {
   "id": "campdata:00163",
   "jp": "弾丸",
-  "en": ""
+  "en": "Bullets"
  },
  {
   "id": "campdata:00164",
   "jp": "[c:05]■「弾丸」について　　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Bullets[c:02]",
+  "text": "[c:05]Bullets[c:02][n][n]\"Shoot\" [c:03]bullets[c:02] to attack monsters that are some distance away.[n][n]If you \"Equip\" them first, you can hold [c:03]L[c:02] and press the [c:03]A Button[c:02] to fire them in a dungeon."
  },
  {
   "id": "campdata:00165",
@@ -832,12 +850,12 @@
  {
   "id": "campdata:00166",
   "jp": "[c:03]弾丸[c:02]は「撃つ」ことで、離れた場所",
-  "en": ""
+  "en": "\"Shoot\" [c:03]bullets[c:02] to attack monsters"
  },
  {
   "id": "campdata:00167",
   "jp": "にいる魔物に対して攻撃できます。",
-  "en": ""
+  "en": "that are some distance away."
  },
  {
   "id": "campdata:00168",
@@ -847,27 +865,28 @@
  {
   "id": "campdata:00169",
   "jp": "また、あらかじめ「装備」すると、",
-  "en": ""
+  "en": "If you \"Equip\" them first, you can hold"
  },
  {
   "id": "campdata:00170",
   "jp": "ダンジョンで[c:03]Ｌボタン[c:02]を押しながら",
-  "en": ""
+  "en": "[c:03]L[c:02] and press the [c:03]A Button[c:02] to fire them"
  },
  {
   "id": "campdata:00171",
   "jp": "[c:03]Ａボタン[c:02]で、発射できます。　　　",
-  "en": ""
+  "en": "in a dungeon."
  },
  {
   "id": "campdata:00172",
   "jp": "お弁当と薬",
-  "en": ""
+  "en": "Bentos and Medicine"
  },
  {
   "id": "campdata:00173",
   "jp": "[c:05]■「薬とお弁当」について　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Medicine and Bentos[c:02]",
+  "text": "[c:05]Medicine and Bentos[c:02][n][n]\"Drink\" [c:03]medicine[c:02] for many effects, such as restoring HP or curing poison.[n][n]\"Eat\" [c:03]bentos[c:02] to restore Fullness. Throw one to an ally and it restores their HP."
  },
  {
   "id": "campdata:00174",
@@ -877,12 +896,12 @@
  {
   "id": "campdata:00175",
   "jp": "[c:03]薬[c:02]は「飲む」ことで、ＨＰの回復や",
-  "en": ""
+  "en": "\"Drink\" [c:03]medicine[c:02] for many effects,"
  },
  {
   "id": "campdata:00176",
   "jp": "解毒などの様々な効果があります。",
-  "en": ""
+  "en": "such as restoring HP or curing poison."
  },
  {
   "id": "campdata:00177",
@@ -892,27 +911,28 @@
  {
   "id": "campdata:00178",
   "jp": "[c:03]お弁当[c:02]は「食べる」ことで、満腹度",
-  "en": ""
+  "en": "\"Eat\" [c:03]bentos[c:02] to restore Fullness."
  },
  {
   "id": "campdata:00179",
   "jp": "が回復します。また仲間に投げれば",
-  "en": ""
+  "en": "Throw one to an ally and it restores"
  },
  {
   "id": "campdata:00180",
   "jp": "ＨＰを回復させることができます。",
-  "en": ""
+  "en": "their HP."
  },
  {
   "id": "campdata:00181",
   "jp": "封紙",
-  "en": ""
+  "en": "Seals"
  },
  {
   "id": "campdata:00182",
   "jp": "[c:05]■「封紙」について　　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Seals[c:02]",
+  "text": "[c:05]Seals[c:02][n][n]\"Read\" [c:03]Seals[c:02] for all sorts of effects, from dropping lightning or a washtub (?) on nearby monsters to identifying an item you have. They say there is even a dreadful Seal that turns the room into a \"Monster House\"..."
  },
  {
   "id": "campdata:00183",
@@ -922,42 +942,43 @@
  {
   "id": "campdata:00184",
   "jp": "[c:03]封紙[c:02]は「読む」ことで、近くにいる",
-  "en": ""
+  "en": "\"Read\" [c:03]Seals[c:02] for all sorts of effects,"
  },
  {
   "id": "campdata:00185",
   "jp": "魔物に雷やタライ(？)を落としたり",
-  "en": ""
+  "en": "from dropping lightning or a washtub"
  },
  {
   "id": "campdata:00186",
   "jp": "持っているアイテムを識別できたり",
-  "en": ""
+  "en": "(?) on nearby monsters to identifying"
  },
  {
   "id": "campdata:00187",
   "jp": "といった様々な効果が発生します。",
-  "en": ""
+  "en": "an item you have. They say there is"
  },
  {
   "id": "campdata:00188",
   "jp": "部屋を「モンスターハウス」にして",
-  "en": ""
+  "en": "even a dreadful Seal that turns the"
  },
  {
   "id": "campdata:00189",
   "jp": "しまう恐ろしい封紙もあるとか……",
-  "en": ""
+  "en": "room into a \"Monster House\"..."
  },
  {
   "id": "campdata:00190",
   "jp": "発明品",
-  "en": ""
+  "en": "Inventions"
  },
  {
   "id": "campdata:00191",
   "jp": "[c:05]■「発明品」について　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Inventions[c:02]",
+  "text": "[c:05]Inventions[c:02][n][n]\"Shoot\" [c:03]inventions[c:02] for all sorts of effects on whoever they hit. The number in brackets is the [c:03]uses left[c:02].[n]If you \"Equip\" one first, you can hold [c:03]L[c:02] and press the [c:03]A Button[c:02] to fire it in a dungeon."
  },
  {
   "id": "campdata:00192",
@@ -967,42 +988,43 @@
  {
   "id": "campdata:00193",
   "jp": "[c:03]発明品[c:02]は「撃つ」ことで、当たった",
-  "en": ""
+  "en": "\"Shoot\" [c:03]inventions[c:02] for all sorts of"
  },
  {
   "id": "campdata:00194",
   "jp": "相手に様々な効果をもたらします。",
-  "en": ""
+  "en": "effects on whoever they hit. The"
  },
  {
   "id": "campdata:00195",
   "jp": "カッコ内の数字は[c:03]残り回数[c:02]です。　",
-  "en": ""
+  "en": "number in brackets is the [c:03]uses left[c:02]."
  },
  {
   "id": "campdata:00196",
   "jp": "また、あらかじめ「装備」すると、",
-  "en": ""
+  "en": "If you \"Equip\" one first, you can hold [c:03]L[c:02]"
  },
  {
   "id": "campdata:00197",
   "jp": "ダンジョンで[c:03]Ｌボタン[c:02]を押しながら",
-  "en": ""
+  "en": "and press the [c:03]A Button[c:02] to fire it in a"
  },
  {
   "id": "campdata:00198",
   "jp": "[c:03]Ａボタン[c:02]で、発射できます。　　　",
-  "en": ""
+  "en": "dungeon."
  },
  {
   "id": "campdata:00199",
   "jp": "袋",
-  "en": ""
+  "en": "Bags"
  },
  {
   "id": "campdata:00200",
   "jp": "[c:05]■「袋」について　　　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Bags[c:02]",
+  "text": "[c:05]Bags[c:02][n][n]Each [c:03]bag[c:02] does something to the items you \"Put In\". A number like [5B]4] is the [c:03]size of the bag[c:02].[n][c:03]- Storage Bag[c:02]: items go in and out[n][c:03]- Identify Bag[c:02]: identifies items[n][c:03]- Recovery Bag[c:02]: add items to heal HP"
  },
  {
   "id": "campdata:00201",
@@ -1012,42 +1034,43 @@
  {
   "id": "campdata:00202",
   "jp": "[c:03]袋[c:02]は「入れる」で入れたアイテムに",
-  "en": ""
+  "en": "Each [c:03]bag[c:02] does something to the items"
  },
  {
   "id": "campdata:00203",
   "jp": "袋ごとの何らかの効果があります。",
-  "en": ""
+  "en": "you \"Put In\". A number like [5B]4] is the"
  },
  {
   "id": "campdata:00204",
   "jp": "[5B]4]のような表示は[c:03]袋のサイズ[c:02]です。",
-  "en": ""
+  "en": "[c:03]size of the bag[c:02]."
  },
  {
   "id": "campdata:00205",
   "jp": "[c:03]・保存の袋[c:02]　アイテムを出し入れ可",
-  "en": ""
+  "en": "[c:03]- Storage Bag[c:02]: items go in and out"
  },
  {
   "id": "campdata:00206",
   "jp": "[c:03]・識別の袋[c:02]　アイテムを識別できる",
-  "en": ""
+  "en": "[c:03]- Identify Bag[c:02]: identifies items"
  },
  {
   "id": "campdata:00207",
   "jp": "[c:03]・回復の袋[c:02]　何か入れるとＨＰ回復",
-  "en": ""
+  "en": "[c:03]- Recovery Bag[c:02]: add items to heal HP"
  },
  {
   "id": "campdata:00208",
   "jp": "未識別アイテムについて",
-  "en": ""
+  "en": "Unidentified Items"
  },
  {
   "id": "campdata:00209",
   "jp": "[c:05]■未識別アイテムについて　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Unidentified Items[c:02]",
+  "text": "[c:05]Unidentified Items[c:02][n][n]Items [c:05]shown in orange[c:02], not white, in the item window are [c:05]unidentified[c:02]. They go by how they look for now, such as [c:05]Light Blue Medicine[c:02]. To identify one, try using it or read an [c:03]Identify Seal[c:02]."
  },
  {
   "id": "campdata:00210",
@@ -1057,42 +1080,43 @@
  {
   "id": "campdata:00211",
   "jp": "アイテムウィンドウに、白ではなく",
-  "en": ""
+  "en": "Items [c:05]shown in orange[c:02], not white, in the"
  },
  {
   "id": "campdata:00212",
   "jp": "[c:05]オレンジ色で名前が表示[c:02]されている",
-  "en": ""
+  "en": "item window are [c:05]unidentified[c:02]. They go"
  },
  {
   "id": "campdata:00213",
   "jp": "アイテムは、[c:05]未識別状態[c:02]です。　　",
-  "en": ""
+  "en": "by how they look for now, such as"
  },
  {
   "id": "campdata:00214",
   "jp": "[c:05]水色の薬[c:02]などの、一時的な見た目で",
-  "en": ""
+  "en": "[c:05]Light Blue Medicine[c:02]. To identify one,"
  },
  {
   "id": "campdata:00215",
   "jp": "名前が表示されます。使ってみるか",
-  "en": ""
+  "en": "try using it or read an [c:03]Identify Seal[c:02]."
  },
  {
   "id": "campdata:00216",
   "jp": "[c:03]識別の封紙[c:02]を読むと識別できます。",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00217",
   "jp": "祝福と呪いについて",
-  "en": ""
+  "en": "Blessings and Curses"
  },
  {
   "id": "campdata:00218",
   "jp": "[c:05]■祝福と呪いについて　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Blessings and Curses[c:02]",
+  "text": "[c:05]Blessings and Curses[c:02][n][n]Look at your items in the item window.[n]- With a bell: [c:05]blessed[n]- With a skull: [c:03]cursed[c:02][n]A blessed item brings a little something nice, a cursed one the opposite. Read a [c:03]Blessing Seal[c:02] to lift the curse."
  },
  {
   "id": "campdata:00219",
@@ -1102,42 +1126,43 @@
  {
   "id": "campdata:00220",
   "jp": "アイテムウィンドウで見たときに、",
-  "en": ""
+  "en": "Look at your items in the item window."
  },
  {
   "id": "campdata:00221",
   "jp": "・鈴の絵つき　[c:05]祝福状態　　　　　",
-  "en": ""
+  "en": "- With a bell: [c:05]blessed"
  },
  {
   "id": "campdata:00222",
   "jp": "・ドクロつき　[c:03]呪い状態[c:02]です。　　",
-  "en": ""
+  "en": "- With a skull: [c:03]cursed[c:02]"
  },
  {
   "id": "campdata:00223",
   "jp": "祝福状態ならちょっといいことが。",
-  "en": ""
+  "en": "A blessed item brings a little something"
  },
  {
   "id": "campdata:00224",
   "jp": "呪い状態ならその逆になりますが、",
-  "en": ""
+  "en": "nice, a cursed one the opposite. Read"
  },
  {
   "id": "campdata:00225",
   "jp": "[c:03]祝福の封紙[c:02]を読むと解呪できます。",
-  "en": ""
+  "en": "a [c:03]Blessing Seal[c:02] to lift the curse."
  },
  {
   "id": "campdata:00226",
   "jp": "水に濡れると（弁当、封紙）",
-  "en": ""
+  "en": "If They Get Wet (Bentos, Seals)"
  },
  {
   "id": "campdata:00227",
   "jp": "[c:05]■水に濡れると？（お弁当、封紙）[c:02]",
-  "en": ""
+  "en": "[c:05]If They Get Wet? (Bentos, Seals)[c:02]",
+  "text": "[c:05]If They Get Wet? (Bentos, Seals)[c:02][n][n][c:03]Bentos[c:02] dropped in water go [c:03]rotten[c:02]. Better not force yourself to eat one...[n][c:03]Seals[c:02] get [c:03]wet[c:02] and can't be read, but go to the next floor and they dry out and can be read again."
  },
  {
   "id": "campdata:00228",
@@ -1147,42 +1172,43 @@
  {
   "id": "campdata:00229",
   "jp": "水の中に落としてしまったりすると",
-  "en": ""
+  "en": "[c:03]Bentos[c:02] dropped in water go [c:03]rotten[c:02]."
  },
  {
   "id": "campdata:00230",
   "jp": "[c:03]お弁当[c:02]は[c:03]腐って[c:02]しまいます。無理に",
-  "en": ""
+  "en": "Better not force yourself to eat"
  },
  {
   "id": "campdata:00231",
   "jp": "食べるのはやめておきましょう……",
-  "en": ""
+  "en": "one..."
  },
  {
   "id": "campdata:00232",
   "jp": "[c:03]封紙[c:02]は[c:03]濡れて[c:02]読めなくなってしまい",
-  "en": ""
+  "en": "[c:03]Seals[c:02] get [c:03]wet[c:02] and can't be read, but"
  },
  {
   "id": "campdata:00233",
   "jp": "ますが、次のフロアに行くと乾いて",
-  "en": ""
+  "en": "go to the next floor and they dry out"
  },
  {
   "id": "campdata:00234",
   "jp": "ふたたび読めるようになります。　",
-  "en": ""
+  "en": "and can be read again."
  },
  {
   "id": "campdata:00235",
   "jp": "装備品の強化値について",
-  "en": ""
+  "en": "Upgrade Values of Gear"
  },
  {
   "id": "campdata:00236",
   "jp": "[c:05]■装備品の強化値について　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Upgrade Values of Gear[c:02]",
+  "text": "[c:05]Upgrade Values of Gear[c:02][n][n]If you see [c:05]+1[c:02] after the name of a weapon or armor, it's a bargain: it is[n][c:05]1 stronger[c:02] than the usual kind.[n][n]Raise this upgrade value with a[n][c:03]Weapon or Armor Upgrade Seal."
  },
  {
   "id": "campdata:00237",
@@ -1192,17 +1218,17 @@
  {
   "id": "campdata:00238",
   "jp": "武器や防具アイテムの名前の後ろに",
-  "en": ""
+  "en": "If you see [c:05]+1[c:02] after the name of a"
  },
  {
   "id": "campdata:00239",
   "jp": "[c:05]＋１[c:02]と書かれていたら、普通よりも",
-  "en": ""
+  "en": "weapon or armor, it's a bargain: it is"
  },
  {
   "id": "campdata:00240",
   "jp": "威力が[c:05]１強い、[c:02]お得な装備品です。",
-  "en": ""
+  "en": "[c:05]1 stronger[c:02] than the usual kind."
  },
  {
   "id": "campdata:00241",
@@ -1212,22 +1238,23 @@
  {
   "id": "campdata:00242",
   "jp": "強化値は[c:03]武器強化・防具強化の封紙",
-  "en": ""
+  "en": "Raise this upgrade value with a"
  },
  {
   "id": "campdata:00243",
   "jp": "で上昇させることができます。　　",
-  "en": ""
+  "en": "[c:03]Weapon or Armor Upgrade Seal."
  },
  {
   "id": "campdata:00244",
   "jp": "言霊とは（１）",
-  "en": ""
+  "en": "What Is a Kotodama? (1)"
  },
  {
   "id": "campdata:00245",
   "jp": "[c:05]■「言霊」とは？（１）　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]What Is a Kotodama? (1)[c:02]",
+  "text": "[c:05]What Is a Kotodama? (1)[c:02][n][n]Some weapons and armor have powerful effects. The word for such an effect is called a [c:05]Kotodama (word spirit)[c:02]. For example, the Plant Killer, a weapon strong against plant monsters, has the Kotodama [c:03]\"Weeder\"[c:02]."
  },
  {
   "id": "campdata:00246",
@@ -1237,42 +1264,43 @@
  {
   "id": "campdata:00247",
   "jp": "武器や防具の中には、強力な効果を",
-  "en": ""
+  "en": "Some weapons and armor have powerful"
  },
  {
   "id": "campdata:00248",
   "jp": "持つものも。その効果を表す言葉を",
-  "en": ""
+  "en": "effects. The word for such an effect"
  },
  {
   "id": "campdata:00249",
   "jp": "[c:05]「言霊」（ことだま）[c:02]と呼びます。",
-  "en": ""
+  "en": "is called a [c:05]Kotodama (word spirit)[c:02]. For"
  },
  {
   "id": "campdata:00250",
   "jp": "例えば植物系の魔物に強いプラント",
-  "en": ""
+  "en": "example, the Plant Killer, a weapon"
  },
  {
   "id": "campdata:00251",
   "jp": "キラーという武器なら、[c:03]「除草」[c:02]と",
-  "en": ""
+  "en": "strong against plant monsters, has"
  },
  {
   "id": "campdata:00252",
   "jp": "いう言霊を持っています。　　　　",
-  "en": ""
+  "en": "the Kotodama [c:03]\"Weeder\"[c:02]."
  },
  {
   "id": "campdata:00253",
   "jp": "言霊とは（２）",
-  "en": ""
+  "en": "What Is a Kotodama? (2)"
  },
  {
   "id": "campdata:00254",
   "jp": "[c:05]■「言霊」とは？（２）　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]What Is a Kotodama? (2)[c:02]",
+  "text": "[c:05]What Is a Kotodama? (2)[c:02][n][n]To see which Kotodama a weapon or armor has, choose \"Details\" in the item window. The [c:03]short words[c:02] shown on the [c:0D]pink panel[c:02] are its Kotodama.[n](Some items have no Kotodama.)"
  },
  {
   "id": "campdata:00255",
@@ -1282,42 +1310,43 @@
  {
   "id": "campdata:00256",
   "jp": "入手した武器や防具にどんな言霊が",
-  "en": ""
+  "en": "To see which Kotodama a weapon or"
  },
  {
   "id": "campdata:00257",
   "jp": "ついているか、アイテムウィンドウ",
-  "en": ""
+  "en": "armor has, choose \"Details\" in the item"
  },
  {
   "id": "campdata:00258",
   "jp": "から「説明」を見てみましょう。　",
-  "en": ""
+  "en": "window. The [c:03]short words[c:02] shown on the"
  },
  {
   "id": "campdata:00259",
   "jp": "[c:0D]ピンク色のパネル[c:02]の上に表示されて",
-  "en": ""
+  "en": "[c:0D]pink panel[c:02] are its Kotodama."
  },
  {
   "id": "campdata:00260",
   "jp": "いる[c:03]１～３文字の言葉[c:02]が言霊です。",
-  "en": ""
+  "en": "(Some items have no Kotodama.)"
  },
  {
   "id": "campdata:00261",
   "jp": "（言霊が無いアイテムもあります）",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00262",
   "jp": "合成とは",
-  "en": ""
+  "en": "What Is Synthesis?"
  },
  {
   "id": "campdata:00263",
   "jp": "[c:05]■「アイテム合成」とは？　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]What Is Item Synthesis?[c:02]",
+  "text": "[c:05]What Is Item Synthesis?[c:02][n][n]Combine [c:03]weapons[c:02] or [c:03]armor[c:02] that have a [c:05]Kotodama[c:02] to make powerful gear with several Kotodama and all their upgrade values added up.[n]Put [c:03]weapons[c:02] or [c:03]armor[c:02] in a[n][c:05]Synthesis Bag[c:02] and give it a try."
  },
  {
   "id": "campdata:00264",
@@ -1327,42 +1356,43 @@
  {
   "id": "campdata:00265",
   "jp": "[c:05]言霊[c:02]を持った[c:03]武器同士[c:02]、[c:03]防具同士[c:02]を",
-  "en": ""
+  "en": "Combine [c:03]weapons[c:02] or [c:03]armor[c:02] that have a"
  },
  {
   "id": "campdata:00266",
   "jp": "「合成」すると、複数の言霊を持ち",
-  "en": ""
+  "en": "[c:05]Kotodama[c:02] to make powerful gear with"
  },
  {
   "id": "campdata:00267",
   "jp": "強化値も合算された強力な装備品を",
-  "en": ""
+  "en": "several Kotodama and all their upgrade"
  },
  {
   "id": "campdata:00268",
   "jp": "作ることができます。　　　　　　",
-  "en": ""
+  "en": "values added up."
  },
  {
   "id": "campdata:00269",
   "jp": "[c:05]「合成の袋」[c:02]に[c:03]武器[c:02]や[c:03]防具[c:02]を入れて",
-  "en": ""
+  "en": "Put [c:03]weapons[c:02] or [c:03]armor[c:02] in a"
  },
  {
   "id": "campdata:00270",
   "jp": "合成をしてみましょう。　　　　　",
-  "en": ""
+  "en": "[c:05]Synthesis Bag[c:02] and give it a try."
  },
  {
   "id": "campdata:00271",
   "jp": "鍛冶屋について",
-  "en": ""
+  "en": "The Blacksmith"
  },
  {
   "id": "campdata:00272",
   "jp": "[c:05]■「鍛冶屋」について　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]The Blacksmith[c:02]",
+  "text": "[c:05]The Blacksmith[c:02][n][n]Besides Seals and [c:03]Upgrade Bags[c:02], you can raise the upgrade value of gear on patrol in town by asking someone who works as a [c:05]blacksmith[c:02]. It isn't free, but they can also[n][c:03]remove a Kotodama[c:02]."
  },
  {
   "id": "campdata:00273",
@@ -1372,42 +1402,43 @@
  {
   "id": "campdata:00274",
   "jp": "武器や防具の強化値を上げるには、",
-  "en": ""
+  "en": "Besides Seals and [c:03]Upgrade Bags[c:02], you"
  },
  {
   "id": "campdata:00275",
   "jp": "封紙や[c:03]強化の袋[c:02]を使うほかに、街の",
-  "en": ""
+  "en": "can raise the upgrade value of gear"
  },
  {
   "id": "campdata:00276",
   "jp": "見まわりで[c:05]「鍛冶屋」[c:02]を引き受けて",
-  "en": ""
+  "en": "on patrol in town by asking someone"
  },
  {
   "id": "campdata:00277",
   "jp": "くれる人に頼む方法もあります。　",
-  "en": ""
+  "en": "who works as a [c:05]blacksmith[c:02]. It isn't"
  },
  {
   "id": "campdata:00278",
   "jp": "有料ですが「鍛冶屋」なら強化だけ",
-  "en": ""
+  "en": "free, but they can also"
  },
  {
   "id": "campdata:00279",
   "jp": "でなく[c:03]言霊を外したり[c:02]もできます。",
-  "en": ""
+  "en": "[c:03]remove a Kotodama[c:02]."
  },
  {
   "id": "campdata:00280",
   "jp": "装備図鑑について",
-  "en": ""
+  "en": "The Equipment Book"
  },
  {
   "id": "campdata:00281",
   "jp": "[c:05]■「装備図鑑」について　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]The Equipment Book[c:02]",
+  "text": "[c:05]The Equipment Book[c:02][n][n]The [c:03]Equipment Book[c:02], under \"Other\" in the command menu, records weapons and armor you have equipped.[n][n]It's a handy way to check which weapons and armor you have found."
  },
  {
   "id": "campdata:00282",
@@ -1417,17 +1448,17 @@
  {
   "id": "campdata:00283",
   "jp": "装備したことがある武器や防具は、",
-  "en": ""
+  "en": "The [c:03]Equipment Book[c:02], under \"Other\" in"
  },
  {
   "id": "campdata:00284",
   "jp": "コマンドメニュー「その他」の中の",
-  "en": ""
+  "en": "the command menu, records weapons"
  },
  {
   "id": "campdata:00285",
   "jp": "[c:03]「装備図鑑」[c:02]に登録されます。　　",
-  "en": ""
+  "en": "and armor you have equipped."
  },
  {
   "id": "campdata:00286",
@@ -1437,22 +1468,23 @@
  {
   "id": "campdata:00287",
   "jp": "どんな武器や防具を手に入れたのか",
-  "en": ""
+  "en": "It's a handy way to check which"
  },
  {
   "id": "campdata:00288",
   "jp": "確認したい時に、便利な図鑑です。",
-  "en": ""
+  "en": "weapons and armor you have found."
  },
  {
   "id": "campdata:00289",
   "jp": "ステータスの見かた",
-  "en": ""
+  "en": "Reading the Status"
  },
  {
   "id": "campdata:00290",
   "jp": "[c:05]■仲間のステータスの見かた　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Reading an Ally's Status[c:02]",
+  "text": "[c:05]Reading an Ally's Status[c:02][n][n]- HP: stamina; at zero they retreat[n]- SP: spirit power for Special Attacks[n]- Spirits: affect how strong an ally is[n]- Strength: the base value of Attack[n]- Attack: raises the damage they deal[n]- Defense: cuts the damage they take"
  },
  {
   "id": "campdata:00291",
@@ -1462,42 +1494,43 @@
  {
   "id": "campdata:00292",
   "jp": "・ＨＰ　　体力。ゼロになると撤退",
-  "en": ""
+  "en": "- HP: stamina; at zero they retreat"
  },
  {
   "id": "campdata:00293",
   "jp": "・ＳＰ　　霊力。必殺攻撃で使用　",
-  "en": ""
+  "en": "- SP: spirit power for Special Attacks"
  },
  {
   "id": "campdata:00294",
   "jp": "・やる気　仲間の強さに影響する　",
-  "en": ""
+  "en": "- Spirits: affect how strong an ally is"
  },
  {
   "id": "campdata:00295",
   "jp": "・腕力　　攻撃力の基本的な数値　",
-  "en": ""
+  "en": "- Strength: the base value of Attack"
  },
  {
   "id": "campdata:00296",
   "jp": "・攻撃力　与えるダメージを増やす",
-  "en": ""
+  "en": "- Attack: raises the damage they deal"
  },
  {
   "id": "campdata:00297",
   "jp": "・防御力　受けるダメージを減らす",
-  "en": ""
+  "en": "- Defense: cuts the damage they take"
  },
  {
   "id": "campdata:00298",
   "jp": "信頼度で強くなる",
-  "en": ""
+  "en": "Trust Makes Them Stronger"
  },
  {
   "id": "campdata:00299",
   "jp": "[c:05]■仲間は「信頼度」で強くなる　　[c:02]",
-  "en": ""
+  "en": "[c:05]Trust Makes Your Allies Stronger[c:02]",
+  "text": "[c:05]Trust Makes Your Allies Stronger[c:02][n][n]LIPS (choices) in the adventure parts and the hero's actions in the dungeon parts raise and lower your allies' trust. [c:05]The more they trust you[c:02], the higher their Attack and Defense,[n]and [c:05]the stronger they get."
  },
  {
   "id": "campdata:00300",
@@ -1507,42 +1540,43 @@
  {
   "id": "campdata:00301",
   "jp": "ＡＤＶパートのＬＩＰＳ（選択肢）",
-  "en": ""
+  "en": "LIPS (choices) in the adventure parts"
  },
  {
   "id": "campdata:00302",
   "jp": "の答え方や、ダンジョンパートでの",
-  "en": ""
+  "en": "and the hero's actions in the dungeon"
  },
  {
   "id": "campdata:00303",
   "jp": "主人公の行動によって、仲間たちの",
-  "en": ""
+  "en": "parts raise and lower your allies'"
  },
  {
   "id": "campdata:00304",
   "jp": "信頼度が上昇・下降します。　　　",
-  "en": ""
+  "en": "trust. [c:05]The more they trust you[c:02], the"
  },
  {
   "id": "campdata:00305",
   "jp": "仲間たちは[c:05]信頼度が高いほど[c:02]攻撃力",
-  "en": ""
+  "en": "higher their Attack and Defense,"
  },
  {
   "id": "campdata:00306",
   "jp": "や防御力が上昇し、[c:05]強くなります。",
-  "en": ""
+  "en": "and [c:05]the stronger they get."
  },
  {
   "id": "campdata:00307",
   "jp": "スキルについて",
-  "en": ""
+  "en": "About Skills"
  },
  {
   "id": "campdata:00308",
   "jp": "[c:05]■仲間の「スキル」について　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Your Allies' Skills[c:02]",
+  "text": "[c:05]Your Allies' Skills[c:02][n][n]Allies know all sorts of [c:05]Skills[c:02] that help you explore dungeons.[n][n]With [c:05]Underwater Attack[c:02], for example, they can hit [c:03]monsters in the water[c:02], which is normally impossible."
  },
  {
   "id": "campdata:00309",
@@ -1552,12 +1586,12 @@
  {
   "id": "campdata:00310",
   "jp": "仲間たちはダンジョン探索に役立つ",
-  "en": ""
+  "en": "Allies know all sorts of [c:05]Skills[c:02] that help"
  },
  {
   "id": "campdata:00311",
   "jp": "様々な[c:05]「スキル」[c:02]を覚えています。",
-  "en": ""
+  "en": "you explore dungeons."
  },
  {
   "id": "campdata:00312",
@@ -1567,27 +1601,28 @@
  {
   "id": "campdata:00313",
   "jp": "たとえば[c:05]「水中攻撃」[c:02]のスキルは、",
-  "en": ""
+  "en": "With [c:05]Underwater Attack[c:02], for example,"
  },
  {
   "id": "campdata:00314",
   "jp": "普段は攻撃できない[c:03]水中の魔物[c:02]でも",
-  "en": ""
+  "en": "they can hit [c:03]monsters in the water[c:02],"
  },
  {
   "id": "campdata:00315",
   "jp": "攻撃することができます。　　　　",
-  "en": ""
+  "en": "which is normally impossible."
  },
  {
   "id": "campdata:00316",
   "jp": "スキルのひらめき",
-  "en": ""
+  "en": "Skill Inspiration"
  },
  {
   "id": "campdata:00317",
   "jp": "[c:05]■「スキル」のひらめきについて　[c:02]",
-  "en": ""
+  "en": "[c:05]Skill Inspiration[c:02]",
+  "text": "[c:05]Skill Inspiration[c:02][n][n]While you explore a dungeon, an ally with you may[n][c:05]suddenly think up a new Skill.[n]Talk to them with the [c:03]A Button[c:02] and choose [c:03]\"Skills\"[c:02] in the ally menu to check their Skills or forbid their use."
  },
  {
   "id": "campdata:00318",
@@ -1597,42 +1632,43 @@
  {
   "id": "campdata:00319",
   "jp": "ダンジョンの探索中に、連れている",
-  "en": ""
+  "en": "While you explore a dungeon, an ally"
  },
  {
   "id": "campdata:00320",
   "jp": "仲間が突然[c:05]新しいスキルをひらめく",
-  "en": ""
+  "en": "with you may"
  },
  {
   "id": "campdata:00321",
   "jp": "ことがあります。　　　　　　　　",
-  "en": ""
+  "en": "[c:05]suddenly think up a new Skill."
  },
  {
   "id": "campdata:00322",
   "jp": "[c:03]Ａボタン[c:02]で話しかけ、仲間メニュー",
-  "en": ""
+  "en": "Talk to them with the [c:03]A Button[c:02] and"
  },
  {
   "id": "campdata:00323",
   "jp": "[c:03]「スキル」[c:02]で、覚えたスキルを確認",
-  "en": ""
+  "en": "choose [c:03]\"Skills\"[c:02] in the ally menu to"
  },
  {
   "id": "campdata:00324",
   "jp": "したり使用禁止にしたりできます。",
-  "en": ""
+  "en": "check their Skills or forbid their use."
  },
  {
   "id": "campdata:00325",
   "jp": "必殺攻撃について",
-  "en": ""
+  "en": "About Special Attacks"
  },
  {
   "id": "campdata:00326",
   "jp": "[c:05]■仲間の「必殺攻撃」について　　[c:02]",
-  "en": ""
+  "en": "[c:05]Your Allies' Special Attacks[c:02]",
+  "text": "[c:05]Your Allies' Special Attacks[c:02][n][n]Just like the hero, each ally has a [c:05]Special Attack[c:02] of their own. They judge when to use it and time it well by themselves, but if you turn the Skill [c:03]\"Use Special Attacks\"[c:02] OFF, they will stop using it."
  },
  {
   "id": "campdata:00327",
@@ -1642,42 +1678,43 @@
  {
   "id": "campdata:00328",
   "jp": "仲間たちも主人公と同様、それぞれ",
-  "en": ""
+  "en": "Just like the hero, each ally has a"
  },
  {
   "id": "campdata:00329",
   "jp": "固有の[c:05]「必殺攻撃」[c:02]があります。　",
-  "en": ""
+  "en": "[c:05]Special Attack[c:02] of their own. They"
  },
  {
   "id": "campdata:00330",
   "jp": "仲間たちは自分で使いどころを考え",
-  "en": ""
+  "en": "judge when to use it and time it well by"
  },
  {
   "id": "campdata:00331",
   "jp": "タイミングよく使っていきますが、",
-  "en": ""
+  "en": "themselves, but if you turn the Skill"
  },
  {
   "id": "campdata:00332",
   "jp": "スキル[c:03]「必殺攻撃使用」[c:02]をＯＦＦに",
-  "en": ""
+  "en": "[c:03]\"Use Special Attacks\"[c:02] OFF, they will"
  },
  {
   "id": "campdata:00333",
   "jp": "すれば、使わなくなります。　　　",
-  "en": ""
+  "en": "stop using it."
  },
  {
   "id": "campdata:00334",
   "jp": "特殊能力について",
-  "en": ""
+  "en": "About Special Abilities"
  },
  {
   "id": "campdata:00335",
   "jp": "[c:05]■仲間の「特殊能力」について　　[c:02]",
-  "en": ""
+  "en": "[c:05]Your Allies' Special Abilities[c:02]",
+  "text": "[c:05]Your Allies' Special Abilities[c:02][n][n]Besides Skills and Special Attacks, allies have [c:05]special abilities[c:02]. For example, [c:03]Sumire[c:02] may strike back when she takes damage, and [c:03]Iris[c:02] can move to any place you like with \"Teleport\" in the ally menu."
  },
  {
   "id": "campdata:00336",
@@ -1687,42 +1724,43 @@
  {
   "id": "campdata:00337",
   "jp": "仲間たちは、スキルや必殺攻撃とは",
-  "en": ""
+  "en": "Besides Skills and Special Attacks,"
  },
  {
   "id": "campdata:00338",
   "jp": "別に[c:05]「特殊能力」[c:02]を持っています。",
-  "en": ""
+  "en": "allies have [c:05]special abilities[c:02]. For"
  },
  {
   "id": "campdata:00339",
   "jp": "[c:03]すみれ[c:02]なら、ダメージを受けた時に",
-  "en": ""
+  "en": "example, [c:03]Sumire[c:02] may strike back when"
  },
  {
   "id": "campdata:00340",
   "jp": "反撃することがあり、[c:03]アイリス[c:02]なら",
-  "en": ""
+  "en": "she takes damage, and [c:03]Iris[c:02] can move to"
  },
  {
   "id": "campdata:00341",
   "jp": "仲間メニューの「テレポート」で、",
-  "en": ""
+  "en": "any place you like with \"Teleport\" in"
  },
  {
   "id": "campdata:00342",
   "jp": "好きな場所に移動できるなどです。",
-  "en": ""
+  "en": "the ally menu."
  },
  {
   "id": "campdata:00343",
   "jp": "協力攻撃について",
-  "en": ""
+  "en": "About Team Attacks"
  },
  {
   "id": "campdata:00344",
   "jp": "[c:05]■仲間との「協力攻撃」について　[c:02]",
-  "en": ""
+  "en": "[c:05]Team Attacks with Allies[c:02]",
+  "text": "[c:05]Team Attacks with Allies[c:02][n][n]When you attack a monster that another ally nearby can also reach, a [c:05]Team Attack[c:02] may happen and deal tremendous damage. They say it comes more or less often depending on how well the two get along..."
  },
  {
   "id": "campdata:00345",
@@ -1732,42 +1770,43 @@
  {
   "id": "campdata:00346",
   "jp": "魔物を攻撃する時、近くにいる他の",
-  "en": ""
+  "en": "When you attack a monster that"
  },
  {
   "id": "campdata:00347",
   "jp": "仲間と攻撃範囲が重なっていると、",
-  "en": ""
+  "en": "another ally nearby can also reach, a"
  },
  {
   "id": "campdata:00348",
   "jp": "[c:05]「協力攻撃」[c:02]が発生することがあり",
-  "en": ""
+  "en": "[c:05]Team Attack[c:02] may happen and deal"
  },
  {
   "id": "campdata:00349",
   "jp": "絶大なダメージを与えられます。　",
-  "en": ""
+  "en": "tremendous damage. They say it comes"
  },
  {
   "id": "campdata:00350",
   "jp": "仲間同士の相性で、出やすかったり",
-  "en": ""
+  "en": "more or less often depending on how"
  },
  {
   "id": "campdata:00351",
   "jp": "出にくかったりするとか……　　　",
-  "en": ""
+  "en": "well the two get along..."
  },
  {
   "id": "campdata:00352",
   "jp": "アイテムをあずけよう",
-  "en": ""
+  "en": "Leave Items with Your Allies"
  },
  {
   "id": "campdata:00353",
   "jp": "[c:05]■仲間にアイテムをあずけよう　　[c:02]",
-  "en": ""
+  "en": "[c:05]Leave Items with Your Allies[c:02]",
+  "text": "[c:05]Leave Items with Your Allies[c:02][n][n]Choose [c:05]\"Items\"[c:02] in the ally menu to leave the hero's items with an ally or take them back. Items left with an ally[n][c:03]are not lost, even if the hero falls[n][c:03]and is sent back to the Command Room."
  },
  {
   "id": "campdata:00354",
@@ -1777,42 +1816,43 @@
  {
   "id": "campdata:00355",
   "jp": "仲間メニューの[c:05]「アイテム」[c:02]を選ぶ",
-  "en": ""
+  "en": "Choose [c:05]\"Items\"[c:02] in the ally menu to"
  },
  {
   "id": "campdata:00356",
   "jp": "と、主人公が持っているアイテムを",
-  "en": ""
+  "en": "leave the hero's items with an ally or"
  },
  {
   "id": "campdata:00357",
   "jp": "あずけたり受け取ったりできます。",
-  "en": ""
+  "en": "take them back. Items left with an ally"
  },
  {
   "id": "campdata:00358",
   "jp": "仲間にあずけたアイテムは主人公が",
-  "en": ""
+  "en": "[c:03]are not lost, even if the hero falls"
  },
  {
   "id": "campdata:00359",
   "jp": "倒れて[c:03]作戦指令室にもどされても、",
-  "en": ""
+  "en": "[c:03]and is sent back to the Command Room."
  },
  {
   "id": "campdata:00360",
   "jp": "[c:03]無くなりません。　　　　　　　　",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00361",
   "jp": "隊長命令について",
-  "en": ""
+  "en": "About Captain's Orders"
  },
  {
   "id": "campdata:00362",
   "jp": "[c:05]■「全体命令」について　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Party Orders[c:02]",
+  "text": "[c:05]Party Orders[c:02][n][n]Choose [c:05]\"Party Orders\"[c:02] under \"Captain's Orders\" in the command menu to give all allies a plan, such as to[n][c:03]ignore monsters and follow the hero[n]or to [c:03]stay where they are and fight[n][c:03]without moving a single step[c:02]."
  },
  {
   "id": "campdata:00363",
@@ -1822,42 +1862,43 @@
  {
   "id": "campdata:00364",
   "jp": "コマンドメニュー「隊長命令」から",
-  "en": ""
+  "en": "Choose [c:05]\"Party Orders\"[c:02] under \"Captain's"
  },
  {
   "id": "campdata:00365",
   "jp": "[c:05]「全体命令」[c:02]を選ぶと、仲間全体に",
-  "en": ""
+  "en": "Orders\" in the command menu to give all"
  },
  {
   "id": "campdata:00366",
   "jp": "対する作戦の方針を指示できます。",
-  "en": ""
+  "en": "allies a plan, such as to"
  },
  {
   "id": "campdata:00367",
   "jp": "[c:03]魔物を無視して主人公についてくる",
-  "en": ""
+  "en": "[c:03]ignore monsters and follow the hero"
  },
  {
   "id": "campdata:00368",
   "jp": "作戦や、[c:03]その場から一歩も動かずに",
-  "en": ""
+  "en": "or to [c:03]stay where they are and fight"
  },
  {
   "id": "campdata:00369",
   "jp": "[c:03]戦う作戦[c:02]などがあります。　　　　",
-  "en": ""
+  "en": "[c:03]without moving a single step[c:02]."
  },
  {
   "id": "campdata:00370",
   "jp": "仲間が撤退すると？",
-  "en": ""
+  "en": "What If an Ally Retreats?"
  },
  {
   "id": "campdata:00371",
   "jp": "[c:05]■仲間が「撤退」すると……？　　[c:02]",
-  "en": ""
+  "en": "[c:05]What If an Ally Retreats...?[c:02]",
+  "text": "[c:05]What If an Ally Retreats...?[c:02][n][n]An ally whose HP drops to zero in a dungeon [c:05]retreats[c:02]. They wait to recover and take no part in battle while you are on that floor. They [c:05]return on the next floor[c:02], but you lose a lot of their trust."
  },
  {
   "id": "campdata:00372",
@@ -1867,42 +1908,43 @@
  {
   "id": "campdata:00373",
   "jp": "ダンジョン内で仲間のＨＰがゼロに",
-  "en": ""
+  "en": "An ally whose HP drops to zero in a"
  },
  {
   "id": "campdata:00374",
   "jp": "なると、[c:05]「撤退」[c:02]となります。　　",
-  "en": ""
+  "en": "dungeon [c:05]retreats[c:02]. They wait to"
  },
  {
   "id": "campdata:00375",
   "jp": "撤退すると、そのフロアにいる間は",
-  "en": ""
+  "en": "recover and take no part in battle"
  },
  {
   "id": "campdata:00376",
   "jp": "戦闘に参加せずに回復を待っており",
-  "en": ""
+  "en": "while you are on that floor. They"
  },
  {
   "id": "campdata:00377",
   "jp": "[c:05]次のフロアから戦線に復帰[c:02]しますが",
-  "en": ""
+  "en": "[c:05]return on the next floor[c:02], but you lose"
  },
  {
   "id": "campdata:00378",
   "jp": "信頼度を大きく失ってしまいます。",
-  "en": ""
+  "en": "a lot of their trust."
  },
  {
   "id": "campdata:00379",
   "jp": "寝ている魔物について",
-  "en": ""
+  "en": "About Sleeping Monsters"
  },
  {
   "id": "campdata:00380",
   "jp": "[c:05]■部屋の中で寝ている魔物は？　　[c:02]",
-  "en": ""
+  "en": "[c:05]Monsters Asleep in a Room?[c:02]",
+  "text": "[c:05]Monsters Asleep in a Room?[c:02][n][n]Even monsters get bored when they are in a dungeon all the time, and some sleep without noticing the hero.[n][c:05]That's your chance to strike first.[n]But take care: going in and out of the room may wake them up."
  },
  {
   "id": "campdata:00381",
@@ -1912,42 +1954,43 @@
  {
   "id": "campdata:00382",
   "jp": "魔物と言えど、ずっとダンジョンの",
-  "en": ""
+  "en": "Even monsters get bored when they"
  },
  {
   "id": "campdata:00383",
   "jp": "中にいるとヒマなようで、主人公に",
-  "en": ""
+  "en": "are in a dungeon all the time, and some"
  },
  {
   "id": "campdata:00384",
   "jp": "気づかず寝ていることがあります。",
-  "en": ""
+  "en": "sleep without noticing the hero."
  },
  {
   "id": "campdata:00385",
   "jp": "そんな時は[c:05]先制攻撃のチャンス。　",
-  "en": ""
+  "en": "[c:05]That's your chance to strike first."
  },
  {
   "id": "campdata:00386",
   "jp": "ただし部屋に出たり入ったりすると",
-  "en": ""
+  "en": "But take care: going in and out of the"
  },
  {
   "id": "campdata:00387",
   "jp": "起きることがありますのでご注意。",
-  "en": ""
+  "en": "room may wake them up."
  },
  {
   "id": "campdata:00388",
   "jp": "魔物の属性",
-  "en": ""
+  "en": "Monster Elements"
  },
  {
   "id": "campdata:00389",
   "jp": "[c:05]■魔物の「属性」について　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Monster Elements[c:02]",
+  "text": "[c:05]Monster Elements[c:02][n][n]Most monsters have an [c:05]element[c:02], such as \"Plant\" for trees and grass. Some weapons and armor are[n][c:03]strong against one element[c:02]. Learn the elements of monsters that give you trouble and gain the upper hand."
  },
  {
   "id": "campdata:00390",
@@ -1957,42 +2000,43 @@
  {
   "id": "campdata:00391",
   "jp": "魔物には大抵[c:05]「属性」[c:02]があります。",
-  "en": ""
+  "en": "Most monsters have an [c:05]element[c:02], such"
  },
  {
   "id": "campdata:00392",
   "jp": "木や草の魔物なら「植物系」などで",
-  "en": ""
+  "en": "as \"Plant\" for trees and grass. Some"
  },
  {
   "id": "campdata:00393",
   "jp": "それぞれの[c:03]属性に対して強い威力[c:02]を",
-  "en": ""
+  "en": "weapons and armor are"
  },
  {
   "id": "campdata:00394",
   "jp": "発揮する武器や防具があります。　",
-  "en": ""
+  "en": "[c:03]strong against one element[c:02]. Learn the"
  },
  {
   "id": "campdata:00395",
   "jp": "自分が苦手な魔物の属性を覚えて、",
-  "en": ""
+  "en": "elements of monsters that give you"
  },
  {
   "id": "campdata:00396",
   "jp": "有利に戦いを進めましょう。　　　",
-  "en": ""
+  "en": "trouble and gain the upper hand."
  },
  {
   "id": "campdata:00397",
   "jp": "魔物の特殊攻撃に注意",
-  "en": ""
+  "en": "Beware of Monsters' Trick Attacks"
  },
  {
   "id": "campdata:00398",
   "jp": "[c:05]■魔物の「特殊攻撃」について　　[c:02]",
-  "en": ""
+  "en": "[c:05]Monsters' Trick Attacks[c:02]",
+  "text": "[c:05]Monsters' Trick Attacks[c:02][n][n]They all have [c:05]their own trick attacks.[n]Monsters [c:03]confuse[c:02], [c:03]slow[c:02] or [c:03]poison[c:02] the hero and allies, make them drop items, curse things and attack in every way. First learn what each monster can do."
  },
  {
   "id": "campdata:00399",
@@ -2002,42 +2046,43 @@
  {
   "id": "campdata:00400",
   "jp": "魔物はそれぞれ固有の[c:05]「特殊攻撃」",
-  "en": ""
+  "en": "They all have [c:05]their own trick attacks."
  },
  {
   "id": "campdata:00401",
   "jp": "を持っています。主人公や仲間たち",
-  "en": ""
+  "en": "Monsters [c:03]confuse[c:02], [c:03]slow[c:02] or [c:03]poison[c:02] the"
  },
  {
   "id": "campdata:00402",
   "jp": "を[c:03]混乱[c:02]や[c:03]鈍足[c:02]、[c:03]毒状態[c:02]にしてきたり",
-  "en": ""
+  "en": "hero and allies, make them drop items,"
  },
  {
   "id": "campdata:00403",
   "jp": "アイテムを落とさせたり呪ったりと",
-  "en": ""
+  "en": "curse things and attack in every way."
  },
  {
   "id": "campdata:00404",
   "jp": "ありとあらゆる攻撃をしてきます。",
-  "en": ""
+  "en": "First learn what each monster can do."
  },
  {
   "id": "campdata:00405",
   "jp": "まずは魔物の能力を覚えましょう。",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00406",
   "jp": "水中や壁の中の魔物は？",
-  "en": ""
+  "en": "Monsters in Water or Walls?"
  },
  {
   "id": "campdata:00407",
   "jp": "[c:05]■水中や壁の中の魔物が倒せない！[c:02]",
-  "en": ""
+  "en": "[c:05]Can't Beat Monsters in Water or Walls![c:02]",
+  "text": "[c:05]Can't Beat Monsters in Water or Walls![c:02][n][n]Normal attacks miss monsters that move [c:03]in the water[c:02] or [c:03]inside walls[c:02], and[n][c:03]they take no damage.[n]But even with no special weapon, the [c:05]hero's Special Attack[c:02] always hits them, so keep that in mind."
  },
  {
   "id": "campdata:00408",
@@ -2047,42 +2092,43 @@
  {
   "id": "campdata:00409",
   "jp": "[c:03]水の中[c:02]や[c:03]壁の中[c:02]を移動する魔物には",
-  "en": ""
+  "en": "Normal attacks miss monsters that"
  },
  {
   "id": "campdata:00410",
   "jp": "普通に攻撃しても武器が当たらず、",
-  "en": ""
+  "en": "move [c:03]in the water[c:02] or [c:03]inside walls[c:02], and"
  },
  {
   "id": "campdata:00411",
   "jp": "[c:03]ダメージを与えられません。　　　",
-  "en": ""
+  "en": "[c:03]they take no damage."
  },
  {
   "id": "campdata:00412",
   "jp": "そんな時は、特殊な武器が無くても",
-  "en": ""
+  "en": "But even with no special weapon, the"
  },
  {
   "id": "campdata:00413",
   "jp": "[c:05]主人公の必殺攻撃[c:02]はかならず当たり",
-  "en": ""
+  "en": "[c:05]hero's Special Attack[c:02] always hits them,"
  },
  {
   "id": "campdata:00414",
   "jp": "ますので、覚えておきましょう。　",
-  "en": ""
+  "en": "so keep that in mind."
  },
  {
   "id": "campdata:00415",
   "jp": "アイテムを盗む魔物と対策",
-  "en": ""
+  "en": "Stopping Monsters That Steal Items"
  },
  {
   "id": "campdata:00416",
   "jp": "[c:05]■アイテムを盗む魔物と対策　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Stopping Monsters That Steal Items[c:02]",
+  "text": "[c:05]Stopping Monsters That Steal Items[c:02][n][n]Some monsters [c:05]steal items or money[c:02] from the hero or allies and run away. A certain armor prevents it, but even if you are robbed, the thief is always [c:05]somewhere on that floor[c:02], so search patiently and take your things back."
  },
  {
   "id": "campdata:00417",
@@ -2092,42 +2138,43 @@
  {
   "id": "campdata:00418",
   "jp": "魔物の中には、主人公や仲間が持つ",
-  "en": ""
+  "en": "Some monsters [c:05]steal items or money[c:02]"
  },
  {
   "id": "campdata:00419",
   "jp": "[c:05]アイテムやお金を盗んで逃げる[c:02]者が",
-  "en": ""
+  "en": "from the hero or allies and run away. A"
  },
  {
   "id": "campdata:00420",
   "jp": "います。とある防具で防げますが、",
-  "en": ""
+  "en": "certain armor prevents it, but even if"
  },
  {
   "id": "campdata:00421",
   "jp": "盗まれてしまった場合でもかならず",
-  "en": ""
+  "en": "you are robbed, the thief is always"
  },
  {
   "id": "campdata:00422",
   "jp": "[c:05]そのフロアのどこかにいます[c:02]ので、",
-  "en": ""
+  "en": "[c:05]somewhere on that floor[c:02], so search"
  },
  {
   "id": "campdata:00423",
   "jp": "根気よく探して取り戻しましょう。",
-  "en": ""
+  "en": "patiently and take your things back."
  },
  {
   "id": "campdata:00424",
   "jp": "魔物のレベルアップ",
-  "en": ""
+  "en": "Monsters Level Up"
  },
  {
   "id": "campdata:00425",
   "jp": "[c:05]■魔物のレベルアップについて　　[c:02]",
-  "en": ""
+  "en": "[c:05]Monsters Level Up[c:02]",
+  "text": "[c:05]Monsters Level Up[c:02][n][n]If a monster defeats an ally or another monster, believe it or not,[n][c:05]the monster's level goes up,[n]and it evolves into a stronger one. That is sure to make things harder, so take great care when you fight."
  },
  {
   "id": "campdata:00426",
@@ -2137,42 +2184,43 @@
  {
   "id": "campdata:00427",
   "jp": "魔物が、主人公の仲間やほかの魔物",
-  "en": ""
+  "en": "If a monster defeats an ally or"
  },
  {
   "id": "campdata:00428",
   "jp": "を倒した場合、なんと[c:05]魔物のレベル",
-  "en": ""
+  "en": "another monster, believe it or not,"
  },
  {
   "id": "campdata:00429",
   "jp": "が上がってしまい、より強い魔物に",
-  "en": ""
+  "en": "[c:05]the monster's level goes up,"
  },
  {
   "id": "campdata:00430",
   "jp": "進化してしまいます。そうなったら",
-  "en": ""
+  "en": "and it evolves into a stronger one."
  },
  {
   "id": "campdata:00431",
   "jp": "ますます苦戦することは必至です。",
-  "en": ""
+  "en": "That is sure to make things harder, so"
  },
  {
   "id": "campdata:00432",
   "jp": "十分に気をつけて戦いましょう。　",
-  "en": ""
+  "en": "take great care when you fight."
  },
  {
   "id": "campdata:00433",
   "jp": "モンスターハウスについて",
-  "en": ""
+  "en": "About Monster Houses"
  },
  {
   "id": "campdata:00434",
   "jp": "[c:05]■モンスターハウスについて　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Monster Houses[c:02]",
+  "text": "[c:05]Monster Houses[c:02][n][n]Dungeons have [c:05]Monster Houses[c:02], the dens where monsters live. They are full of monsters and have many traps, but plenty of items are lying around in them too. Think hard about whether to run or fight."
  },
  {
   "id": "campdata:00435",
@@ -2182,42 +2230,43 @@
  {
   "id": "campdata:00436",
   "jp": "ダンジョンの中には、魔物の棲み家",
-  "en": ""
+  "en": "Dungeons have [c:05]Monster Houses[c:02], the"
  },
  {
   "id": "campdata:00437",
   "jp": "である[c:05]「モンスターハウス」[c:02]が存在",
-  "en": ""
+  "en": "dens where monsters live. They are"
  },
  {
   "id": "campdata:00438",
   "jp": "します。モンスターハウスには魔物",
-  "en": ""
+  "en": "full of monsters and have many traps,"
  },
  {
   "id": "campdata:00439",
   "jp": "がたくさんいてワナも多いですが、",
-  "en": ""
+  "en": "but plenty of items are lying around in"
  },
  {
   "id": "campdata:00440",
   "jp": "アイテムもたくさん落ちています。",
-  "en": ""
+  "en": "them too. Think hard about whether to"
  },
  {
   "id": "campdata:00441",
   "jp": "逃げるか戦うかよく考えましょう。",
-  "en": ""
+  "en": "run or fight."
  },
  {
   "id": "campdata:00442",
   "jp": "魔物図鑑について",
-  "en": ""
+  "en": "The Monster Book"
  },
  {
   "id": "campdata:00443",
   "jp": "[c:05]■「魔物図鑑」について[c:02]",
-  "en": ""
+  "en": "[c:05]The Monster Book[c:02]",
+  "text": "[c:05]The Monster Book[c:02][n][n]The [c:05]Monster Book[c:02] automatically records max HP, special abilities and more once you defeat a monster.[n]To see the [c:05]Monster Book,[n]choose [c:03]\"View the Books\"[c:02] under \"Other\" in the command menu."
  },
  {
   "id": "campdata:00444",
@@ -2227,42 +2276,43 @@
  {
   "id": "campdata:00445",
   "jp": "一度でも倒した魔物は[c:05]「魔物図鑑」",
-  "en": ""
+  "en": "The [c:05]Monster Book[c:02] automatically"
  },
  {
   "id": "campdata:00446",
   "jp": "に最大ＨＰや特殊能力など、詳しい",
-  "en": ""
+  "en": "records max HP, special abilities and"
  },
  {
   "id": "campdata:00447",
   "jp": "情報が自動的に登録されます。　　",
-  "en": ""
+  "en": "more once you defeat a monster."
  },
  {
   "id": "campdata:00448",
   "jp": "[c:05]「魔物図鑑」[c:02]はコマンドメニューの",
-  "en": ""
+  "en": "To see the [c:05]Monster Book,"
  },
  {
   "id": "campdata:00449",
   "jp": "「その他」内の[c:03]「図鑑を見る」[c:02]から",
-  "en": ""
+  "en": "choose [c:03]\"View the Books\"[c:02] under \"Other\""
  },
  {
   "id": "campdata:00450",
   "jp": "見ることができます。　　　　　　",
-  "en": ""
+  "en": "in the command menu."
  },
  {
   "id": "campdata:00451",
   "jp": "状態異常とは",
-  "en": ""
+  "en": "What Are Status Ailments?"
  },
  {
   "id": "campdata:00452",
   "jp": "[c:05]■状態異常とは　　　　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]What Are Status Ailments?[c:02]",
+  "text": "[c:05]What Are Status Ailments?[c:02][n][n]Monsters, traps and the like can give the hero and allies [c:05]status ailments[c:02].[n]They heal by themselves over time, but left alone they may prove fatal, so be careful."
  },
  {
   "id": "campdata:00453",
@@ -2272,42 +2322,43 @@
  {
   "id": "campdata:00454",
   "jp": "魔物やワナなどによって、主人公や",
-  "en": ""
+  "en": "Monsters, traps and the like can give"
  },
  {
   "id": "campdata:00455",
   "jp": "仲間が[c:05]「状態異常」[c:02]におちいること",
-  "en": ""
+  "en": "the hero and allies [c:05]status ailments[c:02]."
  },
  {
   "id": "campdata:00456",
   "jp": "があります。　　　　　　　　　　",
-  "en": ""
+  "en": "They heal by themselves over time, but"
  },
  {
   "id": "campdata:00457",
   "jp": "時間がたつと自然に回復しますが、",
-  "en": ""
+  "en": "left alone they may prove fatal, so be"
  },
  {
   "id": "campdata:00458",
   "jp": "放っておくと致命傷となる恐れも　",
-  "en": ""
+  "en": "careful."
  },
  {
   "id": "campdata:00459",
   "jp": "ありますので、注意しましょう。　",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00460",
   "jp": "鈍足と俊足",
-  "en": ""
+  "en": "Slowness and Swiftness"
  },
  {
   "id": "campdata:00461",
   "jp": "[c:05]■「鈍足」と「俊足」について　　[c:02]",
-  "en": ""
+  "en": "[c:05]Slowness and Swiftness[c:02]",
+  "text": "[c:05]Slowness and Swiftness[c:02][n][n][c:05]Slowness[c:02] halves your speed, so you can act only once every 2 turns.[n][n][c:05]Swiftness[c:02] is the opposite: it doubles your speed, so you can act twice in 1 turn."
  },
  {
   "id": "campdata:00462",
@@ -2317,12 +2368,12 @@
  {
   "id": "campdata:00463",
   "jp": "[c:05]「鈍足」[c:02]になると、行動スピードが",
-  "en": ""
+  "en": "[c:05]Slowness[c:02] halves your speed, so you"
  },
  {
   "id": "campdata:00464",
   "jp": "半分になって、２ターンに１回しか",
-  "en": ""
+  "en": "can act only once every 2 turns."
  },
  {
   "id": "campdata:00465",
@@ -2332,27 +2383,28 @@
  {
   "id": "campdata:00466",
   "jp": "[c:05]「俊足」[c:02]は逆に行動スピードが倍に",
-  "en": ""
+  "en": "[c:05]Swiftness[c:02] is the opposite: it doubles"
  },
  {
   "id": "campdata:00467",
   "jp": "なって、１ターンに２回行動できる",
-  "en": ""
+  "en": "your speed, so you can act twice in 1"
  },
  {
   "id": "campdata:00468",
   "jp": "ようになります。　　　　　　　　",
-  "en": ""
+  "en": "turn."
  },
  {
   "id": "campdata:00469",
   "jp": "混乱と乱心",
-  "en": ""
+  "en": "Confusion and Frenzy"
  },
  {
   "id": "campdata:00470",
   "jp": "[c:05]■「混乱」と「乱心」について　　[c:02]",
-  "en": ""
+  "en": "[c:05]Confusion and Frenzy[c:02]",
+  "text": "[c:05]Confusion and Frenzy[c:02][n][n][c:05]Confusion[c:02] keeps you from walking straight, and you attack in random directions too.[n][c:05]Frenzy[c:02] is even worse: you lose control, wander around as you please and even attack your allies."
  },
  {
   "id": "campdata:00471",
@@ -2362,42 +2414,43 @@
  {
   "id": "campdata:00472",
   "jp": "[c:05]「混乱」[c:02]になると、まっすぐ移動が",
-  "en": ""
+  "en": "[c:05]Confusion[c:02] keeps you from walking"
  },
  {
   "id": "campdata:00473",
   "jp": "できなくなり、攻撃方向もでたらめ",
-  "en": ""
+  "en": "straight, and you attack in random"
  },
  {
   "id": "campdata:00474",
   "jp": "になってしまいます。　　　　　　",
-  "en": ""
+  "en": "directions too."
  },
  {
   "id": "campdata:00475",
   "jp": "[c:05]「乱心」[c:02]はさらにひどく、操作不能",
-  "en": ""
+  "en": "[c:05]Frenzy[c:02] is even worse: you lose"
  },
  {
   "id": "campdata:00476",
   "jp": "となって、好き勝手に歩き回ったり",
-  "en": ""
+  "en": "control, wander around as you please"
  },
  {
   "id": "campdata:00477",
   "jp": "仲間を攻撃してしまったりします。",
-  "en": ""
+  "en": "and even attack your allies."
  },
  {
   "id": "campdata:00478",
   "jp": "睡眠と爆睡",
-  "en": ""
+  "en": "Sleep and Deep Sleep"
  },
  {
   "id": "campdata:00479",
   "jp": "[c:05]■「睡眠」と「爆睡」について　　[c:02]",
-  "en": ""
+  "en": "[c:05]Sleep and Deep Sleep[c:02]",
+  "text": "[c:05]Sleep and Deep Sleep[c:02][n][n][c:05]Sleep[c:02] makes you nod off, and you can't do anything for a few turns. You sleep so soundly that even damage won't wake you.[n][c:05]Deep Sleep[c:02] is sounder still, but you wake up refreshed and with Swiftness."
  },
  {
   "id": "campdata:00480",
@@ -2407,42 +2460,43 @@
  {
   "id": "campdata:00481",
   "jp": "[c:05]「睡眠」[c:02]になると、眠ってしまって",
-  "en": ""
+  "en": "[c:05]Sleep[c:02] makes you nod off, and you"
  },
  {
   "id": "campdata:00482",
   "jp": "数ターンの間、なにも行動できなく",
-  "en": ""
+  "en": "can't do anything for a few turns. You"
  },
  {
   "id": "campdata:00483",
   "jp": "なってしまいます。深い眠りのため",
-  "en": ""
+  "en": "sleep so soundly that even damage"
  },
  {
   "id": "campdata:00484",
   "jp": "ダメージを受けても目覚めません。",
-  "en": ""
+  "en": "won't wake you."
  },
  {
   "id": "campdata:00485",
   "jp": "[c:05]「爆睡」[c:02]はさらに深い眠りに落ち、",
-  "en": ""
+  "en": "[c:05]Deep Sleep[c:02] is sounder still, but you"
  },
  {
   "id": "campdata:00486",
   "jp": "スッキリ目覚めた後は俊足状態に。",
-  "en": ""
+  "en": "wake up refreshed and with Swiftness."
  },
  {
   "id": "campdata:00487",
   "jp": "封印と空振",
-  "en": ""
+  "en": "Sealing and Whiff"
  },
  {
   "id": "campdata:00488",
   "jp": "[c:05]■「封印」と「空振」について　　[c:02]",
-  "en": ""
+  "en": "[c:05]Sealing and Whiff[c:02]",
+  "text": "[c:05]Sealing and Whiff[c:02][n][n][c:05]Sealing[c:02] shuts your mouth, so you can't do anything that uses it (eat, drink, read, use a Special Attack and so on).[n][c:05]Whiff[c:02] makes all your normal attacks with the A Button swing at the air and miss the monster."
  },
  {
   "id": "campdata:00489",
@@ -2452,42 +2506,43 @@
  {
   "id": "campdata:00490",
   "jp": "[c:05]「封印」[c:02]になると、口封じをされて",
-  "en": ""
+  "en": "[c:05]Sealing[c:02] shuts your mouth, so you can't"
  },
  {
   "id": "campdata:00491",
   "jp": "口を使う行動（食べる、飲む、読む",
-  "en": ""
+  "en": "do anything that uses it (eat, drink,"
  },
  {
   "id": "campdata:00492",
   "jp": "必殺攻撃等）ができなくなります。",
-  "en": ""
+  "en": "read, use a Special Attack and so on)."
  },
  {
   "id": "campdata:00493",
   "jp": "[c:05]「空振」[c:02]になると、Ａボタンで行う",
-  "en": ""
+  "en": "[c:05]Whiff[c:02] makes all your normal attacks"
  },
  {
   "id": "campdata:00494",
   "jp": "通常攻撃がすべてからぶりとなり、",
-  "en": ""
+  "en": "with the A Button swing at the air and"
  },
  {
   "id": "campdata:00495",
   "jp": "魔物に当たらなくなります。　　　",
-  "en": ""
+  "en": "miss the monster."
  },
  {
   "id": "campdata:00496",
   "jp": "氷結",
-  "en": ""
+  "en": "Freeze"
  },
  {
   "id": "campdata:00497",
   "jp": "[c:05]■「氷結」について　　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Freeze[c:02]",
+  "text": "[c:05]Freeze[c:02][n][n][c:05]Freeze[c:02] keeps you from acting at all for a few turns. Any damage you take while frozen is always a[n][c:03]crushing blow[c:02] and thaws you out. They say being frozen also reflects demonic power..."
  },
  {
   "id": "campdata:00498",
@@ -2497,42 +2552,43 @@
  {
   "id": "campdata:00499",
   "jp": "[c:05]「氷結」[c:02]になると、数ターンの間、",
-  "en": ""
+  "en": "[c:05]Freeze[c:02] keeps you from acting at all"
  },
  {
   "id": "campdata:00500",
   "jp": "一切の行動ができなくなります。",
-  "en": ""
+  "en": "for a few turns. Any damage you take"
  },
  {
   "id": "campdata:00501",
   "jp": "氷結状態でダメージを受けた場合、",
-  "en": ""
+  "en": "while frozen is always a"
  },
  {
   "id": "campdata:00502",
   "jp": "かならず[c:03]「痛恨の一撃」[c:02]になって、",
-  "en": ""
+  "en": "[c:03]crushing blow[c:02] and thaws you out. They"
  },
  {
   "id": "campdata:00503",
   "jp": "氷結がとけます。また氷結中は、",
-  "en": ""
+  "en": "say being frozen also reflects"
  },
  {
   "id": "campdata:00504",
   "jp": "妖力を反射する効果もあるとか……",
-  "en": ""
+  "en": "demonic power..."
  },
  {
   "id": "campdata:00505",
   "jp": "踊り",
-  "en": ""
+  "en": "Dance"
  },
  {
   "id": "campdata:00506",
   "jp": "[c:05]■「踊り」について[c:02]",
-  "en": ""
+  "en": "[c:05]Dance[c:02]",
+  "text": "[c:05]Dance[c:02][n][n][c:05]Dance[c:02] makes your body start dancing on its own, and for a few turns you can do nothing but move. You can't attack, of course, and you can't use an item to escape either, so be careful."
  },
  {
   "id": "campdata:00507",
@@ -2542,42 +2598,43 @@
  {
   "id": "campdata:00508",
   "jp": "[c:05]「踊り」[c:02]になると、体が勝手に踊り",
-  "en": ""
+  "en": "[c:05]Dance[c:02] makes your body start dancing"
  },
  {
   "id": "campdata:00509",
   "jp": "はじめて、数ターンの間、移動しか",
-  "en": ""
+  "en": "on its own, and for a few turns you"
  },
  {
   "id": "campdata:00510",
   "jp": "できなくなってしまいます。　　　",
-  "en": ""
+  "en": "can do nothing but move. You can't"
  },
  {
   "id": "campdata:00511",
   "jp": "攻撃はもちろん、アイテムを使って",
-  "en": ""
+  "en": "attack, of course, and you can't use"
  },
  {
   "id": "campdata:00512",
   "jp": "逃げることも出来なくなりますので",
-  "en": ""
+  "en": "an item to escape either, so be"
  },
  {
   "id": "campdata:00513",
   "jp": "気をつけましょう。　　　　　　　",
-  "en": ""
+  "en": "careful."
  },
  {
   "id": "campdata:00514",
   "jp": "毒",
-  "en": ""
+  "en": "Poison"
  },
  {
   "id": "campdata:00515",
   "jp": "[c:05]■「毒」について[c:02]",
-  "en": ""
+  "en": "[c:05]Poison[c:02]",
+  "text": "[c:05]Poison[c:02][n][n][c:05]Poison[c:02] eats away at your body's power to heal, and [c:03]your HP stops recovering[c:02] each turn as it naturally would.[n]If you are poisoned again in this state, it gets worse, and[n][c:03]you lose HP every turn[c:02]."
  },
  {
   "id": "campdata:00516",
@@ -2587,42 +2644,43 @@
  {
   "id": "campdata:00517",
   "jp": "[c:05]「毒」[c:02]になると、体の自然治癒能力",
-  "en": ""
+  "en": "[c:05]Poison[c:02] eats away at your body's power"
  },
  {
   "id": "campdata:00518",
   "jp": "が蝕まれ、毎ターン自然に行われて",
-  "en": ""
+  "en": "to heal, and [c:03]your HP stops recovering[c:02]"
  },
  {
   "id": "campdata:00519",
   "jp": "いた[c:03]ＨＰ回復が停止[c:02]します。　　　",
-  "en": ""
+  "en": "each turn as it naturally would."
  },
  {
   "id": "campdata:00520",
   "jp": "この状態でさらに毒を受けると悪化",
-  "en": ""
+  "en": "If you are poisoned again in this state,"
  },
  {
   "id": "campdata:00521",
   "jp": "し、[c:03]毎ターンＨＰが減少[c:02]するように",
-  "en": ""
+  "en": "it gets worse, and"
  },
  {
   "id": "campdata:00522",
   "jp": "なってしまいます。　　　　　　　",
-  "en": ""
+  "en": "[c:03]you lose HP every turn[c:02]."
  },
  {
   "id": "campdata:00523",
   "jp": "浮遊",
-  "en": ""
+  "en": "Floating"
  },
  {
   "id": "campdata:00524",
   "jp": "[c:05]■「浮遊」について[c:02]",
-  "en": ""
+  "en": "[c:05]Floating[c:02]",
+  "text": "[c:05]Floating[c:02][n][n][c:05]Floating[c:02] makes your body drift up into the air. You can [c:03]move over water[n]and [c:03]won't step on traps[c:02] either.[n]But you also can't pick up items or take the stairs, so be careful."
  },
  {
   "id": "campdata:00525",
@@ -2632,42 +2690,43 @@
  {
   "id": "campdata:00526",
   "jp": "[c:05]「浮遊」[c:02]になると、体がふわふわと",
-  "en": ""
+  "en": "[c:05]Floating[c:02] makes your body drift up into"
  },
  {
   "id": "campdata:00527",
   "jp": "浮き上がってしまい、[c:03]水の上を移動",
-  "en": ""
+  "en": "the air. You can [c:03]move over water"
  },
  {
   "id": "campdata:00528",
   "jp": "できて、[c:03]ワナも踏まなく[c:02]なります。",
-  "en": ""
+  "en": "and [c:03]won't step on traps[c:02] either."
  },
  {
   "id": "campdata:00529",
   "jp": "ただしアイテムを拾ったり、階段で",
-  "en": ""
+  "en": "But you also can't pick up items or"
  },
  {
   "id": "campdata:00530",
   "jp": "の移動もできなくなくなってしまい",
-  "en": ""
+  "en": "take the stairs, so be careful."
  },
  {
   "id": "campdata:00531",
   "jp": "ますので、気をつけましょう。　　",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00532",
   "jp": "アイテムウィンドウのソート",
-  "en": ""
+  "en": "Sorting the Item Window"
  },
  {
   "id": "campdata:00533",
   "jp": "[c:05]■Ｘボタンで、アイテムを整理！　[c:02]",
-  "en": ""
+  "en": "[c:05]Tidy Your Items with the X Button![c:02]",
+  "text": "[c:05]Tidy Your Items with the X Button![c:02][n][n]In the item window, press the [c:05]X Button[c:02] or [c:05]Y Button[c:02] to [c:03]automatically sort[c:02] your items by kind.[n][n]Separate bullets are also [c:03]automatically grouped[c:02] into one item."
  },
  {
   "id": "campdata:00534",
@@ -2677,17 +2736,17 @@
  {
   "id": "campdata:00535",
   "jp": "アイテムウィンドウで、[c:05]Ｘボタン[c:02]か",
-  "en": ""
+  "en": "In the item window, press the [c:05]X Button[c:02]"
  },
  {
   "id": "campdata:00536",
   "jp": "[c:05]Ｙボタン[c:02]を押すと、アイテムを種類",
-  "en": ""
+  "en": "or [c:05]Y Button[c:02] to [c:03]automatically sort[c:02] your"
  },
  {
   "id": "campdata:00537",
   "jp": "ごとに[c:03]自動で並べ替えて[c:02]くれます。",
-  "en": ""
+  "en": "items by kind."
  },
  {
   "id": "campdata:00538",
@@ -2697,22 +2756,23 @@
  {
   "id": "campdata:00539",
   "jp": "また複数の弾丸は１つのアイテムに",
-  "en": ""
+  "en": "Separate bullets are also"
  },
  {
   "id": "campdata:00540",
   "jp": "[c:03]自動でまとめ[c:02]られます。　　　　　",
-  "en": ""
+  "en": "[c:03]automatically grouped[c:02] into one item."
  },
  {
   "id": "campdata:00541",
   "jp": "アイテムの説明表示モード",
-  "en": ""
+  "en": "Item Description Mode"
  },
  {
   "id": "campdata:00542",
   "jp": "[c:05]■ＳＴＡＲＴボタンで説明表示！　[c:02]",
-  "en": ""
+  "en": "[c:05]Show Descriptions with START![c:02]",
+  "text": "[c:05]Show Descriptions with START![c:02][n][n]In the item window, press the [c:05]START [c:05]Button[c:02] to turn ON or OFF a mode that [c:03]shows a description[c:02] of the item at the cursor on the upper screen. For bags only, it [c:03]shows what is inside[c:02] instead."
  },
  {
   "id": "campdata:00543",
@@ -2722,42 +2782,43 @@
  {
   "id": "campdata:00544",
   "jp": "アイテムウィンドウで、[c:05]ＳＴＡＲＴ",
-  "en": ""
+  "en": "In the item window, press the [c:05]START"
  },
  {
   "id": "campdata:00545",
   "jp": "[c:05]ボタン[c:02]を押すと、カーソルの位置の",
-  "en": ""
+  "en": "[c:05]Button[c:02] to turn ON or OFF a mode that"
  },
  {
   "id": "campdata:00546",
   "jp": "アイテムの[c:03]説明を上画面に表示[c:02]する",
-  "en": ""
+  "en": "[c:03]shows a description[c:02] of the item at the"
  },
  {
   "id": "campdata:00547",
   "jp": "モードのＯＮ／ＯＦＦができます。",
-  "en": ""
+  "en": "cursor on the upper screen. For bags"
  },
  {
   "id": "campdata:00548",
   "jp": "袋に関してのみ、袋の説明ではなく",
-  "en": ""
+  "en": "only, it [c:03]shows what is inside[c:02] instead."
  },
  {
   "id": "campdata:00549",
   "jp": "[c:03]袋の中身が上画面に表示[c:02]されます。",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00550",
   "jp": "アイテムの複数選択",
-  "en": ""
+  "en": "Selecting Several Items"
  },
  {
   "id": "campdata:00551",
   "jp": "[c:05]■Ｒボタンで複数アイテムを選択！[c:02]",
-  "en": ""
+  "en": "[c:05]Select Many Items with the R Button![c:02]",
+  "text": "[c:05]Select Many Items with the R Button![c:02][n][n]When you [c:03]choose items for a bag[c:02] or[n][c:03]buy and sell items at a shop,[n]do you ever wish you could pick several at once? Use the [c:05]R Button[c:02] to[n][c:03]select them all together[c:02]."
  },
  {
   "id": "campdata:00552",
@@ -2767,42 +2828,43 @@
  {
   "id": "campdata:00553",
   "jp": "[c:03]袋に入れるアイテムを選ぶ場合[c:02]や、",
-  "en": ""
+  "en": "When you [c:03]choose items for a bag[c:02] or"
  },
  {
   "id": "campdata:00554",
   "jp": "[c:03]お店でアイテムを売り買いする場合",
-  "en": ""
+  "en": "[c:03]buy and sell items at a shop,"
  },
  {
   "id": "campdata:00555",
   "jp": "など、複数のアイテムをいっぺんに",
-  "en": ""
+  "en": "do you ever wish you could pick"
  },
  {
   "id": "campdata:00556",
   "jp": "選べたら便利なのに……という時は",
-  "en": ""
+  "en": "several at once? Use the [c:05]R Button[c:02] to"
  },
  {
   "id": "campdata:00557",
   "jp": "[c:05]Ｒボタン[c:02]で[c:03]まとめて選択[c:02]することが",
-  "en": ""
+  "en": "[c:03]select them all together[c:02]."
  },
  {
   "id": "campdata:00558",
   "jp": "できます。　　　　　　　　　　　",
-  "en": ""
+  "en": " "
  },
  {
   "id": "campdata:00559",
   "jp": "みわたすモードについて",
-  "en": ""
+  "en": "About Look Around Mode"
  },
  {
   "id": "campdata:00560",
   "jp": "[c:05]■ダンジョンの中をみわたそう！　[c:02]",
-  "en": ""
+  "en": "[c:05]Look Around the Dungeon![c:02]",
+  "text": "[c:05]Look Around the Dungeon![c:02][n][n]In a dungeon, press the [c:05]START Button[c:02] to enter [c:03]\"Look Around\"[c:02] mode.[n][n]In this mode, move the cursor freely to [c:03]check information[c:02] on the items, monsters and traps in your view."
  },
  {
   "id": "campdata:00561",
@@ -2812,12 +2874,12 @@
  {
   "id": "campdata:00562",
   "jp": "ダンジョン内で[c:05]ＳＴＡＲＴボタン[c:02]を",
-  "en": ""
+  "en": "In a dungeon, press the [c:05]START Button[c:02]"
  },
  {
   "id": "campdata:00563",
   "jp": "押すと、[c:03]「みわたす」[c:02]モードに入る",
-  "en": ""
+  "en": "to enter [c:03]\"Look Around\"[c:02] mode."
  },
  {
   "id": "campdata:00564",
@@ -2827,27 +2889,28 @@
  {
   "id": "campdata:00565",
   "jp": "「みわたす」モードではカーソルを",
-  "en": ""
+  "en": "In this mode, move the cursor freely to"
  },
  {
   "id": "campdata:00566",
   "jp": "自由に動かし、視界内のアイテムや",
-  "en": ""
+  "en": "[c:03]check information[c:02] on the items,"
  },
  {
   "id": "campdata:00567",
   "jp": "魔物、ワナの[c:03]情報を確認[c:02]できます。",
-  "en": ""
+  "en": "monsters and traps in your view."
  },
  {
   "id": "campdata:00568",
   "jp": "タッチやボイスで仲間を呼べる",
-  "en": ""
+  "en": "Call Allies by Touch or Voice"
  },
  {
   "id": "campdata:00569",
   "jp": "[c:05]■離れた場所の仲間を呼ぼう！　　[c:02]",
-  "en": ""
+  "en": "[c:05]Call Allies from a Distance![c:02]",
+  "text": "[c:05]Call Allies from a Distance![c:02][n][n]In a dungeon, talk to an ally next to you with the [c:05]A Button[c:02] to[n][c:03]direct their Skills[c:02] and more in the ally menu. For allies a little way off, calling by [c:05]Touch Screen[c:02] or [c:05]microphone[c:02] opens the menu too."
  },
  {
   "id": "campdata:00570",
@@ -2857,42 +2920,43 @@
  {
   "id": "campdata:00571",
   "jp": "ダンジョン内で隣接している仲間に",
-  "en": ""
+  "en": "In a dungeon, talk to an ally next to"
  },
  {
   "id": "campdata:00572",
   "jp": "[c:05]Ａボタン[c:02]で話しかけて仲間メニュー",
-  "en": ""
+  "en": "you with the [c:05]A Button[c:02] to"
  },
  {
   "id": "campdata:00573",
   "jp": "から[c:03]スキルの指示[c:02]などができますが",
-  "en": ""
+  "en": "[c:03]direct their Skills[c:02] and more in the ally"
  },
  {
   "id": "campdata:00574",
   "jp": "少しはなれた場所にいる仲間でも、",
-  "en": ""
+  "en": "menu. For allies a little way off, calling"
  },
  {
   "id": "campdata:00575",
   "jp": "[c:05]タッチスクリーン[c:02]や[c:05]マイク[c:02]で呼ぶと",
-  "en": ""
+  "en": "by [c:05]Touch Screen[c:02] or [c:05]microphone[c:02] opens"
  },
  {
   "id": "campdata:00576",
   "jp": "仲間メニューが表示されます。　　",
-  "en": ""
+  "en": "the menu too."
  },
  {
   "id": "campdata:00577",
   "jp": "マイクでの呼びかけ方",
-  "en": ""
+  "en": "How to Call by Microphone"
  },
  {
   "id": "campdata:00578",
   "jp": "[c:05]■マイクで仲間に呼びかけよう！　[c:02]",
-  "en": ""
+  "en": "[c:05]Call Your Allies by Microphone![c:02]",
+  "text": "[c:05]Call Your Allies by Microphone![c:02][n][n]If you have allies in your party,[n][c:05]hold L and press the R Button[c:02] for[n][c:03]microphone input[c:02].[n]Call out \"Sakura-kun!\" or \"Iris!\" as if you were the captain, and give them their orders."
  },
  {
   "id": "campdata:00579",
@@ -2902,42 +2966,43 @@
  {
   "id": "campdata:00580",
   "jp": "パーティーに仲間がいる場合は、　",
-  "en": ""
+  "en": "If you have allies in your party,"
  },
  {
   "id": "campdata:00581",
   "jp": "[c:05]Ｌボタンを押しながらＲボタン[c:02]で、",
-  "en": ""
+  "en": "[c:05]hold L and press the R Button[c:02] for"
  },
  {
   "id": "campdata:00582",
   "jp": "[c:03]マイク入力状態[c:02]になります。　　　",
-  "en": ""
+  "en": "[c:03]microphone input[c:02]."
  },
  {
   "id": "campdata:00583",
   "jp": "「さくらくん！」「アイリス！」等",
-  "en": ""
+  "en": "Call out \"Sakura-kun!\" or \"Iris!\" as if"
  },
  {
   "id": "campdata:00584",
   "jp": "隊長になったつもりで呼びかけて、",
-  "en": ""
+  "en": "you were the captain, and give them"
  },
  {
   "id": "campdata:00585",
   "jp": "命令を出しましょう。　　　　　　",
-  "en": ""
+  "en": "their orders."
  },
  {
   "id": "campdata:00586",
   "jp": "セーブをするには",
-  "en": ""
+  "en": "How to Save"
  },
  {
   "id": "campdata:00587",
   "jp": "[c:05]■セーブをするには[c:02]",
-  "en": ""
+  "en": "[c:05]How to Save[c:02]",
+  "text": "[c:05]How to Save[c:02][n][n][c:03]In the Command Room[c:02], you can \"Save\" from the [c:05]X Button[c:02] menu.[n][n][c:03]In a dungeon[c:02], step on the stairs and choose [c:05]\"Save and Quit\"[c:02] in the menu to save."
  },
  {
   "id": "campdata:00588",
@@ -2947,12 +3012,12 @@
  {
   "id": "campdata:00589",
   "jp": "[c:03]作戦指令室にいる時[c:02]は、[c:05]Ｘボタン[c:02]の",
-  "en": ""
+  "en": "[c:03]In the Command Room[c:02], you can \"Save\""
  },
  {
   "id": "campdata:00590",
   "jp": "メニューから「セーブ」できます。",
-  "en": ""
+  "en": "from the [c:05]X Button[c:02] menu."
  },
  {
   "id": "campdata:00591",
@@ -2962,27 +3027,28 @@
  {
   "id": "campdata:00592",
   "jp": "[c:03]ダンジョン内[c:02]では、階段に乗った時",
-  "en": ""
+  "en": "[c:03]In a dungeon[c:02], step on the stairs and"
  },
  {
   "id": "campdata:00593",
   "jp": "のメニューで[c:05]「セーブして中断」[c:02]を",
-  "en": ""
+  "en": "choose [c:05]\"Save and Quit\"[c:02] in the menu to"
  },
  {
   "id": "campdata:00594",
   "jp": "選ぶことで、セーブができます。　",
-  "en": ""
+  "en": "save."
  },
  {
   "id": "campdata:00595",
   "jp": "セーブせずに電源を切ると",
-  "en": ""
+  "en": "Turning Off Without Saving"
  },
  {
   "id": "campdata:00596",
   "jp": "[c:05]■セーブせずに電源を切ると？　　[c:02]",
-  "en": ""
+  "en": "[c:05]What If You Turn Off Without Saving?[c:02]",
+  "text": "[c:05]What If You Turn Off Without Saving?[c:02][n][n]In a dungeon, [c:05]always[c:02] end the game with \"Save and Quit\" in the stairs menu.[n][c:05]If you turn it off in a dungeon,[n]you are treated as [c:03]having fallen[c:02] there and sent back above ground or elsewhere."
  },
  {
   "id": "campdata:00597",
@@ -2992,42 +3058,43 @@
  {
   "id": "campdata:00598",
   "jp": "ダンジョン内では、[c:05]かならず[c:02]階段の",
-  "en": ""
+  "en": "In a dungeon, [c:05]always[c:02] end the game with"
  },
  {
   "id": "campdata:00599",
   "jp": "メニューから「セーブして中断」で",
-  "en": ""
+  "en": "\"Save and Quit\" in the stairs menu."
  },
  {
   "id": "campdata:00600",
   "jp": "ゲームを終了してください。　　　",
-  "en": ""
+  "en": "[c:05]If you turn it off in a dungeon,"
  },
  {
   "id": "campdata:00601",
   "jp": "[c:05]ダンジョン内で電源を切った場合、",
-  "en": ""
+  "en": "you are treated as [c:03]having fallen[c:02] there"
  },
  {
   "id": "campdata:00602",
   "jp": "ダンジョンで[c:03]倒れたことになって[c:02]、",
-  "en": ""
+  "en": "and sent back above ground or"
  },
  {
   "id": "campdata:00603",
   "jp": "地上などにもどされてしまいます。",
-  "en": ""
+  "en": "elsewhere."
  },
  {
   "id": "campdata:00604",
   "jp": "セーブデータの消去",
-  "en": ""
+  "en": "Erasing Save Data"
  },
  {
   "id": "campdata:00605",
   "jp": "[c:05]■セーブデータの初期化について　[c:02]",
-  "en": ""
+  "en": "[c:05]Resetting the Save Data[c:02]",
+  "text": "[c:05]Resetting the Save Data[c:02][n][n]To start over with a \"New Game\", choose \"Options\" on the title menu, then [c:05]\"Reset Save Data\"[c:02] at the bottom. Once you confirm, the save data is reset and you can play the game from the beginning."
  },
  {
   "id": "campdata:00606",
@@ -3037,42 +3104,43 @@
  {
   "id": "campdata:00607",
   "jp": "ゲームを「はじめから」やりなおし",
-  "en": ""
+  "en": "To start over with a \"New Game\","
  },
  {
   "id": "campdata:00608",
   "jp": "たい場合は、タイトルメニューから",
-  "en": ""
+  "en": "choose \"Options\" on the title menu,"
  },
  {
   "id": "campdata:00609",
   "jp": "「オプション」を選び、下段にある",
-  "en": ""
+  "en": "then [c:05]\"Reset Save Data\"[c:02] at the bottom."
  },
  {
   "id": "campdata:00610",
   "jp": "[c:05]「セーブデータの初期化」[c:02]を選ぶと",
-  "en": ""
+  "en": "Once you confirm, the save data is"
  },
  {
   "id": "campdata:00611",
   "jp": "確認後、セーブデータを初期化して",
-  "en": ""
+  "en": "reset and you can play the game from"
  },
  {
   "id": "campdata:00612",
   "jp": "ゲームをはじめから遊べます。　　",
-  "en": ""
+  "en": "the beginning."
  },
  {
   "id": "campdata:00613",
   "jp": "ダンジョン内はターン制",
-  "en": ""
+  "en": "Dungeons Are Turn-Based"
  },
  {
   "id": "campdata:00614",
   "jp": "[c:05]■ダンジョン内は「ターン制」！　[c:02]",
-  "en": ""
+  "en": "[c:05]Dungeons Are Turn-Based![c:02]",
+  "text": "[c:05]Dungeons Are Turn-Based![c:02][n][n]In a dungeon, the game doesn't advance until the hero does something. When the hero [c:05]acts once[c:02], everyone else [c:03]acts once[c:02] too. This is called[n][c:05]1 turn[c:02]. Moving, attacking and using an item are all actions."
  },
  {
   "id": "campdata:00615",
@@ -3082,42 +3150,43 @@
  {
   "id": "campdata:00616",
   "jp": "ダンジョン内では、主人公がなにか",
-  "en": ""
+  "en": "In a dungeon, the game doesn't"
  },
  {
   "id": "campdata:00617",
   "jp": "行動するまでゲームは進みません。",
-  "en": ""
+  "en": "advance until the hero does something."
  },
  {
   "id": "campdata:00618",
   "jp": "主人公が[c:05]１回行動[c:02]すると、他の者も",
-  "en": ""
+  "en": "When the hero [c:05]acts once[c:02], everyone"
  },
  {
   "id": "campdata:00619",
   "jp": "[c:03]１回行動[c:02]します。これを[c:05]１ターン[c:02]と",
-  "en": ""
+  "en": "else [c:03]acts once[c:02] too. This is called"
  },
  {
   "id": "campdata:00620",
   "jp": "呼びます。行動とは、移動や攻撃、",
-  "en": ""
+  "en": "[c:05]1 turn[c:02]. Moving, attacking and using an"
  },
  {
   "id": "campdata:00621",
   "jp": "アイテムを使うなどです。　　　　",
-  "en": ""
+  "en": "item are all actions."
  },
  {
   "id": "campdata:00622",
   "jp": "満腹度に注意",
-  "en": ""
+  "en": "Watch Your Fullness"
  },
  {
   "id": "campdata:00623",
   "jp": "[c:05]■「満腹度」に注意！　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Watch Your Fullness![c:02]",
+  "text": "[c:05]Watch Your Fullness![c:02][n][n]One of the hero's stats is [c:05]Fullness.[n]It [c:03]drops little by little as you act[c:02] in a dungeon, and when it reaches zero,[n][c:03]your HP starts to drop slowly.[n][c:05]\"Eat\"[c:02] a [c:05]bento[c:02] to restore your Fullness."
  },
  {
   "id": "campdata:00624",
@@ -3127,42 +3196,43 @@
  {
   "id": "campdata:00625",
   "jp": "主人公のステータスの１つに[c:05]満腹度",
-  "en": ""
+  "en": "One of the hero's stats is [c:05]Fullness."
  },
  {
   "id": "campdata:00626",
   "jp": "というものがあります。ダンジョン",
-  "en": ""
+  "en": "It [c:03]drops little by little as you act[c:02] in a"
  },
  {
   "id": "campdata:00627",
   "jp": "で[c:03]行動していると次第に減って[c:02]ゆき",
-  "en": ""
+  "en": "dungeon, and when it reaches zero,"
  },
  {
   "id": "campdata:00628",
   "jp": "ゼロになると、[c:03]徐々にＨＰが減って",
-  "en": ""
+  "en": "[c:03]your HP starts to drop slowly."
  },
  {
   "id": "campdata:00629",
   "jp": "しまいます。満腹度は[c:05]「お弁当」[c:02]を",
-  "en": ""
+  "en": "[c:05]\"Eat\"[c:02] a [c:05]bento[c:02] to restore your"
  },
  {
   "id": "campdata:00630",
   "jp": "[c:05]「食べる」[c:02]ことで、回復できます。",
-  "en": ""
+  "en": "Fullness."
  },
  {
   "id": "campdata:00631",
   "jp": "嵐に注意",
-  "en": ""
+  "en": "Beware of Storms"
  },
  {
   "id": "campdata:00632",
   "jp": "[c:05]■「嵐」に注意！　　　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Beware of Storms![c:02]",
+  "text": "[c:05]Beware of Storms![c:02][n][n]If you [c:05]stay on one floor[c:02] of a dungeon too long, a [c:05]storm[c:02] blows. The third storm blows you out of the dungeon, and you are [c:03]treated as fallen[c:02]. When a storm blows, give up exploring that floor and head for the stairs."
  },
  {
   "id": "campdata:00633",
@@ -3172,42 +3242,43 @@
  {
   "id": "campdata:00634",
   "jp": "ダンジョン内で[c:05]ずっと同じフロア[c:02]に",
-  "en": ""
+  "en": "If you [c:05]stay on one floor[c:02] of a dungeon"
  },
  {
   "id": "campdata:00635",
   "jp": "留まっていると[c:05]「嵐」[c:02]が吹きます。",
-  "en": ""
+  "en": "too long, a [c:05]storm[c:02] blows. The third"
  },
  {
   "id": "campdata:00636",
   "jp": "３回目の嵐でダンジョンの外に吹き",
-  "en": ""
+  "en": "storm blows you out of the dungeon,"
  },
  {
   "id": "campdata:00637",
   "jp": "飛ばされ、[c:03]倒れたことに[c:02]なります。",
-  "en": ""
+  "en": "and you are [c:03]treated as fallen[c:02]. When a"
  },
  {
   "id": "campdata:00638",
   "jp": "嵐が吹いたら、そのフロアの探索を",
-  "en": ""
+  "en": "storm blows, give up exploring that"
  },
  {
   "id": "campdata:00639",
   "jp": "あきらめ、階段を目指しましょう。",
-  "en": ""
+  "en": "floor and head for the stairs."
  },
  {
   "id": "campdata:00640",
   "jp": "ワナに注意",
-  "en": ""
+  "en": "Beware of Traps"
  },
  {
   "id": "campdata:00641",
   "jp": "[c:05]■「ワナ」に注意！　　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Beware of Traps![c:02]",
+  "text": "[c:05]Beware of Traps![c:02][n][n]Dungeons are rigged with all sorts of [c:05]traps[c:02]. Step on one and it causes a status ailment or some other effect. If [c:05]LIPS[c:02] choices appear when you do, you can avoid it by[n][c:03]picking the right answer[c:02] for that trap."
  },
  {
   "id": "campdata:00642",
@@ -3217,42 +3288,43 @@
  {
   "id": "campdata:00643",
   "jp": "ダンジョン内には様々な[c:05]「ワナ」[c:02]が",
-  "en": ""
+  "en": "Dungeons are rigged with all sorts of"
  },
  {
   "id": "campdata:00644",
   "jp": "仕掛けられており、踏むと状態異常",
-  "en": ""
+  "en": "[c:05]traps[c:02]. Step on one and it causes a"
  },
  {
   "id": "campdata:00645",
   "jp": "を引き起こす等の効果があります。",
-  "en": ""
+  "en": "status ailment or some other effect."
  },
  {
   "id": "campdata:00646",
   "jp": "踏んだ時に[c:05]「ＬＩＰＳ」[c:02]で選択肢が",
-  "en": ""
+  "en": "If [c:05]LIPS[c:02] choices appear when you do,"
  },
  {
   "id": "campdata:00647",
   "jp": "出現した時は、ワナごとに決まった",
-  "en": ""
+  "en": "you can avoid it by"
  },
  {
   "id": "campdata:00648",
   "jp": "[c:03]正解を選ぶ[c:02]ことで回避できます。　",
-  "en": ""
+  "en": "[c:03]picking the right answer[c:02] for that trap."
  },
  {
   "id": "campdata:00649",
   "jp": "水たまり（霊水）に注意",
-  "en": ""
+  "en": "Beware of Puddles (Spirit Water)"
  },
  {
   "id": "campdata:00650",
   "jp": "[c:05]■「霊水」に注意！　　　　　　　[c:02]",
-  "en": ""
+  "en": "[c:05]Beware of Spirit Water![c:02]",
+  "text": "[c:05]Beware of Spirit Water![c:02][n][n]Dungeons have [c:03]puddles[c:02] of [c:05]Spirit Water[c:02], which holds spirit power. Step in one for one of [c:05]many effects[c:02], after which it turns into plain water. Once you get used to them, you may be able to roughly tell them apart by [c:03]color[c:02]."
  },
  {
   "id": "campdata:00651",
@@ -3262,42 +3334,43 @@
  {
   "id": "campdata:00652",
   "jp": "ダンジョン内には[c:05]「霊水」[c:02]という　",
-  "en": ""
+  "en": "Dungeons have [c:03]puddles[c:02] of [c:05]Spirit Water[c:02],"
  },
  {
   "id": "campdata:00653",
   "jp": "霊力を秘めた[c:03]水たまり[c:02]があります。",
-  "en": ""
+  "en": "which holds spirit power. Step in one"
  },
  {
   "id": "campdata:00654",
   "jp": "踏むと[c:05]様々な効果[c:02]を発揮しますが、",
-  "en": ""
+  "en": "for one of [c:05]many effects[c:02], after which"
  },
  {
   "id": "campdata:00655",
   "jp": "ただの水になってしまいます。　　",
-  "en": ""
+  "en": "it turns into plain water. Once you get"
  },
  {
   "id": "campdata:00656",
   "jp": "慣れてくると[c:03]霊水の色[c:02]である程度の",
-  "en": ""
+  "en": "used to them, you may be able to"
  },
  {
   "id": "campdata:00657",
   "jp": "見分けができるかも知れません。　",
-  "en": ""
+  "en": "roughly tell them apart by [c:03]color[c:02]."
  },
  {
   "id": "campdata:00658",
   "jp": "ダンジョンのお店の売り買い方法",
-  "en": ""
+  "en": "Buy and Sell at Dungeon Shops"
  },
  {
   "id": "campdata:00659",
   "jp": "[c:05]■ダンジョンのお店で、お買い物！[c:02]",
-  "en": ""
+  "en": "[c:05]Go Shopping at a Dungeon Shop![c:02]",
+  "text": "[c:05]Go Shopping at a Dungeon Shop![c:02][n][n]Dungeons are dotted with [c:05]shops[c:02] minded by a [c:03]Kayama Robo[c:02]. [c:05]To buy[c:02] an item with a price tag, [c:05]pick it up[c:02] and talk to the shopkeeper.[n][c:03]To sell[c:02] an item, [c:03]put it on the floor[n]and talk to the shopkeeper."
  },
  {
   "id": "campdata:00660",
@@ -3307,42 +3380,43 @@
  {
   "id": "campdata:00661",
   "jp": "ダンジョン内には、[c:03]「加山ロボ」[c:02]が",
-  "en": ""
+  "en": "Dungeons are dotted with [c:05]shops[c:02] minded"
  },
  {
   "id": "campdata:00662",
   "jp": "店番の[c:05]「お店」[c:02]が点在しています。",
-  "en": ""
+  "en": "by a [c:03]Kayama Robo[c:02]. [c:05]To buy[c:02] an item with"
  },
  {
   "id": "campdata:00663",
   "jp": "値札つきのアイテムを[c:05]買いたい時[c:02]は",
-  "en": ""
+  "en": "a price tag, [c:05]pick it up[c:02] and talk to the"
  },
  {
   "id": "campdata:00664",
   "jp": "[c:05]拾って[c:02]店番に話しかけてください。",
-  "en": ""
+  "en": "shopkeeper."
  },
  {
   "id": "campdata:00665",
   "jp": "持ち物を[c:03]売りたい時[c:02]は、[c:03]床に置いて",
-  "en": ""
+  "en": "[c:03]To sell[c:02] an item, [c:03]put it on the floor"
  },
  {
   "id": "campdata:00666",
   "jp": "店番に話しかけましょう。　　　　",
-  "en": ""
+  "en": "and talk to the shopkeeper."
  },
  {
   "id": "campdata:00667",
   "jp": "倒れたら救助してもらおう",
-  "en": ""
+  "en": "If You Fall, Get Rescued"
  },
  {
   "id": "campdata:00668",
   "jp": "[c:05]■友達に「救助」してもらおう！　[c:02]",
-  "en": ""
+  "en": "[c:05]Let a Friend Rescue You![c:02]",
+  "text": "[c:05]Let a Friend Rescue You![c:02][n][n]When the hero falls, choose[n][c:05]\"Wait for Rescue\"[n]to be shown an [c:05]SOS Password[c:02].[n]Tell it to a friend who has the game. If they manage to rescue you, you can[n][c:03]go on from the floor where you fell[c:02]."
  },
  {
   "id": "campdata:00669",
@@ -3352,42 +3426,43 @@
  {
   "id": "campdata:00670",
   "jp": "主人公が倒れた時に[c:05]「救助を待つ」",
-  "en": ""
+  "en": "When the hero falls, choose"
  },
  {
   "id": "campdata:00671",
   "jp": "を選ぶと[c:05]「ＳＯＳパスワード」[c:02]が　",
-  "en": ""
+  "en": "[c:05]\"Wait for Rescue\""
  },
  {
   "id": "campdata:00672",
   "jp": "表示されます。　　　　　　　　　",
-  "en": ""
+  "en": "to be shown an [c:05]SOS Password[c:02]."
  },
  {
   "id": "campdata:00673",
   "jp": "ゲームを持っている友達に教えて、",
-  "en": ""
+  "en": "Tell it to a friend who has the game. If"
  },
  {
   "id": "campdata:00674",
   "jp": "友達があなたの救助に成功すれば、",
-  "en": ""
+  "en": "they manage to rescue you, you can"
  },
  {
   "id": "campdata:00675",
   "jp": "[c:03]倒れたフロアから再開[c:02]できます。　",
-  "en": ""
+  "en": "[c:03]go on from the floor where you fell[c:02]."
  },
  {
   "id": "campdata:00676",
   "jp": "薬や発明品は投げても使える",
-  "en": ""
+  "en": "Throw Medicine and Inventions Too"
  },
  {
   "id": "campdata:00677",
   "jp": "[c:05]■薬や発明品は投げても使える！　[c:02]",
-  "en": ""
+  "en": "[c:05]Throw Medicine and Inventions Too![c:02]",
+  "text": "[c:05]Throw Medicine and Inventions Too![c:02][n][n][c:05]Medicine[c:02] isn't just for drinking. Throw it and it [c:03]affects whoever it hits[c:02]. Poison and such is for throwing, not drinking.[n][c:05]Inventions[c:02] also work when they hit, so throw them when [c:03]no uses are left[c:02]."
  },
  {
   "id": "campdata:00678",
@@ -3397,42 +3472,43 @@
  {
   "id": "campdata:00679",
   "jp": "[c:05]「薬」[c:02]は飲むだけでなく、投げると",
-  "en": ""
+  "en": "[c:05]Medicine[c:02] isn't just for drinking. Throw"
  },
  {
   "id": "campdata:00680",
   "jp": "[c:03]当たった相手に[c:02]効果があります。　",
-  "en": ""
+  "en": "it and it [c:03]affects whoever it hits[c:02]."
  },
  {
   "id": "campdata:00681",
   "jp": "毒薬などは飲まずに投げましょう。",
-  "en": ""
+  "en": "Poison and such is for throwing, not"
  },
  {
   "id": "campdata:00682",
   "jp": "[c:05]「発明品」[c:02]も投げて当たると効果を",
-  "en": ""
+  "en": "drinking."
  },
  {
   "id": "campdata:00683",
   "jp": "発揮しますので、[c:03]残り回数がゼロ[c:02]に",
-  "en": ""
+  "en": "[c:05]Inventions[c:02] also work when they hit, so"
  },
  {
   "id": "campdata:00684",
   "jp": "なったら投げつけて使いましょう。",
-  "en": ""
+  "en": "throw them when [c:03]no uses are left[c:02]."
  },
  {
   "id": "campdata:00685",
   "jp": "アイテムを水中に落とした！",
-  "en": ""
+  "en": "Dropped an Item in the Water!"
  },
  {
   "id": "campdata:00686",
   "jp": "[c:05]■アイテムを水中に落とした！　　[c:02]",
-  "en": ""
+  "en": "[c:05]Dropped an Item in the Water![c:02]",
+  "text": "[c:05]Dropped an Item in the Water![c:02][n][n]If you drop an item in the water, try one of these.[n]- Evaporation Seal: dry up the water[n]- Great Hall Seal: make it a great hall[n]- Blast-Off-kun: fly to the other side[n]- Birdlime-kun: pull the item to you"
  },
  {
   "id": "campdata:00687",
@@ -3442,42 +3518,43 @@
  {
   "id": "campdata:00688",
   "jp": "アイテムを水中に落としてしまった",
-  "en": ""
+  "en": "If you drop an item in the water, try"
  },
  {
   "id": "campdata:00689",
   "jp": "場合は、以下のような対処方法を。",
-  "en": ""
+  "en": "one of these."
  },
  {
   "id": "campdata:00690",
   "jp": "・「蒸発の封紙」で蒸発させる　　",
-  "en": ""
+  "en": "- Evaporation Seal: dry up the water"
  },
  {
   "id": "campdata:00691",
   "jp": "・「大広間の封紙」で大広間に　　",
-  "en": ""
+  "en": "- Great Hall Seal: make it a great hall"
  },
  {
   "id": "campdata:00692",
   "jp": "・「ぶっとびくん」で向こう岸に　",
-  "en": ""
+  "en": "- Blast-Off-kun: fly to the other side"
  },
  {
   "id": "campdata:00693",
   "jp": "・「トリモチくん」で引き寄せる　",
-  "en": ""
+  "en": "- Birdlime-kun: pull the item to you"
  },
  {
   "id": "campdata:00694",
   "jp": "識別図鑑について",
-  "en": ""
+  "en": "The Identification Book"
  },
  {
   "id": "campdata:00695",
   "jp": "[c:05]■「識別図鑑」を活用しよう！[c:02][c:02]",
-  "en": ""
+  "en": "[c:05]Use the Identification Book![c:02][c:02]",
+  "text": "[c:05]Use the Identification Book![c:02][c:02][n][n]Items you identify are automatically recorded in the [c:05]Identification Book[c:02]. Use it for hints on unidentified items.[n]You can see the Identification Book from [c:03]\"View the Books\"[c:02] under \"Other\" in the command menu."
  },
  {
   "id": "campdata:00696",
@@ -3487,31 +3564,31 @@
  {
   "id": "campdata:00697",
   "jp": "識別成功したアイテムは、自動的に",
-  "en": ""
+  "en": "Items you identify are automatically"
  },
  {
   "id": "campdata:00698",
   "jp": "[c:05]「識別図鑑」[c:02]に登録されます。　　",
-  "en": ""
+  "en": "recorded in the [c:05]Identification Book[c:02]."
  },
  {
   "id": "campdata:00699",
   "jp": "未識別アイテムのヒントにどうぞ。",
-  "en": ""
+  "en": "Use it for hints on unidentified items."
  },
  {
   "id": "campdata:00700",
   "jp": "「識別図鑑」はコマンドメニューの",
-  "en": ""
+  "en": "You can see the Identification Book"
  },
  {
   "id": "campdata:00701",
   "jp": "「その他」内の[c:03]「図鑑を見る」[c:02]から",
-  "en": ""
+  "en": "from [c:03]\"View the Books\"[c:02] under \"Other\" in"
  },
  {
   "id": "campdata:00702",
   "jp": "見ることができます。　　　　　　",
-  "en": ""
+  "en": "the command menu."
  }
 ]

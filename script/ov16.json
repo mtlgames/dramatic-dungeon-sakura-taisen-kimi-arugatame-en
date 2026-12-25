@@ -4,490 +4,520 @@
   "jp": "大神、ご苦労だった。",
   "page": 1,
   "speaker": "c121",
-  "en": ""
+  "en": "Good work, Ogami. And Sumire, it's good",
+  "text": "Good work, Ogami. And Sumire, it's good to have you back."
  },
  {
   "id": "ov16:002438",
   "jp": "すみれも、よく戻ってくれた。",
   "page": 1,
   "speaker": "c121",
-  "en": ""
+  "en": "to have you back."
  },
  {
   "id": "ov16:002458",
   "jp": "ええ……あらためて、",
   "page": 2,
   "speaker": "c9",
-  "en": ""
+  "en": "Yes... I look forward to working with",
+  "text": "Yes... I look forward to working with you all once again."
  },
  {
   "id": "ov16:002470",
   "jp": "よろしくお願いしますわ。",
   "page": 2,
   "speaker": "c9",
-  "en": ""
+  "en": "you all once again."
  },
  {
   "id": "ov16:00248c",
   "jp": "すみれ、おかえり～！",
   "page": 3,
   "speaker": "c12",
-  "en": ""
+  "en": "Sumire, welcome hooome!"
  },
  {
   "id": "ov16:0024a4",
   "jp": "へっ、大人しく戸じまり役だか",
   "page": 4,
   "speaker": "c11",
-  "en": ""
+  "en": "Heh, why don't ya just sit tight and",
+  "text": "Heh, why don't ya just sit tight and be a bored director or whatever."
  },
  {
   "id": "ov16:0024c4",
   "jp": "何だかをやってろってんだ。",
   "page": 4,
   "speaker": "c11",
-  "en": ""
+  "en": "be a bored director or whatever."
  },
  {
   "id": "ov16:0024e0",
   "jp": "オホホホ、おバカさんは",
   "page": 5,
   "speaker": "c9",
-  "en": ""
+  "en": "Ohohoho, would you kindly hold your",
+  "text": "Ohohoho, would you kindly hold your tongue, you silly fool?"
  },
  {
   "id": "ov16:0024f8",
   "jp": "黙っていてくださらない？",
   "page": 5,
   "speaker": "c9",
-  "en": ""
+  "en": "tongue, you silly fool?"
  },
  {
   "id": "ov16:002514",
   "jp": "なんだと、このサボテン女！",
   "page": 6,
   "speaker": "c11",
-  "en": ""
+  "en": "What'd you say, you cactus woman!?",
+  "text": "What'd you say, you cactus woman!? Let's take this outside!"
  },
  {
   "id": "ov16:002530",
   "jp": "オモテへ出ろい！",
   "page": 6,
   "speaker": "c11",
-  "en": ""
+  "en": "Let's take this outside!"
  },
  {
   "id": "ov16:002544",
   "jp": "ふふっ……",
   "page": 7,
   "speaker": "c8",
-  "en": ""
+  "en": "Hehe... The Imperial Theater's back to",
+  "text": "Hehe... The Imperial Theater's back to its old self, isn't it?"
  },
  {
   "id": "ov16:002550",
   "jp": "いつもの帝劇に戻りましたね。",
   "page": 7,
   "speaker": "c8",
-  "en": ""
+  "en": "its old self, isn't it?"
  },
  {
   "id": "ov16:002570",
   "jp": "こ、この音は……",
   "page": 8,
   "speaker": "c1",
-  "en": ""
+  "en": "Th-That sound..."
  },
  {
   "id": "ov16:002584",
   "jp": "友だちはいいなぁ～、",
   "page": 9,
   "speaker": "c27",
-  "en": ""
+  "en": "Ahh, friends are great... Not that I've",
+  "text": "Ahh, friends are great... Not that I've got many of them."
  },
  {
   "id": "ov16:00259c",
   "jp": "俺にはあんまりいないけど。",
   "page": 9,
   "speaker": "c27",
-  "en": ""
+  "en": "got many of them."
  },
  {
   "id": "ov16:0025b8",
   "jp": "か……加山!!",
   "page": 10,
   "speaker": "c1",
-  "en": ""
+  "en": "K-Kayama!!"
  },
  {
   "id": "ov16:0025c8",
   "jp": "お前、紐育（ニューヨーク）に",
   "page": 11,
   "speaker": "c1",
-  "en": ""
+  "en": "I thought you were off in New York...",
+  "text": "I thought you were off in New York..."
  },
  {
   "id": "ov16:0025e8",
   "jp": "行ってたんじゃ……",
   "page": 11,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:0025fc",
   "jp": "何言ってるんだよ、大神ぃ。",
   "page": 12,
   "speaker": "c27",
-  "en": ""
+  "en": "What are you talking about, Ogamiii?"
  },
  {
   "id": "ov16:002618",
   "jp": "お前のいるところ、俺もいる。",
   "page": 13,
   "speaker": "c27",
-  "en": ""
+  "en": "Wherever you are, there I am too. Isn't",
+  "text": "Wherever you are, there I am too. Isn't that only natural?"
  },
  {
   "id": "ov16:002638",
   "jp": "あたりまえじゃないか。",
   "page": 13,
   "speaker": "c27",
-  "en": ""
+  "en": "that only natural?"
  },
  {
   "id": "ov16:002650",
   "jp": "帝国華撃団・月組、加山雄一。",
   "page": 14,
   "speaker": "c27",
-  "en": ""
+  "en": "Yuichi Kayama, Imperial Combat Revue,",
+  "text": "Yuichi Kayama, Imperial Combat Revue, Moon Division. Reporting back."
  },
  {
   "id": "ov16:002670",
   "jp": "ただいま戻りました。",
   "page": 14,
   "speaker": "c27",
-  "en": ""
+  "en": "Moon Division. Reporting back."
  },
  {
   "id": "ov16:002688",
   "jp": "ああ、良く戻った。",
   "page": 15,
   "speaker": "c121",
-  "en": ""
+  "en": "Yeah, good to have you back. Let's",
+  "text": "Yeah, good to have you back. Let's have that report right away."
  },
  {
   "id": "ov16:00269c",
   "jp": "早速報告のほうを頼む。",
   "page": 15,
   "speaker": "c121",
-  "en": ""
+  "en": "have that report right away."
  },
  {
   "id": "ov16:0026b4",
   "jp": "はっ。",
   "page": 16,
   "speaker": "c27",
-  "en": ""
+  "en": "Yes, sir."
  },
  {
   "id": "ov16:0026bc",
   "jp": "過去に『生命の霊薬』を作った",
   "page": 17,
   "speaker": "c27",
-  "en": ""
+  "en": "Several alchemists are known to have",
+  "text": "Several alchemists are known to have made the \"Elixir of Life\" in the past."
  },
  {
   "id": "ov16:0026dc",
   "jp": "錬金術師は数名存在します。",
   "page": 17,
   "speaker": "c27",
-  "en": ""
+  "en": "made the \"Elixir of Life\" in the past."
  },
  {
   "id": "ov16:0026f8",
   "jp": "その中で１５世紀の錬金術師、",
   "page": 18,
   "speaker": "c27",
-  "en": ""
+  "en": "One of them is a 15th-century",
+  "text": "One of them is a 15th-century alchemist named Gilles de Rais..."
  },
  {
   "id": "ov16:002718",
   "jp": "ジル・ド・レイという人物……",
   "page": 18,
   "speaker": "c27",
-  "en": ""
+  "en": "alchemist named Gilles de Rais..."
  },
  {
   "id": "ov16:002738",
   "jp": "ジャンヌ・ダルクと共に戦った",
   "page": 19,
   "speaker": "c27",
-  "en": ""
+  "en": "Records say he was a comrade who",
+  "text": "Records say he was a comrade who fought alongside Jeanne d'Arc."
  },
  {
   "id": "ov16:002758",
   "jp": "仲間だという記録があります。",
   "page": 19,
   "speaker": "c27",
-  "en": ""
+  "en": "fought alongside Jeanne d'Arc."
  },
  {
   "id": "ov16:002778",
   "jp": "ジャンヌ・ダルクと共に……",
   "page": 20,
   "speaker": "c1",
-  "en": ""
+  "en": "A comrade who fought... alongside",
+  "text": "A comrade who fought... alongside Jeanne d'Arc!?"
  },
  {
   "id": "ov16:002794",
   "jp": "戦った仲間だって!?",
   "page": 20,
   "speaker": "c1",
-  "en": ""
+  "en": "Jeanne d'Arc!?"
  },
  {
   "id": "ov16:0027a8",
   "jp": "例の「ジャンヌ」とやら……",
   "page": 21,
   "speaker": "c121",
-  "en": ""
+  "en": "So this \"Jeanne\" of ours... There's a",
+  "text": "So this \"Jeanne\" of ours... There's a chance now she's the real thing."
  },
  {
   "id": "ov16:0027c4",
   "jp": "本物の可能性が出てきたぜ。",
   "page": 21,
   "speaker": "c121",
-  "en": ""
+  "en": "chance now she's the real thing."
  },
  {
   "id": "ov16:0027e0",
   "jp": "さらに……『生命の霊薬』は",
   "page": 22,
   "speaker": "c27",
-  "en": ""
+  "en": "Also... the \"Elixir of Life\" is needed",
+  "text": "Also... the \"Elixir of Life\" is needed for alchemy's ultimate secret:"
  },
  {
   "id": "ov16:0027fc",
   "jp": "錬金術の最終奥義……",
   "page": 22,
   "speaker": "c27",
-  "en": ""
+  "en": "for alchemy's ultimate secret:"
  },
  {
   "id": "ov16:002814",
   "jp": "『賢者の石』の生成に",
   "page": 23,
   "speaker": "c27",
-  "en": ""
+  "en": "Creating the \"Philosopher's Stone\". Or",
+  "text": "Creating the \"Philosopher's Stone\". Or so one theory goes."
  },
  {
   "id": "ov16:00282c",
   "jp": "必要だという説もあります。",
   "page": 23,
   "speaker": "c27",
-  "en": ""
+  "en": "so one theory goes."
  },
  {
   "id": "ov16:002848",
   "jp": "賢者の石……？",
   "page": 24,
   "speaker": "c1",
-  "en": ""
+  "en": "The Philosopher's Stone...?"
  },
  {
   "id": "ov16:002858",
   "jp": "ああ。『生命の霊薬』をさらに",
   "page": 25,
   "speaker": "c27",
-  "en": ""
+  "en": "Yeah. It's an even more powerful form",
+  "text": "Yeah. It's an even more powerful form of the \"Elixir of Life\"..."
  },
  {
   "id": "ov16:002878",
   "jp": "強力にしたもので……",
   "page": 25,
   "speaker": "c27",
-  "en": ""
+  "en": "of the \"Elixir of Life\"..."
  },
  {
   "id": "ov16:002890",
   "jp": "永遠なる不老不死……まさに",
   "page": 26,
   "speaker": "c27",
-  "en": ""
+  "en": "They say it grants eternal youth and",
+  "text": "They say it grants eternal youth and life... truly the \"power of God\"."
  },
  {
   "id": "ov16:0028ac",
   "jp": "「神の力」が得られるらしい。",
   "page": 26,
   "speaker": "c27",
-  "en": ""
+  "en": "life... truly the \"power of God\"."
  },
  {
   "id": "ov16:0028cc",
   "jp": "ジャンヌは、神の意志……",
   "page": 27,
   "speaker": "c8",
-  "en": ""
+  "en": "Jeanne kept repeating it, didn't she?",
+  "text": "Jeanne kept repeating it, didn't she? \"The will of God...\""
  },
  {
   "id": "ov16:0028e8",
   "jp": "と繰り返していましたね。",
   "page": 27,
   "speaker": "c8",
-  "en": ""
+  "en": "\"The will of God...\""
  },
  {
   "id": "ov16:002904",
   "jp": "神に見放され、処刑されたのに",
   "page": 28,
   "speaker": "c10",
-  "en": ""
+  "en": "God forsook her and she was",
+  "text": "God forsook her and she was executed... Is it truly the will of God?"
  },
  {
   "id": "ov16:002924",
   "jp": "……本当に神の意志かしら。",
   "page": 28,
   "speaker": "c10",
-  "en": ""
+  "en": "executed... Is it truly the will of God?"
  },
  {
   "id": "ov16:002940",
   "jp": "わからん……ジャンヌのヤツは",
   "page": 29,
   "speaker": "c121",
-  "en": ""
+  "en": "Beats me... What the devil is that",
+  "text": "Beats me... What the devil is that Jeanne up to...?"
  },
  {
   "id": "ov16:002960",
   "jp": "何をたくらんでいるのやら……",
   "page": 29,
   "speaker": "c121",
-  "en": ""
+  "en": "Jeanne up to...?"
  },
  {
   "id": "ov16:002980",
   "jp": "加山、ご苦労だった。",
   "page": 30,
   "speaker": "c121",
-  "en": ""
+  "en": "Good work, Kayama. Keep on digging.",
+  "text": "Good work, Kayama. Keep on digging."
  },
  {
   "id": "ov16:002998",
   "jp": "さらに調査を続けてくれ。",
   "page": 30,
   "speaker": "c121",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:0029b4",
   "jp": "はっ！",
   "page": 31,
   "speaker": "c27",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "ov16:0029bc",
   "jp": "消えた……",
   "page": 32,
   "speaker": "c1",
-  "en": ""
+  "en": "He's gone... He still comes and goes",
+  "text": "He's gone... He still comes and goes like a phantom..."
  },
  {
   "id": "ov16:0029c8",
   "jp": "相変わらず神出鬼没な奴だ……",
   "page": 32,
   "speaker": "c1",
-  "en": ""
+  "en": "like a phantom..."
  },
  {
   "id": "ov16:0029e8",
   "jp": "銀座に向かった織姫さんから",
   "page": 33,
   "speaker": "c31",
-  "en": ""
+  "en": "There's a call coming in from",
+  "text": "There's a call coming in from Orihime-san, who went to Ginza."
  },
  {
   "id": "ov16:002a04",
   "jp": "通信が入っています。",
   "page": 33,
   "speaker": "c31",
-  "en": ""
+  "en": "Orihime-san, who went to Ginza."
  },
  {
   "id": "ov16:002a1c",
   "jp": "おう、つないでくれ！",
   "page": 34,
   "speaker": "c121",
-  "en": ""
+  "en": "All right, put her through!"
  },
  {
   "id": "ov16:002a34",
   "jp": "大変でーす！",
   "page": 35,
   "speaker": "c14",
-  "en": ""
+  "en": "It is terriiible! Reni... Reni is...!",
+  "text": "It is terriiible! Reni... Reni is...!"
  },
  {
   "id": "ov16:002a44",
   "jp": "レニが、レニが！",
   "page": 35,
   "speaker": "c14",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:002a58",
   "jp": "レニが",
   "page": 36,
   "speaker": "c14",
-  "en": ""
+  "en": "Reni... Reni is hissing!",
+  "text": "Reni... Reni is hissing!"
  },
  {
   "id": "ov16:002a60",
   "jp": "グレてしまいました！",
   "page": 36,
   "speaker": "c14",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:002a78",
   "jp": "ぐ、グレたって……",
   "page": 37,
   "speaker": "c1",
-  "en": ""
+  "en": "H-Hissing...? Reni is?",
+  "text": "H-Hissing...? Reni is?"
  },
  {
   "id": "ov16:002a8c",
   "jp": "レニが？",
   "page": 37,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:002a98",
   "jp": "は～い。",
   "page": 38,
   "speaker": "c14",
-  "en": ""
+  "en": "Yesss."
  },
  {
   "id": "ov16:002aa4",
   "jp": "一緒に銀座に行ったのですが、",
   "page": 39,
   "speaker": "c14",
-  "en": ""
+  "en": "We went to Ginza together, and next",
+  "text": "We went to Ginza together, and next thing I know, she is hissing."
  },
  {
   "id": "ov16:002ac4",
   "jp": "気がついたらグレてましたー。",
   "page": 39,
   "speaker": "c14",
-  "en": ""
+  "en": "thing I know, she is hissing."
  },
  {
   "id": "ov16:002ae4",
   "jp": "そ、それはもしかして……",
   "page": 40,
   "speaker": "c1",
-  "en": ""
+  "en": "C-Could it be that you mean..."
  },
  {
   "id": "ov16:002b0c",
@@ -496,7 +526,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "の間違いじゃないか？",
-  "en": ""
+  "en": "Missing..."
  },
  {
   "id": "ov16:002b1c",
@@ -505,7 +535,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "はぐれた……",
-  "en": ""
+  "en": "Isn't that the word you're looking for?"
  },
  {
   "id": "ov16:002b34",
@@ -514,7 +544,7 @@
   "speaker": "c14",
   "row": 1,
   "with": "さすがは隊長さんですねー！",
-  "en": ""
+  "en": "Yes, that's it!"
  },
  {
   "id": "ov16:002b48",
@@ -523,49 +553,52 @@
   "speaker": "c14",
   "row": 2,
   "with": "そう、それでーす！",
-  "en": ""
+  "en": "You are so clever, Captain-san!"
  },
  {
   "id": "ov16:002b64",
   "jp": "お兄ちゃん、すご～い！",
   "page": 45,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother, that's amaaazing! How did",
+  "text": "Big Brother, that's amaaazing! How did you know?"
  },
  {
   "id": "ov16:002b7c",
   "jp": "よくわかったね！",
   "page": 45,
   "speaker": "c12",
-  "en": ""
+  "en": "you know?"
  },
  {
   "id": "ov16:002b9c",
   "jp": "ぐれた……？",
   "page": 46,
   "speaker": "c1",
-  "en": ""
+  "en": "Hissing...? Good grief, Reni...",
+  "text": "Hissing...? Good grief, Reni..."
  },
  {
   "id": "ov16:002bac",
   "jp": "なんてことだ、レニが……",
   "page": 46,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:002bc8",
   "jp": "大神さん、大神さん。",
   "page": 47,
   "speaker": "c8",
-  "en": ""
+  "en": "Ogami-san, Ogami-san. Don't you think",
+  "text": "Ogami-san, Ogami-san. Don't you think she means \"missing\"?"
  },
  {
   "id": "ov16:002be0",
   "jp": "「はぐれた」じゃないですか？",
   "page": 47,
   "speaker": "c8",
-  "en": ""
+  "en": "she means \"missing\"?"
  },
  {
   "id": "ov16:002c00",
@@ -574,35 +607,37 @@
   "speaker": "c14",
   "row": 2,
   "with": "そう、それでーす！",
-  "en": ""
+  "en": "Reni is missing!"
  },
  {
   "id": "ov16:002c1c",
   "jp": "な、なんだ……",
   "page": 50,
   "speaker": "c1",
-  "en": ""
+  "en": "O-Oh, is that all... You scared me...",
+  "text": "O-Oh, is that all... You scared me..."
  },
  {
   "id": "ov16:002c2c",
   "jp": "びっくりした……",
   "page": 50,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:002c4c",
   "jp": "ほぐれた……",
   "page": 51,
   "speaker": "c1",
-  "en": ""
+  "en": "Dismissing... Isn't that the word you're",
+  "text": "Dismissing... Isn't that the word you're looking for?"
  },
  {
   "id": "ov16:002c5c",
   "jp": "の間違いじゃないのか？",
   "page": 51,
   "speaker": "c1",
-  "en": ""
+  "en": "looking for?"
  },
  {
   "id": "ov16:002c74",
@@ -611,21 +646,22 @@
   "speaker": "c14",
   "row": 2,
   "with": "そう、それでーす！",
-  "en": ""
+  "en": "Reni is dismissing!"
  },
  {
   "id": "ov16:002c90",
   "jp": "……って、ますますワケが",
   "page": 54,
   "speaker": "c13",
-  "en": ""
+  "en": "...Hey, now it makes even less sense!",
+  "text": "...Hey, now it makes even less sense!"
  },
  {
   "id": "ov16:002cac",
   "jp": "わからんなっとるやないか！",
   "page": 54,
   "speaker": "c13",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:002cd4",
@@ -634,7 +670,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "の間違いじゃないか？",
-  "en": ""
+  "en": "Kissing..."
  },
  {
   "id": "ov16:002ce0",
@@ -643,1401 +679,1483 @@
   "speaker": "c14",
   "row": 2,
   "with": "そう、それでーす！",
-  "en": ""
+  "en": "Reni is kissing!"
  },
  {
   "id": "ov16:002cf8",
   "jp": "ふふっ、レニが誰にほれたのか",
   "page": 58,
   "speaker": "c8",
-  "en": ""
+  "en": "Hehe, I'd love to know who Reni is",
+  "text": "Hehe, I'd love to know who Reni is kissing, but..."
  },
  {
   "id": "ov16:002d18",
   "jp": "興味ありますけど……",
   "page": 58,
   "speaker": "c8",
-  "en": ""
+  "en": "kissing, but..."
  },
  {
   "id": "ov16:002d30",
   "jp": "「はぐれた」の間違いじゃ",
   "page": 59,
   "speaker": "c8",
-  "en": ""
+  "en": "Don't you mean \"missing\"?",
+  "text": "Don't you mean \"missing\"?"
  },
  {
   "id": "ov16:002d4c",
   "jp": "ないですか？",
   "page": 59,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:002d60",
   "jp": "モギリ？",
   "page": 62,
   "speaker": "c1",
-  "en": ""
+  "en": "Ticket taker?"
  },
  {
   "id": "ov16:002d70",
   "jp": "隊長さーん、何言ってるのか",
-  "page": 63,
+  "page": 64,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-saaan, what you say makes",
+  "text": "Captain-saaan, what you say makes no sense at all!"
  },
  {
   "id": "ov16:002d8c",
   "jp": "意味がわかりませーん！",
-  "page": 63,
+  "page": 64,
   "speaker": "c14",
-  "en": ""
+  "en": "no sense at all!"
  },
  {
   "id": "ov16:002da4",
   "jp": "お、織姫くんに言われるとは",
-  "page": 64,
+  "page": 65,
   "speaker": "c1",
-  "en": ""
+  "en": "T-To hear that from you, Orihime-kun,",
+  "text": "T-To hear that from you, Orihime-kun, is a real shock..."
  },
  {
   "id": "ov16:002dc0",
   "jp": "ショックだよ……",
-  "page": 64,
+  "page": 65,
   "speaker": "c1",
-  "en": ""
+  "en": "is a real shock..."
  },
  {
   "id": "ov16:002dd4",
   "jp": "とにかく、すぐに行くから、",
-  "page": 68,
+  "page": 69,
   "speaker": "c1",
-  "en": ""
+  "en": "Anyway, I'm on my way right now, so",
+  "text": "Anyway, I'm on my way right now, so wait for me there."
  },
  {
   "id": "ov16:002df0",
   "jp": "そこで待っててくれ。",
-  "page": 68,
+  "page": 69,
   "speaker": "c1",
-  "en": ""
+  "en": "wait for me there."
  },
  {
   "id": "ov16:002e08",
   "jp": "了解でーす。",
-  "page": 69,
+  "page": 70,
   "speaker": "c14",
-  "en": ""
+  "en": "Rogeeer."
  },
  {
   "id": "ov16:002b00",
   "jp": "はぐれた？",
-  "en": ""
+  "en": "MISSING?"
  },
  {
   "id": "ov16:002b90",
   "jp": "ぐれた？",
-  "en": ""
+  "en": "HISSING?"
  },
  {
   "id": "ov16:002c40",
   "jp": "ほぐれた？",
-  "en": ""
+  "en": "DISMISSING?"
  },
  {
   "id": "ov16:002cc8",
   "jp": "ほれた？",
-  "en": ""
+  "en": "KISSING?"
  },
  {
   "id": "ov16:002e18",
   "jp": "銀座の地下道の入口だ。",
-  "page": 70,
+  "page": 71,
   "speaker": "c1",
-  "en": ""
+  "en": "The entrance to the Ginza Underpass.",
+  "text": "The entrance to the Ginza Underpass. I wonder where Orihime-kun is..."
  },
  {
   "id": "ov16:002e30",
   "jp": "織姫くんはどの辺だろう……？",
-  "page": 70,
+  "page": 71,
   "speaker": "c1",
-  "en": ""
+  "en": "I wonder where Orihime-kun is..."
  },
  {
   "id": "ov16:002e50",
   "jp": "おっと、携帯キネマトロン改に",
-  "page": 71,
+  "page": 72,
   "speaker": "c1",
-  "en": ""
+  "en": "Oh, there's a call on the Portable",
+  "text": "Oh, there's a call on the Portable Kinematron Kai...!"
  },
  {
   "id": "ov16:002e70",
   "jp": "着信だ……！",
-  "page": 71,
+  "page": 72,
   "speaker": "c1",
-  "en": ""
+  "en": "Kinematron Kai...!"
  },
  {
   "id": "ov16:002e80",
   "jp": "大神くん、聞こえる？",
-  "page": 72,
+  "page": 73,
   "speaker": "c29",
-  "en": ""
+  "en": "Ogami-kun, can you hear me? We've",
+  "text": "Ogami-kun, can you hear me? We've had word from Orihime."
  },
  {
   "id": "ov16:002e98",
   "jp": "織姫から連絡があったわ。",
-  "page": 72,
+  "page": 73,
   "speaker": "c29",
-  "en": ""
+  "en": "had word from Orihime."
  },
  {
   "id": "ov16:002eb4",
   "jp": "４階のあたりにいるらしいわ。",
-  "page": 73,
+  "page": 74,
   "speaker": "c29",
-  "en": ""
+  "en": "It seems she's around the 4th floor.",
+  "text": "It seems she's around the 4th floor. Can you head there right away?"
  },
  {
   "id": "ov16:002ed4",
   "jp": "すぐに向かってくれる？",
-  "page": 73,
+  "page": 74,
   "speaker": "c29",
-  "en": ""
+  "en": "Can you head there right away?"
  },
  {
   "id": "ov16:002eec",
   "jp": "はい……わかりました。",
-  "page": 74,
+  "page": 75,
   "speaker": "c1",
-  "en": ""
+  "en": "Yes, ma'am... Understood."
  },
  {
   "id": "ov16:002f04",
   "jp": "織姫くん、レニ……",
-  "page": 75,
+  "page": 76,
   "speaker": "c1",
-  "en": ""
+  "en": "Orihime-kun, Reni... Please be safe.",
+  "text": "Orihime-kun, Reni... Please be safe."
  },
  {
   "id": "ov16:002f18",
   "jp": "無事でいてくれ。",
-  "page": 75,
+  "page": 76,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:002f2c",
   "jp": "よし、",
-  "page": 76,
+  "page": 77,
   "speaker": "c1",
-  "en": ""
+  "en": "All right, let's move out to the Ginza",
+  "text": "All right, let's move out to the Ginza Underpass!"
  },
  {
   "id": "ov16:002f34",
   "jp": "銀座の地下道に出撃だ！",
-  "page": 76,
+  "page": 77,
   "speaker": "c1",
-  "en": ""
+  "en": "Underpass!"
  },
  {
   "id": "ov16:002f4c",
   "jp": "携帯キネマトロン改に着信だ……",
-  "page": 77,
+  "page": 78,
   "speaker": "c1",
-  "en": ""
+  "en": "A call on the Portable Kinematron",
+  "text": "A call on the Portable Kinematron Kai... Who could it be?"
  },
  {
   "id": "ov16:002f6c",
   "jp": "誰からだろう？",
-  "page": 77,
+  "page": 78,
   "speaker": "c1",
-  "en": ""
+  "en": "Kai... Who could it be?"
  },
  {
   "id": "ov16:002f7c",
   "jp": "いよう、大神。",
-  "page": 78,
+  "page": 79,
   "speaker": "c27",
-  "en": ""
+  "en": "Heyyy, Ogami. Ahh, the Portable",
+  "text": "Heyyy, Ogami. Ahh, the Portable Kinematron Kai is great."
  },
  {
   "id": "ov16:002f8c",
   "jp": "携帯キネマトロン改はいいなぁ。",
-  "page": 78,
+  "page": 79,
   "speaker": "c27",
-  "en": ""
+  "en": "Kinematron Kai is great."
  },
  {
   "id": "ov16:002fac",
   "jp": "か、加山……",
-  "page": 79,
+  "page": 80,
   "speaker": "c1",
-  "en": ""
+  "en": "K-Kayama... Why are you the one",
+  "text": "K-Kayama... Why are you the one calling me?"
  },
  {
   "id": "ov16:002fbc",
   "jp": "どうしてお前がかけてくるんだ？",
-  "page": 79,
+  "page": 80,
   "speaker": "c1",
-  "en": ""
+  "en": "calling me?"
  },
  {
   "id": "ov16:002fdc",
   "jp": "なんだなんだ、大神。",
-  "page": 80,
+  "page": 81,
   "speaker": "c27",
-  "en": ""
+  "en": "What's this, what's this, Ogami? What's",
+  "text": "What's this, what's this, Ogami? What's wrong with me calling?"
  },
  {
   "id": "ov16:002ff4",
   "jp": "いいだろう、俺がかけたって。",
-  "page": 80,
+  "page": 81,
   "speaker": "c27",
-  "en": ""
+  "en": "wrong with me calling?"
  },
  {
   "id": "ov16:003014",
   "jp": "じつは、お前に重要な情報を",
-  "page": 81,
+  "page": 82,
   "speaker": "c27",
-  "en": ""
+  "en": "Actually, I thought I'd give you some",
+  "text": "Actually, I thought I'd give you some important information..."
  },
  {
   "id": "ov16:003030",
   "jp": "教えてやろうと思ってな……",
-  "page": 81,
+  "page": 82,
   "speaker": "c27",
-  "en": ""
+  "en": "important information..."
  },
  {
   "id": "ov16:00304c",
   "jp": "重要な情報……？",
-  "page": 82,
+  "page": 83,
   "speaker": "c1",
-  "en": ""
+  "en": "Important information...?"
  },
  {
   "id": "ov16:003060",
   "jp": "これから先、効果のわからない",
-  "page": 83,
+  "page": 84,
   "speaker": "c27",
-  "en": ""
+  "en": "From here on, it seems there'll be",
+  "text": "From here on, it seems there'll be items whose effects are unknown."
  },
  {
   "id": "ov16:003080",
   "jp": "アイテムがあるらしい。",
-  "page": 83,
+  "page": 84,
   "speaker": "c27",
-  "en": ""
+  "en": "items whose effects are unknown."
  },
  {
   "id": "ov16:003098",
   "jp": "「未識別アイテム」と言って、",
-  "page": 84,
+  "page": 85,
   "speaker": "c27",
-  "en": ""
+  "en": "\"Unidentified items\", they're called.",
+  "text": "\"Unidentified items\", they're called. You can't tell until you use them."
  },
  {
   "id": "ov16:0030b8",
   "jp": "使うまで効果がわからないんだ。",
-  "page": 84,
+  "page": 85,
   "speaker": "c27",
-  "en": ""
+  "en": "You can't tell until you use them."
  },
  {
   "id": "ov16:0030d8",
   "jp": "薬なら飲む、発明品なら撃つ、",
-  "page": 85,
+  "page": 86,
   "speaker": "c27",
-  "en": ""
+  "en": "Drink a medicine, fire an invention, use",
+  "text": "Drink a medicine, fire an invention, use a Seal, and you'll find out."
  },
  {
   "id": "ov16:0030f8",
   "jp": "封紙なら使えば効果が分かる。",
-  "page": 85,
+  "page": 86,
   "speaker": "c27",
-  "en": ""
+  "en": "a Seal, and you'll find out."
  },
  {
   "id": "ov16:003118",
   "jp": "試してみないと分からないのか。",
-  "page": 86,
+  "page": 87,
   "speaker": "c1",
-  "en": ""
+  "en": "So I won't know till I try. What if the",
+  "text": "So I won't know till I try. What if the medicine I drink is poison?"
  },
  {
   "id": "ov16:003138",
   "jp": "もし飲んだ薬が、毒薬だったら？",
-  "page": 86,
+  "page": 87,
   "speaker": "c1",
-  "en": ""
+  "en": "medicine I drink is poison?"
  },
  {
   "id": "ov16:003158",
   "jp": "それは当然、飲んだことで",
-  "page": 87,
+  "page": 88,
   "speaker": "c2",
-  "en": ""
+  "en": "Then naturally, since you drank it,",
+  "text": "Then naturally, since you drank it, you'd get poisoned."
  },
  {
   "id": "ov16:003174",
   "jp": "毒の効果を受けるだろうな。",
-  "page": 87,
+  "page": 88,
   "speaker": "c2",
-  "en": ""
+  "en": "you'd get poisoned."
  },
  {
   "id": "ov16:003190",
   "jp": "いいっ、そりゃないよ……",
-  "page": 88,
+  "page": 89,
   "speaker": "c1",
-  "en": ""
+  "en": "Whaaat!? Oh, come on..."
  },
  {
   "id": "ov16:0031ac",
   "jp": "大神よ。古人いわく……",
-  "page": 89,
+  "page": 90,
   "speaker": "c27",
-  "en": ""
+  "en": "Ogami, my friend. As the ancients[n]said...",
+  "text": "Ogami, my friend. As the ancients said..."
  },
  {
   "id": "ov16:0031c4",
   "jp": "「虎穴（こけつ）に入らずんば",
-  "page": 90,
+  "page": 91,
   "speaker": "c27",
-  "en": ""
+  "en": "\"You can't catch a tiger cub without",
+  "text": "\"You can't catch a tiger cub without entering the tiger's den.\""
  },
  {
   "id": "ov16:0031e4",
   "jp": "　虎児（こじ）を得ず」だ。",
-  "page": 90,
+  "page": 91,
   "speaker": "c27",
-  "en": ""
+  "en": "entering the tiger's den.\""
  },
  {
   "id": "ov16:003200",
   "jp": "まあ、最終的には",
-  "page": 91,
+  "page": 92,
   "speaker": "c27",
-  "en": ""
+  "en": "Well, in the end, it all comes down to",
+  "text": "Well, in the end, it all comes down to going for broke!"
  },
  {
   "id": "ov16:003214",
   "jp": "当たって砕けろってことだな！",
-  "page": 91,
+  "page": 92,
   "speaker": "c27",
-  "en": ""
+  "en": "going for broke!"
  },
  {
   "id": "ov16:003234",
   "jp": "いいっ!?　そ、そんな……",
-  "page": 92,
+  "page": 93,
   "speaker": "c1",
-  "en": ""
+  "en": "Whaaat!? Y-You can't be serious..."
  },
  {
   "id": "ov16:003250",
   "jp": "心配するな、織姫さんの力は",
-  "page": 93,
+  "page": 94,
   "speaker": "c27",
-  "en": ""
+  "en": "Don't worry. Orihime-san's power is",
+  "text": "Don't worry. Orihime-san's power is sure to help you identify them."
  },
  {
   "id": "ov16:00326c",
   "jp": "きっと識別の役に立つぞ。",
-  "page": 93,
+  "page": 94,
   "speaker": "c27",
-  "en": ""
+  "en": "sure to help you identify them."
  },
  {
   "id": "ov16:003288",
   "jp": "まずは織姫さんを探して、",
-  "page": 94,
+  "page": 95,
   "speaker": "c27",
-  "en": ""
+  "en": "First, find Orihime-san and join up with",
+  "text": "First, find Orihime-san and join up with her."
  },
  {
   "id": "ov16:0032a4",
   "jp": "合流するんだ。",
-  "page": 94,
+  "page": 95,
   "speaker": "c27",
-  "en": ""
+  "en": "her."
  },
  {
   "id": "ov16:0032b4",
   "jp": "ああ……わかった。",
-  "page": 95,
+  "page": 96,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah... I will."
  },
  {
   "id": "ov16:0032c8",
   "jp": "じゃあな、大神！",
-  "page": 96,
+  "page": 97,
   "speaker": "c27",
-  "en": ""
+  "en": "So long, Ogami! We'll meet again!",
+  "text": "So long, Ogami! We'll meet again! Adiooos!"
  },
  {
   "id": "ov16:0032dc",
   "jp": "また会おう、アディオース!!",
-  "page": 96,
+  "page": 97,
   "speaker": "c27",
-  "en": ""
+  "en": "Adiooos!"
  },
  {
   "id": "ov16:0032f8",
   "jp": "効果がわからないアイテムか……",
-  "page": 97,
+  "page": 98,
   "speaker": "c1",
-  "en": ""
+  "en": "Items with unknown effects, huh...",
+  "text": "Items with unknown effects, huh... Well, I'll just try things out."
  },
  {
   "id": "ov16:003318",
   "jp": "まあ、色々試してみるか。",
-  "page": 97,
+  "page": 98,
   "speaker": "c1",
-  "en": ""
+  "en": "Well, I'll just try things out."
  },
  {
   "id": "ov16:003334",
   "jp": "くそっ！",
-  "page": 98,
+  "page": 99,
   "speaker": "c1",
-  "en": ""
+  "en": "Damn it! Another long-range enemy!",
+  "text": "Damn it! Another long-range enemy!"
  },
  {
   "id": "ov16:003340",
   "jp": "また、遠距離型の敵か！",
-  "page": 98,
+  "page": 99,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:003358",
   "jp": "ソレッタ・織姫、参上でーす！",
-  "page": 99,
+  "page": 100,
   "speaker": "c14",
-  "en": ""
+  "en": "Orihime Soletta is heeere!"
  },
  {
   "id": "ov16:003378",
   "jp": "お……織姫くん！",
-  "page": 100,
+  "page": 101,
   "speaker": "c1",
-  "en": ""
+  "en": "O-Orihime-kun!"
  },
  {
   "id": "ov16:00338c",
   "jp": "あらぁ……隊長さん、",
-  "page": 101,
+  "page": 102,
   "speaker": "c14",
-  "en": ""
+  "en": "Oh myyy... Captain-san, you seem to",
+  "text": "Oh myyy... Captain-san, you seem to have some trouble."
  },
  {
   "id": "ov16:0033a4",
   "jp": "苦戦してるようですねー。",
-  "page": 101,
+  "page": 102,
   "speaker": "c14",
-  "en": ""
+  "en": "have some trouble."
  },
  {
   "id": "ov16:0033c0",
   "jp": "クアットロ・スタジオーニ!!",
-  "page": 102,
+  "page": 103,
   "speaker": "c14",
-  "en": ""
+  "en": "Quattro Stagioni!"
  },
  {
   "id": "ov16:0033dc",
   "jp": "助かったよ、織姫くん。",
-  "page": 103,
+  "page": 104,
   "speaker": "c1",
-  "en": ""
+  "en": "You saved me, Orihime-kun."
  },
  {
   "id": "ov16:0033f4",
   "jp": "ふふん、こちらこそ、",
-  "page": 104,
+  "page": 105,
   "speaker": "c14",
-  "en": ""
+  "en": "Heheh, I am the one who says thank",
+  "text": "Heheh, I am the one who says thank youuu for coming."
  },
  {
   "id": "ov16:00340c",
   "jp": "来てくれてサンキューで～す。",
-  "page": 104,
+  "page": 105,
   "speaker": "c14",
-  "en": ""
+  "en": "youuu for coming."
  },
  {
   "id": "ov16:00342c",
   "jp": "これからは、遠くの敵は",
-  "page": 105,
+  "page": 106,
   "speaker": "c14",
-  "en": ""
+  "en": "From now on, you leave the faraway",
+  "text": "From now on, you leave the faraway enemies to meee!"
  },
  {
   "id": "ov16:003444",
   "jp": "わたしにまかせてくださーい！",
-  "page": 105,
+  "page": 106,
   "speaker": "c14",
-  "en": ""
+  "en": "enemies to meee!"
  },
  {
   "id": "ov16:003464",
   "jp": "それから、わたしに未識別の",
-  "page": 106,
+  "page": 107,
   "speaker": "c14",
-  "en": ""
+  "en": "And also, if you give me unidentified",
+  "text": "And also, if you give me unidentified items to carry..."
  },
  {
   "id": "ov16:003480",
   "jp": "アイテムを持たせてくれれば……",
-  "page": 106,
+  "page": 107,
   "speaker": "c14",
-  "en": ""
+  "en": "items to carry..."
  },
  {
   "id": "ov16:0034a0",
   "jp": "フロアが始まった時に、１つだけ",
-  "page": 107,
+  "page": 108,
   "speaker": "c14",
-  "en": ""
+  "en": "When a floor begins, I identify one of",
+  "text": "When a floor begins, I identify one of them for you, bam, just like that!"
  },
  {
   "id": "ov16:0034c0",
   "jp": "ビシっと識別してあげるでーす！",
-  "page": 107,
+  "page": 108,
   "speaker": "c14",
-  "en": ""
+  "en": "them for you, bam, just like that!"
  },
  {
   "id": "ov16:0034e0",
   "jp": "へえ、それはすごいな……",
-  "page": 108,
+  "page": 109,
   "speaker": "c1",
-  "en": ""
+  "en": "Wow, that's amazing... I'm counting on",
+  "text": "Wow, that's amazing... I'm counting on you."
  },
  {
   "id": "ov16:0034fc",
   "jp": "よろしく頼むよ。",
-  "page": 108,
+  "page": 109,
   "speaker": "c1",
-  "en": ""
+  "en": "you."
  },
  {
   "id": "ov16:003510",
   "jp": "ところで、レニはまだ",
-  "page": 109,
+  "page": 110,
   "speaker": "c1",
-  "en": ""
+  "en": "By the way, is Reni still missing?",
+  "text": "By the way, is Reni still missing?"
  },
  {
   "id": "ov16:003528",
   "jp": "はぐれたままなのかい？",
-  "page": 109,
+  "page": 110,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:003540",
   "jp": "ええ、まったくどこ行ったのやら",
-  "page": 110,
+  "page": 111,
   "speaker": "c14",
-  "en": ""
+  "en": "Yes, I have no idea where she goes.",
+  "text": "Yes, I have no idea where she goes. That Reni is just hopeless."
  },
  {
   "id": "ov16:003560",
   "jp": "しかたのないレニでーす。",
-  "page": 110,
+  "page": 111,
   "speaker": "c14",
-  "en": ""
+  "en": "That Reni is just hopeless."
  },
  {
   "id": "ov16:00357c",
   "jp": "さあ、それじゃ",
-  "page": 111,
+  "page": 112,
   "speaker": "c14",
-  "en": ""
+  "en": "Okay, now let's gooo!",
+  "text": "Okay, now let's gooo!"
  },
  {
   "id": "ov16:00358c",
   "jp": "レッツゴーで～す！",
-  "page": 111,
+  "page": 112,
   "speaker": "c14",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:0035a0",
   "jp": "こっちでーす！",
-  "page": 112,
+  "page": 113,
   "speaker": "c14",
-  "en": ""
+  "en": "This waaay! Captain-san, you must",
+  "text": "This waaay! Captain-san, you must hurry!"
  },
  {
   "id": "ov16:0035b0",
   "jp": "隊長さん、急ぐでーす！",
-  "page": 112,
+  "page": 113,
   "speaker": "c14",
-  "en": ""
+  "en": "hurry!"
  },
  {
   "id": "ov16:0035c8",
   "jp": "オーマイガーッで～す！",
-  "page": 113,
+  "page": 114,
   "speaker": "c14",
-  "en": ""
+  "en": "Oh my gaaawd! There are too many",
+  "text": "Oh my gaaawd! There are too many traps!"
  },
  {
   "id": "ov16:0035e0",
   "jp": "ワナが多すぎまーす！",
-  "page": 113,
+  "page": 114,
   "speaker": "c14",
-  "en": ""
+  "en": "traps!"
  },
  {
   "id": "ov16:0035f8",
   "jp": "もう、シャレになりませーん！",
-  "page": 114,
+  "page": 115,
   "speaker": "c14",
-  "en": ""
+  "en": "This is not funny anymooore! It is, like,",
+  "text": "This is not funny anymooore! It is, like, so annoying!"
  },
  {
   "id": "ov16:003618",
   "jp": "超ウザイってカンジ！",
-  "page": 114,
+  "page": 115,
   "speaker": "c14",
-  "en": ""
+  "en": "so annoying!"
  },
  {
   "id": "ov16:003630",
   "jp": "織姫くん、大丈夫か！",
-  "page": 115,
+  "page": 116,
   "speaker": "c1",
-  "en": ""
+  "en": "Orihime-kun, are you all right!?"
  },
  {
   "id": "ov16:003648",
   "jp": "大丈夫じゃありませーん！",
-  "page": 116,
+  "page": 117,
   "speaker": "c14",
-  "en": ""
+  "en": "I am not all right! I am in big, big",
+  "text": "I am not all right! I am in big, big trouuuble!"
  },
  {
   "id": "ov16:003664",
   "jp": "大ピンチでーす！",
-  "page": 116,
+  "page": 117,
   "speaker": "c14",
-  "en": ""
+  "en": "trouuuble!"
  },
  {
   "id": "ov16:003678",
   "jp": "くそっ、この位置からでは",
-  "page": 117,
+  "page": 118,
   "speaker": "c1",
-  "en": ""
+  "en": "Damn it, I can't attack from this",
+  "text": "Damn it, I can't attack from this position!"
  },
  {
   "id": "ov16:003694",
   "jp": "攻撃できない！",
-  "page": 117,
+  "page": 118,
   "speaker": "c1",
-  "en": ""
+  "en": "position!"
  },
  {
   "id": "ov16:0036a4",
   "jp": "ダス・ラインゴルト！",
-  "page": 118,
+  "page": 119,
   "speaker": "c15",
-  "en": ""
+  "en": "Das Rheingold!"
  },
  {
   "id": "ov16:0036bc",
   "jp": "大丈夫、織姫？",
-  "page": 119,
+  "page": 120,
   "speaker": "c15",
-  "en": ""
+  "en": "Are you all right, Orihime?"
  },
  {
   "id": "ov16:0036cc",
   "jp": "レニ！",
-  "page": 120,
+  "page": 121,
   "speaker": "c14",
-  "en": ""
+  "en": "Reni! Thank youuu!",
+  "text": "Reni! Thank youuu!"
  },
  {
   "id": "ov16:0036d4",
   "jp": "サンキューで～す！",
-  "page": 120,
+  "page": 121,
   "speaker": "c14",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:0036e8",
   "jp": "無事だったか、レニ。",
-  "page": 121,
+  "page": 122,
   "speaker": "c1",
-  "en": ""
+  "en": "You're safe, Reni. I heard you were",
+  "text": "You're safe, Reni. I heard you were missing, and I was worried."
  },
  {
   "id": "ov16:003700",
   "jp": "はぐれたと聞いて、心配したよ。",
-  "page": 121,
+  "page": 122,
   "speaker": "c1",
-  "en": ""
+  "en": "missing, and I was worried."
  },
  {
   "id": "ov16:003720",
   "jp": "……その表現は正確じゃない。",
-  "page": 122,
+  "page": 123,
   "speaker": "c15",
-  "en": ""
+  "en": "...That expression is inaccurate.",
+  "text": "...That expression is inaccurate. Orihime is the one who went missing."
  },
  {
   "id": "ov16:003740",
   "jp": "はぐれたのは織姫のほう。",
-  "page": 122,
+  "page": 123,
   "speaker": "c15",
-  "en": ""
+  "en": "Orihime is the one who went missing."
  },
  {
   "id": "ov16:00375c",
   "jp": "ボクは、任務遂行のために",
-  "page": 123,
+  "page": 124,
   "speaker": "c15",
-  "en": ""
+  "en": "I only went straight ahead to carry",
+  "text": "I only went straight ahead to carry out the mission."
  },
  {
   "id": "ov16:003778",
   "jp": "まっすぐ進んだだけ。",
-  "page": 123,
+  "page": 124,
   "speaker": "c15",
-  "en": ""
+  "en": "out the mission."
  },
  {
   "id": "ov16:003790",
   "jp": "だあーってぇ……この迷宮ったら、",
-  "page": 124,
+  "page": 125,
   "speaker": "c14",
-  "en": ""
+  "en": "But, but, buuut... This labyrinth is",
+  "text": "But, but, buuut... This labyrinth is nothing but traps..."
  },
  {
   "id": "ov16:0037b4",
   "jp": "ワナばっかりで……",
-  "page": 124,
+  "page": 125,
   "speaker": "c14",
-  "en": ""
+  "en": "nothing but traps..."
  },
  {
   "id": "ov16:0037c8",
   "jp": "気づいたら、レニがどこにも",
-  "page": 125,
+  "page": 126,
   "speaker": "c14",
-  "en": ""
+  "en": "And before I know it, Reni is nowhere",
+  "text": "And before I know it, Reni is nowhere to be fouuund!"
  },
  {
   "id": "ov16:0037e4",
   "jp": "見当たらなかったのでーす！",
-  "page": 125,
+  "page": 126,
   "speaker": "c14",
-  "en": ""
+  "en": "to be fouuund!"
  },
  {
   "id": "ov16:003800",
   "jp": "やれやれ……",
-  "page": 126,
+  "page": 127,
   "speaker": "c1",
-  "en": ""
+  "en": "Good grief... I figured it was something",
+  "text": "Good grief... I figured it was something like that."
  },
  {
   "id": "ov16:003810",
   "jp": "そんなことだろうと思ったよ。",
-  "page": 126,
+  "page": 127,
   "speaker": "c1",
-  "en": ""
+  "en": "like that."
  },
  {
   "id": "ov16:003830",
   "jp": "織姫がかかったワナは観察し、",
-  "page": 127,
+  "page": 128,
   "speaker": "c15",
-  "en": ""
+  "en": "I observed the traps Orihime fell into",
+  "text": "I observed the traps Orihime fell into and learned how to avoid them."
  },
  {
   "id": "ov16:003850",
   "jp": "回避する方法を身につけた。",
-  "page": 127,
+  "page": 128,
   "speaker": "c15",
-  "en": ""
+  "en": "and learned how to avoid them."
  },
  {
   "id": "ov16:00386c",
   "jp": "ボクは絶対ワナにかからないよ。",
-  "page": 128,
+  "page": 129,
   "speaker": "c15",
-  "en": ""
+  "en": "I will never be caught in a trap."
  },
  {
   "id": "ov16:00388c",
   "jp": "レニ、待つでーす！　わたしにも",
-  "page": 129,
+  "page": 130,
   "speaker": "c14",
-  "en": ""
+  "en": "Reni, waaait! Teach me also how to",
+  "text": "Reni, waaait! Teach me also how to avoid them, please!"
  },
  {
   "id": "ov16:0038ac",
   "jp": "回避の方法を教えてくださーい！",
-  "page": 129,
+  "page": 130,
   "speaker": "c14",
-  "en": ""
+  "en": "avoid them, please!"
  },
  {
   "id": "ov16:0038cc",
   "jp": "ハハハ……",
-  "page": 130,
+  "page": 131,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha... I'd like you to teach me too...",
+  "text": "Hahaha... I'd like you to teach me too..."
  },
  {
   "id": "ov16:0038d8",
   "jp": "俺も教えて欲しいな……",
-  "page": 130,
+  "page": 131,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:0038f0",
   "jp": "……銀座を抜けたようだな。",
-  "page": 131,
+  "page": 132,
   "speaker": "c1",
-  "en": ""
+  "en": "...Looks like we've come out of Ginza. I",
+  "text": "...Looks like we've come out of Ginza. I wonder where this is..."
  },
  {
   "id": "ov16:00390c",
   "jp": "ここはどのあたりだろう……？",
-  "page": 131,
+  "page": 132,
   "speaker": "c1",
-  "en": ""
+  "en": "wonder where this is..."
  },
  {
   "id": "ov16:00392c",
   "jp": "東に抜けたから、たぶん錦糸町",
-  "page": 132,
+  "page": 133,
   "speaker": "c15",
-  "en": ""
+  "en": "We came out to the east, so this is",
+  "text": "We came out to the east, so this is probably around Kinshicho."
  },
  {
   "id": "ov16:00394c",
   "jp": "（きんしちょう）のあたりだ。",
-  "page": 132,
+  "page": 133,
   "speaker": "c15",
-  "en": ""
+  "en": "probably around Kinshicho."
  },
  {
   "id": "ov16:00396c",
   "jp": "おいてけ～っ……",
-  "page": 133,
+  "page": 134,
   "speaker": "c88",
   "row": 1,
   "with": "……おいてけ～っ……",
-  "en": ""
+  "en": "Leave iiit..."
  },
  {
   "id": "ov16:003980",
   "jp": "……おいてけ～っ……",
-  "page": 134,
+  "page": 135,
   "speaker": "c88",
   "row": 2,
   "with": "おいてけ～っ……",
-  "en": ""
+  "en": "...Leave iiit..."
  },
  {
   "id": "ov16:003998",
   "jp": "ん……？",
-  "page": 135,
+  "page": 136,
   "speaker": "c1",
-  "en": ""
+  "en": "Hm...? What's that voice...?",
+  "text": "Hm...? What's that voice...?"
  },
  {
   "id": "ov16:0039a4",
   "jp": "なんだ、この声は……？",
-  "page": 135,
+  "page": 136,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:0039bc",
   "jp": "持ち物ぜ～んぶ、",
-  "page": 136,
-  "speaker": "c88",
-  "row": 1,
-  "with": "おいてけ～っ……",
-  "en": ""
- },
- {
-  "id": "ov16:0039d0",
-  "jp": "有り金ぜ～んぶ、",
   "page": 137,
   "speaker": "c88",
   "row": 1,
   "with": "おいてけ～っ……",
-  "en": ""
+  "en": "Aaall your belongings..."
+ },
+ {
+  "id": "ov16:0039d0",
+  "jp": "有り金ぜ～んぶ、",
+  "page": 138,
+  "speaker": "c88",
+  "row": 1,
+  "with": "おいてけ～っ……",
+  "en": "Aaall your money..."
  },
  {
   "id": "ov16:0039e4",
   "jp": "き、聞いたことありまーす！",
-  "page": 138,
+  "page": 139,
   "speaker": "c14",
-  "en": ""
+  "en": "I-I have heard of thiiis! It is an old",
+  "text": "I-I have heard of thiiis! It is an old tale of Japan..."
  },
  {
   "id": "ov16:003a00",
   "jp": "これは、ニッポンの昔話……",
-  "page": 138,
+  "page": 139,
   "speaker": "c14",
-  "en": ""
+  "en": "tale of Japan..."
  },
  {
   "id": "ov16:003a1c",
   "jp": "たしか……おい……",
-  "page": 139,
+  "page": 140,
   "speaker": "c14",
-  "en": ""
+  "en": "It was, um... Leave... Leave-It-Behind...",
+  "text": "It was, um... Leave... Leave-It-Behind... Goat?"
  },
  {
   "id": "ov16:003a30",
   "jp": "おいてけ……ボーリング？",
-  "page": 139,
+  "page": 140,
   "speaker": "c14",
-  "en": ""
+  "en": "Goat?"
  },
  {
   "id": "ov16:003a4c",
   "jp": "……おいてけ堀。",
-  "page": 140,
+  "page": 141,
   "speaker": "c15",
-  "en": ""
+  "en": "...Leave-It-Behind Moat. One of the",
+  "text": "...Leave-It-Behind Moat. One of the Seven Wonders of Honjo."
  },
  {
   "id": "ov16:003a60",
   "jp": "本所七不思議の一つ。",
-  "page": 140,
+  "page": 141,
   "speaker": "c15",
-  "en": ""
+  "en": "Seven Wonders of Honjo."
  },
  {
   "id": "ov16:003a78",
   "jp": "堀から「おいてけ」と声がして",
-  "page": 141,
+  "page": 142,
   "speaker": "c15",
-  "en": ""
+  "en": "A ghost story. A voice in the moat",
+  "text": "A ghost story. A voice in the moat says \"leave it\", and robs you."
  },
  {
   "id": "ov16:003a98",
   "jp": "物を盗まれてしまう、怪談だ。",
-  "page": 141,
+  "page": 142,
   "speaker": "c15",
-  "en": ""
+  "en": "says \"leave it\", and robs you."
  },
  {
   "id": "ov16:003ab8",
   "jp": "その通りっ……",
-  "page": 142,
+  "page": 143,
   "speaker": "c88",
-  "en": ""
+  "en": "That's right...! We are... the BM Gang!",
+  "text": "That's right...! We are... the BM Gang!"
  },
  {
   "id": "ov16:003ac8",
   "jp": "俺たちは「ＢＭ団」っ！",
-  "page": 142,
+  "page": 143,
   "speaker": "c88",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:003ae0",
   "jp": "ブラックマーケットを牛耳る",
-  "page": 143,
+  "page": 144,
   "speaker": "c88",
-  "en": ""
+  "en": "The rulers of darkness... who control",
+  "text": "The rulers of darkness... who control the Black Market...!"
  },
  {
   "id": "ov16:003afc",
   "jp": "闇の支配者だっ……！",
-  "page": 143,
+  "page": 144,
   "speaker": "c88",
-  "en": ""
+  "en": "the Black Market...!"
  },
  {
   "id": "ov16:003b14",
   "jp": "闇の支配者……",
-  "page": 144,
+  "page": 145,
   "speaker": "c14",
-  "en": ""
+  "en": "Rulers of darkness... They say it",
+  "text": "Rulers of darkness... They say it about themseeelves."
  },
  {
   "id": "ov16:003b24",
   "jp": "自分で言ってまーす。",
-  "page": 144,
+  "page": 145,
   "speaker": "c14",
-  "en": ""
+  "en": "about themseeelves."
  },
  {
   "id": "ov16:003b3c",
   "jp": "我らのアジトに足を踏み入れた",
-  "page": 145,
+  "page": 146,
   "speaker": "c88",
-  "en": ""
+  "en": "Now that you've set foot... in our",
+  "text": "Now that you've set foot... in our hideout..."
  },
  {
   "id": "ov16:003b5c",
   "jp": "からにはっ……",
-  "page": 145,
+  "page": 146,
   "speaker": "c88",
-  "en": ""
+  "en": "hideout..."
  },
  {
   "id": "ov16:003b6c",
   "jp": "身ぐるみっ……",
-  "page": 146,
+  "page": 147,
   "speaker": "c88",
-  "en": ""
+  "en": "We'll strip you... of everything you've",
+  "text": "We'll strip you... of everything you've got...!"
  },
  {
   "id": "ov16:003b7c",
   "jp": "はがさせてもらうっ……！",
-  "page": 146,
+  "page": 147,
   "speaker": "c88",
-  "en": ""
+  "en": "got...!"
  },
  {
   "id": "ov16:003b98",
   "jp": "ものどもっ、かかれっ……!!",
-  "page": 147,
+  "page": 148,
   "speaker": "c88",
-  "en": ""
+  "en": "Men...! Get them...!!"
  },
  {
   "id": "ov16:003bb4",
   "jp": "来るぞ……！",
-  "page": 148,
+  "page": 149,
   "speaker": "c1",
-  "en": ""
+  "en": "Here they come...! Battle stations!",
+  "text": "Here they come...! Battle stations!"
  },
  {
   "id": "ov16:003bc4",
   "jp": "戦闘態勢につけ！",
-  "page": 148,
+  "page": 149,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:003bd8",
   "jp": "了解……！",
-  "page": 149,
+  "page": 150,
   "speaker": "c15",
-  "en": ""
+  "en": "Roger...!"
  },
  {
   "id": "ov16:003bec",
   "jp": "ま、参ったっ……！",
-  "page": 150,
+  "page": 151,
   "speaker": "c88",
-  "en": ""
+  "en": "W-We give up...! We surrender... We",
+  "text": "W-We give up...! We surrender... We surrender...!!"
  },
  {
   "id": "ov16:003c00",
   "jp": "降参っ……降参っ……!!",
-  "page": 150,
+  "page": 151,
   "speaker": "c88",
-  "en": ""
+  "en": "surrender...!!"
  },
  {
   "id": "ov16:003c18",
   "jp": "もう通行人から物を盗らないと",
-  "page": 151,
+  "page": 152,
   "speaker": "c1",
-  "en": ""
+  "en": "Swear you'll never rob passersby",
+  "text": "Swear you'll never rob passersby again, and I'll let you go."
  },
  {
   "id": "ov16:003c38",
   "jp": "誓うなら、許してやるぞ。",
-  "page": 151,
+  "page": 152,
   "speaker": "c1",
-  "en": ""
+  "en": "again, and I'll let you go."
  },
  {
   "id": "ov16:003c54",
   "jp": "あ、ありがとうっ……！",
-  "page": 152,
+  "page": 153,
   "speaker": "c88",
-  "en": ""
+  "en": "Th-Thank you...! Then, as an apology...",
+  "text": "Th-Thank you...! Then, as an apology..."
  },
  {
   "id": "ov16:003c6c",
   "jp": "それじゃ、おわびとしてっ……",
-  "page": 152,
+  "page": 153,
   "speaker": "c88",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:003c8c",
   "jp": "小さいつづらか、大きいつづら",
-  "page": 153,
+  "page": 154,
   "speaker": "c88",
-  "en": ""
+  "en": "The small basket, or the large",
+  "text": "The small basket, or the large basket... We'll give you one of them...!"
  },
  {
   "id": "ov16:003cac",
   "jp": "どっちか１つをやろうっ……！",
-  "page": 153,
+  "page": 154,
   "speaker": "c88",
-  "en": ""
+  "en": "basket... We'll give you one of them...!"
  },
  {
   "id": "ov16:003ccc",
   "jp": "き、聞いたことありまーす！",
-  "page": 154,
+  "page": 155,
   "speaker": "c14",
-  "en": ""
+  "en": "I-I have heard of thiiis! It is an old",
+  "text": "I-I have heard of thiiis! It is an old tale of Japan..."
  },
  {
   "id": "ov16:003ce8",
   "jp": "これは、ニッポンの昔話……",
-  "page": 154,
+  "page": 155,
   "speaker": "c14",
-  "en": ""
+  "en": "tale of Japan..."
  },
  {
   "id": "ov16:003d04",
   "jp": "たしか……き……",
-  "page": 155,
+  "page": 156,
   "speaker": "c14",
-  "en": ""
+  "en": "It was, um... Tongue... Tongue-Tied...",
+  "text": "It was, um... Tongue... Tongue-Tied... Sparerib?"
  },
  {
   "id": "ov16:003d18",
   "jp": "着たきり……スルメ？",
-  "page": 155,
+  "page": 156,
   "speaker": "c14",
-  "en": ""
+  "en": "Sparerib?"
  },
  {
   "id": "ov16:003d30",
   "jp": "……舌切りスズメ。",
-  "page": 156,
+  "page": 157,
   "speaker": "c15",
-  "en": ""
+  "en": "...Tongue-Cut Sparrow. One of the old",
+  "text": "...Tongue-Cut Sparrow. One of the old folk tales of Japan."
  },
  {
   "id": "ov16:003d44",
   "jp": "日本古来の民話の一つ。",
-  "page": 156,
+  "page": 157,
   "speaker": "c15",
-  "en": ""
+  "en": "folk tales of Japan."
  },
  {
   "id": "ov16:003d5c",
   "jp": "小さいつづらには大判小判、",
-  "page": 157,
+  "page": 158,
   "speaker": "c15",
-  "en": ""
+  "en": "In the small basket, gold coins. In the",
+  "text": "In the small basket, gold coins. In the large basket, monsters..."
  },
  {
   "id": "ov16:003d78",
   "jp": "大きいつづらには妖怪が……",
-  "page": 157,
+  "page": 158,
   "speaker": "c15",
-  "en": ""
+  "en": "large basket, monsters..."
  },
  {
   "id": "ov16:003d94",
   "jp": "隊長さーん！",
-  "page": 158,
+  "page": 159,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-saaan! It has to be the small",
+  "text": "Captain-saaan! It has to be the small basket!"
  },
  {
   "id": "ov16:003da4",
   "jp": "小さいつづらしかないでーす！",
-  "page": 158,
+  "page": 159,
   "speaker": "c14",
-  "en": ""
+  "en": "basket!"
  },
  {
   "id": "ov16:003dc4",
   "jp": "そ、そうだな……",
-  "page": 159,
+  "page": 160,
   "speaker": "c1",
-  "en": ""
+  "en": "Y-Yeah, I guess so..."
  },
  {
   "id": "ov16:003e08",
   "jp": "それじゃ……",
-  "page": 160,
+  "page": 161,
   "speaker": "c1",
   "row": 1,
   "with": "小さいつづらをもらおう。",
-  "en": ""
+  "en": "In that case..."
  },
  {
   "id": "ov16:003e18",
   "jp": "小さいつづらをもらおう。",
-  "page": 161,
+  "page": 162,
   "speaker": "c1",
   "row": 2,
   "with": "それじゃ……",
-  "en": ""
+  "en": "I'll take the small basket."
  },
  {
   "id": "ov16:003e34",
   "jp": "こ、これは……",
-  "page": 162,
+  "page": 163,
   "speaker": "c14",
-  "en": ""
+  "en": "Th-This is... There must be 5000 gold",
+  "text": "Th-This is... There must be 5000 gold in heeere!"
  },
  {
   "id": "ov16:003e44",
   "jp": "金 5000 はありまーす！",
-  "page": 162,
+  "page": 163,
   "speaker": "c14",
-  "en": ""
+  "en": "in heeere!"
  },
  {
   "id": "ov16:003e5c",
   "jp": "それじゃ俺たちはこれでっ……",
-  "page": 163,
+  "page": 164,
   "speaker": "c88",
-  "en": ""
+  "en": "Well then... we'll be going now..."
  },
  {
   "id": "ov16:003e7c",
   "jp": "大きいつづらをもらおう。",
-  "page": 165,
+  "page": 166,
   "speaker": "c1",
   "row": 2,
   "with": "それじゃ……",
-  "en": ""
+  "en": "I'll take the large basket."
  },
  {
   "id": "ov16:003dd8",
   "jp": "小さいつづらをもらう。",
-  "en": ""
+  "en": "I'll take the small basket."
  },
  {
   "id": "ov16:003df0",
   "jp": "大きいつづらをもらう。",
-  "en": ""
+  "en": "I'll take the large basket."
  },
  {
   "id": "ov16:003e98",
   "jp": "隊長……勇気あるね。",
-  "page": 166,
+  "page": 167,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain... You're brave. Here, this was",
+  "text": "Captain... You're brave. Here, this was inside."
  },
  {
   "id": "ov16:003eb0",
   "jp": "はい、これが入ってたよ。",
-  "page": 166,
+  "page": 167,
   "speaker": "c15",
-  "en": ""
+  "en": "inside."
  },
  {
   "id": "ov16:003ecc",
   "jp": "ど……どっちがいいんだ……",
-  "page": 168,
+  "page": 169,
   "speaker": "c1",
-  "en": ""
+  "en": "Wh-Which one should I pick...? I guess I",
+  "text": "Wh-Which one should I pick...? I guess I can't have... both..."
  },
  {
   "id": "ov16:003ee8",
   "jp": "どっちも……はダメか……",
-  "page": 168,
+  "page": 169,
   "speaker": "c1",
-  "en": ""
+  "en": "can't have... both..."
  },
  {
   "id": "ov16:003f04",
   "jp": "しまった！　逃げられた……",
-  "page": 170,
+  "page": 171,
   "speaker": "c1",
-  "en": ""
+  "en": "Damn! They got away..."
  },
  {
   "id": "ov16:003f20",
   "jp": "……ん～？",
-  "page": 171,
+  "page": 172,
   "speaker": "c14",
-  "en": ""
+  "en": "...Hmmm? They dropped something.",
+  "text": "...Hmmm? They dropped something."
  },
  {
   "id": "ov16:003f2c",
   "jp": "何か落としていったでーす。",
-  "page": 171,
+  "page": 172,
   "speaker": "c14",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov16:003f48",
   "jp": "「ブラックマーケット会員証」",
-  "page": 172,
+  "page": 173,
   "speaker": "c1",
-  "en": ""
+  "en": "\"Black Market Membership Card\"",
+  "text": "\"Black Market Membership Card\" ...What's this?"
  },
  {
   "id": "ov16:003f68",
   "jp": "……なんだ、これは？",
-  "page": 172,
+  "page": 173,
   "speaker": "c1",
-  "en": ""
+  "en": "...What's this?"
  },
  {
   "id": "ov16:003f80",
   "jp": "せっかくだから、",
-  "page": 173,
+  "page": 174,
   "speaker": "c1",
-  "en": ""
+  "en": "Well, since it's here, I may as well keep",
+  "text": "Well, since it's here, I may as well keep it..."
  },
  {
   "id": "ov16:003f94",
   "jp": "もらっておくか……",
-  "page": 173,
+  "page": 174,
   "speaker": "c1",
-  "en": ""
+  "en": "it..."
  },
  {
   "id": "ov16:003fa8",
   "jp": "隊長……",
-  "page": 174,
+  "page": 175,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain... Aren't you going to do the",
+  "text": "Captain... Aren't you going to do the usual?"
  },
  {
   "id": "ov16:003fb4",
   "jp": "いつものあれ、やらないの？",
-  "page": 174,
+  "page": 175,
   "speaker": "c15",
-  "en": ""
+  "en": "usual?"
  },
  {
   "id": "ov16:003fd0",
   "jp": "今回はわたしがやりまーす！",
-  "page": 175,
+  "page": 176,
   "speaker": "c14",
-  "en": ""
+  "en": "This time I will do iiit!"
  },
  {
   "id": "ov16:003fec",
   "jp": "それじゃ、勝利のポーズ……",
-  "page": 176,
+  "page": 177,
   "speaker": "c14",
-  "en": ""
+  "en": "Now then, victory pose..."
  },
  {
   "id": "ov16:004008",
   "jp": "決めっ……!!",
-  "page": 177,
+  "page": 178,
   "speaker": "c1",
-  "en": ""
+  "en": "Strike it!!"
  }
 ]

@@ -4,119 +4,124 @@
   "jp": "……すごい揺れだ……",
   "page": 1,
   "speaker": "c2",
-  "en": ""
+  "en": "...That's some tremor..."
  },
  {
   "id": "ov30:001c58",
   "jp": "おっとっと……なんだか、",
   "page": 2,
   "speaker": "c21",
-  "en": ""
+  "en": "Whoa, whoa... Doesn't it kinda look",
+  "text": "Whoa, whoa... Doesn't it kinda look ready to collapse any second?"
  },
  {
   "id": "ov30:001c74",
   "jp": "いまにも崩れそうじゃない？",
   "page": 2,
   "speaker": "c21",
-  "en": ""
+  "en": "ready to collapse any second?"
  },
  {
   "id": "ov30:001c90",
   "jp": "このままだと、いつ崩れるか",
   "page": 3,
   "speaker": "c22",
-  "en": ""
+  "en": "Look, at this rate there's no telling",
+  "text": "Look, at this rate there's no telling when it'll come down on us..."
  },
  {
   "id": "ov30:001cac",
   "jp": "わかったもんじゃないね……",
   "page": 3,
   "speaker": "c22",
-  "en": ""
+  "en": "when it'll come down on us..."
  },
  {
   "id": "ov30:001cc8",
   "jp": "揺れるっ、揺れるーっ!!",
   "page": 4,
   "speaker": "c23",
-  "en": ""
+  "en": "It's shaking! It's shaking! Spin, spin,",
+  "text": "It's shaking! It's shaking! Spin, spin, spin!"
  },
  {
   "id": "ov30:001ce0",
   "jp": "くるくるくるーっ!!",
   "page": 4,
   "speaker": "c23",
-  "en": ""
+  "en": "spin!"
  },
  {
   "id": "ov30:001cf4",
   "jp": "大変……",
   "page": 5,
   "speaker": "c24",
-  "en": ""
+  "en": "Oh, no... It looks ready to collapse",
+  "text": "Oh, no... It looks ready to collapse any second..."
  },
  {
   "id": "ov30:001d00",
   "jp": "いまにも崩れそうです……",
   "page": 5,
   "speaker": "c24",
-  "en": ""
+  "en": "any second..."
  },
  {
   "id": "ov30:001d1c",
   "jp": "くっ……この揺れでは、",
   "page": 6,
   "speaker": "c25",
-  "en": ""
+  "en": "Ngh... With tremors like these, how",
+  "text": "Ngh... With tremors like these, how long will this place hold...?"
  },
  {
   "id": "ov30:001d34",
   "jp": "ここもいつまでもつか……",
   "page": 6,
   "speaker": "c25",
-  "en": ""
+  "en": "long will this place hold...?"
  },
  {
   "id": "ov30:001d50",
   "jp": "くっ……またか！",
   "page": 7,
   "speaker": "c2",
-  "en": ""
+  "en": "Ngh... Again!?"
  },
  {
   "id": "ov30:001d64",
   "jp": "新次郎！",
   "page": 8,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro!"
  },
  {
   "id": "ov30:001d70",
   "jp": "しんじろー！",
   "page": 10,
   "speaker": "c23",
-  "en": ""
+  "en": "Shinjiro!"
  },
  {
   "id": "ov30:001d80",
   "jp": "あぶない！",
   "page": 11,
   "speaker": "c24",
-  "en": ""
+  "en": "Look out!"
  },
  {
   "id": "ov30:001d8c",
   "jp": "大河……！",
   "page": 12,
   "speaker": "c25",
-  "en": ""
+  "en": "Taiga...!"
  },
  {
   "id": "ov30:001d98",
   "jp": "%s……！",
   "page": 13,
   "speaker": "c2",
-  "en": ""
+  "en": "%s...!"
  },
  {
   "id": "ov30:001da4",
@@ -125,7 +130,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "ジェミニ、大丈夫……!?",
-  "en": ""
+  "en": "No... You shielded me..."
  },
  {
   "id": "ov30:001dc0",
@@ -134,21 +139,22 @@
   "speaker": "c2",
   "row": 2,
   "with": "そんな、ぼくをかばって……",
-  "en": ""
+  "en": "Gemini, are you all right...!?"
  },
  {
   "id": "ov30:001dd8",
   "jp": "はうっ、氷に足をはさまれて",
   "page": 16,
   "speaker": "c21",
-  "en": ""
+  "en": "Owie... My foot's caught in the ice, and",
+  "text": "Owie... My foot's caught in the ice, and I can't get it out..."
  },
  {
   "id": "ov30:001df4",
   "jp": "抜けなくなっちゃった……",
   "page": 16,
   "speaker": "c21",
-  "en": ""
+  "en": "I can't get it out..."
  },
  {
   "id": "ov30:001e10",
@@ -157,21 +163,22 @@
   "speaker": "c2",
   "row": 2,
   "with": "そんな、ぼくをかばって……",
-  "en": ""
+  "en": "Sagitta-san...!!"
  },
  {
   "id": "ov30:001e24",
   "jp": "ああ……心配するなよ。",
   "page": 19,
   "speaker": "c22",
-  "en": ""
+  "en": "Yeah... Look, don't worry. The ice just",
+  "text": "Yeah... Look, don't worry. The ice just caught my foot, that's all."
  },
  {
   "id": "ov30:001e3c",
   "jp": "氷に足をはさまれただけさ。",
   "page": 19,
   "speaker": "c22",
-  "en": ""
+  "en": "caught my foot, that's all."
  },
  {
   "id": "ov30:001e58",
@@ -180,21 +187,22 @@
   "speaker": "c2",
   "row": 2,
   "with": "そんな、ぼくをかばって……",
-  "en": ""
+  "en": "Rika, are you all right...!?"
  },
  {
   "id": "ov30:001e6c",
   "jp": "うーん、大丈夫じゃないな。",
   "page": 22,
   "speaker": "c23",
-  "en": ""
+  "en": "Hmm, nope, not all right. Rika's foot's",
+  "text": "Hmm, nope, not all right. Rika's foot's stuck. Can't move..."
  },
  {
   "id": "ov30:001e88",
   "jp": "足がはさまれて、動けない……",
   "page": 22,
   "speaker": "c23",
-  "en": ""
+  "en": "stuck. Can't move..."
  },
  {
   "id": "ov30:001ea8",
@@ -203,21 +211,22 @@
   "speaker": "c2",
   "row": 2,
   "with": "そんな、ぼくをかばって……",
-  "en": ""
+  "en": "Diana-san...!!"
  },
  {
   "id": "ov30:001ebc",
   "jp": "だ……大丈夫です……",
   "page": 25,
   "speaker": "c24",
-  "en": ""
+  "en": "I-I'm all right... My foot is just caught",
+  "text": "I-I'm all right... My foot is just caught in the ice, that's all."
  },
  {
   "id": "ov30:001ed4",
   "jp": "氷に足をはさまれただけです。",
   "page": 25,
   "speaker": "c24",
-  "en": ""
+  "en": "in the ice, that's all."
  },
  {
   "id": "ov30:001ef4",
@@ -226,147 +235,155 @@
   "speaker": "c2",
   "row": 2,
   "with": "そんな、ぼくをかばって……",
-  "en": ""
+  "en": "Subaru-san...!!"
  },
  {
   "id": "ov30:001f04",
   "jp": "氷に足をはさまれた……",
   "page": 28,
   "speaker": "c25",
-  "en": ""
+  "en": "My foot is caught in the ice... What a",
+  "text": "My foot is caught in the ice... What a disgraceful blunder."
  },
  {
   "id": "ov30:001f1c",
   "jp": "とんだ失態だ。",
   "page": 28,
   "speaker": "c25",
-  "en": ""
+  "en": "disgraceful blunder."
  },
  {
   "id": "ov30:001f2c",
   "jp": "くそっ……こうなったら",
   "page": 29,
   "speaker": "c2",
-  "en": ""
+  "en": "Blast it... Now there's nothing for it",
+  "text": "Blast it... Now there's nothing for it but to break the ice!"
  },
  {
   "id": "ov30:001f44",
   "jp": "氷をくだくしかない！",
   "page": 29,
   "speaker": "c2",
-  "en": ""
+  "en": "but to break the ice!"
  },
  {
   "id": "ov30:001f5c",
   "jp": "くそっ！",
   "page": 30,
   "speaker": "c2",
-  "en": ""
+  "en": "Blast it!"
  },
  {
   "id": "ov30:001f68",
   "jp": "まずい、急がなきゃ……",
   "page": 31,
   "speaker": "c2",
-  "en": ""
+  "en": "This is bad. I've got to hurry..."
  },
  {
   "id": "ov30:001f80",
   "jp": "くっ、このままじゃ……",
   "page": 32,
   "speaker": "c2",
-  "en": ""
+  "en": "Ngh, at this rate..."
  },
  {
   "id": "ov30:001f98",
   "jp": "……あっ、足がはずれた！",
   "page": 33,
   "speaker": "c21",
-  "en": ""
+  "en": "...Oh, my foot came loose! Thanks,",
+  "text": "...Oh, my foot came loose! Thanks, Shinjiro!"
  },
  {
   "id": "ov30:001fb4",
   "jp": "ありがとう、新次郎！",
   "page": 33,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro!"
  },
  {
   "id": "ov30:001fcc",
   "jp": "えっ、本当……？",
   "page": 34,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh, really...? Thank goodness. Okay,",
+  "text": "Huh, really...? Thank goodness. Okay, let's go!"
  },
  {
   "id": "ov30:001fe0",
   "jp": "よかった、じゃあ行こう！",
   "page": 34,
   "speaker": "c2",
-  "en": ""
+  "en": "let's go!"
  },
  {
   "id": "ov30:001ffc",
   "jp": "う、うん……そうだね。",
   "page": 35,
   "speaker": "c21",
-  "en": ""
+  "en": "Y-Yeah... Right. But y'know, I'm kinda",
+  "text": "Y-Yeah... Right. But y'know, I'm kinda tired now."
  },
  {
   "id": "ov30:002014",
   "jp": "でもちょっと疲れちゃった。",
   "page": 35,
   "speaker": "c21",
-  "en": ""
+  "en": "tired now."
  },
  {
   "id": "ov30:002030",
   "jp": "ひと休みしていくからさ……",
   "page": 36,
   "speaker": "c21",
-  "en": ""
+  "en": "I'm gonna take a little rest first... So",
+  "text": "I'm gonna take a little rest first... So could you go on ahead, Shinjiro?"
  },
  {
   "id": "ov30:00204c",
   "jp": "新次郎は先に行ってくれない？",
   "page": 36,
   "speaker": "c21",
-  "en": ""
+  "en": "could you go on ahead, Shinjiro?"
  },
  {
   "id": "ov30:00206c",
   "jp": "ボクも後から行くからさ……",
   "page": 37,
   "speaker": "c21",
-  "en": ""
+  "en": "I'll be right behind you, y'know... Okay?",
+  "text": "I'll be right behind you, y'know... Okay? Please!"
  },
  {
   "id": "ov30:002088",
   "jp": "ねっ、お願い！",
   "page": 37,
   "speaker": "c21",
-  "en": ""
+  "en": "Please!"
  },
  {
   "id": "ov30:002098",
   "jp": "ジェミニ……",
   "page": 38,
   "speaker": "c2",
-  "en": ""
+  "en": "Gemini..."
  },
  {
   "id": "ov30:0020a8",
   "jp": "新次郎……もういい。",
   "page": 39,
   "speaker": "c22",
-  "en": ""
+  "en": "Shinjiro... That's enough. Leave me",
+  "text": "Shinjiro... That's enough. Leave me here and go."
  },
  {
   "id": "ov30:0020c0",
   "jp": "あたしを置いて行くんだ。",
   "page": 39,
   "speaker": "c22",
-  "en": ""
+  "en": "here and go."
  },
  {
   "id": "ov30:0020dc",
@@ -375,7 +392,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "なにを言ってるんですか……!!",
-  "en": ""
+  "en": "S-Sagitta-san..."
  },
  {
   "id": "ov30:0020f4",
@@ -384,147 +401,156 @@
   "speaker": "c2",
   "row": 2,
   "with": "サ、サジータさん……",
-  "en": ""
+  "en": "What are you saying...!?"
  },
  {
   "id": "ov30:002114",
   "jp": "いいかい、簡単な算数だ。",
   "page": 42,
   "speaker": "c22",
-  "en": ""
+  "en": "Listen up, it's simple arithmetic. 1 and",
+  "text": "Listen up, it's simple arithmetic. 1 and 2: which one is smaller?"
  },
  {
   "id": "ov30:002130",
   "jp": "１と２、小さいのはどっちだ？",
   "page": 42,
   "speaker": "c22",
-  "en": ""
+  "en": "2: which one is smaller?"
  },
  {
   "id": "ov30:002150",
   "jp": "失われる命の数は小さいほうが",
   "page": 43,
   "speaker": "c22",
-  "en": ""
+  "en": "The fewer lives lost, the better... You",
+  "text": "The fewer lives lost, the better... You understand that, right?"
  },
  {
   "id": "ov30:002170",
   "jp": "いい……わかるだろ？",
   "page": 43,
   "speaker": "c22",
-  "en": ""
+  "en": "understand that, right?"
  },
  {
   "id": "ov30:002188",
   "jp": "さあ、行くんだ……",
   "page": 44,
   "speaker": "c22",
-  "en": ""
+  "en": "Now, get going... There's no time left",
+  "text": "Now, get going... There's no time left before it collapses!"
  },
  {
   "id": "ov30:00219c",
   "jp": "崩れるまで、もう時間がない！",
   "page": 44,
   "speaker": "c22",
-  "en": ""
+  "en": "before it collapses!"
  },
  {
   "id": "ov30:0021bc",
   "jp": "サジータさん……",
   "page": 45,
   "speaker": "c2",
-  "en": ""
+  "en": "Sagitta-san..."
  },
  {
   "id": "ov30:0021d0",
   "jp": "しんじろー、もうダメなのか？",
   "page": 46,
   "speaker": "c23",
-  "en": ""
+  "en": "Shinjiro, is it no good anymore? Is",
+  "text": "Shinjiro, is it no good anymore? Is Rika... gonna die?"
  },
  {
   "id": "ov30:0021f0",
   "jp": "リカ……死んじゃうのか？",
   "page": 46,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika... gonna die?"
  },
  {
   "id": "ov30:00220c",
   "jp": "バカなこと言うなよ、リカ！",
   "page": 47,
   "speaker": "c2",
-  "en": ""
+  "en": "Don't say silly things, Rika! I'll get you",
+  "text": "Don't say silly things, Rika! I'll get you out right now..."
  },
  {
   "id": "ov30:002228",
   "jp": "いま、助けるから……",
   "page": 47,
   "speaker": "c2",
-  "en": ""
+  "en": "out right now..."
  },
  {
   "id": "ov30:002240",
   "jp": "でも……もう、崩れそうだぞ。",
   "page": 48,
   "speaker": "c23",
-  "en": ""
+  "en": "But... it's gonna collapse soon. And if",
+  "text": "But... it's gonna collapse soon. And if it collapses..."
  },
  {
   "id": "ov30:002260",
   "jp": "もし、崩れたら……",
   "page": 48,
   "speaker": "c23",
-  "en": ""
+  "en": "it collapses..."
  },
  {
   "id": "ov30:002274",
   "jp": "しんじろーまで、死んじゃう。",
   "page": 49,
   "speaker": "c23",
-  "en": ""
+  "en": "Shinjiro's gonna die, too. Rika doesn't",
+  "text": "Shinjiro's gonna die, too. Rika doesn't want that..."
  },
  {
   "id": "ov30:002294",
   "jp": "リカ、そんなのやだ……",
   "page": 49,
   "speaker": "c23",
-  "en": ""
+  "en": "want that..."
  },
  {
   "id": "ov30:0022ac",
   "jp": "しんじろー、リカを置いて……",
   "page": 50,
   "speaker": "c23",
-  "en": ""
+  "en": "Shinjiro, leave Rika here... Run away",
+  "text": "Shinjiro, leave Rika here... Run away by yourself!"
  },
  {
   "id": "ov30:0022cc",
   "jp": "ひとりで逃げろ！",
   "page": 50,
   "speaker": "c23",
-  "en": ""
+  "en": "by yourself!"
  },
  {
   "id": "ov30:0022e0",
   "jp": "リカ……",
   "page": 51,
   "speaker": "c2",
-  "en": ""
+  "en": "Rika..."
  },
  {
   "id": "ov30:0022ec",
   "jp": "大河さん……もう結構です。",
   "page": 52,
   "speaker": "c24",
-  "en": ""
+  "en": "Taiga-san... That is enough. Please",
+  "text": "Taiga-san... That is enough. Please leave me here and go..."
  },
  {
   "id": "ov30:002308",
   "jp": "私を置いていってください……",
   "page": 52,
   "speaker": "c24",
-  "en": ""
+  "en": "leave me here and go..."
  },
  {
   "id": "ov30:002328",
@@ -533,56 +559,59 @@
   "speaker": "c2",
   "row": 1,
   "with": "なにを言ってるんですか……!!",
-  "en": ""
+  "en": "D-Diana-san..."
  },
  {
   "id": "ov30:002340",
   "jp": "わかるんです……",
   "page": 54,
   "speaker": "c24",
-  "en": ""
+  "en": "I can tell... My body temperature is",
+  "text": "I can tell... My body temperature is dropping rapidly."
  },
  {
   "id": "ov30:002354",
   "jp": "体温の急激な低下を感じます。",
   "page": 54,
   "speaker": "c24",
-  "en": ""
+  "en": "dropping rapidly."
  },
  {
   "id": "ov30:002374",
   "jp": "氷をくだくのに時間がかかれば",
   "page": 55,
   "speaker": "c24",
-  "en": ""
+  "en": "If breaking the ice takes much longer,",
+  "text": "If breaking the ice takes much longer, I'll lose the use of my leg..."
  },
  {
   "id": "ov30:002394",
   "jp": "私の足は動かなくなります……",
   "page": 55,
   "speaker": "c24",
-  "en": ""
+  "en": "I'll lose the use of my leg..."
  },
  {
   "id": "ov30:0023b4",
   "jp": "足手まといになりたくない……",
   "page": 56,
   "speaker": "c24",
-  "en": ""
+  "en": "I don't want to be a burden to you...",
+  "text": "I don't want to be a burden to you... Taiga-san, please go!!"
  },
  {
   "id": "ov30:0023d4",
   "jp": "大河さん、行ってください!!",
   "page": 56,
   "speaker": "c24",
-  "en": ""
+  "en": "Taiga-san, please go!!"
  },
  {
   "id": "ov30:0023f0",
   "jp": "ダイアナさん……",
   "page": 57,
   "speaker": "c2",
-  "en": ""
+  "en": "Diana-san..."
  },
  {
   "id": "ov30:002404",
@@ -591,7 +620,7 @@
   "speaker": "c25",
   "row": 1,
   "with": "僕を置いていけ。",
-  "en": ""
+  "en": "Taiga..."
  },
  {
   "id": "ov30:002410",
@@ -600,7 +629,7 @@
   "speaker": "c25",
   "row": 2,
   "with": "大河……",
-  "en": ""
+  "en": "Leave me behind."
  },
  {
   "id": "ov30:002424",
@@ -609,63 +638,66 @@
   "speaker": "c2",
   "row": 1,
   "with": "なにを言ってるんですか……!!",
-  "en": ""
+  "en": "S-Subaru-san..."
  },
  {
   "id": "ov30:002434",
   "jp": "昴は思った……",
   "page": 61,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru thought: This has surely been",
+  "text": "Subaru thought: This has surely been said before."
  },
  {
   "id": "ov30:002444",
   "jp": "前にも言ったはずだ、と。",
   "page": 61,
   "speaker": "c25",
-  "en": ""
+  "en": "said before."
  },
  {
   "id": "ov30:002460",
   "jp": "行動不能となった者のために、",
   "page": 62,
   "speaker": "c25",
-  "en": ""
+  "en": "There is no need for a second person",
+  "text": "There is no need for a second person to die for one who can no longer act."
  },
  {
   "id": "ov30:002480",
   "jp": "もう一人まで死ぬ必要はない。",
   "page": 62,
   "speaker": "c25",
-  "en": ""
+  "en": "to die for one who can no longer act."
  },
  {
   "id": "ov30:0024a0",
   "jp": "戦力の浪費だ……",
   "page": 63,
   "speaker": "c25",
-  "en": ""
+  "en": "It's a waste of forces... Go, Taiga...!!",
+  "text": "It's a waste of forces... Go, Taiga...!!"
  },
  {
   "id": "ov30:0024b4",
   "jp": "行くんだ、大河っ……!!",
   "page": 63,
   "speaker": "c25",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:0024cc",
   "jp": "昴さん……",
   "page": 64,
   "speaker": "c2",
-  "en": ""
+  "en": "Subaru-san..."
  },
  {
   "id": "ov30:0024d8",
   "jp": "そんなこと、できないよ！",
   "page": 65,
   "speaker": "c2",
-  "en": ""
+  "en": "I can't do that!"
  },
  {
   "id": "ov30:002564",
@@ -674,7 +706,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "できるわけがないだろっ!!",
-  "en": ""
+  "en": "Abandon Gemini?"
  },
  {
   "id": "ov30:002580",
@@ -683,49 +715,52 @@
   "speaker": "c2",
   "row": 2,
   "with": "ジェミニを見捨てるなんて、",
-  "en": ""
+  "en": "There's no way I could do that!!"
  },
  {
   "id": "ov30:00259c",
   "jp": "ゴメン……新次郎を死なせたく",
   "page": 68,
   "speaker": "c21",
-  "en": ""
+  "en": "Sorry... I didn't want you to die,",
+  "text": "Sorry... I didn't want you to die, Shinjiro, so I told a fib..."
  },
  {
   "id": "ov30:0025bc",
   "jp": "なくて、ウソついちゃった……",
   "page": 68,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro, so I told a fib..."
  },
  {
   "id": "ov30:0025dc",
   "jp": "ぼくは死なない……",
   "page": 69,
   "speaker": "c2",
-  "en": ""
+  "en": "I'm not going to die... And neither is",
+  "text": "I'm not going to die... And neither is anyone else!"
  },
  {
   "id": "ov30:0025f0",
   "jp": "いや、誰も死なせない。",
   "page": 69,
   "speaker": "c2",
-  "en": ""
+  "en": "anyone else!"
  },
  {
   "id": "ov30:002608",
   "jp": "ぼくたちは、一心同体だ……",
   "page": 70,
   "speaker": "c2",
-  "en": ""
+  "en": "We are one in body and soul... It takes",
+  "text": "We are one in body and soul... It takes us all to be the Star Division!"
  },
  {
   "id": "ov30:002624",
   "jp": "みんながいるから星組なんだ！",
   "page": 70,
   "speaker": "c2",
-  "en": ""
+  "en": "us all to be the Star Division!"
  },
  {
   "id": "ov30:002644",
@@ -734,7 +769,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "ぼくはジェミニと……",
-  "en": ""
+  "en": "I'll never let you die..."
  },
  {
   "id": "ov30:002664",
@@ -743,35 +778,36 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": ""
+  "en": "Gemini and I..."
  },
  {
   "id": "ov30:00267c",
   "jp": "かならず、ふたりで……",
   "page": 73,
   "speaker": "c2",
-  "en": ""
+  "en": "The two of us, no matter what... We're",
+  "text": "The two of us, no matter what... We're going home alive!"
  },
  {
   "id": "ov30:002694",
   "jp": "生きて、帰るんだ！",
   "page": 73,
   "speaker": "c2",
-  "en": ""
+  "en": "going home alive!"
  },
  {
   "id": "ov30:0026a8",
   "jp": "新次郎……",
   "page": 74,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro..."
  },
  {
   "id": "ov30:00251c",
   "jp": "そんなこと、できません！",
   "page": 75,
   "speaker": "c2",
-  "en": ""
+  "en": "I can't do that!"
  },
  {
   "id": "ov30:0026b4",
@@ -780,7 +816,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "できるわけがないでしょう!!",
-  "en": ""
+  "en": "Abandon Sagitta-san?"
  },
  {
   "id": "ov30:0026d4",
@@ -789,21 +825,22 @@
   "speaker": "c2",
   "row": 2,
   "with": "サジータさんを見捨てるなんて",
-  "en": ""
+  "en": "I could never do that!!"
  },
  {
   "id": "ov30:0026f0",
   "jp": "あんたは甘ちゃんだね……",
   "page": 78,
   "speaker": "c22",
-  "en": ""
+  "en": "You're soft, kiddo... What good does it",
+  "text": "You're soft, kiddo... What good does it do if we both die?"
  },
  {
   "id": "ov30:00270c",
   "jp": "ふたりとも死んでどうする？",
   "page": 78,
   "speaker": "c22",
-  "en": ""
+  "en": "do if we both die?"
  },
  {
   "id": "ov30:002728",
@@ -812,7 +849,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": ""
+  "en": "Sagitta-san and I..."
  },
  {
   "id": "ov30:002744",
@@ -821,7 +858,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "できるわけがないだろっ!!",
-  "en": ""
+  "en": "Abandon Rika?"
  },
  {
   "id": "ov30:00275c",
@@ -830,7 +867,7 @@
   "speaker": "c23",
   "row": 1,
   "with": "でも……",
-  "en": ""
+  "en": "Shinjiro..."
  },
  {
   "id": "ov30:00276c",
@@ -839,7 +876,7 @@
   "speaker": "c23",
   "row": 2,
   "with": "しんじろー……",
-  "en": ""
+  "en": "But..."
  },
  {
   "id": "ov30:002778",
@@ -848,7 +885,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": ""
+  "en": "Rika and I..."
  },
  {
   "id": "ov30:00278c",
@@ -857,21 +894,22 @@
   "speaker": "c2",
   "row": 1,
   "with": "できるわけがないでしょう!!",
-  "en": ""
+  "en": "Abandon Diana-san?"
  },
  {
   "id": "ov30:0027ac",
   "jp": "でも……それでは、",
   "page": 97,
   "speaker": "c24",
-  "en": ""
+  "en": "But... then you'll die too, Taiga-san...",
+  "text": "But... then you'll die too, Taiga-san..."
  },
  {
   "id": "ov30:0027c0",
   "jp": "大河さんまで……",
   "page": 97,
   "speaker": "c24",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:0027d4",
@@ -880,14 +918,14 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": ""
+  "en": "Diana-san and I..."
  },
  {
   "id": "ov30:0027f0",
   "jp": "大河さん……",
   "page": 103,
   "speaker": "c24",
-  "en": ""
+  "en": "Taiga-san..."
  },
  {
   "id": "ov30:002800",
@@ -896,21 +934,22 @@
   "speaker": "c2",
   "row": 1,
   "with": "できるわけがないでしょう!!",
-  "en": ""
+  "en": "Abandon Subaru-san?"
  },
  {
   "id": "ov30:002818",
   "jp": "なら、どうすると言うんだ！",
   "page": 106,
   "speaker": "c25",
-  "en": ""
+  "en": "Then what do you intend to do!? Do",
+  "text": "Then what do you intend to do!? Do you mean to die as well...!?"
  },
  {
   "id": "ov30:002834",
   "jp": "君まで死ぬ気か……!!",
   "page": 106,
   "speaker": "c25",
-  "en": ""
+  "en": "you mean to die as well...!?"
  },
  {
   "id": "ov30:00284c",
@@ -919,42 +958,44 @@
   "speaker": "c2",
   "row": 2,
   "with": "絶対に、死なせたりしない……",
-  "en": ""
+  "en": "Subaru-san and I..."
  },
  {
   "id": "ov30:0024f4",
   "jp": "わかったよ……",
   "page": 113,
   "speaker": "c2",
-  "en": ""
+  "en": "All right..."
  },
  {
   "id": "ov30:002860",
   "jp": "ゴメンね、わがまま言って。",
   "page": 114,
   "speaker": "c21",
-  "en": ""
+  "en": "Sorry for being so selfish. I'll catch",
+  "text": "Sorry for being so selfish. I'll catch up with you in no time!"
  },
  {
   "id": "ov30:00287c",
   "jp": "すぐに追いつくからね！",
   "page": 114,
   "speaker": "c21",
-  "en": ""
+  "en": "up with you in no time!"
  },
  {
   "id": "ov30:002894",
   "jp": "……新次郎。",
   "page": 115,
   "speaker": "c21",
-  "en": ""
+  "en": "...Shinjiro. Thanks... for everything.",
+  "text": "...Shinjiro. Thanks... for everything."
  },
  {
   "id": "ov30:0028a4",
   "jp": "いままで……ありがとね。",
   "page": 115,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:0028c0",
@@ -963,7 +1004,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Gemini behind..."
  },
  {
   "id": "ov30:0028d8",
@@ -972,56 +1013,60 @@
   "speaker": "c2",
   "row": 2,
   "with": "（ジェミニを置いて……",
-  "en": ""
+  "en": "and run away all by myself!?)",
+  "text": " and run away all by myself!?)"
  },
  {
   "id": "ov30:0028f8",
   "jp": "……ぼくには、できない。",
   "page": 118,
   "speaker": "c2",
-  "en": ""
+  "en": "...I can't do it. I can't let anyone die!",
+  "text": "...I can't do it. I can't let anyone die!"
  },
  {
   "id": "ov30:002914",
   "jp": "誰も死なせることはできない！",
   "page": 118,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:002538",
   "jp": "わかりました……",
   "page": 123,
   "speaker": "c2",
-  "en": ""
+  "en": "I understand..."
  },
  {
   "id": "ov30:002934",
   "jp": "よし……よくできました。",
   "page": 124,
   "speaker": "c22",
-  "en": ""
+  "en": "Good... Well done. That's a good boy,",
+  "text": "Good... Well done. That's a good boy, Shinjiro."
  },
  {
   "id": "ov30:002950",
   "jp": "えらいよ、新次郎。",
   "page": 124,
   "speaker": "c22",
-  "en": ""
+  "en": "Shinjiro."
  },
  {
   "id": "ov30:002964",
   "jp": "なかなか楽しい人生だったよ。",
   "page": 125,
   "speaker": "c22",
-  "en": ""
+  "en": "You know, it's been a pretty fun life.",
+  "text": "You know, it's been a pretty fun life. Thanks to you, kiddo..."
  },
  {
   "id": "ov30:002984",
   "jp": "坊やのおかげでさ……",
   "page": 125,
   "speaker": "c22",
-  "en": ""
+  "en": "Thanks to you, kiddo..."
  },
  {
   "id": "ov30:00299c",
@@ -1030,35 +1075,37 @@
   "speaker": "c2",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Sagitta-san behind..."
  },
  {
   "id": "ov30:0029b8",
   "jp": "えらいぞ、しんじろー。",
   "page": 133,
   "speaker": "c23",
-  "en": ""
+  "en": "Good job, Shinjiro. Rika's proud of",
+  "text": "Good job, Shinjiro. Rika's proud of you!"
  },
  {
   "id": "ov30:0029d0",
   "jp": "リカ、ほめてやるっ！",
   "page": 133,
   "speaker": "c23",
-  "en": ""
+  "en": "you!"
  },
  {
   "id": "ov30:0029e8",
   "jp": "それじゃあ……",
   "page": 134,
   "speaker": "c23",
-  "en": ""
+  "en": "Well, then... Bye-bye... Shinjiro.",
+  "text": "Well, then... Bye-bye... Shinjiro."
  },
  {
   "id": "ov30:0029f8",
   "jp": "さよなら……しんじろー。",
   "page": 134,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:002a14",
@@ -1067,35 +1114,37 @@
   "speaker": "c2",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Rika behind..."
  },
  {
   "id": "ov30:002a28",
   "jp": "ありがとうございます……",
   "page": 142,
   "speaker": "c24",
-  "en": ""
+  "en": "Thank you very much... Taiga-san,",
+  "text": "Thank you very much... Taiga-san, knowing that you are alive..."
  },
  {
   "id": "ov30:002a44",
   "jp": "大河さんが生きていること……",
   "page": 142,
   "speaker": "c24",
-  "en": ""
+  "en": "knowing that you are alive..."
  },
  {
   "id": "ov30:002a64",
   "jp": "それが、私にとっての",
   "page": 143,
   "speaker": "c24",
-  "en": ""
+  "en": "That is the one and only hope I have...",
+  "text": "That is the one and only hope I have..."
  },
  {
   "id": "ov30:002a7c",
   "jp": "唯一の希望です……",
   "page": 143,
   "speaker": "c24",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:002a90",
@@ -1104,35 +1153,37 @@
   "speaker": "c2",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Diana-san behind..."
  },
  {
   "id": "ov30:002aac",
   "jp": "昴は思った。",
   "page": 151,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru thought: That is as it should",
+  "text": "Subaru thought: That is as it should be."
  },
  {
   "id": "ov30:002abc",
   "jp": "それでいい……と。",
   "page": 151,
   "speaker": "c25",
-  "en": ""
+  "en": "be."
  },
  {
   "id": "ov30:002ad0",
   "jp": "さあ……後ろをふりむくな。",
   "page": 152,
   "speaker": "c25",
-  "en": ""
+  "en": "Now... Do not look back. Go!",
+  "text": "Now... Do not look back. Go!"
  },
  {
   "id": "ov30:002aec",
   "jp": "行くんだ！",
   "page": 152,
   "speaker": "c25",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:002af8",
@@ -1141,7 +1192,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Subaru-san behind..."
  },
  {
   "id": "ov30:002504",
@@ -1150,35 +1201,37 @@
   "speaker": "c2",
   "row": 2,
   "with": "ジェミニ……",
-  "en": ""
+  "en": "When we die, we die together."
  },
  {
   "id": "ov30:002b10",
   "jp": "だけど……",
   "page": 161,
   "speaker": "c2",
-  "en": ""
+  "en": "But... I'm sure that time isn't now.",
+  "text": "But... I'm sure that time isn't now."
  },
  {
   "id": "ov30:002b1c",
   "jp": "それはきっと、今じゃない。",
   "page": 161,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:002b38",
   "jp": "ぼくたちを必要とする人が……",
   "page": 162,
   "speaker": "c2",
-  "en": ""
+  "en": "There are people who need us... There",
+  "text": "There are people who need us... There are people waiting for us."
  },
  {
   "id": "ov30:002b58",
   "jp": "ぼくたちを待ってる人がいる。",
   "page": 162,
   "speaker": "c2",
-  "en": ""
+  "en": "are people waiting for us."
  },
  {
   "id": "ov30:002b78",
@@ -1187,7 +1240,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "ジェミニと生きていきたい。",
-  "en": ""
+  "en": "And more than anything, I..."
  },
  {
   "id": "ov30:002b94",
@@ -1196,7 +1249,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": ""
+  "en": "want to go on living with Gemini."
  },
  {
   "id": "ov30:00254c",
@@ -1205,7 +1258,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "サジータさん……",
-  "en": ""
+  "en": "When we die, we die together."
  },
  {
   "id": "ov30:002bb0",
@@ -1214,7 +1267,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": ""
+  "en": "want to go on living with Sagitta-san."
  },
  {
   "id": "ov30:002bcc",
@@ -1223,7 +1276,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": ""
+  "en": "want to go on living with Rika."
  },
  {
   "id": "ov30:002be4",
@@ -1232,7 +1285,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": ""
+  "en": "want to go on living with Diana-san."
  },
  {
   "id": "ov30:002c00",
@@ -1241,35 +1294,36 @@
   "speaker": "c2",
   "row": 2,
   "with": "そしてなにより、ぼくは……",
-  "en": ""
+  "en": "want to go on living with Subaru-san."
  },
  {
   "id": "ov30:002c14",
   "jp": "…………",
   "page": 196,
   "speaker": "c2",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov30:002c20",
   "jp": "新次郎……？",
   "page": 197,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro...?"
  },
  {
   "id": "ov30:002c30",
   "jp": "ぼくが、ひとりで……",
   "page": 198,
   "speaker": "c2",
-  "en": ""
+  "en": "If I went back up to the surface... all",
+  "text": "If I went back up to the surface... all alone..."
  },
  {
   "id": "ov30:002c48",
   "jp": "地上にもどって……",
   "page": 198,
   "speaker": "c2",
-  "en": ""
+  "en": "alone..."
  },
  {
   "id": "ov30:002c5c",
@@ -1278,7 +1332,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "ぼくは、どうすればいい？",
-  "en": ""
+  "en": "In a world without Gemini..."
  },
  {
   "id": "ov30:002c78",
@@ -1287,7 +1341,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "ジェミニがいない世界で……",
-  "en": ""
+  "en": "what am I supposed to do?"
  },
  {
   "id": "ov30:002c94",
@@ -1296,7 +1350,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "ぼくは……どうすればいい？",
-  "en": ""
+  "en": "In a world without Sagitta-san,"
  },
  {
   "id": "ov30:002cb4",
@@ -1305,14 +1359,14 @@
   "speaker": "c2",
   "row": 2,
   "with": "サジータさんがいない世界で、",
-  "en": ""
+  "en": "what... am I supposed to do?"
  },
  {
   "id": "ov30:002cd0",
   "jp": "しんじろー……？",
   "page": 209,
   "speaker": "c23",
-  "en": ""
+  "en": "Shinjiro...?"
  },
  {
   "id": "ov30:002ce4",
@@ -1321,14 +1375,14 @@
   "speaker": "c2",
   "row": 1,
   "with": "ぼくは、どうすればいい？",
-  "en": ""
+  "en": "In a world without Rika,"
  },
  {
   "id": "ov30:002cfc",
   "jp": "大河さん……？",
   "page": 214,
   "speaker": "c24",
-  "en": ""
+  "en": "Taiga-san...?"
  },
  {
   "id": "ov30:002d0c",
@@ -1337,14 +1391,14 @@
   "speaker": "c2",
   "row": 1,
   "with": "ぼくは……どうすればいい？",
-  "en": ""
+  "en": "In a world without Diana-san,"
  },
  {
   "id": "ov30:002d2c",
   "jp": "大河……？",
   "page": 219,
   "speaker": "c25",
-  "en": ""
+  "en": "Taiga...?"
  },
  {
   "id": "ov30:002d38",
@@ -1353,154 +1407,160 @@
   "speaker": "c2",
   "row": 1,
   "with": "ぼくは……どうすればいい？",
-  "en": ""
+  "en": "In a world without Subaru-san,"
  },
  {
   "id": "ov30:002d50",
   "jp": "ぼくは……ぼくたちは……",
   "page": 224,
   "speaker": "c2",
-  "en": ""
+  "en": "I... No, we... We will make it home alive, I",
+  "text": "I... No, we... We will make it home alive, I swear it!"
  },
  {
   "id": "ov30:002d6c",
   "jp": "絶対に、生きて帰ってみせる！",
   "page": 224,
   "speaker": "c2",
-  "en": ""
+  "en": "swear it!"
  },
  {
   "id": "ov30:002d8c",
   "jp": "……新次郎！",
   "page": 225,
   "speaker": "c21",
-  "en": ""
+  "en": "...Shinjiro!"
  },
  {
   "id": "ov30:002d9c",
   "jp": "ありがとう……",
   "page": 226,
   "speaker": "c21",
-  "en": ""
+  "en": "Thank you... I... I believed in you!",
+  "text": "Thank you... I... I believed in you!"
  },
  {
   "id": "ov30:002dac",
   "jp": "ボク……信じてたよ！",
   "page": 226,
   "speaker": "c21",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:002dc4",
   "jp": "ジェミニ……よかった。",
   "page": 227,
   "speaker": "c2",
-  "en": ""
+  "en": "Gemini... Thank goodness."
  },
  {
   "id": "ov30:002ddc",
   "jp": "あ、ありがとな……",
   "page": 229,
   "speaker": "c22",
-  "en": ""
+  "en": "Th-Thanks... I'm falling for you all",
+  "text": "Th-Thanks... I'm falling for you all over again."
  },
  {
   "id": "ov30:002df0",
   "jp": "ほれ直したぜ。",
   "page": 229,
   "speaker": "c22",
-  "en": ""
+  "en": "over again."
  },
  {
   "id": "ov30:002e00",
   "jp": "サジータさん……よかった。",
   "page": 230,
   "speaker": "c2",
-  "en": ""
+  "en": "Sagitta-san... Thank goodness."
  },
  {
   "id": "ov30:002e1c",
   "jp": "……しんじろー！",
   "page": 231,
   "speaker": "c23",
-  "en": ""
+  "en": "...Shinjiro!"
  },
  {
   "id": "ov30:002e30",
   "jp": "リカ……生きてるっ!!",
   "page": 232,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika's... alive!! Thanks, Shinjiro!!",
+  "text": "Rika's... alive!! Thanks, Shinjiro!!"
  },
  {
   "id": "ov30:002e48",
   "jp": "ありがとなっ、しんじろーっ!!",
   "page": 232,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:002e68",
   "jp": "リカ……よかった。",
   "page": 233,
   "speaker": "c2",
-  "en": ""
+  "en": "Rika... Thank goodness."
  },
  {
   "id": "ov30:002e7c",
   "jp": "……大河さん！",
   "page": 234,
   "speaker": "c24",
-  "en": ""
+  "en": "...Taiga-san!"
  },
  {
   "id": "ov30:002e8c",
   "jp": "あ……ありがとうございます。",
   "page": 235,
   "speaker": "c24",
-  "en": ""
+  "en": "Th-Thank you very much. You saved",
+  "text": "Th-Thank you very much. You saved me..."
  },
  {
   "id": "ov30:002eac",
   "jp": "助かりました……",
   "page": 235,
   "speaker": "c24",
-  "en": ""
+  "en": "me..."
  },
  {
   "id": "ov30:002ec0",
   "jp": "ダイアナさん……よかった。",
   "page": 236,
   "speaker": "c2",
-  "en": ""
+  "en": "Diana-san... Thank goodness."
  },
  {
   "id": "ov30:002edc",
   "jp": "……大河。",
   "page": 237,
   "speaker": "c25",
-  "en": ""
+  "en": "...Taiga."
  },
  {
   "id": "ov30:002ee8",
   "jp": "昴は言った……",
   "page": 238,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru said: Thank you.",
+  "text": "Subaru said: Thank you."
  },
  {
   "id": "ov30:002ef8",
   "jp": "ありがとう、と。",
   "page": 238,
   "speaker": "c25",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov30:002f0c",
   "jp": "昴さん……よかった。",
   "page": 239,
   "speaker": "c2",
-  "en": ""
+  "en": "Subaru-san... Thank goodness."
  },
  {
   "id": "ov30:002f24",
@@ -1509,7 +1569,7 @@
   "speaker": "c2",
   "row": 1,
   "with": "先を急ごう！",
-  "en": ""
+  "en": "It's dangerous here..."
  },
  {
   "id": "ov30:002f38",
@@ -1518,14 +1578,14 @@
   "speaker": "c2",
   "row": 2,
   "with": "ここは危ない……",
-  "en": ""
+  "en": "Let's hurry on!"
  },
  {
   "id": "ov30:002f48",
   "jp": "……うん！",
   "page": 242,
   "speaker": "c21",
-  "en": ""
+  "en": "...Yeah!"
  },
  {
   "id": "ov30:002f54",
@@ -1534,27 +1594,27 @@
   "speaker": "c2",
   "row": 2,
   "with": "ここは危ない……",
-  "en": ""
+  "en": "We'd better hurry on!"
  },
  {
   "id": "ov30:002f68",
   "jp": "……ああ！",
   "page": 245,
   "speaker": "c22",
-  "en": ""
+  "en": "...Right!"
  },
  {
   "id": "ov30:002f74",
   "jp": "……はい！",
   "page": 249,
   "speaker": "c24",
-  "en": ""
+  "en": "...Yes!"
  },
  {
   "id": "ov30:002f80",
   "jp": "……%s！",
   "page": 252,
-  "en": ""
+  "en": "...%s!"
  },
  {
   "id": "ov30:002f8c",
@@ -1563,7 +1623,7 @@
   "speaker": "c21",
   "row": 1,
   "with": "絶対、生きて一緒に帰るよ！",
-  "en": ""
+  "en": "Me too, Shinjiro..."
  },
  {
   "id": "ov30:002fa4",
@@ -1572,21 +1632,22 @@
   "speaker": "c21",
   "row": 2,
   "with": "ボクも、新次郎と……",
-  "en": ""
+  "en": "We're going home alive, together!"
  },
  {
   "id": "ov30:002fc0",
   "jp": "うん……絶対だよ。",
   "page": 255,
   "speaker": "c2",
-  "en": ""
+  "en": "Yeah... That's a promise. Come on, let's",
+  "text": "Yeah... That's a promise. Come on, let's go!"
  },
  {
   "id": "ov30:002fd4",
   "jp": "さあ、行こう！",
   "page": 255,
   "speaker": "c2",
-  "en": ""
+  "en": "go!"
  },
  {
   "id": "ov30:002fe4",
@@ -1595,62 +1656,66 @@
   "speaker": "c22",
   "row": 1,
   "with": "絶対、生きて一緒に帰るよ！",
-  "en": ""
+  "en": "Same here, Shinjiro..."
  },
  {
   "id": "ov30:002ffc",
   "jp": "はい……絶対ですよ。",
   "page": 257,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes... That's a promise. Now, let's be",
+  "text": "Yes... That's a promise. Now, let's be on our way!"
  },
  {
   "id": "ov30:003014",
   "jp": "さあ、行きましょう！",
   "page": 257,
   "speaker": "c2",
-  "en": ""
+  "en": "on our way!"
  },
  {
   "id": "ov30:00302c",
   "jp": "リカも、しんじろーと……",
   "page": 258,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika too! Rika and Shinjiro... are going",
+  "text": "Rika too! Rika and Shinjiro... are going home alive together, for sure!!"
  },
  {
   "id": "ov30:003048",
   "jp": "絶対、生きて一緒に帰るぞっ!!",
   "page": 258,
   "speaker": "c23",
-  "en": ""
+  "en": "home alive together, for sure!!"
  },
  {
   "id": "ov30:003068",
   "jp": "私も、大河さんと……",
   "page": 260,
   "speaker": "c24",
-  "en": ""
+  "en": "As do I... Taiga-san, I want to go home",
+  "text": "As do I... Taiga-san, I want to go home alive with you!"
  },
  {
   "id": "ov30:003080",
   "jp": "生きて一緒に帰りたいです！",
   "page": 260,
   "speaker": "c24",
-  "en": ""
+  "en": "alive with you!"
  },
  {
   "id": "ov30:00309c",
   "jp": "昴は決意した。",
   "page": 262,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru resolved: to go home alive,",
+  "text": "Subaru resolved: to go home alive, together with Taiga."
  },
  {
   "id": "ov30:0030ac",
   "jp": "大河とともに生きて帰る、と。",
   "page": 262,
   "speaker": "c25",
-  "en": ""
+  "en": "together with Taiga."
  }
 ]

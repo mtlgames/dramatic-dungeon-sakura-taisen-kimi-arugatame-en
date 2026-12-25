@@ -114,3 +114,21 @@ scripts: ov13.json
 - Then one ending per quest of ov04-ov12, in the order Tokyo, Paris, New York, others. Each gives the find to the hero: keep item nouns the same as in the invitation (weapon, dagger, ring, shield, Seal, bag, medicine).
 - Outcomes: Kohran only wanted the part number; Erica's and Orihime's finds "suit him better"; Hanabi passed the first trial only and asks him for the rest; Larry was sulking at home all along; Subaru's tea shop was so grand that Shinjiro tasted nothing; Sagitta must keep the kittens secret; モンストル looked inhuman and familiar to Ogami; Ci ate too much and calls the weapon "tasty"; Anri's shield has a hanafuda pattern, Shinjiro explains it as a Japanese card game.
 - Glycine: "carry it and protect me", then blushes. Kayama vanishes after "アディオス". Last line = "Quest clear!".
+
+## 40 Dungeon - ally voices and talks
+scripts: arm9.json#voice|dialogue|choice
+Not one story: remarks of every playable ally in a dungeon, sorted by situation (starting out, low HP, joining in, using a
+special attack, rescue), one line per speaker and situation. Judge each line's voice, not continuity between neighbours.
+
+## 41 Dungeon - log messages and system windows
+scripts: arm9.json#msg|box|dialogue_name|save_warning|top_desc
+Roguelike log: neighbouring pieces join into one sentence.
+
+## 42 Items, gear, monsters - names and descriptions
+scripts: arm9.json#!voice|dialogue|choice|msg|box|dialogue_name|save_warning|top_desc
+
+## 43 Encyclopedia
+scripts: citr.json
+
+## 44 Help pages
+scripts: campdata.json

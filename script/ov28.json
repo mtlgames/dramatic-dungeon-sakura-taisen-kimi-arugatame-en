@@ -4,21 +4,22 @@
   "jp": "……大きな揺れだな。",
   "page": 1,
   "speaker": "c1",
-  "en": ""
+  "en": "...That was a big tremor."
  },
  {
   "id": "ov28:002818",
   "jp": "いつ崩れるかわかりませんね。",
   "page": 2,
   "speaker": "c8",
-  "en": ""
+  "en": "There's no telling when it'll collapse.",
+  "text": "There's no telling when it'll collapse. Let's hurry, Ogami-san."
  },
  {
   "id": "ov28:002838",
   "jp": "急ぎましょう、大神さん。",
   "page": 2,
   "speaker": "c8",
-  "en": ""
+  "en": "Let's hurry, Ogami-san."
  },
  {
   "id": "ov28:002854",
@@ -27,7 +28,7 @@
   "speaker": "c9",
   "row": 1,
   "with": "急ぎましょう、隊長。",
-  "en": ""
+  "en": "It may well collapse at any moment..."
  },
  {
   "id": "ov28:002870",
@@ -36,7 +37,7 @@
   "speaker": "c9",
   "row": 2,
   "with": "いまにも崩れそうですわ……",
-  "en": ""
+  "en": "Let us hurry, Captain."
  },
  {
   "id": "ov28:002888",
@@ -45,126 +46,131 @@
   "speaker": "c10",
   "row": 1,
   "with": "急ぎましょう、隊長。",
-  "en": ""
+  "en": "There is no telling when it will fall..."
  },
  {
   "id": "ov28:0028a8",
   "jp": "こりゃ、今にも崩れそうだな。",
   "page": 6,
   "speaker": "c11",
-  "en": ""
+  "en": "Whoa, this place is gonna come down",
+  "text": "Whoa, this place is gonna come down any second. C'mon, Captain, let's move!"
  },
  {
   "id": "ov28:0028c8",
   "jp": "急ごうぜ、隊長！",
   "page": 6,
   "speaker": "c11",
-  "en": ""
+  "en": "any second. C'mon, Captain, let's move!"
  },
  {
   "id": "ov28:0028dc",
   "jp": "すごく揺れてる……",
   "page": 7,
   "speaker": "c12",
-  "en": ""
+  "en": "It's shaking really, really hard... Iris is",
+  "text": "It's shaking really, really hard... Iris is scared..."
  },
  {
   "id": "ov28:0028f0",
   "jp": "アイリス、こわいよ……",
   "page": 7,
   "speaker": "c12",
-  "en": ""
+  "en": "scared..."
  },
  {
   "id": "ov28:002908",
   "jp": "いつ崩れるかわからへん。",
   "page": 8,
   "speaker": "c13",
-  "en": ""
+  "en": "No tellin' when it'll collapse. Let's",
+  "text": "No tellin' when it'll collapse. Let's hurry, Ogami-han."
  },
  {
   "id": "ov28:002924",
   "jp": "急ぐで、大神はん。",
   "page": 8,
   "speaker": "c13",
-  "en": ""
+  "en": "hurry, Ogami-han."
  },
  {
   "id": "ov28:002938",
   "jp": "いまにも崩れてきそうでーす。",
   "page": 9,
   "speaker": "c14",
-  "en": ""
+  "en": "It looks ready to collapse any",
+  "text": "It looks ready to collapse any second. We go now, quick-quiiick!"
  },
  {
   "id": "ov28:002958",
   "jp": "さっさと行くでーす！",
   "page": 9,
   "speaker": "c14",
-  "en": ""
+  "en": "second. We go now, quick-quiiick!"
  },
  {
   "id": "ov28:002970",
   "jp": "いつ崩れるかわからない……",
   "page": 10,
   "speaker": "c15",
-  "en": ""
+  "en": "No way to predict when it will",
+  "text": "No way to predict when it will collapse... Let's hurry, Captain."
  },
  {
   "id": "ov28:00298c",
   "jp": "急ごう、隊長。",
   "page": 10,
   "speaker": "c15",
-  "en": ""
+  "en": "collapse... Let's hurry, Captain."
  },
  {
   "id": "ov28:00299c",
   "jp": "くっ……またか！",
   "page": 11,
   "speaker": "c1",
-  "en": ""
+  "en": "Ngh... Again!?"
  },
  {
   "id": "ov28:0029b0",
   "jp": "あぶない！",
   "page": 12,
   "speaker": "c8",
-  "en": ""
+  "en": "Look out!"
  },
  {
   "id": "ov28:0029bc",
   "jp": "隊長、あぶねぇ！",
   "page": 15,
   "speaker": "c11",
-  "en": ""
+  "en": "Captain, watch it!"
  },
  {
   "id": "ov28:0029d0",
   "jp": "お兄ちゃん……！",
   "page": 16,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother...!"
  },
  {
   "id": "ov28:0029e4",
   "jp": "大神はん！",
   "page": 17,
   "speaker": "c13",
-  "en": ""
+  "en": "Ogami-han!"
  },
  {
   "id": "ov28:0029f0",
   "jp": "隊長！",
   "page": 19,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain!"
  },
  {
   "id": "ov28:0029f8",
   "jp": "%s……！",
   "page": 20,
   "speaker": "c1",
-  "en": ""
+  "en": "%s...!"
  },
  {
   "id": "ov28:002a04",
@@ -173,7 +179,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "大丈夫か、さくらくん!?",
-  "en": ""
+  "en": "No... You shielded me..."
  },
  {
   "id": "ov28:002a20",
@@ -182,21 +188,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "そんな、俺をかばって……",
-  "en": ""
+  "en": "Are you all right, Sakura-kun!?"
  },
  {
   "id": "ov28:002a38",
   "jp": "それが、足が引っかかって……",
   "page": 23,
   "speaker": "c8",
-  "en": ""
+  "en": "Well, my foot's caught... I don't think...",
+  "text": "Well, my foot's caught... I don't think... I can get it out..."
  },
  {
   "id": "ov28:002a58",
   "jp": "抜けない……みたいです……",
   "page": 23,
   "speaker": "c8",
-  "en": ""
+  "en": "I can get it out..."
  },
  {
   "id": "ov28:002a74",
@@ -205,21 +212,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "そんな、俺をかばって……",
-  "en": ""
+  "en": "Are you all right, Sumire-kun!?"
  },
  {
   "id": "ov28:002a8c",
   "jp": "ええ、大丈夫ですわ……",
   "page": 26,
   "speaker": "c9",
-  "en": ""
+  "en": "Yes, I am quite all right... My foot is",
+  "text": "Yes, I am quite all right... My foot is merely... stuck..."
  },
  {
   "id": "ov28:002aa4",
   "jp": "足が……抜けないだけ……",
   "page": 26,
   "speaker": "c9",
-  "en": ""
+  "en": "merely... stuck..."
  },
  {
   "id": "ov28:002ac0",
@@ -228,21 +236,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "そんな、俺をかばって……",
-  "en": ""
+  "en": "Are you all right, Maria!?"
  },
  {
   "id": "ov28:002ad4",
   "jp": "くっ……足をはさまれて……",
   "page": 29,
   "speaker": "c10",
-  "en": ""
+  "en": "Ngh... My foot is pinned... I cannot pull",
+  "text": "Ngh... My foot is pinned... I cannot pull it free..."
  },
  {
   "id": "ov28:002af0",
   "jp": "抜けない状態です……",
   "page": 29,
   "speaker": "c10",
-  "en": ""
+  "en": "it free..."
  },
  {
   "id": "ov28:002b08",
@@ -251,21 +260,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "そんな、俺をかばって……",
-  "en": ""
+  "en": "Are you all right, Kanna!?"
  },
  {
   "id": "ov28:002b1c",
   "jp": "ああ……くそっ、氷に",
   "page": 32,
   "speaker": "c11",
-  "en": ""
+  "en": "Yeah... Damn, the ice has got my foot",
+  "text": "Yeah... Damn, the ice has got my foot pinned..."
  },
  {
   "id": "ov28:002b34",
   "jp": "足をはさまれちまった……",
   "page": 32,
   "speaker": "c11",
-  "en": ""
+  "en": "pinned..."
  },
  {
   "id": "ov28:002b50",
@@ -274,21 +284,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "そんな、俺をかばって……",
-  "en": ""
+  "en": "Are you all right, Iris!?"
  },
  {
   "id": "ov28:002b68",
   "jp": "うん……ちょっと、氷に",
   "page": 35,
   "speaker": "c12",
-  "en": ""
+  "en": "Uh-huh... Iris's foot just got a little",
+  "text": "Uh-huh... Iris's foot just got a little bit stuck in the ice..."
  },
  {
   "id": "ov28:002b80",
   "jp": "足がはさまっちゃっただけ……",
   "page": 35,
   "speaker": "c12",
-  "en": ""
+  "en": "bit stuck in the ice..."
  },
  {
   "id": "ov28:002ba0",
@@ -297,21 +308,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "そんな、俺をかばって……",
-  "en": ""
+  "en": "Are you all right, Kohran!?"
  },
  {
   "id": "ov28:002bb4",
   "jp": "あかん、氷に足をはさまれて",
   "page": 38,
   "speaker": "c13",
-  "en": ""
+  "en": "No good. The ice has got my foot, and",
+  "text": "No good. The ice has got my foot, and it won't come out for nothin'..."
  },
  {
   "id": "ov28:002bd0",
   "jp": "抜けなくなってもうた……",
   "page": 38,
   "speaker": "c13",
-  "en": ""
+  "en": "it won't come out for nothin'..."
  },
  {
   "id": "ov28:002bec",
@@ -320,21 +332,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "そんな、俺をかばって……",
-  "en": ""
+  "en": "Are you all right, Orihime-kun!?"
  },
  {
   "id": "ov28:002c04",
   "jp": "大丈夫でーす……氷に",
   "page": 41,
   "speaker": "c14",
-  "en": ""
+  "en": "I am fiiine... It is only my foot, caught",
+  "text": "I am fiiine... It is only my foot, caught in the ice..."
  },
  {
   "id": "ov28:002c1c",
   "jp": "足をはさまれただけでーす……",
   "page": 41,
   "speaker": "c14",
-  "en": ""
+  "en": "in the ice..."
  },
  {
   "id": "ov28:002c3c",
@@ -343,56 +356,58 @@
   "speaker": "c1",
   "row": 2,
   "with": "そんな、俺をかばって……",
-  "en": ""
+  "en": "Are you all right, Reni!?"
  },
  {
   "id": "ov28:002c50",
   "jp": "足が、氷にはさまれた……",
   "page": 44,
   "speaker": "c15",
-  "en": ""
+  "en": "My foot is caught in the ice... How",
+  "text": "My foot is caught in the ice... How could I make a mistake like this...?"
  },
  {
   "id": "ov28:002c6c",
   "jp": "こんなミスをするなんて……",
   "page": 44,
   "speaker": "c15",
-  "en": ""
+  "en": "could I make a mistake like this...?"
  },
  {
   "id": "ov28:002c88",
   "jp": "待っていてくれ……",
   "page": 45,
   "speaker": "c1",
-  "en": ""
+  "en": "Hold on... I'll break the ice right now!",
+  "text": "Hold on... I'll break the ice right now!"
  },
  {
   "id": "ov28:002c9c",
   "jp": "いま、氷をくだいてやる！",
   "page": 45,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:002cb8",
   "jp": "くそっ！",
   "page": 46,
   "speaker": "c1",
-  "en": ""
+  "en": "Blast it!"
  },
  {
   "id": "ov28:002cc4",
   "jp": "まずい、急がないと……",
   "page": 47,
   "speaker": "c1",
-  "en": ""
+  "en": "This is bad. I have to hurry..."
  },
  {
   "id": "ov28:002cdc",
   "jp": "くっ、このままでは……",
   "page": 48,
   "speaker": "c1",
-  "en": ""
+  "en": "Ngh, at this rate..."
  },
  {
   "id": "ov28:002cf4",
@@ -401,7 +416,7 @@
   "speaker": "c8",
   "row": 1,
   "with": "行ってください。",
-  "en": ""
+  "en": "Ogami-san..."
  },
  {
   "id": "ov28:002d04",
@@ -410,7 +425,7 @@
   "speaker": "c8",
   "row": 2,
   "with": "大神さん……",
-  "en": ""
+  "en": "Please, go."
  },
  {
   "id": "ov28:002d18",
@@ -419,7 +434,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "なにを言ってるんだ……!!",
-  "en": ""
+  "en": "S-Sakura-kun..."
  },
  {
   "id": "ov28:002d2c",
@@ -428,7 +443,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "さ、さくらくん……",
-  "en": ""
+  "en": "What are you saying...!?"
  },
  {
   "id": "ov28:002d48",
@@ -437,7 +452,7 @@
   "speaker": "c8",
   "row": 1,
   "with": "ふたりとも助かりません！",
-  "en": ""
+  "en": "If it collapses now,"
  },
  {
   "id": "ov28:002d60",
@@ -446,42 +461,44 @@
   "speaker": "c8",
   "row": 2,
   "with": "いまここが崩れたら、",
-  "en": ""
+  "en": "neither of us will make it!"
  },
  {
   "id": "ov28:002d7c",
   "jp": "あたしなら、大丈夫です。",
   "page": 55,
   "speaker": "c8",
-  "en": ""
+  "en": "I'll be all right. I'll get away somehow...",
+  "text": "I'll be all right. I'll get away somehow..."
  },
  {
   "id": "ov28:002d98",
   "jp": "なんとか、逃げますから……",
   "page": 55,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:002db4",
   "jp": "行ってください……",
   "page": 56,
   "speaker": "c8",
-  "en": ""
+  "en": "Please go... Ogami-san!",
+  "text": "Please go... Ogami-san!"
  },
  {
   "id": "ov28:002dc8",
   "jp": "大神さん！",
   "page": 56,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:002dd4",
   "jp": "さくらくん……",
   "page": 57,
   "speaker": "c1",
-  "en": ""
+  "en": "Sakura-kun..."
  },
  {
   "id": "ov28:002de4",
@@ -490,7 +507,7 @@
   "speaker": "c9",
   "row": 1,
   "with": "私に構わず行ってくださいな。",
-  "en": ""
+  "en": "Captain..."
  },
  {
   "id": "ov28:002df0",
@@ -499,7 +516,7 @@
   "speaker": "c9",
   "row": 2,
   "with": "隊長……",
-  "en": ""
+  "en": "Never mind me, and do go on."
  },
  {
   "id": "ov28:002e10",
@@ -508,7 +525,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "なにを言ってるんだ……!!",
-  "en": ""
+  "en": "S-Sumire-kun..."
  },
  {
   "id": "ov28:002e24",
@@ -517,42 +534,44 @@
   "speaker": "c9",
   "row": 2,
   "with": "いまここが崩れたら、",
-  "en": ""
+  "en": "neither of us shall be saved!"
  },
  {
   "id": "ov28:002e40",
   "jp": "私なら、大丈夫です。",
   "page": 63,
   "speaker": "c9",
-  "en": ""
+  "en": "I shall be quite all right. Allow me to",
+  "text": "I shall be quite all right. Allow me to show you what a Kanzaki is made of."
  },
  {
   "id": "ov28:002e58",
   "jp": "神崎の底力、お見せしますわ。",
   "page": 63,
   "speaker": "c9",
-  "en": ""
+  "en": "show you what a Kanzaki is made of."
  },
  {
   "id": "ov28:002e78",
   "jp": "さあ、行って！",
   "page": 64,
   "speaker": "c9",
-  "en": ""
+  "en": "Now, go! There is no time left!",
+  "text": "Now, go! There is no time left!"
  },
  {
   "id": "ov28:002e88",
   "jp": "もう時間がありませんわ！",
   "page": 64,
   "speaker": "c9",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:002ea4",
   "jp": "すみれくん……",
   "page": 65,
   "speaker": "c1",
-  "en": ""
+  "en": "Sumire-kun..."
  },
  {
   "id": "ov28:002eb4",
@@ -561,7 +580,7 @@
   "speaker": "c10",
   "row": 2,
   "with": "隊長……",
-  "en": ""
+  "en": "Please go on without me."
  },
  {
   "id": "ov28:002ed0",
@@ -570,7 +589,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "なにを言ってるんだ……!!",
-  "en": ""
+  "en": "M-Maria..."
  },
  {
   "id": "ov28:002ee0",
@@ -579,42 +598,44 @@
   "speaker": "c10",
   "row": 2,
   "with": "いまここが崩れたら、",
-  "en": ""
+  "en": "neither of us will survive."
  },
  {
   "id": "ov28:002efc",
   "jp": "最悪の事態を回避するためにも",
   "page": 71,
   "speaker": "c10",
-  "en": ""
+  "en": "To avoid the worst possible outcome,",
+  "text": "To avoid the worst possible outcome, you must escape, Captain."
  },
  {
   "id": "ov28:002f1c",
   "jp": "隊長は脱出してください。",
   "page": 71,
   "speaker": "c10",
-  "en": ""
+  "en": "you must escape, Captain."
  },
  {
   "id": "ov28:002f38",
   "jp": "隊長が助けを呼んでもどるまで",
   "page": 72,
   "speaker": "c10",
-  "en": ""
+  "en": "I will hold out until you return with",
+  "text": "I will hold out until you return with help, Captain. You will see..."
  },
  {
   "id": "ov28:002f58",
   "jp": "もちこたえてみせますから……",
   "page": 72,
   "speaker": "c10",
-  "en": ""
+  "en": "help, Captain. You will see..."
  },
  {
   "id": "ov28:002f78",
   "jp": "マリア……",
   "page": 73,
   "speaker": "c1",
-  "en": ""
+  "en": "Maria..."
  },
  {
   "id": "ov28:002f84",
@@ -623,7 +644,7 @@
   "speaker": "c11",
   "row": 2,
   "with": "隊長……",
-  "en": ""
+  "en": "Don't you worry about me."
  },
  {
   "id": "ov28:002f9c",
@@ -632,7 +653,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "なにを言ってるんだ……!!",
-  "en": ""
+  "en": "K-Kanna..."
  },
  {
   "id": "ov28:002fac",
@@ -641,42 +662,44 @@
   "speaker": "c11",
   "row": 2,
   "with": "いまここが崩れたら、",
-  "en": ""
+  "en": "we're both goners."
  },
  {
   "id": "ov28:002fc8",
   "jp": "足をはさまれたのはあたいの",
   "page": 79,
   "speaker": "c11",
-  "en": ""
+  "en": "Gettin' my foot stuck was my",
+  "text": "Gettin' my foot stuck was my screwup... Ain't your fault, Captain."
  },
  {
   "id": "ov28:002fe4",
   "jp": "ヘマだ……隊長には関係ねぇ。",
   "page": 79,
   "speaker": "c11",
-  "en": ""
+  "en": "screwup... Ain't your fault, Captain."
  },
  {
   "id": "ov28:003004",
   "jp": "あたいなら、大丈夫さ。",
   "page": 80,
   "speaker": "c11",
-  "en": ""
+  "en": "Me? No sweat. I'll bust outta here",
+  "text": "Me? No sweat. I'll bust outta here somehow, just you watch!"
  },
  {
   "id": "ov28:00301c",
   "jp": "なんとか抜け出してみせるぜ！",
   "page": 80,
   "speaker": "c11",
-  "en": ""
+  "en": "somehow, just you watch!"
  },
  {
   "id": "ov28:00303c",
   "jp": "カンナ……",
   "page": 81,
   "speaker": "c1",
-  "en": ""
+  "en": "Kanna..."
  },
  {
   "id": "ov28:003048",
@@ -685,7 +708,7 @@
   "speaker": "c12",
   "row": 1,
   "with": "アイリスをおいて行って。",
-  "en": ""
+  "en": "Big Brother..."
  },
  {
   "id": "ov28:003058",
@@ -694,7 +717,7 @@
   "speaker": "c12",
   "row": 2,
   "with": "お兄ちゃん……",
-  "en": ""
+  "en": "Go on and leave Iris here."
  },
  {
   "id": "ov28:003074",
@@ -703,56 +726,59 @@
   "speaker": "c1",
   "row": 1,
   "with": "なにを言ってるんだ……!!",
-  "en": ""
+  "en": "I-Iris..."
  },
  {
   "id": "ov28:003088",
   "jp": "いまここがくずれたら、",
   "page": 85,
   "speaker": "c12",
-  "en": ""
+  "en": "If it collapses now, you'll die too, Big",
+  "text": "If it collapses now, you'll die too, Big Brother!"
  },
  {
   "id": "ov28:0030a0",
   "jp": "お兄ちゃんまで死んじゃうよ！",
   "page": 85,
   "speaker": "c12",
-  "en": ""
+  "en": "Brother!"
  },
  {
   "id": "ov28:0030c0",
   "jp": "アイリス、そんなの絶対いや！",
   "page": 86,
   "speaker": "c12",
-  "en": ""
+  "en": "Iris really, really hates that! At least",
+  "text": "Iris really, really hates that! At least you run away, Big Brother!"
  },
  {
   "id": "ov28:0030e0",
   "jp": "お兄ちゃんだけでも逃げて！",
   "page": 86,
   "speaker": "c12",
-  "en": ""
+  "en": "you run away, Big Brother!"
  },
  {
   "id": "ov28:0030fc",
   "jp": "心配しないで……",
   "page": 87,
   "speaker": "c12",
-  "en": ""
+  "en": "Don't worry... Iris is a grown-up now.",
+  "text": "Don't worry... Iris is a grown-up now."
  },
  {
   "id": "ov28:003110",
   "jp": "アイリス、もう大人だよ。",
   "page": 87,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:00312c",
   "jp": "アイリス……",
   "page": 88,
   "speaker": "c1",
-  "en": ""
+  "en": "Iris..."
  },
  {
   "id": "ov28:00313c",
@@ -761,7 +787,7 @@
   "speaker": "c13",
   "row": 1,
   "with": "先に行ってや。",
-  "en": ""
+  "en": "Ogami-han..."
  },
  {
   "id": "ov28:00314c",
@@ -770,7 +796,7 @@
   "speaker": "c13",
   "row": 2,
   "with": "大神はん……",
-  "en": ""
+  "en": "You go on ahead."
  },
  {
   "id": "ov28:00315c",
@@ -779,7 +805,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "なにを言ってるんだ……!!",
-  "en": ""
+  "en": "K-Kohran..."
  },
  {
   "id": "ov28:00316c",
@@ -788,21 +814,22 @@
   "speaker": "c13",
   "row": 2,
   "with": "いまここが崩れたら、",
-  "en": ""
+  "en": "we're both done for, y'see!"
  },
  {
   "id": "ov28:003184",
   "jp": "ウチなら、大丈夫や。",
   "page": 94,
   "speaker": "c13",
-  "en": ""
+  "en": "I'll be all right. I've got heaps of",
+  "text": "I'll be all right. I've got heaps of inventions with me, too."
  },
  {
   "id": "ov28:00319c",
   "jp": "発明品だってぎょうさんある。",
   "page": 94,
   "speaker": "c13",
-  "en": ""
+  "en": "inventions with me, too."
  },
  {
   "id": "ov28:0031bc",
@@ -811,28 +838,29 @@
   "speaker": "c13",
   "row": 1,
   "with": "大神はん！",
-  "en": ""
+  "en": "Go on, get goin'..."
  },
  {
   "id": "ov28:0031d0",
   "jp": "紅蘭……",
   "page": 96,
   "speaker": "c1",
-  "en": ""
+  "en": "Kohran..."
  },
  {
   "id": "ov28:0031dc",
   "jp": "隊長さん……さっさと",
   "page": 97,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-san... Go away, over there,",
+  "text": "Captain-san... Go away, over there, right nooow!"
  },
  {
   "id": "ov28:0031f4",
   "jp": "あっちに行ってくださーい！",
   "page": 97,
   "speaker": "c14",
-  "en": ""
+  "en": "right nooow!"
  },
  {
   "id": "ov28:003210",
@@ -841,70 +869,74 @@
   "speaker": "c1",
   "row": 1,
   "with": "なにを言ってるんだ……!!",
-  "en": ""
+  "en": "O-Orihime-kun..."
  },
  {
   "id": "ov28:003224",
   "jp": "隊長さんと一緒に死ぬなんて",
   "page": 99,
   "speaker": "c14",
-  "en": ""
+  "en": "To die together with you,",
+  "text": "To die together with you, Captain-san? No thank you, neverrr!"
  },
  {
   "id": "ov28:003240",
   "jp": "まっぴらゴメンでーす！",
   "page": 99,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-san? No thank you, neverrr!"
  },
  {
   "id": "ov28:003258",
   "jp": "わたし、実は隊長さんのことが",
   "page": 100,
   "speaker": "c14",
-  "en": ""
+  "en": "The truth is, Captain-san, I have",
+  "text": "The truth is, Captain-san, I have always haaated you!"
  },
  {
   "id": "ov28:003278",
   "jp": "大キライだったのでーす！",
   "page": 100,
   "speaker": "c14",
-  "en": ""
+  "en": "always haaated you!"
  },
  {
   "id": "ov28:003294",
   "jp": "ニッポンのオトコなんて……",
   "page": 101,
   "speaker": "c14",
-  "en": ""
+  "en": "Japanese men... I hate them... I hate",
+  "text": "Japanese men... I hate them... I hate them... so much..."
  },
  {
   "id": "ov28:0032b0",
   "jp": "大キライ……でーす……",
   "page": 101,
   "speaker": "c14",
-  "en": ""
+  "en": "them... so much..."
  },
  {
   "id": "ov28:0032c8",
   "jp": "織姫くん……",
   "page": 102,
   "speaker": "c1",
-  "en": ""
+  "en": "Orihime-kun..."
  },
  {
   "id": "ov28:0032d8",
   "jp": "隊長……ボクのことはいいよ。",
   "page": 103,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain... Don't worry about me. Get",
+  "text": "Captain... Don't worry about me. Get out of here, quickly."
  },
  {
   "id": "ov28:0032f8",
   "jp": "はやく脱出して。",
   "page": 103,
   "speaker": "c15",
-  "en": ""
+  "en": "out of here, quickly."
  },
  {
   "id": "ov28:00330c",
@@ -913,63 +945,66 @@
   "speaker": "c1",
   "row": 1,
   "with": "なにを言ってるんだ……!!",
-  "en": ""
+  "en": "R-Reni..."
  },
  {
   "id": "ov28:00331c",
   "jp": "氷の動きを予測できなかった",
   "page": 105,
   "speaker": "c15",
-  "en": ""
+  "en": "I failed to predict how the ice would",
+  "text": "I failed to predict how the ice would move. That was my mistake."
  },
  {
   "id": "ov28:003338",
   "jp": "のは、ボクのミスだ。",
   "page": 105,
   "speaker": "c15",
-  "en": ""
+  "en": "move. That was my mistake."
  },
  {
   "id": "ov28:003350",
   "jp": "行動不能となった者のために、",
   "page": 106,
   "speaker": "c15",
-  "en": ""
+  "en": "There is no need for a second person",
+  "text": "There is no need for a second person to die for one who can no longer act."
  },
  {
   "id": "ov28:003370",
   "jp": "もう一人まで死ぬ必要はない。",
   "page": 106,
   "speaker": "c15",
-  "en": ""
+  "en": "to die for one who can no longer act."
  },
  {
   "id": "ov28:003390",
   "jp": "戦力の浪費だよ……",
   "page": 107,
   "speaker": "c15",
-  "en": ""
+  "en": "It's a waste of forces... Please... get",
+  "text": "It's a waste of forces... Please... get out of here."
  },
  {
   "id": "ov28:0033a4",
   "jp": "お願い……脱出して。",
   "page": 107,
   "speaker": "c15",
-  "en": ""
+  "en": "out of here."
  },
  {
   "id": "ov28:0033bc",
   "jp": "レニ……",
   "page": 108,
   "speaker": "c1",
-  "en": ""
+  "en": "Reni..."
  },
  {
   "id": "ov28:0033c8",
   "jp": "そんなことができるか！",
   "page": 109,
   "speaker": "c1",
-  "en": ""
+  "en": "I can't do that!"
  },
  {
   "id": "ov28:00341c",
@@ -978,7 +1013,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "できるわけがないだろう！",
-  "en": ""
+  "en": "Abandon Sakura-kun?"
  },
  {
   "id": "ov28:00343c",
@@ -987,49 +1022,52 @@
   "speaker": "c1",
   "row": 2,
   "with": "さくらくんを見捨てるなんて、",
-  "en": ""
+  "en": "There's no way I could do that!"
  },
  {
   "id": "ov28:003458",
   "jp": "でも、それでは……",
   "page": 112,
   "speaker": "c8",
-  "en": ""
+  "en": "But then... you'll die too, Ogami-san...",
+  "text": "But then... you'll die too, Ogami-san..."
  },
  {
   "id": "ov28:00346c",
   "jp": "大神さんまで……",
   "page": 112,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:003480",
   "jp": "俺は死なない……",
   "page": 113,
   "speaker": "c1",
-  "en": ""
+  "en": "I'm not going to die... And neither is",
+  "text": "I'm not going to die... And neither is anyone else!"
  },
  {
   "id": "ov28:003494",
   "jp": "いや、誰も死なせない。",
   "page": 113,
   "speaker": "c1",
-  "en": ""
+  "en": "anyone else!"
  },
  {
   "id": "ov28:0034ac",
   "jp": "帝都でも、巴里でも……",
   "page": 114,
   "speaker": "c1",
-  "en": ""
+  "en": "In Tokyo, and in Paris... we all made it",
+  "text": "In Tokyo, and in Paris... we all made it home alive, together."
  },
  {
   "id": "ov28:0034c4",
   "jp": "みんなで生きて帰ったんだ。",
   "page": 114,
   "speaker": "c1",
-  "en": ""
+  "en": "home alive, together."
  },
  {
   "id": "ov28:0034e0",
@@ -1038,7 +1076,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺はさくらくんと……",
-  "en": ""
+  "en": "This time is no different..."
  },
  {
   "id": "ov28:0034f8",
@@ -1047,21 +1085,22 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": ""
+  "en": "Sakura-kun and I..."
  },
  {
   "id": "ov28:003510",
   "jp": "かならず、ふたりで……",
   "page": 117,
   "speaker": "c1",
-  "en": ""
+  "en": "The two of us, no matter what... We're",
+  "text": "The two of us, no matter what... We're going home alive!"
  },
  {
   "id": "ov28:003528",
   "jp": "生きて、帰るんだ！",
   "page": 117,
   "speaker": "c1",
-  "en": ""
+  "en": "going home alive!"
  },
  {
   "id": "ov28:00353c",
@@ -1070,21 +1109,22 @@
   "speaker": "c1",
   "row": 1,
   "with": "できるわけがないだろう！",
-  "en": ""
+  "en": "Abandon Sumire-kun?"
  },
  {
   "id": "ov28:00355c",
   "jp": "ですがそれでは、ふたりとも",
   "page": 121,
   "speaker": "c9",
-  "en": ""
+  "en": "But if you do not, we shall both of us",
+  "text": "But if you do not, we shall both of us perish."
  },
  {
   "id": "ov28:003578",
   "jp": "死んでしまいますわ。",
   "page": 121,
   "speaker": "c9",
-  "en": ""
+  "en": "perish."
  },
  {
   "id": "ov28:003590",
@@ -1093,7 +1133,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": ""
+  "en": "Sumire-kun and I..."
  },
  {
   "id": "ov28:0035a8",
@@ -1102,21 +1142,22 @@
   "speaker": "c1",
   "row": 1,
   "with": "できるわけがないだろう！",
-  "en": ""
+  "en": "Abandon Maria?"
  },
  {
   "id": "ov28:0035c4",
   "jp": "しかし……それでは、",
   "page": 130,
   "speaker": "c10",
-  "en": ""
+  "en": "But... if you stay, it is possible that",
+  "text": "But... if you stay, it is possible that we will both die...!"
  },
  {
   "id": "ov28:0035dc",
   "jp": "ふたりとも死ぬ可能性が……！",
   "page": 130,
   "speaker": "c10",
-  "en": ""
+  "en": "we will both die...!"
  },
  {
   "id": "ov28:0035fc",
@@ -1125,7 +1166,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": ""
+  "en": "Maria and I..."
  },
  {
   "id": "ov28:003610",
@@ -1134,21 +1175,22 @@
   "speaker": "c1",
   "row": 1,
   "with": "できるわけがないだろう！",
-  "en": ""
+  "en": "Abandon Kanna?"
  },
  {
   "id": "ov28:00362c",
   "jp": "でも、ふたりとも死んじまう",
   "page": 139,
   "speaker": "c11",
-  "en": ""
+  "en": "But we might both end up dead, ya",
+  "text": "But we might both end up dead, ya know...!!"
  },
  {
   "id": "ov28:003648",
   "jp": "かも知れねぇんだぞ……!!",
   "page": 139,
   "speaker": "c11",
-  "en": ""
+  "en": "know...!!"
  },
  {
   "id": "ov28:003664",
@@ -1157,7 +1199,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": ""
+  "en": "Kanna and I..."
  },
  {
   "id": "ov28:003678",
@@ -1166,21 +1208,22 @@
   "speaker": "c1",
   "row": 1,
   "with": "できるわけがないだろう！",
-  "en": ""
+  "en": "Abandon Iris?"
  },
  {
   "id": "ov28:003694",
   "jp": "でも……それじゃ、",
   "page": 148,
   "speaker": "c12",
-  "en": ""
+  "en": "But... then you'll die too, Big Brother...",
+  "text": "But... then you'll die too, Big Brother..."
  },
  {
   "id": "ov28:0036a8",
   "jp": "お兄ちゃんまで……",
   "page": 148,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:0036bc",
@@ -1189,7 +1232,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": ""
+  "en": "Iris and I..."
  },
  {
   "id": "ov28:0036d0",
@@ -1198,21 +1241,22 @@
   "speaker": "c1",
   "row": 1,
   "with": "できるわけがないだろう！",
-  "en": ""
+  "en": "Abandon Kohran?"
  },
  {
   "id": "ov28:0036e8",
   "jp": "でも、そうせえへんと、",
   "page": 157,
   "speaker": "c13",
-  "en": ""
+  "en": "But if you don't, we're both gonna die,",
+  "text": "But if you don't, we're both gonna die, y'see!"
  },
  {
   "id": "ov28:003700",
   "jp": "ふたりとも死んでまうで！",
   "page": 157,
   "speaker": "c13",
-  "en": ""
+  "en": "y'see!"
  },
  {
   "id": "ov28:00371c",
@@ -1221,7 +1265,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": ""
+  "en": "Kohran and I..."
  },
  {
   "id": "ov28:00372c",
@@ -1230,21 +1274,22 @@
   "speaker": "c1",
   "row": 1,
   "with": "できるわけがないだろう！",
-  "en": ""
+  "en": "Abandon Orihime-kun?"
  },
  {
   "id": "ov28:003748",
   "jp": "でもこのままじゃ、隊長さんも",
   "page": 166,
   "speaker": "c14",
-  "en": ""
+  "en": "But if you stay like this, you will die",
+  "text": "But if you stay like this, you will die toooo, Captain-san."
  },
  {
   "id": "ov28:003768",
   "jp": "死んでしまいまーす。",
   "page": 166,
   "speaker": "c14",
-  "en": ""
+  "en": "toooo, Captain-san."
  },
  {
   "id": "ov28:003780",
@@ -1253,14 +1298,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": ""
+  "en": "Orihime-kun and I..."
  },
  {
   "id": "ov28:003794",
   "jp": "隊長さん……",
   "page": 172,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-san..."
  },
  {
   "id": "ov28:0037a4",
@@ -1269,21 +1314,22 @@
   "speaker": "c1",
   "row": 1,
   "with": "できるわけがないだろう！",
-  "en": ""
+  "en": "Abandon Reni?"
  },
  {
   "id": "ov28:0037bc",
   "jp": "隊長、このままでは、",
   "page": 175,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain, if this goes on, we will both",
+  "text": "Captain, if this goes on, we will both die."
  },
  {
   "id": "ov28:0037d4",
   "jp": "ふたりとも死んでしまうよ。",
   "page": 175,
   "speaker": "c15",
-  "en": ""
+  "en": "die."
  },
  {
   "id": "ov28:0037f0",
@@ -1292,28 +1338,29 @@
   "speaker": "c1",
   "row": 2,
   "with": "今回だって、同じだ……",
-  "en": ""
+  "en": "Reni and I..."
  },
  {
   "id": "ov28:0033e0",
   "jp": "わかった……",
   "page": 182,
   "speaker": "c1",
-  "en": ""
+  "en": "All right..."
  },
  {
   "id": "ov28:003800",
   "jp": "大神さんが……無事で……",
   "page": 183,
   "speaker": "c8",
-  "en": ""
+  "en": "Ogami-san, I'm so glad... that you're",
+  "text": "Ogami-san, I'm so glad... that you're safe... I really am..."
  },
  {
   "id": "ov28:00381c",
   "jp": "本当に、よかった……",
   "page": 183,
   "speaker": "c8",
-  "en": ""
+  "en": "safe... I really am..."
  },
  {
   "id": "ov28:003834",
@@ -1322,7 +1369,7 @@
   "speaker": "c8",
   "row": 1,
   "with": "ありがとうございました。",
-  "en": ""
+  "en": "Ogami-san... For all this time,"
  },
  {
   "id": "ov28:00384c",
@@ -1331,7 +1378,7 @@
   "speaker": "c8",
   "row": 2,
   "with": "大神さん……いままで、",
-  "en": ""
+  "en": "thank you so much."
  },
  {
   "id": "ov28:003868",
@@ -1340,7 +1387,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Sakura-kun behind..."
  },
  {
   "id": "ov28:003884",
@@ -1349,35 +1396,38 @@
   "speaker": "c1",
   "row": 2,
   "with": "（さくらくんを置いて……",
-  "en": ""
+  "en": "and run away all by myself!?)",
+  "text": " and run away all by myself!?)"
  },
  {
   "id": "ov28:0038a4",
   "jp": "……俺には、できない。",
   "page": 188,
   "speaker": "c1",
-  "en": ""
+  "en": "...I can't do it. I can't let anyone die!",
+  "text": "...I can't do it. I can't let anyone die!"
  },
  {
   "id": "ov28:0038bc",
   "jp": "誰も死なせることはできない！",
   "page": 188,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:0038dc",
   "jp": "隊長が……無事で……",
   "page": 194,
   "speaker": "c9",
-  "en": ""
+  "en": "Captain, I am so glad... that you are",
+  "text": "Captain, I am so glad... that you are safe."
  },
  {
   "id": "ov28:0038f4",
   "jp": "よかったですわ。",
   "page": 194,
   "speaker": "c9",
-  "en": ""
+  "en": "safe."
  },
  {
   "id": "ov28:003908",
@@ -1386,7 +1436,7 @@
   "speaker": "c9",
   "row": 1,
   "with": "ありがとうございました。",
-  "en": ""
+  "en": "...For all this time,"
  },
  {
   "id": "ov28:003918",
@@ -1395,21 +1445,22 @@
   "speaker": "c1",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Sumire-kun behind..."
  },
  {
   "id": "ov28:003934",
   "jp": "隊長……ひとりごとですので",
   "page": 203,
   "speaker": "c10",
-  "en": ""
+  "en": "Captain... I am only talking to myself,",
+  "text": "Captain... I am only talking to myself, so please pay it no mind..."
  },
  {
   "id": "ov28:003950",
   "jp": "聞き流してください……",
   "page": 203,
   "speaker": "c10",
-  "en": ""
+  "en": "so please pay it no mind..."
  },
  {
   "id": "ov28:003968",
@@ -1418,35 +1469,37 @@
   "speaker": "c1",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Maria behind..."
  },
  {
   "id": "ov28:003980",
   "jp": "へっ……それでいいんだ。",
   "page": 212,
   "speaker": "c11",
-  "en": ""
+  "en": "Heh... That's more like it. C'mon, get",
+  "text": "Heh... That's more like it. C'mon, get goin'."
  },
  {
   "id": "ov28:00399c",
   "jp": "さあ、行ってくれよ。",
   "page": 212,
   "speaker": "c11",
-  "en": ""
+  "en": "goin'."
  },
  {
   "id": "ov28:0039b4",
   "jp": "……いままで、ありがとよ。",
   "page": 213,
   "speaker": "c11",
-  "en": ""
+  "en": "...Thanks for everything, Captain.",
+  "text": "...Thanks for everything, Captain. You've been real good to me..."
  },
  {
   "id": "ov28:0039d0",
   "jp": "世話ンなったな……",
   "page": 213,
   "speaker": "c11",
-  "en": ""
+  "en": "You've been real good to me..."
  },
  {
   "id": "ov28:0039e4",
@@ -1455,35 +1508,37 @@
   "speaker": "c1",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Kanna behind..."
  },
  {
   "id": "ov28:0039fc",
   "jp": "えへへ……よかった。",
   "page": 221,
   "speaker": "c12",
-  "en": ""
+  "en": "Ehehe... Oh, good. Don't you worry, Big",
+  "text": "Ehehe... Oh, good. Don't you worry, Big Brother!"
  },
  {
   "id": "ov28:003a14",
   "jp": "お兄ちゃん、心配しないでね！",
   "page": 221,
   "speaker": "c12",
-  "en": ""
+  "en": "Brother!"
  },
  {
   "id": "ov28:003a34",
   "jp": "アイリス……ひとりで……",
   "page": 222,
   "speaker": "c12",
-  "en": ""
+  "en": "Iris will be... all right... all by herself...",
+  "text": "Iris will be... all right... all by herself... *sniff*"
  },
  {
   "id": "ov28:003a50",
   "jp": "大丈夫……だから……ぐすっ。",
   "page": 222,
   "speaker": "c12",
-  "en": ""
+  "en": "*sniff*"
  },
  {
   "id": "ov28:003a70",
@@ -1492,35 +1547,37 @@
   "speaker": "c1",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Iris behind..."
  },
  {
   "id": "ov28:003a88",
   "jp": "もし、間に合ったら……",
   "page": 230,
   "speaker": "c13",
-  "en": ""
+  "en": "If there's still time... could you bring",
+  "text": "If there's still time... could you bring back some help?"
  },
  {
   "id": "ov28:003aa0",
   "jp": "助けを呼んできてもらえます？",
   "page": 230,
   "speaker": "c13",
-  "en": ""
+  "en": "back some help?"
  },
  {
   "id": "ov28:003ac0",
   "jp": "ウチ、それまでは……",
   "page": 231,
   "speaker": "c13",
-  "en": ""
+  "en": "Until then... I'll hold out somehow, just",
+  "text": "Until then... I'll hold out somehow, just you watch!"
  },
  {
   "id": "ov28:003ad8",
   "jp": "もちこたえてみせるで！",
   "page": 231,
   "speaker": "c13",
-  "en": ""
+  "en": "you watch!"
  },
  {
   "id": "ov28:003af0",
@@ -1529,35 +1586,37 @@
   "speaker": "c1",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Kohran behind..."
  },
  {
   "id": "ov28:003b04",
   "jp": "それで良いのでーす。もう",
   "page": 239,
   "speaker": "c14",
-  "en": ""
+  "en": "That is gooood. When I think I never",
+  "text": "That is gooood. When I think I never have to see your face again..."
  },
  {
   "id": "ov28:003b20",
   "jp": "顔を見なくてすむと思うと……",
   "page": 239,
   "speaker": "c14",
-  "en": ""
+  "en": "have to see your face again..."
  },
  {
   "id": "ov28:003b40",
   "jp": "うっ……ううっ……",
   "page": 240,
   "speaker": "c14",
-  "en": ""
+  "en": "*sob*... *sniff*... I feel so... so",
+  "text": "*sob*... *sniff*... I feel so... so relieeeved..."
  },
  {
   "id": "ov28:003b54",
   "jp": "せいせい……しまーす……",
   "page": 240,
   "speaker": "c14",
-  "en": ""
+  "en": "relieeeved..."
  },
  {
   "id": "ov28:003b70",
@@ -1566,35 +1625,37 @@
   "speaker": "c1",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Orihime-kun behind..."
  },
  {
   "id": "ov28:003b88",
   "jp": "……キレイだね。南極が",
   "page": 248,
   "speaker": "c15",
-  "en": ""
+  "en": "...It's beautiful. I never knew the",
+  "text": "...It's beautiful. I never knew the South Pole was this beautiful..."
  },
  {
   "id": "ov28:003ba0",
   "jp": "こんなにキレイだなんて……",
   "page": 248,
   "speaker": "c15",
-  "en": ""
+  "en": "South Pole was this beautiful..."
  },
  {
   "id": "ov28:003bbc",
   "jp": "本では、分からなかった……",
   "page": 249,
   "speaker": "c15",
-  "en": ""
+  "en": "Books never told me that... I'm glad I",
+  "text": "Books never told me that... I'm glad I saw it with my own eyes."
  },
  {
   "id": "ov28:003bd8",
   "jp": "この目で見られて、良かった。",
   "page": 249,
   "speaker": "c15",
-  "en": ""
+  "en": "saw it with my own eyes."
  },
  {
   "id": "ov28:003bf8",
@@ -1603,7 +1664,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "　ひとりで逃げられるのか!?）",
-  "en": ""
+  "en": "(Can I leave Reni behind..."
  },
  {
   "id": "ov28:0033f0",
@@ -1612,35 +1673,37 @@
   "speaker": "c1",
   "row": 2,
   "with": "さくらくん……",
-  "en": ""
+  "en": "When we die, we die together."
  },
  {
   "id": "ov28:003c0c",
   "jp": "だけど……",
   "page": 258,
   "speaker": "c1",
-  "en": ""
+  "en": "But... that time isn't now.",
+  "text": "But... that time isn't now."
  },
  {
   "id": "ov28:003c18",
   "jp": "それは、今じゃない。",
   "page": 258,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:003c30",
   "jp": "俺たちを待っている人がいる。",
   "page": 259,
   "speaker": "c1",
-  "en": ""
+  "en": "There are people waiting for us.",
+  "text": "There are people waiting for us. There are people who need us."
  },
  {
   "id": "ov28:003c50",
   "jp": "俺たちを必要とする人がいる。",
   "page": 259,
   "speaker": "c1",
-  "en": ""
+  "en": "There are people who need us."
  },
  {
   "id": "ov28:003c70",
@@ -1649,7 +1712,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "さくらくんと生きていきたい。",
-  "en": ""
+  "en": "And more than anything, I..."
  },
  {
   "id": "ov28:003c8c",
@@ -1658,7 +1721,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": ""
+  "en": "want to go on living with Sakura-kun."
  },
  {
   "id": "ov28:003408",
@@ -1667,7 +1730,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "すみれくん……",
-  "en": ""
+  "en": "When we die, we die together."
  },
  {
   "id": "ov28:003cac",
@@ -1676,7 +1739,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": ""
+  "en": "want to go on living with Sumire-kun."
  },
  {
   "id": "ov28:003ccc",
@@ -1685,7 +1748,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": ""
+  "en": "want to go on living with Maria."
  },
  {
   "id": "ov28:003ce8",
@@ -1694,7 +1757,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": ""
+  "en": "want to go on living with Kanna."
  },
  {
   "id": "ov28:003d04",
@@ -1703,7 +1766,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": ""
+  "en": "want to go on living with Iris."
  },
  {
   "id": "ov28:003d20",
@@ -1712,7 +1775,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": ""
+  "en": "want to go on living with Kohran."
  },
  {
   "id": "ov28:003d38",
@@ -1721,7 +1784,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": ""
+  "en": "want to go on living with Orihime-kun."
  },
  {
   "id": "ov28:003d54",
@@ -1730,28 +1793,29 @@
   "speaker": "c1",
   "row": 2,
   "with": "そしてなにより、俺は……",
-  "en": ""
+  "en": "want to go on living with Reni."
  },
  {
   "id": "ov28:003d6c",
   "jp": "…………",
   "page": 314,
   "speaker": "c1",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov28:003d78",
   "jp": "大神さん……？",
   "page": 315,
   "speaker": "c8",
-  "en": ""
+  "en": "Ogami-san...?"
  },
  {
   "id": "ov28:003d88",
   "jp": "俺ひとりが地上にもどって……",
   "page": 316,
   "speaker": "c1",
-  "en": ""
+  "en": "If I went back up to the surface[n]alone...",
+  "text": "If I went back up to the surface alone..."
  },
  {
   "id": "ov28:003da8",
@@ -1760,7 +1824,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": ""
+  "en": "In a world without Sakura-kun..."
  },
  {
   "id": "ov28:003dc8",
@@ -1769,14 +1833,14 @@
   "speaker": "c1",
   "row": 2,
   "with": "さくらくんがいない世界で……",
-  "en": ""
+  "en": "how am I supposed to go on living?"
  },
  {
   "id": "ov28:003de8",
   "jp": "隊長……？",
   "page": 321,
   "speaker": "c9",
-  "en": ""
+  "en": "Captain...?"
  },
  {
   "id": "ov28:003df4",
@@ -1785,7 +1849,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": ""
+  "en": "In a world without Sumire-kun..."
  },
  {
   "id": "ov28:003e14",
@@ -1794,7 +1858,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": ""
+  "en": "In a world without Maria..."
  },
  {
   "id": "ov28:003e30",
@@ -1803,14 +1867,14 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": ""
+  "en": "In a world without Kanna..."
  },
  {
   "id": "ov28:003e4c",
   "jp": "お兄ちゃん……？",
   "page": 336,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother...?"
  },
  {
   "id": "ov28:003e60",
@@ -1819,14 +1883,14 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": ""
+  "en": "In a world without Iris..."
  },
  {
   "id": "ov28:003e7c",
   "jp": "大神はん……？",
   "page": 341,
   "speaker": "c13",
-  "en": ""
+  "en": "Ogami-han...?"
  },
  {
   "id": "ov28:003e8c",
@@ -1835,14 +1899,14 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": ""
+  "en": "In a world without Kohran..."
  },
  {
   "id": "ov28:003ea4",
   "jp": "隊長さん……？",
   "page": 346,
   "speaker": "c14",
-  "en": ""
+  "en": "Captain-san...?"
  },
  {
   "id": "ov28:003eb4",
@@ -1851,7 +1915,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": ""
+  "en": "In a world without Orihime-kun..."
  },
  {
   "id": "ov28:003ed0",
@@ -1860,28 +1924,29 @@
   "speaker": "c1",
   "row": 1,
   "with": "俺は、どう生きていけばいい？",
-  "en": ""
+  "en": "In a world without Reni..."
  },
  {
   "id": "ov28:003ee8",
   "jp": "俺は……俺たちは……",
   "page": 356,
   "speaker": "c1",
-  "en": ""
+  "en": "I... No, we... We will make it home alive, I",
+  "text": "I... No, we... We will make it home alive, I swear it!"
  },
  {
   "id": "ov28:003f00",
   "jp": "絶対に、生きて帰ってみせる！",
   "page": 356,
   "speaker": "c1",
-  "en": ""
+  "en": "swear it!"
  },
  {
   "id": "ov28:003f20",
   "jp": "……大神さん！",
   "page": 357,
   "speaker": "c8",
-  "en": ""
+  "en": "...Ogami-san!"
  },
  {
   "id": "ov28:003f30",
@@ -1890,7 +1955,7 @@
   "speaker": "c8",
   "row": 1,
   "with": "あの……あたし……",
-  "en": ""
+  "en": "Thank you very much."
  },
  {
   "id": "ov28:003f48",
@@ -1899,21 +1964,21 @@
   "speaker": "c8",
   "row": 2,
   "with": "ありがとうございます。",
-  "en": ""
+  "en": "Um... I..."
  },
  {
   "id": "ov28:003f5c",
   "jp": "さくらくん……よかった。",
   "page": 360,
   "speaker": "c1",
-  "en": ""
+  "en": "Sakura-kun... Thank goodness."
  },
  {
   "id": "ov28:003f78",
   "jp": "……隊長！",
   "page": 361,
   "speaker": "c9",
-  "en": ""
+  "en": "...Captain!"
  },
  {
   "id": "ov28:003f84",
@@ -1922,14 +1987,14 @@
   "speaker": "c9",
   "row": 2,
   "with": "ありがとうございます。",
-  "en": ""
+  "en": "I... That is to say..."
  },
  {
   "id": "ov28:003f94",
   "jp": "すみれくん……よかった。",
   "page": 364,
   "speaker": "c1",
-  "en": ""
+  "en": "Sumire-kun... Thank goodness."
  },
  {
   "id": "ov28:003fb0",
@@ -1938,223 +2003,231 @@
   "speaker": "c10",
   "row": 2,
   "with": "ありがとうございます。",
-  "en": ""
+  "en": "You saved me..."
  },
  {
   "id": "ov28:003fc4",
   "jp": "マリア……よかった。",
   "page": 368,
   "speaker": "c1",
-  "en": ""
+  "en": "Maria... Thank goodness."
  },
  {
   "id": "ov28:003fdc",
   "jp": "あ、あのさ……",
   "page": 370,
   "speaker": "c11",
-  "en": ""
+  "en": "H-Hey, uh... Thanks, Captain.",
+  "text": "H-Hey, uh... Thanks, Captain."
  },
  {
   "id": "ov28:003fec",
   "jp": "ありがとうな。",
   "page": 370,
   "speaker": "c11",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:003ffc",
   "jp": "カンナ……よかった。",
   "page": 371,
   "speaker": "c1",
-  "en": ""
+  "en": "Kanna... Thank goodness."
  },
  {
   "id": "ov28:004014",
   "jp": "……お兄ちゃん！",
   "page": 372,
   "speaker": "c12",
-  "en": ""
+  "en": "...Big Brother!"
  },
  {
   "id": "ov28:004028",
   "jp": "ぐすっ……ありがとう……",
   "page": 373,
   "speaker": "c12",
-  "en": ""
+  "en": "*sniff*... Thank you... Iris looooves",
+  "text": "*sniff*... Thank you... Iris looooves you, Big Brother!"
  },
  {
   "id": "ov28:004044",
   "jp": "お兄ちゃん、だ～いすき！",
   "page": 373,
   "speaker": "c12",
-  "en": ""
+  "en": "you, Big Brother!"
  },
  {
   "id": "ov28:004060",
   "jp": "アイリス……よかった。",
   "page": 374,
   "speaker": "c1",
-  "en": ""
+  "en": "Iris... Thank goodness."
  },
  {
   "id": "ov28:004078",
   "jp": "……大神はん！",
   "page": 375,
   "speaker": "c13",
-  "en": ""
+  "en": "...Ogami-han!"
  },
  {
   "id": "ov28:004088",
   "jp": "ありがとう……ありがとうな。",
   "page": 376,
   "speaker": "c13",
-  "en": ""
+  "en": "Thank you... Thanks ever so much.",
+  "text": "Thank you... Thanks ever so much. That made me... real happy, it did."
  },
  {
   "id": "ov28:0040a8",
   "jp": "ウチ……うれしかったで。",
   "page": 376,
   "speaker": "c13",
-  "en": ""
+  "en": "That made me... real happy, it did."
  },
  {
   "id": "ov28:0040c4",
   "jp": "紅蘭……よかった。",
   "page": 377,
   "speaker": "c1",
-  "en": ""
+  "en": "Kohran... Thank goodness."
  },
  {
   "id": "ov28:0040d8",
   "jp": "ありがとうございまーす……",
   "page": 378,
   "speaker": "c14",
-  "en": ""
+  "en": "Thank you very muuuch..."
  },
  {
   "id": "ov28:0040f4",
   "jp": "……あの、大キライってのは、",
   "page": 379,
   "speaker": "c14",
-  "en": ""
+  "en": "...Um, when I said that I hate you...",
+  "text": "...Um, when I said that I hate you... um... the truth is..."
  },
  {
   "id": "ov28:004114",
   "jp": "あの……本当は……",
   "page": 379,
   "speaker": "c14",
-  "en": ""
+  "en": "um... the truth is..."
  },
  {
   "id": "ov28:004128",
   "jp": "ハハハ……わかってるよ。",
   "page": 380,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha... I know."
  },
  {
   "id": "ov28:004144",
   "jp": "ありがとう……そして、",
   "page": 382,
   "speaker": "c15",
-  "en": ""
+  "en": "Thank you... And I'm sorry I gave up.",
+  "text": "Thank you... And I'm sorry I gave up."
  },
  {
   "id": "ov28:00415c",
   "jp": "あきらめて、ごめん。",
   "page": 382,
   "speaker": "c15",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:004174",
   "jp": "レニ……よかった。",
   "page": 383,
   "speaker": "c1",
-  "en": ""
+  "en": "Reni... Thank goodness."
  },
  {
   "id": "ov28:004188",
   "jp": "ここは危ない……",
   "page": 384,
   "speaker": "c1",
-  "en": ""
+  "en": "It's dangerous here... Let's hurry on!",
+  "text": "It's dangerous here... Let's hurry on!"
  },
  {
   "id": "ov28:00419c",
   "jp": "先を急ぐぞ！",
   "page": 384,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov28:0041ac",
   "jp": "……はい！",
   "page": 385,
   "speaker": "c8",
-  "en": ""
+  "en": "...Yes!"
  },
  {
   "id": "ov28:0041b8",
   "jp": "……ああ！",
   "page": 391,
   "speaker": "c11",
-  "en": ""
+  "en": "...Yeah!"
  },
  {
   "id": "ov28:0041c4",
   "jp": "……うん！",
   "page": 393,
   "speaker": "c12",
-  "en": ""
+  "en": "...Okay!"
  },
  {
   "id": "ov28:0041d0",
   "jp": "……はいな！",
   "page": 395,
   "speaker": "c13",
-  "en": ""
+  "en": "...You got it!"
  },
  {
   "id": "ov28:0041e0",
   "jp": "了解……",
   "page": 399,
   "speaker": "c15",
-  "en": ""
+  "en": "Roger..."
  },
  {
   "id": "ov28:0041ec",
   "jp": "……%s！",
   "page": 400,
-  "en": ""
+  "en": "...%s!"
  },
  {
   "id": "ov28:0041f8",
   "jp": "あたしも……大神さんと、",
   "page": 401,
   "speaker": "c8",
-  "en": ""
+  "en": "Me, too... Ogami-san, I want to go home",
+  "text": "Me, too... Ogami-san, I want to go home alive with you!"
  },
  {
   "id": "ov28:004214",
   "jp": "生きて一緒に帰りたいです！",
   "page": 401,
   "speaker": "c8",
-  "en": ""
+  "en": "alive with you!"
  },
  {
   "id": "ov28:004230",
   "jp": "ああ……絶対だぞ。",
   "page": 402,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah... That's a promise. Come on, let's",
+  "text": "Yeah... That's a promise. Come on, let's go!"
  },
  {
   "id": "ov28:004244",
   "jp": "さあ、行こう！",
   "page": 402,
   "speaker": "c1",
-  "en": ""
+  "en": "go!"
  },
  {
   "id": "ov28:004254",
@@ -2163,7 +2236,7 @@
   "speaker": "c9",
   "row": 1,
   "with": "隊長と生きて一緒に帰ります！",
-  "en": ""
+  "en": "I too, naturally..."
  },
  {
   "id": "ov28:004268",
@@ -2172,7 +2245,7 @@
   "speaker": "c9",
   "row": 2,
   "with": "私も、もちろん……",
-  "en": ""
+  "en": "will go home alive with you, Captain!"
  },
  {
   "id": "ov28:004288",
@@ -2181,76 +2254,81 @@
   "speaker": "c10",
   "row": 1,
   "with": "隊長と生きて一緒に帰ります！",
-  "en": ""
+  "en": "I, too... Of course, I"
  },
  {
   "id": "ov28:00429c",
   "jp": "あたいだって……その……",
   "page": 408,
   "speaker": "c11",
-  "en": ""
+  "en": "Me too, ya know... I'm... I'm gonna go",
+  "text": "Me too, ya know... I'm... I'm gonna go home alive with you, Captain!"
  },
  {
   "id": "ov28:0042b8",
   "jp": "隊長と、生きて一緒に帰るぜ！",
   "page": 408,
   "speaker": "c11",
-  "en": ""
+  "en": "home alive with you, Captain!"
  },
  {
   "id": "ov28:0042d8",
   "jp": "アイリスも、お兄ちゃんと……",
   "page": 410,
   "speaker": "c12",
-  "en": ""
+  "en": "Iris too! Iris is going home alive with",
+  "text": "Iris too! Iris is going home alive with you, Big Brother... for sure!"
  },
  {
   "id": "ov28:0042f8",
   "jp": "絶対、生きて一緒に帰るよ！",
   "page": 410,
   "speaker": "c12",
-  "en": ""
+  "en": "you, Big Brother... for sure!"
  },
  {
   "id": "ov28:004314",
   "jp": "ウチも……大神はんと、",
   "page": 412,
   "speaker": "c13",
-  "en": ""
+  "en": "Me too... I'm goin' home alive with you,",
+  "text": "Me too... I'm goin' home alive with you, Ogami-han, just you watch!"
  },
  {
   "id": "ov28:00432c",
   "jp": "生きて一緒に帰ってみせるで！",
   "page": 412,
   "speaker": "c13",
-  "en": ""
+  "en": "Ogami-han, just you watch!"
  },
  {
   "id": "ov28:00434c",
   "jp": "わたしも……隊長さんと",
   "page": 414,
   "speaker": "c14",
-  "en": ""
+  "en": "Me, too... I am going home alive with",
+  "text": "Me, too... I am going home alive with you, Captain-san! Togetherrr!"
  },
  {
   "id": "ov28:004364",
   "jp": "生きて一緒に帰りまーす！",
   "page": 414,
   "speaker": "c14",
-  "en": ""
+  "en": "you, Captain-san! Togetherrr!"
  },
  {
   "id": "ov28:004380",
   "jp": "ボクも……絶対に、",
   "page": 416,
   "speaker": "c15",
-  "en": ""
+  "en": "Me too... I will go home alive with you,",
+  "text": "Me too... I will go home alive with you, Captain. Without fail!"
  },
  {
   "id": "ov28:004394",
   "jp": "隊長と生きて一緒に帰るよ！",
   "page": 416,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain. Without fail!"
  }
 ]

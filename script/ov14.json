@@ -4,509 +4,541 @@
   "jp": "…………",
   "page": 1,
   "speaker": "c28",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov14:003d8c",
   "jp": "……ここは……？",
   "page": 2,
   "speaker": "c28",
-  "en": ""
+  "en": "...Where... am I...?"
  },
  {
   "id": "ov14:003da0",
   "jp": "お目覚めですかな。",
   "page": 3,
   "speaker": "c101",
-  "en": ""
+  "en": "I see you have awakened."
  },
  {
   "id": "ov14:003db4",
   "jp": "ジル……？",
   "page": 4,
   "speaker": "c28",
-  "en": ""
+  "en": "Gilles...?"
  },
  {
   "id": "ov14:003dc0",
   "jp": "私は……なぜ……",
   "page": 5,
   "speaker": "c28",
-  "en": ""
+  "en": "Why... am I... alive...?",
+  "text": "Why... am I... alive...?"
  },
  {
   "id": "ov14:003dd4",
   "jp": "生きているのです……？",
   "page": 5,
   "speaker": "c28",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:003dec",
   "jp": "……お前を死なせるわけには",
   "page": 6,
   "speaker": "c101",
-  "en": ""
+  "en": "...I could not possibly have let you",
+  "text": "...I could not possibly have let you die."
  },
  {
   "id": "ov14:003e08",
   "jp": "いかなかったのだ。",
   "page": 6,
   "speaker": "c101",
-  "en": ""
+  "en": "die."
  },
  {
   "id": "ov14:003e1c",
   "jp": "私は……ふたたび、神に",
   "page": 7,
   "speaker": "c28",
-  "en": ""
+  "en": "Then I... may once again serve God.",
+  "text": "Then I... may once again serve God."
  },
  {
   "id": "ov14:003e34",
   "jp": "仕えることができるのですね。",
   "page": 7,
   "speaker": "c28",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:003e54",
   "jp": "神は、死んだ……！",
   "page": 8,
   "speaker": "c101",
-  "en": ""
+  "en": "God is dead...!"
  },
  {
   "id": "ov14:003e68",
   "jp": "神が……",
   "page": 9,
   "speaker": "c28",
-  "en": ""
+  "en": "God is... That is absurd. God is",
+  "text": "God is... That is absurd. God is eternal!"
  },
  {
   "id": "ov14:003e74",
   "jp": "馬鹿な、神は不滅の存在です！",
   "page": 9,
   "speaker": "c28",
-  "en": ""
+  "en": "eternal!"
  },
  {
   "id": "ov14:003e94",
   "jp": "神は、死んだのだ……",
   "page": 10,
   "speaker": "c101",
-  "en": ""
+  "en": "God is dead, I assure you... That is",
+  "text": "God is dead, I assure you... That is why you were killed!"
  },
  {
   "id": "ov14:003eac",
   "jp": "だから、お前は殺された！",
   "page": 10,
   "speaker": "c101",
-  "en": ""
+  "en": "why you were killed!"
  },
  {
   "id": "ov14:003ec8",
   "jp": "だから、あれほど神に尽くした",
   "page": 11,
   "speaker": "c101",
-  "en": ""
+  "en": "That is why you, who served God with",
+  "text": "That is why you, who served God with such devotion... were killed!"
  },
  {
   "id": "ov14:003ee8",
   "jp": "お前が……殺されたのだ！",
   "page": 11,
   "speaker": "c101",
-  "en": ""
+  "en": "such devotion... were killed!"
  },
  {
   "id": "ov14:003f04",
   "jp": "私は……どうすれば……",
   "page": 12,
   "speaker": "c28",
-  "en": ""
+  "en": "What... am I to do...? I cannot hear...",
+  "text": "What... am I to do...? I cannot hear... the voice of God..."
  },
  {
   "id": "ov14:003f1c",
   "jp": "神の言葉が……聞こえない……",
   "page": 12,
   "speaker": "c28",
-  "en": ""
+  "en": "the voice of God..."
  },
  {
   "id": "ov14:003f3c",
   "jp": "お前はもう、神の言葉を",
   "page": 13,
   "speaker": "c101",
-  "en": ""
+  "en": "You no longer have any need to hear",
+  "text": "You no longer have any need to hear the voice of God. For, you see..."
  },
  {
   "id": "ov14:003f54",
   "jp": "聞く必要はない。なぜなら……",
   "page": 13,
   "speaker": "c101",
-  "en": ""
+  "en": "the voice of God. For, you see..."
  },
  {
   "id": "ov14:003f74",
   "jp": "お前が、神だからだ……！",
   "page": 14,
   "speaker": "c101",
-  "en": ""
+  "en": "You yourself are God...!"
  },
  {
   "id": "ov14:003f90",
   "jp": "私が……",
   "page": 15,
   "speaker": "c28",
-  "en": ""
+  "en": "I am..."
  },
  {
   "id": "ov14:003f9c",
   "jp": "私が……神……",
   "page": 16,
   "speaker": "c28",
-  "en": ""
+  "en": "I am... God..."
  },
  {
   "id": "ov14:003fac",
   "jp": "太正十八年・帝都",
   "page": 17,
-  "en": ""
+  "en": "Taisho 18, Tokyo",
+  "text": "Taisho 18, Tokyo[n]The Imperial Theater, Ginza..."
  },
  {
   "id": "ov14:003fc0",
   "jp": "銀座・大帝国劇場……",
   "page": 17,
-  "en": ""
+  "en": "The Imperial Theater, Ginza..."
  },
  {
   "id": "ov14:003fd8",
   "jp": "……お会いできて光栄です、",
   "page": 18,
   "speaker": "c8",
-  "en": ""
+  "en": "...It is an honor to meet you, most",
+  "text": "...It is an honor to meet you, most noble Majesty."
  },
  {
   "id": "ov14:003ff4",
   "jp": "うるわしき国王陛下。",
   "page": 18,
   "speaker": "c8",
-  "en": ""
+  "en": "noble Majesty."
  },
  {
   "id": "ov14:00400c",
   "jp": "そなたが神の言葉を聞く者か。",
   "page": 19,
   "speaker": "c14",
-  "en": ""
+  "en": "So you are the one who hears the",
+  "text": "So you are the one who hears the voice of God. What is your name?"
  },
  {
   "id": "ov14:00402c",
   "jp": "名を何と言う？",
   "page": 19,
   "speaker": "c14",
-  "en": ""
+  "en": "voice of God. What is your name?"
  },
  {
   "id": "ov14:00403c",
   "jp": "私の名前は、",
   "page": 20,
   "speaker": "c8",
-  "en": ""
+  "en": "My name is Jeanne d'Arc.",
+  "text": "My name is Jeanne d'Arc."
  },
  {
   "id": "ov14:00404c",
   "jp": "ジャンヌ・ダルクと申します。",
   "page": 20,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:00406c",
   "jp": "失礼ですが、なぜ陛下のお姿を",
   "page": 21,
   "speaker": "c8",
-  "en": ""
+  "en": "Forgive me, but why do you take on",
+  "text": "Forgive me, but why do you take on the appearance of His Majesty?"
  },
  {
   "id": "ov14:00408c",
   "jp": "まねていらっしゃるのですか？",
   "page": 21,
   "speaker": "c8",
-  "en": ""
+  "en": "the appearance of His Majesty?"
  },
  {
   "id": "ov14:0040ac",
   "jp": "な、何だと……？",
   "page": 22,
   "speaker": "c14",
-  "en": ""
+  "en": "Wh-What...? I am the King, Charles VII!",
+  "text": "Wh-What...? I am the King, Charles VII!"
  },
  {
   "id": "ov14:0040c0",
   "jp": "私が国王、シャルル７世だ！",
   "page": 22,
   "speaker": "c14",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:0040dc",
   "jp": "いいえ、違います。",
   "page": 23,
   "speaker": "c8",
-  "en": ""
+  "en": "No, you are not. ...It is you who are",
+  "text": "No, you are not. ...It is you who are the King, Your Majesty."
  },
  {
   "id": "ov14:0040f0",
   "jp": "……あなたが国王陛下ですね。",
   "page": 23,
   "speaker": "c8",
-  "en": ""
+  "en": "the King, Your Majesty."
  },
  {
   "id": "ov14:004110",
   "jp": "ほう……なぜ、余が国王だと？",
   "page": 24,
   "speaker": "c10",
-  "en": ""
+  "en": "Oh...? Why do you say that I am King?",
+  "text": "Oh...? Why do you say that I am King? You and I have never met."
  },
  {
   "id": "ov14:004130",
   "jp": "そなたとは初対面のはずだ。",
   "page": 24,
   "speaker": "c10",
-  "en": ""
+  "en": "You and I have never met."
  },
  {
   "id": "ov14:00414c",
   "jp": "お顔を見ずともわかります。",
   "page": 25,
   "speaker": "c8",
-  "en": ""
+  "en": "I know without seeing your face. All is",
+  "text": "I know without seeing your face. All is by the guidance of God."
  },
  {
   "id": "ov14:004168",
   "jp": "すべては神のお導き。",
   "page": 25,
   "speaker": "c8",
-  "en": ""
+  "en": "by the guidance of God."
  },
  {
   "id": "ov14:004180",
   "jp": "おお……まさに神の力！",
   "page": 26,
   "speaker": "c10",
-  "en": ""
+  "en": "Ohh... Truly the power of God! Forgive",
+  "text": "Ohh... Truly the power of God! Forgive me for putting you to the test."
  },
  {
   "id": "ov14:004198",
   "jp": "試すような事をして悪かった。",
   "page": 26,
   "speaker": "c10",
-  "en": ""
+  "en": "me for putting you to the test."
  },
  {
   "id": "ov14:0041b8",
   "jp": "神の言葉が聞けると言う話、",
   "page": 27,
   "speaker": "c10",
-  "en": ""
+  "en": "That you can hear the voice of God...",
+  "text": "That you can hear the voice of God... I, Charles VII, shall believe it."
  },
  {
   "id": "ov14:0041d4",
   "jp": "このシャルル７世、信じよう。",
   "page": 27,
   "speaker": "c10",
-  "en": ""
+  "en": "I, Charles VII, shall believe it."
  },
  {
   "id": "ov14:0041f4",
   "jp": "ありがとうございます、",
   "page": 28,
   "speaker": "c8",
-  "en": ""
+  "en": "I thank you, Your Majesty.",
+  "text": "I thank you, Your Majesty."
  },
  {
   "id": "ov14:00420c",
   "jp": "国王陛下。",
   "page": 28,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:004218",
   "jp": "包囲されたオルレアンを解放し、",
   "page": 29,
   "speaker": "c8",
-  "en": ""
+  "en": "To liberate besieged Orleans and save",
+  "text": "To liberate besieged Orleans and save my homeland..."
  },
  {
   "id": "ov14:004238",
   "jp": "祖国を救うこと……",
   "page": 29,
   "speaker": "c8",
-  "en": ""
+  "en": "my homeland..."
  },
  {
   "id": "ov14:00424c",
   "jp": "それこそ天が私に与えた使命。",
   "page": 30,
   "speaker": "c8",
-  "en": ""
+  "en": "That is the mission Heaven gave me. It",
+  "text": "That is the mission Heaven gave me. It is the will of God."
  },
  {
   "id": "ov14:00426c",
   "jp": "神のご意志にございます。",
   "page": 30,
   "speaker": "c8",
-  "en": ""
+  "en": "is the will of God."
  },
  {
   "id": "ov14:004288",
   "jp": "よし……",
   "page": 31,
   "speaker": "c1",
-  "en": ""
+  "en": "Good... Everyone's doing great.",
+  "text": "Good... Everyone's doing great."
  },
  {
   "id": "ov14:004294",
   "jp": "みんな、いい調子だ。",
   "page": 31,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:0042ac",
   "jp": "帝国歌劇団・花組の春公演、",
   "page": 32,
   "speaker": "c121",
-  "en": ""
+  "en": "Opening night of the Imperial Revue",
+  "text": "Opening night of the Imperial Revue Flower Division's \"The Maid of Orleans\"."
  },
  {
   "id": "ov14:0042c8",
   "jp": "「オルレアンの少女」も初日。",
   "page": 32,
   "speaker": "c121",
-  "en": ""
+  "en": "Flower Division's \"The Maid of Orleans\"."
  },
  {
   "id": "ov14:0042e8",
   "jp": "なんだかんだ言って総合演出も",
   "page": 33,
   "speaker": "c121",
-  "en": ""
+  "en": "All said and done, you've grown into a",
+  "text": "All said and done, you've grown into a real director, eh, Ogami?"
  },
  {
   "id": "ov14:004308",
   "jp": "板についてきたなぁ、大神よ？",
   "page": 33,
   "speaker": "c121",
-  "en": ""
+  "en": "real director, eh, Ogami?"
  },
  {
   "id": "ov14:004328",
   "jp": "いえ、まだまだみんなには",
   "page": 34,
   "speaker": "c1",
-  "en": ""
+  "en": "No, sir. I still have so much to learn",
+  "text": "No, sir. I still have so much to learn from all of them..."
  },
  {
   "id": "ov14:004344",
   "jp": "教えられることばかりで……",
   "page": 34,
   "speaker": "c1",
-  "en": ""
+  "en": "from all of them..."
  },
  {
   "id": "ov14:004360",
   "jp": "ふふっ……舞台に関しては、",
   "page": 35,
   "speaker": "c29",
-  "en": ""
+  "en": "Hehe... When it comes to the stage,",
+  "text": "Hehe... When it comes to the stage, those girls are your seniors."
  },
  {
   "id": "ov14:00437c",
   "jp": "あの子たちが先輩ですものね。",
   "page": 35,
   "speaker": "c29",
-  "en": ""
+  "en": "those girls are your seniors."
  },
  {
   "id": "ov14:00439c",
   "jp": "はっはっは。",
   "page": 36,
   "speaker": "c121",
-  "en": ""
+  "en": "Hah hah hah. Well, what counts most is",
+  "text": "Hah hah hah. Well, what counts most is experience."
  },
  {
   "id": "ov14:0043ac",
   "jp": "ま、一番大事なのは場数だ。",
   "page": 36,
   "speaker": "c121",
-  "en": ""
+  "en": "experience."
  },
  {
   "id": "ov14:0043c8",
   "jp": "舞台も戦いも、一緒だ……",
   "page": 37,
   "speaker": "c121",
-  "en": ""
+  "en": "The stage and the battlefield are the",
+  "text": "The stage and the battlefield are the same... Am I wrong, Ogami?"
  },
  {
   "id": "ov14:0043e4",
   "jp": "違うか、大神？",
   "page": 37,
   "speaker": "c121",
-  "en": ""
+  "en": "same... Am I wrong, Ogami?"
  },
  {
   "id": "ov14:0043f4",
   "jp": "……そうですね。",
   "page": 38,
   "speaker": "c1",
-  "en": ""
+  "en": "...You're right, sir."
  },
  {
   "id": "ov14:004408",
   "jp": "おっと、んなこと言ってる間に",
   "page": 39,
   "speaker": "c121",
-  "en": ""
+  "en": "Whoa, while we've been yapping, here",
+  "text": "Whoa, while we've been yapping, here comes the best scene of all."
  },
  {
   "id": "ov14:004428",
   "jp": "一番の見せ場だ。",
   "page": 39,
   "speaker": "c121",
-  "en": ""
+  "en": "comes the best scene of all."
  },
  {
   "id": "ov14:00443c",
   "jp": "フランス軍を率いるジャンヌが",
   "page": 40,
   "speaker": "c121",
-  "en": ""
+  "en": "Jeanne leads the French army and",
+  "text": "Jeanne leads the French army and smashes the enemy to bits."
  },
  {
   "id": "ov14:00445c",
   "jp": "敵軍を見事に撃破するんだ。",
   "page": 40,
   "speaker": "c121",
-  "en": ""
+  "en": "smashes the enemy to bits."
  },
  {
   "id": "ov14:004478",
   "jp": "「あの女は何者だ!?」と慌てる",
   "page": 41,
   "speaker": "c121",
-  "en": ""
+  "en": "The general panics: \"Who is that",
+  "text": "The general panics: \"Who is that woman!?\" Does my heart good, that."
  },
  {
   "id": "ov14:004498",
   "jp": "将軍に、胸がすくんだよな。",
   "page": 41,
   "speaker": "c121",
-  "en": ""
+  "en": "woman!?\" Does my heart good, that."
  },
  {
   "id": "ov14:0044b4",
@@ -515,7 +547,7 @@
   "speaker": "c11",
   "row": 1,
   "with": "女、名は何と言う？",
-  "en": ""
+  "en": "Kh... Splendid tactics."
  },
  {
   "id": "ov14:0044cc",
@@ -524,42 +556,44 @@
   "speaker": "c11",
   "row": 2,
   "with": "クッ……見事な戦術だ。",
-  "en": ""
+  "en": "Woman, what is your name?"
  },
  {
   "id": "ov14:0044e0",
   "jp": "……っ!!",
   "page": 44,
   "speaker": "c8",
-  "en": ""
+  "en": "...!!"
  },
  {
   "id": "ov14:0044ec",
   "jp": "（こりゃ演出じゃねぇ！",
   "page": 45,
   "speaker": "c121",
-  "en": ""
+  "en": "(That's no stage effect! That's one",
+  "text": "(That's no stage effect! That's one damn big earthquake...)"
  },
  {
   "id": "ov14:004504",
   "jp": "　かなりでかい地震だぜ……）",
   "page": 45,
   "speaker": "c121",
-  "en": ""
+  "en": "damn big earthquake...)"
  },
  {
   "id": "ov14:004524",
   "jp": "（……おさまったみたいだ。",
   "page": 46,
   "speaker": "c1",
-  "en": ""
+  "en": "(...It seems to have settled down.",
+  "text": "(...It seems to have settled down. Carry on, everyone.)"
  },
  {
   "id": "ov14:004540",
   "jp": "　みんな、続けてくれ）",
   "page": 46,
   "speaker": "c1",
-  "en": ""
+  "en": "Carry on, everyone.)"
  },
  {
   "id": "ov14:004558",
@@ -568,84 +602,89 @@
   "speaker": "c11",
   "row": 1,
   "with": "女、名は何と言う？",
-  "en": ""
+  "en": "...I shall ask you once more."
  },
  {
   "id": "ov14:004570",
   "jp": "私はジャンヌ・ダルク。",
   "page": 48,
   "speaker": "c28",
-  "en": ""
+  "en": "I am Jeanne d'Arc."
  },
  {
   "id": "ov14:004588",
   "jp": "神の意志により、",
   "page": 49,
   "speaker": "c28",
-  "en": ""
+  "en": "By the will of God, I am she who brings",
+  "text": "By the will of God, I am she who brings the world light."
  },
  {
   "id": "ov14:00459c",
   "jp": "世界に光もたらすもの。",
   "page": 49,
   "speaker": "c28",
-  "en": ""
+  "en": "the world light."
  },
  {
   "id": "ov14:0045b4",
   "jp": "えっ!?",
   "page": 50,
   "speaker": "c8",
-  "en": ""
+  "en": "Huh!? Wh-Who's that!?",
+  "text": "Huh!? Wh-Who's that!?"
  },
  {
   "id": "ov14:0045bc",
   "jp": "だ……だれっ!?",
   "page": 50,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:0045cc",
   "jp": "（お、おい……",
   "page": 51,
   "speaker": "c121",
-  "en": ""
+  "en": "(H-Hey... Who is that woman...!?)",
+  "text": "(H-Hey... Who is that woman...!?)"
  },
  {
   "id": "ov14:0045dc",
   "jp": "　あの女は何者だ……!?）",
   "page": 51,
   "speaker": "c121",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:0045f8",
   "jp": "（ま、まずい……",
   "page": 52,
   "speaker": "c1",
-  "en": ""
+  "en": "(Th-This is bad... I've got to give them",
+  "text": "(Th-This is bad... I've got to give them some direction!)"
  },
  {
   "id": "ov14:00460c",
   "jp": "　何か指示をしなくては！）",
   "page": 52,
   "speaker": "c1",
-  "en": ""
+  "en": "some direction!)"
  },
  {
   "id": "ov14:004670",
   "jp": "（お客さんは盛り上がってる。",
   "page": 53,
   "speaker": "c1",
-  "en": ""
+  "en": "(The audience is getting excited. In",
+  "text": "(The audience is getting excited. In that case...)"
  },
  {
   "id": "ov14:004690",
   "jp": "　ならば……）",
   "page": 53,
   "speaker": "c1",
-  "en": ""
+  "en": "that case...)"
  },
  {
   "id": "ov14:0046a0",
@@ -654,7 +693,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "　そのまま続けるんだ！）",
-  "en": ""
+  "en": "(Sakura-kun, Kanna..."
  },
  {
   "id": "ov14:0046bc",
@@ -663,56 +702,60 @@
   "speaker": "c1",
   "row": 2,
   "with": "（さくらくん、カンナ……",
-  "en": ""
+  "en": "Keep going, just like that!)",
+  "text": " Keep going, just like that!)"
  },
  {
   "id": "ov14:004640",
   "jp": "幕を下ろすんだ！",
   "page": 56,
   "speaker": "c1",
-  "en": ""
+  "en": "Lower the curtain!"
  },
  {
   "id": "ov14:0046d8",
   "jp": "待ちなはれ、大神はん。",
   "page": 57,
   "speaker": "c13",
-  "en": ""
+  "en": "Hang on, Ogami-han. The audience is",
+  "text": "Hang on, Ogami-han. The audience is really getting into it."
  },
  {
   "id": "ov14:0046f0",
   "jp": "客席はえらい盛り上がりやで。",
   "page": 57,
   "speaker": "c13",
-  "en": ""
+  "en": "really getting into it."
  },
  {
   "id": "ov14:004710",
   "jp": "流れを止めるのは良くない……",
   "page": 58,
   "speaker": "c15",
-  "en": ""
+  "en": "Stopping the flow is not good...",
+  "text": "Stopping the flow is not good... Besides, there's a blackout next."
  },
  {
   "id": "ov14:004730",
   "jp": "それに、この後すぐ暗転だよ。",
   "page": 58,
   "speaker": "c15",
-  "en": ""
+  "en": "Besides, there's a blackout next."
  },
  {
   "id": "ov14:004750",
   "jp": "そ、そうだな。",
   "page": 59,
   "speaker": "c1",
-  "en": ""
+  "en": "Y-You're right. I guess we'd better",
+  "text": "Y-You're right. I guess we'd better keep going like this."
  },
  {
   "id": "ov14:004760",
   "jp": "このまま続けたほうがいいか。",
   "page": 59,
   "speaker": "c1",
-  "en": ""
+  "en": "keep going like this."
  },
  {
   "id": "ov14:004780",
@@ -721,2456 +764,2612 @@
   "speaker": "c1",
   "row": 2,
   "with": "（さくらくん、カンナ……",
-  "en": ""
+  "en": "Just carry on with the show.)",
+  "text": " Just carry on with the show.)"
  },
  {
   "id": "ov14:0047a0",
   "jp": "み、見なかったことに……",
   "page": 62,
   "speaker": "c1",
-  "en": ""
+  "en": "L-Let's pretend we didn't see that..."
  },
  {
   "id": "ov14:0047bc",
   "jp": "バカ野郎、現実を見やがれ!!",
   "page": 63,
   "speaker": "c121",
-  "en": ""
+  "en": "You big idiot, face reality!! You're the",
+  "text": "You big idiot, face reality!! You're the director here!"
  },
  {
   "id": "ov14:0047d8",
   "jp": "お前が総合演出なんだぞ！",
   "page": 63,
   "speaker": "c121",
-  "en": ""
+  "en": "director here!"
  },
  {
   "id": "ov14:0047f4",
   "jp": "し、しかし……",
   "page": 64,
   "speaker": "c1",
-  "en": ""
+  "en": "B-But... What should I do...?",
+  "text": "B-But... What should I do...?"
  },
  {
   "id": "ov14:004804",
   "jp": "どうすれば……",
   "page": 64,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:004814",
   "jp": "お兄ちゃん……お客さんは、",
   "page": 65,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother... It looks like the",
+  "text": "Big Brother... It looks like the audience hasn't noticed."
  },
  {
   "id": "ov14:004830",
   "jp": "気づいてないみたいだよ。",
   "page": 65,
   "speaker": "c12",
-  "en": ""
+  "en": "audience hasn't noticed."
  },
  {
   "id": "ov14:00484c",
   "jp": "そうか……よし！",
   "page": 66,
   "speaker": "c1",
-  "en": ""
+  "en": "I see... All right!"
  },
  {
   "id": "ov14:004860",
   "jp": "え、えーと……",
   "page": 68,
   "speaker": "c1",
-  "en": ""
+  "en": "Uh... Well..."
  },
  {
   "id": "ov14:004870",
   "jp": "隊長、どうするの？",
   "page": 69,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain, what will you do?"
  },
  {
   "id": "ov14:004884",
   "jp": "ど、どうしよう……",
   "page": 70,
   "speaker": "c1",
-  "en": ""
+  "en": "Wh-What should I do...? Maybe we'd",
+  "text": "Wh-What should I do...? Maybe we'd better lower the curtain?"
  },
  {
   "id": "ov14:004898",
   "jp": "幕を下ろしたほうがいいかな？",
   "page": 70,
   "speaker": "c1",
-  "en": ""
+  "en": "better lower the curtain?"
  },
  {
   "id": "ov14:0048b8",
   "jp": "大神はん、そないなことしたら",
   "page": 71,
   "speaker": "c13",
-  "en": ""
+  "en": "Ogami-han, do that and there'll be an",
+  "text": "Ogami-han, do that and there'll be an uproar out there!"
  },
  {
   "id": "ov14:0048d8",
   "jp": "客席が大騒ぎになるで！",
   "page": 71,
   "speaker": "c13",
-  "en": ""
+  "en": "uproar out there!"
  },
  {
   "id": "ov14:0048f0",
   "jp": "（ええっ!?",
   "page": 75,
   "speaker": "c8",
-  "en": ""
+  "en": "(Huh!? But, Ogami-san...)",
+  "text": "(Huh!? But, Ogami-san...)"
  },
  {
   "id": "ov14:0048fc",
   "jp": "　でも、大神さん……）",
   "page": 75,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:004914",
   "jp": "（お客さんは気づいてない……",
   "page": 76,
   "speaker": "c1",
-  "en": ""
+  "en": "(The audience hasn't noticed... Just",
+  "text": "(The audience hasn't noticed... Just push on through like this.)"
  },
  {
   "id": "ov14:004934",
   "jp": "　このまま押し切ってくれ）",
   "page": 76,
   "speaker": "c1",
-  "en": ""
+  "en": "push on through like this.)"
  },
  {
   "id": "ov14:004950",
   "jp": "（あ……ああ、わかったよ）",
   "page": 77,
   "speaker": "c11",
-  "en": ""
+  "en": "(Uh... Yeah, gotcha.)"
  },
  {
   "id": "ov14:00496c",
   "jp": "ジャンヌ・ダルクとやら、",
   "page": 78,
   "speaker": "c11",
-  "en": ""
+  "en": "Jeanne d'Arc, or so you say! I retreat",
+  "text": "Jeanne d'Arc, or so you say! I retreat for now, but I shall not lose again!"
  },
  {
   "id": "ov14:004988",
   "jp": "ここは引くが、次は負けぬぞ！",
   "page": 78,
   "speaker": "c11",
-  "en": ""
+  "en": "for now, but I shall not lose again!"
  },
  {
   "id": "ov14:0049a8",
   "jp": "その必要はありません。",
   "page": 79,
   "speaker": "c28",
-  "en": ""
+  "en": "There is no need for that."
  },
  {
   "id": "ov14:0049c0",
   "jp": "強い力を感じて来ましたが……",
   "page": 80,
   "speaker": "c28",
-  "en": ""
+  "en": "I came because I sensed a great[n]power...",
+  "text": "I came because I sensed a great power..."
  },
  {
   "id": "ov14:004628",
   "jp": "そのまま続けるんだ！",
-  "en": ""
+  "en": "Keep going, just like that!"
  },
  {
   "id": "ov14:004654",
   "jp": "見なかったことにするんだ！",
-  "en": ""
+  "en": "Let's pretend we didn't see that!"
  },
  {
   "id": "ov14:0049e0",
   "jp": "ここでは無かったようですね。",
   "page": 80,
   "speaker": "c28",
-  "en": ""
+  "en": "...but it seems that it was not here."
  },
  {
   "id": "ov14:004a00",
   "jp": "き……消えた……!?",
   "page": 81,
   "speaker": "c1",
-  "en": ""
+  "en": "Sh-She's... gone...!?"
  },
  {
   "id": "ov14:004a14",
   "jp": "いまの女性は、一体……!?",
   "page": 82,
   "speaker": "c1",
-  "en": ""
+  "en": "That woman just now... Who on earth[n]was she...!?",
+  "text": "That woman just now... Who on earth was she...!?"
  },
  {
   "id": "ov14:004a30",
   "jp": "初日終了、お疲れさま。",
   "page": 83,
   "speaker": "c1",
-  "en": ""
+  "en": "Opening night's over. Good work. We",
+  "text": "Opening night's over. Good work. We managed to get through it..."
  },
  {
   "id": "ov14:004a48",
   "jp": "なんとか、乗り切ったな……",
   "page": 83,
   "speaker": "c1",
-  "en": ""
+  "en": "managed to get through it..."
  },
  {
   "id": "ov14:004a64",
   "jp": "それにしても、あの人……",
   "page": 84,
   "speaker": "c8",
-  "en": ""
+  "en": "Still, that person... Who in the world",
+  "text": "Still, that person... Who in the world could she have been?"
  },
  {
   "id": "ov14:004a80",
   "jp": "一体、誰だったんでしょう。",
   "page": 84,
   "speaker": "c8",
-  "en": ""
+  "en": "could she have been?"
  },
  {
   "id": "ov14:004a9c",
   "jp": "ああ、突然出てきたと思うたら",
   "page": 85,
   "speaker": "c13",
-  "en": ""
+  "en": "Oh, y'mean the one who popped up",
+  "text": "Oh, y'mean the one who popped up outta nowhere, then up and vanished?"
  },
  {
   "id": "ov14:004abc",
   "jp": "突然消えよったあの人やろ？",
   "page": 85,
   "speaker": "c13",
-  "en": ""
+  "en": "outta nowhere, then up and vanished?"
  },
  {
   "id": "ov14:004ad8",
   "jp": "彼女が舞台に現れた時……",
   "page": 86,
   "speaker": "c10",
-  "en": ""
+  "en": "When she appeared on stage... I",
+  "text": "When she appeared on stage... I sensed a very strong spirit power."
  },
  {
   "id": "ov14:004af4",
   "jp": "とても強い霊力を感じました。",
   "page": 86,
   "speaker": "c10",
-  "en": ""
+  "en": "sensed a very strong spirit power."
  },
  {
   "id": "ov14:004b14",
   "jp": "それに、さっきの地震……",
   "page": 87,
   "speaker": "c14",
-  "en": ""
+  "en": "And that earthquake before... It was",
+  "text": "And that earthquake before... It was no ordinary thiiing."
  },
  {
   "id": "ov14:004b30",
   "jp": "タダごとじゃなかったでーす。",
   "page": 87,
   "speaker": "c14",
-  "en": ""
+  "en": "no ordinary thiiing."
  },
  {
   "id": "ov14:004b50",
   "jp": "また、この帝都に……",
   "page": 88,
   "speaker": "c1",
-  "en": ""
+  "en": "Is something about to happen... here",
+  "text": "Is something about to happen... here in Tokyo again...?"
  },
  {
   "id": "ov14:004b68",
   "jp": "なにかが起きるのか……？",
   "page": 88,
   "speaker": "c1",
-  "en": ""
+  "en": "in Tokyo again...?"
  },
  {
   "id": "ov14:004b84",
   "jp": "いいっ!?",
   "page": 89,
   "speaker": "c1",
-  "en": ""
+  "en": "Whaaat!?"
  },
  {
   "id": "ov14:004b90",
   "jp": "じ、地震でーす！",
   "page": 90,
   "speaker": "c14",
-  "en": ""
+  "en": "E-Earthquaaake!"
  },
  {
   "id": "ov14:004ba4",
   "jp": "いやっ……！",
   "page": 91,
   "speaker": "c12",
-  "en": ""
+  "en": "Nooo...! Iris is scared of",
+  "text": "Nooo...! Iris is scared of earthquakes..."
  },
  {
   "id": "ov14:004bb4",
   "jp": "アイリス、地震こわいよ……",
   "page": 91,
   "speaker": "c12",
-  "en": ""
+  "en": "earthquakes..."
  },
  {
   "id": "ov14:004bd0",
   "jp": "何だか、イヤな予感がする。",
   "page": 92,
   "speaker": "c15",
-  "en": ""
+  "en": "I have a bad feeling about this.",
+  "text": "I have a bad feeling about this. Captain, I'll go and check outside."
  },
  {
   "id": "ov14:004bec",
   "jp": "隊長、外の様子を見てくるよ。",
   "page": 92,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain, I'll go and check outside."
  },
  {
   "id": "ov14:004c0c",
   "jp": "アイリスも行く！",
   "page": 93,
   "speaker": "c12",
-  "en": ""
+  "en": "Iris is going too!"
  },
  {
   "id": "ov14:004c20",
   "jp": "ウチは光武（こうぶ）の様子を",
   "page": 94,
   "speaker": "c13",
-  "en": ""
+  "en": "I'm off to the hangar to see how the",
+  "text": "I'm off to the hangar to see how the Koubu are holding up!"
  },
  {
   "id": "ov14:004c40",
   "jp": "見に、格納庫へ行ってくるで！",
   "page": 94,
   "speaker": "c13",
-  "en": ""
+  "en": "Koubu are holding up!"
  },
  {
   "id": "ov14:004c60",
   "jp": "まかせたぞ。ほかのみんなは",
   "page": 95,
   "speaker": "c1",
-  "en": ""
+  "en": "I'm counting on you. Everyone else,",
+  "text": "I'm counting on you. Everyone else, let's check the theater for damage."
  },
  {
   "id": "ov14:004c7c",
   "jp": "劇場の被害状況を調べよう。",
   "page": 95,
   "speaker": "c1",
-  "en": ""
+  "en": "let's check the theater for damage."
  },
  {
   "id": "ov14:004c98",
   "jp": "おう、来たか、大神。",
   "page": 96,
   "speaker": "c121",
-  "en": ""
+  "en": "Yeah, there you are, Ogami."
  },
  {
   "id": "ov14:004cb0",
   "jp": "いったい、",
   "page": 97,
   "speaker": "c1",
-  "en": ""
+  "en": "What on earth is going on?",
+  "text": "What on earth is going on?"
  },
  {
   "id": "ov14:004cbc",
   "jp": "何が起こっているんですか？",
   "page": 97,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:004cd8",
   "jp": "いくつか情報が集まったけど、",
   "page": 98,
   "speaker": "c29",
-  "en": ""
+  "en": "We've gathered some information, but",
+  "text": "We've gathered some information, but there's only one piece of good news."
  },
  {
   "id": "ov14:004cf8",
   "jp": "いいニュースは１つだけね。",
   "page": 98,
   "speaker": "c29",
-  "en": ""
+  "en": "there's only one piece of good news."
  },
  {
   "id": "ov14:004d14",
   "jp": "大神くん、何から聞きたい？",
   "page": 99,
   "speaker": "c29",
-  "en": ""
+  "en": "Ogami-kun, what would you like to hear[n]about first?",
+  "text": "Ogami-kun, what would you like to hear about first?"
  },
  {
   "id": "ov14:004d78",
   "jp": "外の様子について",
   "page": 100,
   "speaker": "c1",
-  "en": ""
+  "en": "Have you found out anything about",
+  "text": "Have you found out anything about the situation outside?"
  },
  {
   "id": "ov14:004d8c",
   "jp": "何か分かったことは？",
   "page": 100,
   "speaker": "c1",
-  "en": ""
+  "en": "the situation outside?"
  },
  {
   "id": "ov14:004da4",
   "jp": "それがね、よくわからないけど",
   "page": 101,
   "speaker": "c12",
-  "en": ""
+  "en": "Well, Iris doesn't really get it, but it's",
+  "text": "Well, Iris doesn't really get it, but it's really, really bad outside!"
  },
  {
   "id": "ov14:004dc4",
   "jp": "おそとがたいへんなの！",
   "page": 101,
   "speaker": "c12",
-  "en": ""
+  "en": "really, really bad outside!"
  },
  {
   "id": "ov14:004ddc",
   "jp": "隊長、劇場の外なんだけど、",
   "page": 102,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain, about the area outside the[n]theater...",
+  "text": "Captain, about the area outside the theater..."
  },
  {
   "id": "ov14:004d30",
   "jp": "外の様子について。",
-  "en": ""
+  "en": "About the situation outside."
  },
  {
   "id": "ov14:004d44",
   "jp": "他に分かったことについて。",
-  "en": ""
+  "en": "About what else you've learned."
  },
  {
   "id": "ov14:004df8",
   "jp": "様子がおかしい……",
   "page": 102,
   "speaker": "c15",
-  "en": ""
+  "en": "Something is wrong with it."
  },
  {
   "id": "ov14:004e0c",
   "jp": "まるで、迷宮の中にでも",
   "page": 103,
   "speaker": "c15",
-  "en": ""
+  "en": "It's as if we were inside a labyrinth...",
+  "text": "It's as if we were inside a labyrinth... That's how it feels."
  },
  {
   "id": "ov14:004e24",
   "jp": "いるような……そんな感じだ。",
   "page": 103,
   "speaker": "c15",
-  "en": ""
+  "en": "That's how it feels."
  },
  {
   "id": "ov14:004e44",
   "jp": "外が迷宮みたいだって!?",
   "page": 104,
   "speaker": "c1",
-  "en": ""
+  "en": "It's like a labyrinth out there!? What in",
+  "text": "It's like a labyrinth out there!? What in the world is happening...?"
  },
  {
   "id": "ov14:004e5c",
   "jp": "一体、何がおきているんだ……",
   "page": 104,
   "speaker": "c1",
-  "en": ""
+  "en": "the world is happening...?"
  },
  {
   "id": "ov14:004e7c",
   "jp": "もしかしたら……あの",
   "page": 105,
   "speaker": "c29",
-  "en": ""
+  "en": "Maybe... that immense spirit power is",
+  "text": "Maybe... that immense spirit power is what's causing it."
  },
  {
   "id": "ov14:004e94",
   "jp": "強大な霊力が原因なのかしら。",
   "page": 105,
   "speaker": "c29",
-  "en": ""
+  "en": "what's causing it."
  },
  {
   "id": "ov14:004eb4",
   "jp": "強大な霊力……？",
   "page": 106,
   "speaker": "c1",
-  "en": ""
+  "en": "Immense spirit power...?"
  },
  {
   "id": "ov14:004ec8",
   "jp": "原因と言えるかは不明だけど、",
   "page": 107,
   "speaker": "c29",
-  "en": ""
+  "en": "It may not be the cause, but around",
+  "text": "It may not be the cause, but around the time of the earthquake..."
  },
  {
   "id": "ov14:004ee8",
   "jp": "地震の発生と前後して……",
   "page": 107,
   "speaker": "c29",
-  "en": ""
+  "en": "the time of the earthquake..."
  },
  {
   "id": "ov14:004f04",
   "jp": "帝都全域が、発生源不明の",
   "page": 108,
   "speaker": "c29",
-  "en": ""
+  "en": "All of Tokyo was blanketed in immense",
+  "text": "All of Tokyo was blanketed in immense spirit power from an unknown source."
  },
  {
   "id": "ov14:004f20",
   "jp": "強大な霊力に覆われたの。",
   "page": 108,
   "speaker": "c29",
-  "en": ""
+  "en": "spirit power from an unknown source."
  },
  {
   "id": "ov14:004f3c",
   "jp": "特に反応が大きいのが……",
   "page": 109,
   "speaker": "c29",
-  "en": ""
+  "en": "The strongest readings are from...",
+  "text": "The strongest readings are from... Ueno, Fukagawa and Ginza."
  },
  {
   "id": "ov14:004f58",
   "jp": "上野、深川、銀座よ。",
   "page": 109,
   "speaker": "c29",
-  "en": ""
+  "en": "Ueno, Fukagawa and Ginza."
  },
  {
   "id": "ov14:004f70",
   "jp": "強大な霊力……それが、",
   "page": 110,
   "speaker": "c1",
-  "en": ""
+  "en": "Immense spirit power... Could that be",
+  "text": "Immense spirit power... Could that be what caused the earthquake?"
  },
  {
   "id": "ov14:004f88",
   "jp": "あの地震の原因でしょうか。",
   "page": 110,
   "speaker": "c1",
-  "en": ""
+  "en": "what caused the earthquake?"
  },
  {
   "id": "ov14:004fa4",
   "jp": "わからねぇ……",
   "page": 111,
   "speaker": "c121",
-  "en": ""
+  "en": "Damned if I know... We'll just have to",
+  "text": "Damned if I know... We'll just have to look into it."
  },
  {
   "id": "ov14:004fb4",
   "jp": "調べてみるしかねぇな。",
   "page": 111,
   "speaker": "c121",
-  "en": ""
+  "en": "look into it."
  },
  {
   "id": "ov14:004fcc",
   "jp": "他に何か分かったことは？",
   "page": 112,
   "speaker": "c1",
-  "en": ""
+  "en": "Have you found out anything else?"
  },
  {
   "id": "ov14:004fe8",
   "jp": "それが、光武が動かへんのや。",
   "page": 113,
   "speaker": "c13",
-  "en": ""
+  "en": "Well, the Koubu won't budge. The spirit",
+  "text": "Well, the Koubu won't budge. The spirit crystals are actin' up."
  },
  {
   "id": "ov14:005008",
   "jp": "霊子水晶に異常が起きとる。",
   "page": 113,
   "speaker": "c13",
-  "en": ""
+  "en": "crystals are actin' up."
  },
  {
   "id": "ov14:005024",
   "jp": "知っての通り、光武は霊子甲冑",
   "page": 114,
   "speaker": "c13",
-  "en": ""
+  "en": "As you know, the Koubu are what we",
+  "text": "As you know, the Koubu are what we call spirit armor..."
  },
  {
   "id": "ov14:005044",
   "jp": "（りょうしかっちゅう）……",
   "page": 114,
   "speaker": "c13",
-  "en": ""
+  "en": "call spirit armor..."
  },
  {
   "id": "ov14:005060",
   "jp": "動かすためには、蒸気と霊力",
   "page": 115,
   "speaker": "c13",
-  "en": ""
+  "en": "To get 'em moving, you need two kinds",
+  "text": "To get 'em moving, you need two kinds of energy: steam and spirit power."
  },
  {
   "id": "ov14:00507c",
   "jp": "２つのエネルギーが必要や。",
   "page": 115,
   "speaker": "c13",
-  "en": ""
+  "en": "of energy: steam and spirit power."
  },
  {
   "id": "ov14:005098",
   "jp": "その霊力を動力に変換する",
   "page": 116,
   "speaker": "c13",
-  "en": ""
+  "en": "The spirit crystals that turn spirit",
+  "text": "The spirit crystals that turn spirit power into drive have gone haywire."
  },
  {
   "id": "ov14:0050b4",
   "jp": "霊子水晶がいかれてもうた。",
   "page": 116,
   "speaker": "c13",
-  "en": ""
+  "en": "power into drive have gone haywire."
  },
  {
   "id": "ov14:0050d0",
   "jp": "前に「黄金の蒸気」が悪さした",
   "page": 117,
   "speaker": "c13",
-  "en": ""
+  "en": "Reckon it's a lot like that time the",
+  "text": "Reckon it's a lot like that time the \"golden steam\" was makin' mischief."
  },
  {
   "id": "ov14:0050f0",
   "jp": "事件と、状況は似とるな。",
   "page": 117,
   "speaker": "c13",
-  "en": ""
+  "en": "\"golden steam\" was makin' mischief."
  },
  {
   "id": "ov14:00510c",
   "jp": "全ての蒸気機関を狂わせる",
   "page": 118,
   "speaker": "c121",
-  "en": ""
+  "en": "The golden steam that drives every",
+  "text": "The golden steam that drives every steam engine mad... huh."
  },
  {
   "id": "ov14:005128",
   "jp": "あの黄金の蒸気……か。",
   "page": 118,
   "speaker": "c121",
-  "en": ""
+  "en": "steam engine mad... huh."
  },
  {
   "id": "ov14:005140",
   "jp": "しかも、今回は霊力そのもの。",
   "page": 119,
   "speaker": "c13",
-  "en": ""
+  "en": "And this time it's spirit power itself.",
+  "text": "And this time it's spirit power itself. No filter's gonna keep that out."
  },
  {
   "id": "ov14:005160",
   "jp": "フィルターでは防げへん。",
   "page": 119,
   "speaker": "c13",
-  "en": ""
+  "en": "No filter's gonna keep that out."
  },
  {
   "id": "ov14:00517c",
   "jp": "暴走の可能性を考えると",
   "page": 120,
   "speaker": "c1",
-  "en": ""
+  "en": "They could go berserk, so a sortie in",
+  "text": "They could go berserk, so a sortie in the Koubu would be difficult..."
  },
  {
   "id": "ov14:005194",
   "jp": "光武での出撃は難しい……か。",
   "page": 120,
   "speaker": "c1",
-  "en": ""
+  "en": "the Koubu would be difficult..."
  },
  {
   "id": "ov14:004d60",
   "jp": "状況はわかりました。",
   "page": 121,
   "speaker": "c1",
-  "en": ""
+  "en": "I understand the situation."
  },
  {
   "id": "ov14:0051b4",
   "jp": "霊子水晶の異常で、",
   "page": 122,
   "speaker": "c10",
-  "en": ""
+  "en": "To think that the Koubu will not move",
+  "text": "To think that the Koubu will not move because of faulty spirit crystals..."
  },
  {
   "id": "ov14:0051c8",
   "jp": "光武が動かないなんて……",
   "page": 122,
   "speaker": "c10",
-  "en": ""
+  "en": "because of faulty spirit crystals..."
  },
  {
   "id": "ov14:0051e4",
   "jp": "今回は、光武なしで",
   "page": 123,
   "speaker": "c10",
-  "en": ""
+  "en": "It seems we have no choice but to",
+  "text": "It seems we have no choice but to sortie without the Koubu this time."
  },
  {
   "id": "ov14:0051f8",
   "jp": "出撃せざるを得ないようね。",
   "page": 123,
   "speaker": "c10",
-  "en": ""
+  "en": "sortie without the Koubu this time."
  },
  {
   "id": "ov14:005214",
   "jp": "戦力低下は避けられねぇが……",
   "page": 124,
   "speaker": "c121",
-  "en": ""
+  "en": "There's no getting around the loss in",
+  "text": "There's no getting around the loss in firepower... but it can't be helped."
  },
  {
   "id": "ov14:005234",
   "jp": "しかたあるめぇ。",
   "page": 124,
   "speaker": "c121",
-  "en": ""
+  "en": "firepower... but it can't be helped."
  },
  {
   "id": "ov14:005248",
   "jp": "だが、光武の通信機能で",
   "page": 125,
   "speaker": "c121",
-  "en": ""
+  "en": "Trouble is, without the Koubu's radios,",
+  "text": "Trouble is, without the Koubu's radios, we've got no way to keep in touch."
  },
  {
   "id": "ov14:005260",
   "jp": "連絡が取れねぇのが困ったな。",
   "page": 125,
   "speaker": "c121",
-  "en": ""
+  "en": "we've got no way to keep in touch."
  },
  {
   "id": "ov14:005280",
   "jp": "ほい、待ってました！",
   "page": 126,
   "speaker": "c13",
-  "en": ""
+  "en": "Hey, I've been waiting for that! I",
+  "text": "Hey, I've been waiting for that! I reckoned this might happen, so..."
  },
  {
   "id": "ov14:005298",
   "jp": "こんなこともあろうかと……",
   "page": 126,
   "speaker": "c13",
-  "en": ""
+  "en": "reckoned this might happen, so..."
  },
  {
   "id": "ov14:0052b4",
   "jp": "じゃーん！　これが新発明、",
   "page": 127,
   "speaker": "c13",
-  "en": ""
+  "en": "Ta-da! Here's my new invention, the",
+  "text": "Ta-da! Here's my new invention, the \"Portable Kinematron Kai\"!"
  },
  {
   "id": "ov14:0052d0",
   "jp": "「携帯キネマトロン改」や！",
   "page": 127,
   "speaker": "c13",
-  "en": ""
+  "en": "\"Portable Kinematron Kai\"!"
  },
  {
   "id": "ov14:0052ec",
   "jp": "あら、紅蘭。",
   "page": 128,
   "speaker": "c10",
-  "en": ""
+  "en": "Oh, Kohran. Another new invention?",
+  "text": "Oh, Kohran. Another new invention?"
  },
  {
   "id": "ov14:0052fc",
   "jp": "また新しい発明？",
   "page": 128,
   "speaker": "c10",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:005310",
   "jp": "そうや。通信機キネマトロンを",
   "page": 129,
   "speaker": "c13",
-  "en": ""
+  "en": "'Course! I took the Kinematron, our",
+  "text": "'Course! I took the Kinematron, our comm device, and shrunk it down..."
  },
  {
   "id": "ov14:005330",
   "jp": "ベースに小型・軽量化し……",
   "page": 129,
   "speaker": "c13",
-  "en": ""
+  "en": "comm device, and shrunk it down..."
  },
  {
   "id": "ov14:00534c",
   "jp": "２つの画面で情報量アップ！",
   "page": 130,
   "speaker": "c13",
-  "en": ""
+  "en": "Two screens for twice the info! And",
+  "text": "Two screens for twice the info! And it's even got a touch screen!"
  },
  {
   "id": "ov14:005368",
   "jp": "さらにタッチスクリーン装備！",
   "page": 130,
   "speaker": "c13",
-  "en": ""
+  "en": "it's even got a touch screen!"
  },
  {
   "id": "ov14:005388",
   "jp": "地下にいても映像や音声が",
   "page": 131,
   "speaker": "c13",
-  "en": ""
+  "en": "Sends and receives pictures and",
+  "text": "Sends and receives pictures and sound, even underground. It's a beaut!"
  },
  {
   "id": "ov14:0053a4",
   "jp": "送受信可能な、すぐれもんや！",
   "page": 131,
   "speaker": "c13",
-  "en": ""
+  "en": "sound, even underground. It's a beaut!"
  },
  {
   "id": "ov14:0053c4",
   "jp": "すごーい！",
   "page": 132,
   "speaker": "c12",
-  "en": ""
+  "en": "Wooow!"
  },
  {
   "id": "ov14:0053d0",
   "jp": "ただし、作戦指令室としか",
   "page": 133,
   "speaker": "c13",
-  "en": ""
+  "en": "Mind you, it can only talk to the",
+  "text": "Mind you, it can only talk to the Command Room, so keep that in mind."
  },
  {
   "id": "ov14:0053ec",
   "jp": "通信できへんから注意してな。",
   "page": 133,
   "speaker": "c13",
-  "en": ""
+  "en": "Command Room, so keep that in mind."
  },
  {
   "id": "ov14:00540c",
   "jp": "ああ……かえでさん、これが",
   "page": 134,
   "speaker": "c1",
-  "en": ""
+  "en": "I see... Kaede-san, so this is the",
+  "text": "I see... Kaede-san, so this is the \"good news\", right?"
  },
  {
   "id": "ov14:005428",
   "jp": "「いいニュース」ですね？",
   "page": 134,
   "speaker": "c1",
-  "en": ""
+  "en": "\"good news\", right?"
  },
  {
   "id": "ov14:005444",
   "jp": "ふふっ、ちがうわ。",
   "page": 135,
   "speaker": "c29",
-  "en": ""
+  "en": "Hehe, not quite. ...They should be",
+  "text": "Hehe, not quite. ...They should be here any moment now."
  },
  {
   "id": "ov14:005458",
   "jp": "……そろそろ来るころね。",
   "page": 135,
   "speaker": "c29",
-  "en": ""
+  "en": "here any moment now."
  },
  {
   "id": "ov14:005474",
   "jp": "大神さーん！",
   "page": 136,
   "speaker": "c32",
-  "en": ""
+  "en": "Ogami-saaan!"
  },
  {
   "id": "ov14:005484",
   "jp": "帝国華撃団・風組、参上！",
   "page": 137,
   "speaker": "c31",
-  "en": ""
+  "en": "The Imperial Combat Revue's Wind[n]Division is here!",
+  "text": "The Imperial Combat Revue's Wind Division is here!"
  },
  {
   "id": "ov14:0054a0",
   "jp": "み……みんな……",
   "page": 138,
   "speaker": "c1",
-  "en": ""
+  "en": "E-Everyone..."
  },
  {
   "id": "ov14:0054b4",
   "jp": "みんな……久しぶりだな！",
   "page": 139,
   "speaker": "c1",
-  "en": ""
+  "en": "Everyone... It's been a long time!"
  },
  {
   "id": "ov14:005508",
   "jp": "ホント、お久しぶりです、",
   "page": 140,
   "speaker": "c32",
-  "en": ""
+  "en": "It really has been a long time,",
+  "text": "It really has been a long time, Ogami-san!"
  },
  {
   "id": "ov14:005524",
   "jp": "大神さん！",
   "page": 140,
   "speaker": "c32",
-  "en": ""
+  "en": "Ogami-san!"
  },
  {
   "id": "ov14:0054d0",
   "jp": "みんな……キレイになったな。",
   "page": 141,
   "speaker": "c1",
-  "en": ""
+  "en": "Everyone... You've become so[n]beautiful.",
+  "text": "Everyone... You've become so beautiful."
  },
  {
   "id": "ov14:005530",
   "jp": "ふふふ……",
   "page": 142,
   "speaker": "c30",
-  "en": ""
+  "en": "Hehehe... You're as smooth a talker as",
+  "text": "Hehehe... You're as smooth a talker as ever."
  },
  {
   "id": "ov14:00553c",
   "jp": "相変わらずお上手ですね。",
   "page": 142,
   "speaker": "c30",
-  "en": ""
+  "en": "ever."
  },
  {
   "id": "ov14:0054f0",
   "jp": "みんな……誰だっけ？",
   "page": 143,
   "speaker": "c1",
-  "en": ""
+  "en": "Everyone... Who are you again?"
  },
  {
   "id": "ov14:005558",
   "jp": "またまた、大神さんったら",
   "page": 144,
   "speaker": "c31",
-  "en": ""
+  "en": "Oh, there you go again, Ogami-san.",
+  "text": "Oh, there you go again, Ogami-san. You're such a joker."
  },
  {
   "id": "ov14:005574",
   "jp": "冗談がうまいんだから。",
   "page": 144,
   "speaker": "c31",
-  "en": ""
+  "en": "You're such a joker."
  },
  {
   "id": "ov14:00558c",
   "jp": "帝国華撃団・風組、そして",
   "page": 145,
   "speaker": "c31",
-  "en": ""
+  "en": "Imperial Combat Revue Wind Division and",
+  "text": "Imperial Combat Revue Wind Division and theater office: Yuri Sakakibara!"
  },
  {
   "id": "ov14:0055a8",
   "jp": "帝劇事務の、榊原由里ですよ！",
   "page": 145,
   "speaker": "c31",
-  "en": ""
+  "en": "theater office: Yuri Sakakibara!"
  },
  {
   "id": "ov14:0055c8",
   "jp": "同じく風組で、帝劇事務の",
   "page": 146,
   "speaker": "c30",
-  "en": ""
+  "en": "Also of the Wind Division and the",
+  "text": "Also of the Wind Division and the theater office, I'm Kasumi Fujii."
  },
  {
   "id": "ov14:0055e4",
   "jp": "藤井かすみです。",
   "page": 146,
   "speaker": "c30",
-  "en": ""
+  "en": "theater office, I'm Kasumi Fujii."
  },
  {
   "id": "ov14:0055f8",
   "jp": "あたしも風組で、帝劇では",
   "page": 147,
   "speaker": "c32",
-  "en": ""
+  "en": "I'm in the Wind Division too, and at the",
+  "text": "I'm in the Wind Division too, and at the theater I work in the shop..."
  },
  {
   "id": "ov14:005614",
   "jp": "売店の売り子をやってる……",
   "page": 147,
   "speaker": "c32",
-  "en": ""
+  "en": "theater I work in the shop..."
  },
  {
   "id": "ov14:005630",
   "jp": "高村椿です！",
   "page": 148,
   "speaker": "c32",
-  "en": ""
+  "en": "I'm Tsubaki Takamura! Please don't",
+  "text": "I'm Tsubaki Takamura! Please don't forget me!"
  },
  {
   "id": "ov14:005640",
   "jp": "忘れないでくださいよ！",
   "page": 148,
   "speaker": "c32",
-  "en": ""
+  "en": "forget me!"
  },
  {
   "id": "ov14:005658",
   "jp": "ハハハ……ごめんごめん。",
   "page": 149,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha... Sorry, sorry."
  },
  {
   "id": "ov14:005674",
   "jp": "うふふ……おどろきのあまり",
   "page": 151,
   "speaker": "c31",
-  "en": ""
+  "en": "Teehee... Looks like he's so surprised,",
+  "text": "Teehee... Looks like he's so surprised, he's lost his voice."
  },
  {
   "id": "ov14:005690",
   "jp": "声も出ないみたいね。",
   "page": 151,
   "speaker": "c31",
-  "en": ""
+  "en": "he's lost his voice."
  },
  {
   "id": "ov14:0056a8",
   "jp": "えへへ……びっくりしました？",
   "page": 152,
   "speaker": "c32",
-  "en": ""
+  "en": "Ehehe... Were you surprised? We",
+  "text": "Ehehe... Were you surprised? We thought, \"Tokyo's in danger!\" and so..."
  },
  {
   "id": "ov14:0056c8",
   "jp": "帝都の危機だ！　と思って……",
   "page": 152,
   "speaker": "c32",
-  "en": ""
+  "en": "thought, \"Tokyo's in danger!\" and so..."
  },
  {
   "id": "ov14:0056e8",
   "jp": "無理言って、一時的に帝劇に",
   "page": 153,
   "speaker": "c31",
-  "en": ""
+  "en": "We begged until they let us come back",
+  "text": "We begged until they let us come back to the theater for a while."
  },
  {
   "id": "ov14:005704",
   "jp": "戻してもらったんです。",
   "page": 153,
   "speaker": "c31",
-  "en": ""
+  "en": "to the theater for a while."
  },
  {
   "id": "ov14:00571c",
   "jp": "そういうわけで、大神さん。",
   "page": 154,
   "speaker": "c30",
-  "en": ""
+  "en": "So that is how it is, Ogami-san. We look",
+  "text": "So that is how it is, Ogami-san. We look forward to working with you again."
  },
  {
   "id": "ov14:005738",
   "jp": "またよろしくお願いしますね。",
   "page": 154,
   "speaker": "c30",
-  "en": ""
+  "en": "forward to working with you again."
  },
  {
   "id": "ov14:005758",
   "jp": "あ、ああ……",
   "page": 155,
   "speaker": "c1",
-  "en": ""
+  "en": "Y-Yeah... I'm counting on you all again",
+  "text": "Y-Yeah... I'm counting on you all again too!"
  },
  {
   "id": "ov14:005768",
   "jp": "みんな、またよろしく頼む！",
   "page": 155,
   "speaker": "c1",
-  "en": ""
+  "en": "too!"
  },
  {
   "id": "ov14:005784",
   "jp": "ふふっ……驚いた、大神くん？",
   "page": 156,
   "speaker": "c29",
-  "en": ""
+  "en": "Hehe... Surprised, Ogami-kun? This is",
+  "text": "Hehe... Surprised, Ogami-kun? This is the \"good news\"."
  },
  {
   "id": "ov14:0057a4",
   "jp": "これが「いいニュース」よ。",
   "page": 156,
   "speaker": "c29",
-  "en": ""
+  "en": "the \"good news\"."
  },
  {
   "id": "ov14:0057c0",
   "jp": "じゃあみんな、何か分かったら",
   "page": 157,
   "speaker": "c29",
-  "en": ""
+  "en": "All right, everyone. If you learn",
+  "text": "All right, everyone. If you learn anything, contact the Command Room."
  },
  {
   "id": "ov14:0057e0",
   "jp": "作戦指令室に通信して。",
   "page": 157,
   "speaker": "c29",
-  "en": ""
+  "en": "anything, contact the Command Room."
  },
  {
   "id": "ov14:0057f8",
   "jp": "……本当に、いったい何が",
   "page": 158,
   "speaker": "c8",
-  "en": ""
+  "en": "...I really do wonder what's happening",
+  "text": "...I really do wonder what's happening out there."
  },
  {
   "id": "ov14:005814",
   "jp": "起きているんでしょう。",
   "page": 158,
   "speaker": "c8",
-  "en": ""
+  "en": "out there."
  },
  {
   "id": "ov14:00582c",
   "jp": "詳しい状況はまだ分からんが、",
   "page": 159,
   "speaker": "c121",
-  "en": ""
+  "en": "We don't have the details yet, but",
+  "text": "We don't have the details yet, but something's going on, that's for sure."
  },
  {
   "id": "ov14:00584c",
   "jp": "何かが起きているのは確かだ。",
   "page": 159,
   "speaker": "c121",
-  "en": ""
+  "en": "something's going on, that's for sure."
  },
  {
   "id": "ov14:00586c",
   "jp": "「帝国歌劇団・花組」とは",
   "page": 160,
   "speaker": "c121",
-  "en": ""
+  "en": "The \"Imperial Revue, Flower Division\" is",
+  "text": "The \"Imperial Revue, Flower Division\" is just a front to fool the world."
  },
  {
   "id": "ov14:005888",
   "jp": "世を忍ぶ、仮の姿。",
   "page": 160,
   "speaker": "c121",
-  "en": ""
+  "en": "just a front to fool the world."
  },
  {
   "id": "ov14:00589c",
   "jp": "「帝国華撃団・花組」として",
   "page": 161,
   "speaker": "c121",
-  "en": ""
+  "en": "As the \"Imperial Combat Revue, Flower",
+  "text": "As the \"Imperial Combat Revue, Flower Division\", you fight for peace..."
  },
  {
   "id": "ov14:0058b8",
   "jp": "平和を守るために戦う……",
   "page": 161,
   "speaker": "c121",
-  "en": ""
+  "en": "Division\", you fight for peace..."
  },
  {
   "id": "ov14:0058d4",
   "jp": "また、その時がやってきた。",
   "page": 162,
   "speaker": "c121",
-  "en": ""
+  "en": "And that time's come again. You",
+  "text": "And that time's come again. You haven't gone rusty, have you, Ogami?"
  },
  {
   "id": "ov14:0058f0",
   "jp": "大神、腕はなまってねぇな？",
   "page": 162,
   "speaker": "c121",
-  "en": ""
+  "en": "haven't gone rusty, have you, Ogami?"
  },
  {
   "id": "ov14:00590c",
   "jp": "「治にいて乱を忘れず」。",
   "page": 163,
   "speaker": "c1",
-  "en": ""
+  "en": "\"In peace, do not forget war.\" I",
+  "text": "\"In peace, do not forget war.\" I remember your lessons, sir."
  },
  {
   "id": "ov14:005928",
   "jp": "米田司令の教えは忘れません。",
   "page": 163,
   "speaker": "c1",
-  "en": ""
+  "en": "remember your lessons, sir."
  },
  {
   "id": "ov14:005948",
   "jp": "おいおい、俺はもう引退の身だ。",
   "page": 164,
   "speaker": "c121",
-  "en": ""
+  "en": "Hey now, I'm a retired man. You're the",
+  "text": "Hey now, I'm a retired man. You're the commander now, Ogami!"
  },
  {
   "id": "ov14:005968",
   "jp": "今は大神、おめえが司令だぜ！",
   "page": 164,
   "speaker": "c121",
-  "en": ""
+  "en": "commander now, Ogami!"
  },
  {
   "id": "ov14:005988",
   "jp": "は、はい……！",
   "page": 165,
   "speaker": "c1",
-  "en": ""
+  "en": "Y-Yes, sir...!"
  },
  {
   "id": "ov14:005998",
   "jp": "隊長、状況を迅速に把握すべく",
   "page": 166,
   "speaker": "c10",
-  "en": ""
+  "en": "Captain, shall we split into three",
+  "text": "Captain, shall we split into three teams to grasp the situation quickly?"
  },
  {
   "id": "ov14:0059b8",
   "jp": "部隊を３つに分けませんか？",
   "page": 166,
   "speaker": "c10",
-  "en": ""
+  "en": "teams to grasp the situation quickly?"
  },
  {
   "id": "ov14:0059d4",
   "jp": "よし、さくらくんとアイリス、",
   "page": 167,
   "speaker": "c1",
-  "en": ""
+  "en": "Right. Sakura-kun, Iris and Maria,",
+  "text": "Right. Sakura-kun, Iris and Maria, you're with me. We'll go to Ueno."
  },
  {
   "id": "ov14:0059f4",
   "jp": "マリアは俺と上野へ。",
   "page": 167,
   "speaker": "c1",
-  "en": ""
+  "en": "you're with me. We'll go to Ueno."
  },
  {
   "id": "ov14:005a0c",
   "jp": "カンナと紅蘭は深川へ、",
   "page": 168,
   "speaker": "c1",
-  "en": ""
+  "en": "Kanna and Kohran, take Fukagawa.",
+  "text": "Kanna and Kohran, take Fukagawa. Orihime-kun and Reni, take Ginza."
  },
  {
   "id": "ov14:005a24",
   "jp": "織姫くんとレニは銀座を頼む。",
   "page": 168,
   "speaker": "c1",
-  "en": ""
+  "en": "Orihime-kun and Reni, take Ginza."
  },
  {
   "id": "ov14:005a44",
   "jp": "よし、行ってこい！　大神！",
   "page": 169,
   "speaker": "c121",
-  "en": ""
+  "en": "All right, get going, Ogami! Give the",
+  "text": "All right, get going, Ogami! Give the Flower Division their orders!"
  },
  {
   "id": "ov14:005a60",
   "jp": "花組に命令を出すんだ！",
   "page": 169,
   "speaker": "c121",
-  "en": ""
+  "en": "Flower Division their orders!"
  },
  {
   "id": "ov14:005a78",
   "jp": "はい……！",
   "page": 170,
   "speaker": "c1",
-  "en": ""
+  "en": "Yes, sir...! Well then, it's been a while,",
+  "text": "Yes, sir...! Well then, it's been a while, but..."
  },
  {
   "id": "ov14:005a84",
   "jp": "では、久しぶりに……",
   "page": 170,
   "speaker": "c1",
-  "en": ""
+  "en": "but..."
  },
  {
   "id": "ov14:005a9c",
   "jp": "帝国華撃団、出撃せよ！",
   "page": 171,
   "speaker": "c1",
-  "en": ""
+  "en": "Imperial Combat Revue, move out! I'm",
+  "text": "Imperial Combat Revue, move out! I'm counting on you, everyone!"
  },
  {
   "id": "ov14:005ac8",
   "jp": "みんな、頼んだぞ！",
   "page": 171,
   "speaker": "c1",
-  "en": ""
+  "en": "counting on you, everyone!"
  },
  {
   "id": "ov14:005adc",
   "jp": "了解！",
   "page": 172,
   "speaker": "c8",
-  "en": ""
+  "en": "Roger!"
  },
  {
   "id": "ov14:005ae4",
   "jp": "隊長、銀座はボクたちに",
   "page": 173,
   "speaker": "c15",
-  "en": ""
+  "en": "Captain, leave Ginza to us.",
+  "text": "Captain, leave Ginza to us."
  },
  {
   "id": "ov14:005afc",
   "jp": "まかせて。",
   "page": 173,
   "speaker": "c15",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:005b08",
   "jp": "さあみんな、準備はいい？",
   "page": 174,
   "speaker": "c10",
-  "en": ""
+  "en": "Now, everyone, are you ready? Let's",
+  "text": "Now, everyone, are you ready? Let's go!"
  },
  {
   "id": "ov14:005b24",
   "jp": "いくわよ！",
   "page": 174,
   "speaker": "c10",
-  "en": ""
+  "en": "go!"
  },
  {
   "id": "ov14:005ab4",
   "jp": "花見の準備をせよ！",
   "page": 175,
   "speaker": "c1",
-  "en": ""
+  "en": "Prepare for flower viewing!"
  },
  {
   "id": "ov14:005b30",
   "jp": "は～い！",
   "page": 176,
   "speaker": "c12",
-  "en": ""
+  "en": "Okaaay! Flower viewing, flower viewing!",
+  "text": "Okaaay! Flower viewing, flower viewing!"
  },
  {
   "id": "ov14:005b3c",
   "jp": "お花見、お花見～!!",
   "page": 176,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:005b50",
   "jp": "よっ、待ってました！",
   "page": 177,
   "speaker": "c13",
-  "en": ""
+  "en": "Hey, there it is! I've been waiting for[n]that one!",
+  "text": "Hey, there it is! I've been waiting for that one!"
  },
  {
   "id": "ov14:005b68",
   "jp": "へへっ、",
   "page": 178,
   "speaker": "c11",
-  "en": ""
+  "en": "Heheh, you never change, do ya,",
+  "text": "Heheh, you never change, do ya, Captain?"
  },
  {
   "id": "ov14:005b74",
   "jp": "隊長も相変わらずだな。",
   "page": 178,
   "speaker": "c11",
-  "en": ""
+  "en": "Captain?"
  },
  {
   "id": "ov14:005b8c",
   "jp": "これがないと",
   "page": 179,
   "speaker": "c14",
-  "en": ""
+  "en": "Without this, it does not feel like we",
+  "text": "Without this, it does not feel like we have staaarted."
  },
  {
   "id": "ov14:005b9c",
   "jp": "始まった感じしませ～ん。",
   "page": 179,
   "speaker": "c14",
-  "en": ""
+  "en": "have staaarted."
  },
  {
   "id": "ov14:005bb8",
   "jp": "冗談はいいから、",
   "page": 180,
   "speaker": "c121",
-  "en": ""
+  "en": "Enough with the jokes! Get out there,",
+  "text": "Enough with the jokes! Get out there, you big idiot!"
  },
  {
   "id": "ov14:005bcc",
   "jp": "さっさと出撃せんか、バカ者！",
   "page": 180,
   "speaker": "c121",
-  "en": ""
+  "en": "you big idiot!"
  },
  {
   "id": "ov14:005bec",
   "jp": "は、はい！",
   "page": 181,
   "speaker": "c1",
-  "en": ""
+  "en": "Y-Yes, sir!"
  },
  {
   "id": "ov14:005bf8",
   "jp": "えーと……",
   "page": 182,
   "speaker": "c1",
-  "en": ""
+  "en": "Um... What was I supposed to say",
+  "text": "Um... What was I supposed to say again?"
  },
  {
   "id": "ov14:005c04",
   "jp": "何でしたっけ？",
   "page": 182,
   "speaker": "c1",
-  "en": ""
+  "en": "again?"
  },
  {
   "id": "ov14:005c14",
   "jp": "お兄ちゃん……大丈夫？",
   "page": 183,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother... are you okay?"
  },
  {
   "id": "ov14:005c2c",
   "jp": "さあ、何をぐずぐずしている。",
   "page": 184,
   "speaker": "c121",
-  "en": ""
+  "en": "Come on, what are you dawdling for?",
+  "text": "Come on, what are you dawdling for? Get out there already!"
  },
  {
   "id": "ov14:005c4c",
   "jp": "さっさと出撃だ！",
   "page": 184,
   "speaker": "c121",
-  "en": ""
+  "en": "Get out there already!"
  },
  {
   "id": "ov14:005c60",
   "jp": "りょ、了解！",
   "page": 185,
   "speaker": "c8",
-  "en": ""
+  "en": "R-Roger!"
  },
  {
   "id": "ov14:005c70",
   "jp": "上野公園が見えてきたぞ。",
   "page": 186,
   "speaker": "c1",
-  "en": ""
+  "en": "I can see Ueno Park. It looks peaceful",
+  "text": "I can see Ueno Park. It looks peaceful enough at first glance."
  },
  {
   "id": "ov14:005c8c",
   "jp": "一見、平和そうだな。",
   "page": 186,
   "speaker": "c1",
-  "en": ""
+  "en": "enough at first glance."
  },
  {
   "id": "ov14:005ca4",
   "jp": "大神さん、遠くのほうに",
   "page": 187,
   "speaker": "c8",
-  "en": ""
+  "en": "Ogami-san, I sense a strong spirit",
+  "text": "Ogami-san, I sense a strong spirit power off in the distance..."
  },
  {
   "id": "ov14:005cbc",
   "jp": "強い霊力を感じますが……",
   "page": 187,
   "speaker": "c8",
-  "en": ""
+  "en": "power off in the distance..."
  },
  {
   "id": "ov14:005cd8",
   "jp": "このあたりは、安全そうです。",
   "page": 188,
   "speaker": "c8",
-  "en": ""
+  "en": "It seems safe around here. Let's keep",
+  "text": "It seems safe around here. Let's keep an eye out as we go, all right?"
  },
  {
   "id": "ov14:005cf8",
   "jp": "様子を見ながら進みましょう。",
   "page": 188,
   "speaker": "c8",
-  "en": ""
+  "en": "an eye out as we go, all right?"
  },
  {
   "id": "ov14:005d18",
   "jp": "わ～い！　じゃあ",
   "page": 189,
   "speaker": "c12",
-  "en": ""
+  "en": "Yaaay! Then it's time for flower",
+  "text": "Yaaay! Then it's time for flower viewing, right, Big Brother?"
  },
  {
   "id": "ov14:005d2c",
   "jp": "お花見だね、お兄ちゃん！",
   "page": 189,
   "speaker": "c12",
-  "en": ""
+  "en": "viewing, right, Big Brother?"
  },
  {
   "id": "ov14:005d48",
   "jp": "隊長。少し調べたいことが",
   "page": 190,
   "speaker": "c10",
-  "en": ""
+  "en": "Captain. There is something I want to",
+  "text": "Captain. There is something I want to look into, so I will join you later."
  },
  {
   "id": "ov14:005d64",
   "jp": "あるので、後から合流します。",
   "page": 190,
   "speaker": "c10",
-  "en": ""
+  "en": "look into, so I will join you later."
  },
  {
   "id": "ov14:005d84",
   "jp": "ああ、わかった。",
   "page": 191,
   "speaker": "c1",
-  "en": ""
+  "en": "All right. Be careful, Maria.",
+  "text": "All right. Be careful, Maria."
  },
  {
   "id": "ov14:005d98",
   "jp": "気をつけてくれ、マリア。",
   "page": 191,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:005db4",
   "jp": "よし……！",
   "page": 192,
   "speaker": "c1",
-  "en": ""
+  "en": "Okay...! Let's begin our investigation",
+  "text": "Okay...! Let's begin our investigation of Ueno Park!"
  },
  {
   "id": "ov14:005dc0",
   "jp": "上野公園の調査を開始するぞ！",
   "page": 192,
   "speaker": "c1",
-  "en": ""
+  "en": "of Ueno Park!"
  },
  {
   "id": "ov14:005de0",
   "jp": "きゃっ……!?",
   "page": 193,
   "speaker": "c12",
-  "en": ""
+  "en": "Eek...!? Big Brother, there's a weird",
+  "text": "Eek...!? Big Brother, there's a weird monster!"
  },
  {
   "id": "ov14:005df0",
   "jp": "お兄ちゃん、へんな魔物がいる！",
   "page": 193,
   "speaker": "c12",
-  "en": ""
+  "en": "monster!"
  },
  {
   "id": "ov14:005e10",
   "jp": "帝都が迷宮化したという話は、",
   "page": 194,
   "speaker": "c1",
-  "en": ""
+  "en": "So it was true that Tokyo has turned",
+  "text": "So it was true that Tokyo has turned into a labyrinth..."
  },
  {
   "id": "ov14:005e30",
   "jp": "本当だったようだな……",
   "page": 194,
   "speaker": "c1",
-  "en": ""
+  "en": "into a labyrinth..."
  },
  {
   "id": "ov14:005e48",
   "jp": "人々が襲われたら大変ですから、",
   "page": 195,
   "speaker": "c8",
-  "en": ""
+  "en": "It'd be terrible if people got attacked,",
+  "text": "It'd be terrible if people got attacked, so let's defeat monsters as we go."
  },
  {
   "id": "ov14:005e68",
   "jp": "魔物は倒しながら進みましょう。",
   "page": 195,
   "speaker": "c8",
-  "en": ""
+  "en": "so let's defeat monsters as we go."
  },
  {
   "id": "ov14:005e88",
   "jp": "今回は光武で戦えませんから、",
   "page": 196,
   "speaker": "c8",
-  "en": ""
+  "en": "We can't fight in the Koubu this time,",
+  "text": "We can't fight in the Koubu this time, so we'll have to fight differently."
  },
  {
   "id": "ov14:005ea8",
   "jp": "いつもと戦い方が変わりますね。",
   "page": 196,
   "speaker": "c8",
-  "en": ""
+  "en": "so we'll have to fight differently."
  },
  {
   "id": "ov14:005ec8",
   "jp": "大神さん、良かったらみんなで",
   "page": 197,
   "speaker": "c8",
-  "en": ""
+  "en": "Ogami-san, if you'd like, why don't we",
+  "text": "Ogami-san, if you'd like, why don't we all go over how to fight?"
  },
  {
   "id": "ov14:005ee8",
   "jp": "戦い方を確認しませんか？",
   "page": 197,
   "speaker": "c8",
-  "en": ""
+  "en": "all go over how to fight?"
  },
  {
   "id": "ov14:005f04",
   "jp": "わかった、確認しよう。",
   "page": 198,
   "speaker": "c1",
-  "en": ""
+  "en": "All right, let's go over it."
  },
  {
   "id": "ov14:005f38",
   "jp": "はい！",
   "page": 199,
   "speaker": "c8",
-  "en": ""
+  "en": "Yes! Then let's start with how to move.",
+  "text": "Yes! Then let's start with how to move."
  },
  {
   "id": "ov14:005f40",
   "jp": "それじゃ、まずは移動方法です。",
   "page": 199,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:005f60",
   "jp": "十字ボタンで、押した方向に",
   "page": 200,
   "speaker": "c8",
-  "en": ""
+  "en": "Press the +Control Pad to move one",
+  "text": "Press the +Control Pad to move one step in that direction."
  },
  {
   "id": "ov14:005f7c",
   "jp": "１歩移動することができます。",
   "page": 200,
   "speaker": "c8",
-  "en": ""
+  "en": "step in that direction."
  },
  {
   "id": "ov14:005f9c",
   "jp": "Ｒボタンを押しつつ十字ボタンで、",
   "page": 201,
   "speaker": "c8",
-  "en": ""
+  "en": "Hold the R Button and press the",
+  "text": "Hold the R Button and press the +Control Pad to move diagonally too."
  },
  {
   "id": "ov14:005fc0",
   "jp": "ななめにも移動できます。",
   "page": 201,
   "speaker": "c8",
-  "en": ""
+  "en": "+Control Pad to move diagonally too."
  },
  {
   "id": "ov14:005fdc",
   "jp": "次に、攻撃方法です。",
   "page": 202,
   "speaker": "c8",
-  "en": ""
+  "en": "Next is how to attack."
  },
  {
   "id": "ov14:005ff4",
   "jp": "まず、Ｙボタンを押して、",
   "page": 203,
   "speaker": "c8",
-  "en": ""
+  "en": "First, press the Y Button to turn",
+  "text": "First, press the Y Button to turn toward a monster."
  },
  {
   "id": "ov14:006010",
   "jp": "魔物のほうを向きます。",
   "page": 203,
   "speaker": "c8",
-  "en": ""
+  "en": "toward a monster."
  },
  {
   "id": "ov14:006028",
   "jp": "魔物のほうを向いている状態で",
   "page": 204,
   "speaker": "c8",
-  "en": ""
+  "en": "Then, while you're facing the monster,",
+  "text": "Then, while you're facing the monster, press the A Button..."
  },
  {
   "id": "ov14:006048",
   "jp": "Ａボタンを押すと……",
   "page": 204,
   "speaker": "c8",
-  "en": ""
+  "en": "press the A Button..."
  },
  {
   "id": "ov14:006060",
   "jp": "攻撃することができます。",
   "page": 205,
   "speaker": "c8",
-  "en": ""
+  "en": "And you'll attack it."
  },
  {
   "id": "ov14:00607c",
   "jp": "次に、「ターン」のしくみに",
   "page": 206,
   "speaker": "c8",
-  "en": ""
+  "en": "Next, let's go over how \"turns\" work.",
+  "text": "Next, let's go over how \"turns\" work."
  },
  {
   "id": "ov14:006098",
   "jp": "ついて確認しますね。",
   "page": 206,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:0060b0",
   "jp": "大神さんが一度行動をすると、",
   "page": 207,
   "speaker": "c8",
-  "en": ""
+  "en": "Whenever you take one action,",
+  "text": "Whenever you take one action, Ogami-san, that's the signal..."
  },
  {
   "id": "ov14:0060d0",
   "jp": "それを合図にして……",
   "page": 207,
   "speaker": "c8",
-  "en": ""
+  "en": "Ogami-san, that's the signal..."
  },
  {
   "id": "ov14:0060e8",
   "jp": "魔物や、あたしたち花組も",
   "page": 208,
   "speaker": "c8",
-  "en": ""
+  "en": "For the monsters and us in the Flower",
+  "text": "For the monsters and us in the Flower Division to take one action each too."
  },
  {
   "id": "ov14:006104",
   "jp": "なにか一度、行動をします。",
   "page": 208,
   "speaker": "c8",
-  "en": ""
+  "en": "Division to take one action each too."
  },
  {
   "id": "ov14:006120",
   "jp": "行動というのは、移動や攻撃、",
   "page": 209,
   "speaker": "c8",
-  "en": ""
+  "en": "An action is something like moving,",
+  "text": "An action is something like moving, attacking or using an item."
  },
  {
   "id": "ov14:006140",
   "jp": "アイテムを使うなどですね。",
   "page": 209,
   "speaker": "c8",
-  "en": ""
+  "en": "attacking or using an item."
  },
  {
   "id": "ov14:00615c",
   "jp": "大神さんの行動を合図に全員が",
   "page": 210,
   "speaker": "c8",
-  "en": ""
+  "en": "Once you act and we all follow your",
+  "text": "Once you act and we all follow your signal, Ogami-san, that's \"one turn\"."
  },
  {
   "id": "ov14:00617c",
   "jp": "行動すると「１ターン」です。",
   "page": 210,
   "speaker": "c8",
-  "en": ""
+  "en": "signal, Ogami-san, that's \"one turn\"."
  },
  {
   "id": "ov14:00619c",
   "jp": "俺が行動するまでは、だれも",
   "page": 211,
   "speaker": "c1",
-  "en": ""
+  "en": "So until I act, nobody else will act",
+  "text": "So until I act, nobody else will act either..."
  },
  {
   "id": "ov14:0061b8",
   "jp": "行動しないということか……",
   "page": 211,
   "speaker": "c1",
-  "en": ""
+  "en": "either..."
  },
  {
   "id": "ov14:0061d4",
   "jp": "ええ、ですから次の行動を",
   "page": 212,
   "speaker": "c8",
-  "en": ""
+  "en": "That's right, so take your time and",
+  "text": "That's right, so take your time and think over your next action."
  },
  {
   "id": "ov14:0061f0",
   "jp": "じっくり考えてくださいね。",
   "page": 212,
   "speaker": "c8",
-  "en": ""
+  "en": "think over your next action."
  },
  {
   "id": "ov14:00620c",
   "jp": "よし！　それじゃ……",
   "page": 213,
   "speaker": "c1",
-  "en": ""
+  "en": "All right! Then... I'll move one step",
+  "text": "All right! Then... I'll move one step forward."
  },
  {
   "id": "ov14:006224",
   "jp": "俺は、１歩前に移動しよう。",
   "page": 213,
   "speaker": "c1",
-  "en": ""
+  "en": "forward."
  },
  {
   "id": "ov14:006240",
   "jp": "あっ、大神さん！",
   "page": 214,
   "speaker": "c8",
-  "en": ""
+  "en": "Ah, Ogami-san! If you stand right in",
+  "text": "Ah, Ogami-san! If you stand right in front of a monster..."
  },
  {
   "id": "ov14:006254",
   "jp": "魔物の前に立ってしまうと……",
   "page": 214,
   "speaker": "c8",
-  "en": ""
+  "en": "front of a monster..."
  },
  {
   "id": "ov14:006274",
   "jp": "大神さん、大丈夫ですか……？",
   "page": 215,
   "speaker": "c8",
-  "en": ""
+  "en": "Ogami-san, are you all right...? It got",
+  "text": "Ogami-san, are you all right...? It got to attack you first, didn't it?"
  },
  {
   "id": "ov14:006294",
   "jp": "先に攻撃されちゃいましたね。",
   "page": 215,
   "speaker": "c8",
-  "en": ""
+  "en": "to attack you first, didn't it?"
  },
  {
   "id": "ov14:0062b4",
   "jp": "魔物の攻撃範囲内に移動すると",
   "page": 216,
   "speaker": "c8",
-  "en": ""
+  "en": "If you move into a monster's attack",
+  "text": "If you move into a monster's attack range, it'll attack you first, so..."
  },
  {
   "id": "ov14:0062d4",
   "jp": "先に攻撃されてしまうので……",
   "page": 216,
   "speaker": "c8",
-  "en": ""
+  "en": "range, it'll attack you first, so..."
  },
  {
   "id": "ov14:0062f4",
   "jp": "わざとＡボタンで素振りをして",
   "page": 217,
   "speaker": "c8",
-  "en": ""
+  "en": "Swing at the air with the A Button on",
+  "text": "Swing at the air with the A Button on purpose and make the monster move."
  },
  {
   "id": "ov14:006314",
   "jp": "魔物に移動をさせましょう。",
   "page": 217,
   "speaker": "c8",
-  "en": ""
+  "en": "purpose and make the monster move."
  },
  {
   "id": "ov14:006330",
   "jp": "……こうすれば、次のターンに",
   "page": 218,
   "speaker": "c8",
-  "en": ""
+  "en": "...That way, you can strike first on",
+  "text": "...That way, you can strike first on the next turn."
  },
  {
   "id": "ov14:006350",
   "jp": "こちらから先制攻撃できます。",
   "page": 218,
   "speaker": "c8",
-  "en": ""
+  "en": "the next turn."
  },
  {
   "id": "ov14:006370",
   "jp": "お兄ちゃん、アイリスが",
   "page": 219,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother, Iris will restore your HP",
+  "text": "Big Brother, Iris will restore your HP for you!"
  },
  {
   "id": "ov14:006388",
   "jp": "ＨＰを回復してあげるね！",
   "page": 219,
   "speaker": "c12",
-  "en": ""
+  "en": "for you!"
  },
  {
   "id": "ov14:0063a4",
   "jp": "イリス・ジャルダン！",
   "page": 220,
   "speaker": "c12",
-  "en": ""
+  "en": "Iris Jardin!"
  },
  {
   "id": "ov14:0063bc",
   "jp": "ありがとう、アイリス。",
   "page": 221,
   "speaker": "c1",
-  "en": ""
+  "en": "Thank you, Iris."
  },
  {
   "id": "ov14:0063d4",
   "jp": "キズの手当ては、",
   "page": 222,
   "speaker": "c12",
-  "en": ""
+  "en": "If you get hurt, just leave it to Iris!",
+  "text": "If you get hurt, just leave it to Iris!"
  },
  {
   "id": "ov14:0063e8",
   "jp": "アイリスにまかせてね！",
   "page": 222,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:006400",
   "jp": "アイリスの回復やあたしたちの",
   "page": 223,
   "speaker": "c8",
-  "en": ""
+  "en": "Iris's healing and the \"Special Attacks\"",
+  "text": "Iris's healing and the \"Special Attacks\" the rest of us have..."
  },
  {
   "id": "ov14:006420",
   "jp": "「必殺攻撃」は……",
   "page": 223,
   "speaker": "c8",
-  "en": ""
+  "en": "the rest of us have..."
  },
  {
   "id": "ov14:006434",
   "jp": "とても強力だけど、使うと",
   "page": 224,
   "speaker": "c8",
-  "en": ""
+  "en": "They're very powerful, but using them",
+  "text": "They're very powerful, but using them costs SP (spirit power)."
  },
  {
   "id": "ov14:006450",
   "jp": "ＳＰ（霊力）を消費します。",
   "page": 224,
   "speaker": "c8",
-  "en": ""
+  "en": "costs SP (spirit power)."
  },
  {
   "id": "ov14:00646c",
   "jp": "ＳＰがないと使えないので、",
   "page": 225,
   "speaker": "c8",
-  "en": ""
+  "en": "You can't use them without SP, so be",
+  "text": "You can't use them without SP, so be careful, all right?"
  },
  {
   "id": "ov14:006488",
   "jp": "気をつけてくださいね。",
   "page": 225,
   "speaker": "c8",
-  "en": ""
+  "en": "careful, all right?"
  },
  {
   "id": "ov14:0064a0",
   "jp": "Ｌボタンを押しながらＸボタンで",
   "page": 226,
   "speaker": "c8",
-  "en": ""
+  "en": "Hold L and press the X Button to use",
+  "text": "Hold L and press the X Button to use your Special Attack, Ogami-san."
  },
  {
   "id": "ov14:0064c0",
   "jp": "大神さんの必殺攻撃を使えます。",
   "page": 226,
   "speaker": "c8",
-  "en": ""
+  "en": "your Special Attack, Ogami-san."
  },
  {
   "id": "ov14:0064e0",
   "jp": "あたしたちは自分で判断して",
   "page": 227,
   "speaker": "c8",
-  "en": ""
+  "en": "The rest of us will judge for",
+  "text": "The rest of us will judge for ourselves when to use ours."
  },
  {
   "id": "ov14:0064fc",
   "jp": "タイミングよく使っていきます。",
   "page": 227,
   "speaker": "c8",
-  "en": ""
+  "en": "ourselves when to use ours."
  },
  {
   "id": "ov14:00651c",
   "jp": "破邪剣征・桜花放神！",
   "page": 228,
   "speaker": "c8",
-  "en": ""
+  "en": "Haja Kensei: Oka Hoshin!"
  },
  {
   "id": "ov14:006534",
   "jp": "魔物を倒すことで、あたしたちは",
   "page": 229,
   "speaker": "c8",
-  "en": ""
+  "en": "By defeating monsters, we gain",
+  "text": "By defeating monsters, we gain experience and grow stronger."
  },
  {
   "id": "ov14:006554",
   "jp": "経験を積んで、強くなります。",
   "page": 229,
   "speaker": "c8",
-  "en": ""
+  "en": "experience and grow stronger."
  },
  {
   "id": "ov14:006574",
   "jp": "強くなって「レベル」が上がると",
   "page": 230,
   "speaker": "c8",
-  "en": ""
+  "en": "When we grow stronger and our \"level\"",
+  "text": "When we grow stronger and our \"level\" goes up, our HP and Attack go up too."
  },
  {
   "id": "ov14:006594",
   "jp": "ＨＰや攻撃力がアップします。",
   "page": 230,
   "speaker": "c8",
-  "en": ""
+  "en": "goes up, our HP and Attack go up too."
  },
  {
   "id": "ov14:0065b4",
   "jp": "これで、基本的な戦い方の",
   "page": 231,
   "speaker": "c8",
-  "en": ""
+  "en": "And that's all for the basics of",
+  "text": "And that's all for the basics of fighting."
  },
  {
   "id": "ov14:0065d0",
   "jp": "確認を終わります。",
   "page": 231,
   "speaker": "c8",
-  "en": ""
+  "en": "fighting."
  },
  {
   "id": "ov14:0065e4",
   "jp": "ありがとう、さくらくん。",
   "page": 232,
   "speaker": "c1",
-  "en": ""
+  "en": "Thank you, Sakura-kun. Let's start",
+  "text": "Thank you, Sakura-kun. Let's start exploring right away."
  },
  {
   "id": "ov14:006600",
   "jp": "さっそく、探索に向かおう。",
   "page": 232,
   "speaker": "c1",
-  "en": ""
+  "en": "exploring right away."
  },
  {
   "id": "ov14:00661c",
   "jp": "……ん？",
   "page": 233,
   "speaker": "c1",
-  "en": ""
+  "en": "...Hm? What's with those stairs...?",
+  "text": "...Hm? What's with those stairs...?"
  },
  {
   "id": "ov14:006628",
   "jp": "なんだろう、あの階段……",
   "page": 233,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:006644",
   "jp": "たぶん……次のフロアに",
   "page": 234,
   "speaker": "c8",
-  "en": ""
+  "en": "I think... those are probably stairs",
+  "text": "I think... those are probably stairs that lead to the next floor."
  },
  {
   "id": "ov14:00665c",
   "jp": "移動できる階段だと思います。",
   "page": 234,
   "speaker": "c8",
-  "en": ""
+  "en": "that lead to the next floor."
  },
  {
   "id": "ov14:00667c",
   "jp": "階段をみつけたら、上に乗って",
   "page": 235,
   "speaker": "c8",
-  "en": ""
+  "en": "When you find the stairs, step on",
+  "text": "When you find the stairs, step on them and choose \"Go On\" to proceed."
  },
  {
   "id": "ov14:00669c",
   "jp": "「進む」で先に進みましょう。",
   "page": 235,
   "speaker": "c8",
-  "en": ""
+  "en": "them and choose \"Go On\" to proceed."
  },
  {
   "id": "ov14:0066bc",
   "jp": "なるほど……階段を探して",
   "page": 236,
   "speaker": "c1",
-  "en": ""
+  "en": "I see... So we just look for the stairs",
+  "text": "I see... So we just look for the stairs and keep moving on."
  },
  {
   "id": "ov14:0066d8",
   "jp": "進んでいけばいいのか。",
   "page": 236,
   "speaker": "c1",
-  "en": ""
+  "en": "and keep moving on."
  },
  {
   "id": "ov14:0066f0",
   "jp": "それじゃ、",
   "page": 237,
   "speaker": "c12",
-  "en": ""
+  "en": "Okay then, off we gooo!",
+  "text": "Okay then, off we gooo!"
  },
  {
   "id": "ov14:0066fc",
   "jp": "しゅっぱつしんこ～！",
   "page": 237,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:005f1c",
   "jp": "大丈夫だ、まかせてくれ！",
   "page": 238,
   "speaker": "c1",
-  "en": ""
+  "en": "I'm fine, leave it to me!"
  },
  {
   "id": "ov14:006714",
   "jp": "お兄ちゃん、カッコい～い！",
   "page": 239,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother, you're so cooool!"
  },
  {
   "id": "ov14:006730",
   "jp": "ハハハ……",
   "page": 240,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha... All right, let's hurry on.",
+  "text": "Hahaha... All right, let's hurry on."
  },
  {
   "id": "ov14:00673c",
   "jp": "よし、先を急ごう。",
   "page": 240,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:006750",
   "jp": "あれは……",
   "page": 241,
   "speaker": "c1",
-  "en": ""
+  "en": "Those are... Wakiji!",
+  "text": "Those are... Wakiji!"
  },
  {
   "id": "ov14:00675c",
   "jp": "脇侍（わきじ）！",
   "page": 241,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:006770",
   "jp": "きゃっ！",
   "page": 242,
   "speaker": "c8",
-  "en": ""
+  "en": "Eek!"
  },
  {
   "id": "ov14:00677c",
   "jp": "や～ん！",
   "page": 243,
   "speaker": "c12",
-  "en": ""
+  "en": "Nooo!"
  },
  {
   "id": "ov14:006788",
   "jp": "くっ……",
   "page": 244,
   "speaker": "c1",
-  "en": ""
+  "en": "Ngh..."
  },
  {
   "id": "ov14:006794",
   "jp": "あんな遠くから撃ってくるなんて、",
   "page": 245,
   "speaker": "c12",
-  "en": ""
+  "en": "Shooting at us from way over there is",
+  "text": "Shooting at us from way over there is no faaair!"
  },
  {
   "id": "ov14:0067b8",
   "jp": "ずるいよ～！",
   "page": 245,
   "speaker": "c12",
-  "en": ""
+  "en": "no faaair!"
  },
  {
   "id": "ov14:0067c8",
   "jp": "大神さんやあたしの剣では",
   "page": 246,
   "speaker": "c8",
-  "en": ""
+  "en": "Your swords and mine can't reach that",
+  "text": "Your swords and mine can't reach that far, Ogami-san. What do we do...?"
  },
  {
   "id": "ov14:0067e4",
   "jp": "届かないし、どうしたら……",
   "page": 246,
   "speaker": "c8",
-  "en": ""
+  "en": "far, Ogami-san. What do we do...?"
  },
  {
   "id": "ov14:006800",
   "jp": "スネグーラチカ！",
   "page": 247,
   "speaker": "c10",
-  "en": ""
+  "en": "Snegurochka!"
  },
  {
   "id": "ov14:006814",
   "jp": "この声は……！",
   "page": 248,
   "speaker": "c1",
-  "en": ""
+  "en": "That voice...!"
  },
  {
   "id": "ov14:006824",
   "jp": "マリアさん！",
   "page": 249,
   "speaker": "c8",
-  "en": ""
+  "en": "Maria-san!"
  },
  {
   "id": "ov14:006834",
   "jp": "わ～い！　マリア！",
   "page": 250,
   "speaker": "c12",
-  "en": ""
+  "en": "Yaaay! It's Maria!"
  },
  {
   "id": "ov14:006848",
   "jp": "隊長！　遅れてすみません。",
   "page": 251,
   "speaker": "c10",
-  "en": ""
+  "en": "Captain! I apologize for being late."
  },
  {
   "id": "ov14:006864",
   "jp": "ありがとう、マリア。",
   "page": 252,
   "speaker": "c1",
-  "en": ""
+  "en": "Thank you, Maria. You saved us.",
+  "text": "Thank you, Maria. You saved us."
  },
  {
   "id": "ov14:00687c",
   "jp": "助かったよ。",
   "page": 252,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:00688c",
   "jp": "あの脇侍のように、遠くから",
   "page": 253,
   "speaker": "c10",
-  "en": ""
+  "en": "Against enemies that attack from a",
+  "text": "Against enemies that attack from a distance, like those Wakiji..."
  },
  {
   "id": "ov14:0068a8",
   "jp": "攻撃してくる敵には……",
   "page": 253,
   "speaker": "c10",
-  "en": ""
+  "en": "distance, like those Wakiji..."
  },
  {
   "id": "ov14:0068c0",
   "jp": "私の銃のように、遠距離から",
   "page": 254,
   "speaker": "c10",
-  "en": ""
+  "en": "A weapon that can strike from long",
+  "text": "A weapon that can strike from long range, like my gun, is effective."
  },
  {
   "id": "ov14:0068dc",
   "jp": "攻撃できる武器が効果的です。",
   "page": 254,
   "speaker": "c10",
-  "en": ""
+  "en": "range, like my gun, is effective."
  },
  {
   "id": "ov14:0068fc",
   "jp": "マリアさんったら、",
   "page": 255,
   "speaker": "c8",
-  "en": ""
+  "en": "Oh, Maria-san, you're really selling",
+  "text": "Oh, Maria-san, you're really selling yourself there, aren't you?"
  },
  {
   "id": "ov14:006910",
   "jp": "しっかりアピールしてますね。",
   "page": 255,
   "speaker": "c8",
-  "en": ""
+  "en": "yourself there, aren't you?"
  },
  {
   "id": "ov14:006930",
   "jp": "アイリスもアピールする～！",
   "page": 256,
   "speaker": "c12",
-  "en": ""
+  "en": "Iris wants to show off toooo! Big",
+  "text": "Iris wants to show off toooo! Big Brother, are you hurt anywhere?"
  },
  {
   "id": "ov14:00694c",
   "jp": "お兄ちゃん、ケガしてない？",
   "page": 256,
   "speaker": "c12",
-  "en": ""
+  "en": "Brother, are you hurt anywhere?"
  },
  {
   "id": "ov14:006968",
   "jp": "ふふっ、アイリスには",
   "page": 257,
   "speaker": "c10",
-  "en": ""
+  "en": "Hehe, I am no match for Iris...",
+  "text": "Hehe, I am no match for Iris..."
  },
  {
   "id": "ov14:006980",
   "jp": "かなわないわね……",
   "page": 257,
   "speaker": "c10",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:006994",
   "jp": "ハハハ……",
   "page": 258,
   "speaker": "c1",
-  "en": ""
+  "en": "Hahaha... Come on, let's hurry ahead!",
+  "text": "Hahaha... Come on, let's hurry ahead!"
  },
  {
   "id": "ov14:0069a0",
   "jp": "さあ、先を急ぐぞ！",
   "page": 258,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:0069b4",
   "jp": "あなたの持つその「薬」を、",
   "page": 259,
   "speaker": "c28",
-  "en": ""
+  "en": "That \"medicine\" you carry is needed",
+  "text": "That \"medicine\" you carry is needed by God."
  },
  {
   "id": "ov14:0069d0",
   "jp": "神が必要としているのです。",
   "page": 259,
   "speaker": "c28",
-  "en": ""
+  "en": "by God."
  },
  {
   "id": "ov14:0069ec",
   "jp": "ダ、ダメだ！　この秘薬で",
   "page": 260,
   "speaker": "c127",
-  "en": ""
+  "en": "N-No way! This secret medicine is",
+  "text": "N-No way! This secret medicine is gonna cure my papa's sickness!"
  },
  {
   "id": "ov14:006a08",
   "jp": "パパの病気を治すんだ！",
   "page": 260,
   "speaker": "c127",
-  "en": ""
+  "en": "gonna cure my papa's sickness!"
  },
  {
   "id": "ov14:006a20",
   "jp": "闇の商店で、大金を払って",
   "page": 261,
   "speaker": "c127",
-  "en": ""
+  "en": "I paid a lot of money for it at a black",
+  "text": "I paid a lot of money for it at a black market shop... You can't have it!"
  },
  {
   "id": "ov14:006a3c",
   "jp": "買ったんだ……渡さないぞ！",
   "page": 261,
   "speaker": "c127",
-  "en": ""
+  "en": "market shop... You can't have it!"
  },
  {
   "id": "ov14:006a58",
   "jp": "お父様もあなたもいずれは",
   "page": 262,
   "speaker": "c28",
-  "en": ""
+  "en": "Your father and you alike will one day",
+  "text": "Your father and you alike will one day be called to God's side."
  },
  {
   "id": "ov14:006a74",
   "jp": "神のもとに召されるのです。",
   "page": 262,
   "speaker": "c28",
-  "en": ""
+  "en": "be called to God's side."
  },
  {
   "id": "ov14:006a90",
   "jp": "ならば神に尽くすのが親孝行。",
   "page": 263,
   "speaker": "c28",
-  "en": ""
+  "en": "To serve God, then, is to be a good",
+  "text": "To serve God, then, is to be a good son. Please understand."
  },
  {
   "id": "ov14:006ab0",
   "jp": "どうかわかってください。",
   "page": 263,
   "speaker": "c28",
-  "en": ""
+  "en": "son. Please understand."
  },
  {
   "id": "ov14:006acc",
@@ -3179,7 +3378,7 @@
   "speaker": "c127",
   "row": 1,
   "with": "く、来るなぁっ！",
-  "en": ""
+  "en": "Waaaaaaah!"
  },
  {
   "id": "ov14:006ae0",
@@ -3188,854 +3387,910 @@
   "speaker": "c127",
   "row": 2,
   "with": "うわぁぁぁぁぁっ！",
-  "en": ""
+  "en": "S-Stay awaaay!"
  },
  {
   "id": "ov14:006af4",
   "jp": "待ちなさい！",
   "page": 266,
   "speaker": "c8",
-  "en": ""
+  "en": "Stop right there!"
  },
  {
   "id": "ov14:006b04",
   "jp": "何者です!?",
   "page": 267,
   "speaker": "c28",
-  "en": ""
+  "en": "Who goes there!?"
  },
  {
   "id": "ov14:006b10",
   "jp": "帝国華撃団、参上！",
   "page": 268,
   "speaker": "c8",
-  "en": ""
+  "en": "The Imperial Combat Revue is here!"
  },
  {
   "id": "ov14:006b24",
   "jp": "帝国華撃団……？",
   "page": 269,
   "speaker": "c28",
-  "en": ""
+  "en": "The Imperial Combat Revue...? That is a",
+  "text": "The Imperial Combat Revue...? That is a name I have not heard before..."
  },
  {
   "id": "ov14:006b38",
   "jp": "初めて耳にする名前ですが……",
   "page": 269,
   "speaker": "c28",
-  "en": ""
+  "en": "name I have not heard before..."
  },
  {
   "id": "ov14:006b58",
   "jp": "神の意志に逆らうのであれば",
   "page": 270,
   "speaker": "c28",
-  "en": ""
+  "en": "If you defy the will of God, I shall cut",
+  "text": "If you defy the will of God, I shall cut you down... without mercy!"
  },
  {
   "id": "ov14:006b74",
   "jp": "容赦なく……斬ります！",
   "page": 270,
   "speaker": "c28",
-  "en": ""
+  "en": "you down... without mercy!"
  },
  {
   "id": "ov14:006b8c",
   "jp": "あっ……！",
   "page": 271,
   "speaker": "c12",
-  "en": ""
+  "en": "Ah...! Big Brother, that lady is...",
+  "text": "Ah...! Big Brother, that lady is..."
  },
  {
   "id": "ov14:006b98",
   "jp": "お兄ちゃん、あのひと……",
   "page": 271,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:006bb4",
   "jp": "お、お前は……",
   "page": 272,
   "speaker": "c1",
-  "en": ""
+  "en": "Y-You're the one who..."
  },
  {
   "id": "ov14:006bc4",
   "jp": "その子を解放するんだ！",
   "page": 273,
   "speaker": "c1",
-  "en": ""
+  "en": "Let that child go!"
  },
  {
   "id": "ov14:006c04",
   "jp": "そうです！",
   "page": 274,
   "speaker": "c8",
-  "en": ""
+  "en": "That's right! What did that boy ever",
+  "text": "That's right! What did that boy ever do to you!?"
  },
  {
   "id": "ov14:006c10",
   "jp": "その子が何をしたって言うの!?",
   "page": 274,
   "speaker": "c8",
-  "en": ""
+  "en": "do to you!?"
  },
  {
   "id": "ov14:006c30",
   "jp": "もちろん、解放します。",
   "page": 275,
   "speaker": "c28",
-  "en": ""
+  "en": "Of course I shall let him go. As soon",
+  "text": "Of course I shall let him go. As soon as I receive what I came for."
  },
  {
   "id": "ov14:006c48",
   "jp": "目的の物を頂ければ、すぐに。",
   "page": 275,
   "speaker": "c28",
-  "en": ""
+  "en": "as I receive what I came for."
  },
  {
   "id": "ov14:006bdc",
   "jp": "なぜ舞台をジャマした？",
   "page": 276,
   "speaker": "c1",
-  "en": ""
+  "en": "Why did you disrupt our play?"
  },
  {
   "id": "ov14:006c68",
   "jp": "もしお兄ちゃんがいなかったら",
   "page": 277,
   "speaker": "c12",
-  "en": ""
+  "en": "If Big Brother hadn't been there, it",
+  "text": "If Big Brother hadn't been there, it would've been really, really bad!"
  },
  {
   "id": "ov14:006c88",
   "jp": "たいへんだったんだよ！",
   "page": 277,
   "speaker": "c12",
-  "en": ""
+  "en": "would've been really, really bad!"
  },
  {
   "id": "ov14:006ca0",
   "jp": "そのつもりは無かったのですが",
   "page": 278,
   "speaker": "c28",
-  "en": ""
+  "en": "That was not my intention, but I",
+  "text": "That was not my intention, but I apologize for my discourtesy."
  },
  {
   "id": "ov14:006cc0",
   "jp": "非礼はおわびします。",
   "page": 278,
   "speaker": "c28",
-  "en": ""
+  "en": "apologize for my discourtesy."
  },
  {
   "id": "ov14:006cd8",
   "jp": "ある物を求めて、この国に",
   "page": 279,
   "speaker": "c28",
-  "en": ""
+  "en": "Seeking a certain object, I crossed to",
+  "text": "Seeking a certain object, I crossed to this land and arrived on that stage."
  },
  {
   "id": "ov14:006cf4",
   "jp": "転移した先があの舞台でした。",
   "page": 279,
   "speaker": "c28",
-  "en": ""
+  "en": "this land and arrived on that stage."
  },
  {
   "id": "ov14:006d14",
   "jp": "あなた方の持つ強い「力」に",
   "page": 280,
   "speaker": "c28",
-  "en": ""
+  "en": "Perhaps I was led there by the strong",
+  "text": "Perhaps I was led there by the strong \"power\" you all possess."
  },
  {
   "id": "ov14:006d30",
   "jp": "導かれたのかもしれません。",
   "page": 280,
   "speaker": "c28",
-  "en": ""
+  "en": "\"power\" you all possess."
  },
  {
   "id": "ov14:006bf4",
   "jp": "……美人だな。",
   "page": 281,
   "speaker": "c1",
-  "en": ""
+  "en": "...You're beautiful."
  },
  {
   "id": "ov14:006d4c",
   "jp": "それは、どうも……",
   "page": 282,
   "speaker": "c28",
-  "en": ""
+  "en": "Why, that is... Thank you very much.",
+  "text": "Why, that is... Thank you very much."
  },
  {
   "id": "ov14:006d60",
   "jp": "ありがとうございます。",
   "page": 282,
   "speaker": "c28",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:006d78",
   "jp": "……大神さん！",
   "page": 283,
   "speaker": "c8",
-  "en": ""
+  "en": "...Ogami-san! What are you saying!?",
+  "text": "...Ogami-san! What are you saying!?"
  },
  {
   "id": "ov14:006d88",
   "jp": "何を言ってるんですか！",
   "page": 283,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:006da0",
   "jp": "お兄ちゃん、サイテー！",
   "page": 284,
   "speaker": "c12",
-  "en": ""
+  "en": "Big Brother, you're the worst! She's",
+  "text": "Big Brother, you're the worst! She's the enemy and you're all gooey!"
  },
  {
   "id": "ov14:006db8",
   "jp": "敵なのにデレデレしちゃって！",
   "page": 284,
   "speaker": "c12",
-  "en": ""
+  "en": "the enemy and you're all gooey!"
  },
  {
   "id": "ov14:006dd8",
   "jp": "いいっ……!?",
   "page": 285,
   "speaker": "c1",
-  "en": ""
+  "en": "Whaaat...!? O-Oh no...",
+  "text": "Whaaat...!? O-Oh no..."
  },
  {
   "id": "ov14:006de8",
   "jp": "し、しまった……",
   "page": 285,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:006dfc",
   "jp": "…………",
   "page": 286,
   "speaker": "c1",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov14:006e08",
   "jp": "……言うべき事が無ければ、",
   "page": 287,
   "speaker": "c28",
-  "en": ""
+  "en": "...If you have nothing worth saying,",
+  "text": "...If you have nothing worth saying, then please take your leave."
  },
  {
   "id": "ov14:006e24",
   "jp": "これでお引き取りください。",
   "page": 287,
   "speaker": "c28",
-  "en": ""
+  "en": "then please take your leave."
  },
  {
   "id": "ov14:006e40",
   "jp": "お前は何者だ？",
   "page": 288,
   "speaker": "c1",
-  "en": ""
+  "en": "Who are you? Why are you after that",
+  "text": "Who are you? Why are you after that child...!?"
  },
  {
   "id": "ov14:006e50",
   "jp": "なぜ、その子を狙う……!?",
   "page": 288,
   "speaker": "c1",
-  "en": ""
+  "en": "child...!?"
  },
  {
   "id": "ov14:006e6c",
   "jp": "私の名は……",
   "page": 289,
   "speaker": "c28",
-  "en": ""
+  "en": "My name is... Jeanne d'Arc!",
+  "text": "My name is... Jeanne d'Arc!"
  },
  {
   "id": "ov14:006e7c",
   "jp": "ジャンヌ・ダルク！",
   "page": 289,
   "speaker": "c28",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:006e90",
   "jp": "神の意志により、",
   "page": 290,
   "speaker": "c28",
-  "en": ""
+  "en": "By the will of God, I am she who brings",
+  "text": "By the will of God, I am she who brings the world light."
  },
  {
   "id": "ov14:006ea4",
   "jp": "世界に光もたらすもの。",
   "page": 290,
   "speaker": "c28",
-  "en": ""
+  "en": "the world light."
  },
  {
   "id": "ov14:006ebc",
   "jp": "ジャンヌ・ダルクだって!?",
   "page": 291,
   "speaker": "c1",
-  "en": ""
+  "en": "Jeanne d'Arc!? No way... Are you the",
+  "text": "Jeanne d'Arc!? No way... Are you the real one!?"
  },
  {
   "id": "ov14:006ed8",
   "jp": "そんな……本物なのか!?",
   "page": 291,
   "speaker": "c1",
-  "en": ""
+  "en": "real one!?"
  },
  {
   "id": "ov14:006ef0",
   "jp": "５００年前のフランスの聖女が",
   "page": 292,
   "speaker": "c10",
-  "en": ""
+  "en": "The holy maiden of France from 500",
+  "text": "The holy maiden of France from 500 years ago, here... I cannot believe it!"
  },
  {
   "id": "ov14:006f10",
   "jp": "こんな所に……信じられない！",
   "page": 292,
   "speaker": "c10",
-  "en": ""
+  "en": "years ago, here... I cannot believe it!"
  },
  {
   "id": "ov14:006f30",
   "jp": "信じる信じないは勝手です。",
   "page": 293,
   "speaker": "c28",
-  "en": ""
+  "en": "Believe it or not, as you please. I",
+  "text": "Believe it or not, as you please. I merely carry out the will of God."
  },
  {
   "id": "ov14:006f4c",
   "jp": "私は神のご意志を果たすのみ。",
   "page": 293,
   "speaker": "c28",
-  "en": ""
+  "en": "merely carry out the will of God."
  },
  {
   "id": "ov14:006f6c",
   "jp": "お待たせいたしました……",
   "page": 294,
   "speaker": "c28",
-  "en": ""
+  "en": "I have kept you waiting... Come, I shall",
+  "text": "I have kept you waiting... Come, I shall guide you to Heaven."
  },
  {
   "id": "ov14:006f88",
   "jp": "さあ、天国へご案内します。",
   "page": 294,
   "speaker": "c28",
-  "en": ""
+  "en": "guide you to Heaven."
  },
  {
   "id": "ov14:006fa4",
   "jp": "し、しまった……!!",
   "page": 295,
   "speaker": "c1",
-  "en": ""
+  "en": "O-Oh no...!!"
  },
  {
   "id": "ov14:006fb8",
   "jp": "あなたが誰で、どんな理由が",
   "page": 297,
   "speaker": "c8",
-  "en": ""
+  "en": "No matter who you are, or what",
+  "text": "No matter who you are, or what reasons you may have..."
  },
  {
   "id": "ov14:006fd4",
   "jp": "あったとしても……",
   "page": 297,
   "speaker": "c8",
-  "en": ""
+  "en": "reasons you may have..."
  },
  {
   "id": "ov14:006fe8",
   "jp": "帝都の平和を乱すならば……",
   "page": 298,
   "speaker": "c8",
-  "en": ""
+  "en": "If you disturb the peace of Tokyo... I",
+  "text": "If you disturb the peace of Tokyo... I won't forgive you...!!"
  },
  {
   "id": "ov14:007004",
   "jp": "許さない……!!",
   "page": 298,
   "speaker": "c8",
-  "en": ""
+  "en": "won't forgive you...!!"
  },
  {
   "id": "ov14:007014",
   "jp": "それはこちらも同じこと。",
   "page": 299,
   "speaker": "c28",
-  "en": ""
+  "en": "The same is true for me. Upon those",
+  "text": "The same is true for me. Upon those who defy the will of God..."
  },
  {
   "id": "ov14:007030",
   "jp": "神の意志に逆らう者には……",
   "page": 299,
   "speaker": "c28",
-  "en": ""
+  "en": "who defy the will of God..."
  },
  {
   "id": "ov14:00704c",
   "jp": "大いなる、神罰を！",
   "page": 300,
   "speaker": "c28",
-  "en": ""
+  "en": "Let great divine punishment fall!"
  },
  {
   "id": "ov14:007060",
   "jp": "来るぞ！",
   "page": 301,
   "speaker": "c1",
-  "en": ""
+  "en": "Here she comes! Everyone, battle",
+  "text": "Here she comes! Everyone, battle stations!"
  },
  {
   "id": "ov14:00706c",
   "jp": "全員、戦闘態勢だ！",
   "page": 301,
   "speaker": "c1",
-  "en": ""
+  "en": "stations!"
  },
  {
   "id": "ov14:007080",
   "jp": "了解！",
   "page": 302,
   "speaker": "c10",
-  "en": ""
+  "en": "Understood!"
  },
  {
   "id": "ov14:007088",
   "jp": "くっ……まだ、力の供給が",
   "page": 303,
   "speaker": "c28",
-  "en": ""
+  "en": "Ngh... It seems my supply of power is",
+  "text": "Ngh... It seems my supply of power is not yet stable..."
  },
  {
   "id": "ov14:0070a4",
   "jp": "安定しないようですね……",
   "page": 303,
   "speaker": "c28",
-  "en": ""
+  "en": "not yet stable..."
  },
  {
   "id": "ov14:0070c0",
   "jp": "ここまでだ。",
   "page": 304,
   "speaker": "c1",
-  "en": ""
+  "en": "This is as far as you go. Give it up.",
+  "text": "This is as far as you go. Give it up."
  },
  {
   "id": "ov14:0070d0",
   "jp": "あきらめるんだな。",
   "page": 304,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:0070e4",
   "jp": "いえ……",
   "page": 305,
   "speaker": "c28",
-  "en": ""
+  "en": "No... I shall not give up.",
+  "text": "No... I shall not give up."
  },
  {
   "id": "ov14:0070f0",
   "jp": "私はあきらめません。",
   "page": 305,
   "speaker": "c28",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:007108",
   "jp": "『生命の霊薬（れいやく）』を",
   "page": 306,
   "speaker": "c28",
-  "en": ""
+  "en": "I shall obtain the \"Elixir of Life\"",
+  "text": "I shall obtain the \"Elixir of Life\" without fail..."
  },
  {
   "id": "ov14:007128",
   "jp": "必ず手に入れ……",
   "page": 306,
   "speaker": "c28",
-  "en": ""
+  "en": "without fail..."
  },
  {
   "id": "ov14:00713c",
   "jp": "そして、神の意志を",
   "page": 307,
   "speaker": "c28",
-  "en": ""
+  "en": "And I shall see the will of God",
+  "text": "And I shall see the will of God fulfilled!"
  },
  {
   "id": "ov14:007150",
   "jp": "かならず成就してみせます！",
   "page": 307,
   "speaker": "c28",
-  "en": ""
+  "en": "fulfilled!"
  },
  {
   "id": "ov14:00716c",
   "jp": "……消えた!?",
   "page": 308,
   "speaker": "c8",
-  "en": ""
+  "en": "...She vanished!? What was all that...?",
+  "text": "...She vanished!? What was all that...?"
  },
  {
   "id": "ov14:00717c",
   "jp": "今のは、いったい……",
   "page": 308,
   "speaker": "c8",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:007194",
   "jp": "『生命の霊薬』と言ったな……",
   "page": 309,
   "speaker": "c1",
-  "en": ""
+  "en": "She said \"Elixir of Life\"... What could",
+  "text": "She said \"Elixir of Life\"... What could that be...?"
  },
  {
   "id": "ov14:0071b4",
   "jp": "何のことだ……？",
   "page": 309,
   "speaker": "c1",
-  "en": ""
+  "en": "that be...?"
  },
  {
   "id": "ov14:0071c8",
   "jp": "ねえねえ、マリア。",
   "page": 310,
   "speaker": "c12",
-  "en": ""
+  "en": "Hey, hey, Maria. Was that the real",
+  "text": "Hey, hey, Maria. Was that the real Jeanne just now?"
  },
  {
   "id": "ov14:0071dc",
   "jp": "今の、本物のジャンヌなの？",
   "page": 310,
   "speaker": "c12",
-  "en": ""
+  "en": "Jeanne just now?"
  },
  {
   "id": "ov14:0071f8",
   "jp": "まさか、５００年前の人物よ。",
   "page": 311,
   "speaker": "c10",
-  "en": ""
+  "en": "Surely not. She lived 500 years ago. I",
+  "text": "Surely not. She lived 500 years ago. I doubt she could be alive."
  },
  {
   "id": "ov14:007218",
   "jp": "生きているとは思えないわ。",
   "page": 311,
   "speaker": "c10",
-  "en": ""
+  "en": "doubt she could be alive."
  },
  {
   "id": "ov14:007234",
   "jp": "それに、ジャンヌは「魔女」と",
   "page": 312,
   "speaker": "c10",
-  "en": ""
+  "en": "Besides, Jeanne was feared as a",
+  "text": "Besides, Jeanne was feared as a \"witch\", and she was executed."
  },
  {
   "id": "ov14:007254",
   "jp": "恐れられ、処刑されたはずよ。",
   "page": 312,
   "speaker": "c10",
-  "en": ""
+  "en": "\"witch\", and she was executed."
  },
  {
   "id": "ov14:007274",
   "jp": "神の声を聞ける少女が、祖国",
   "page": 313,
   "speaker": "c8",
-  "en": ""
+  "en": "A girl who could hear the voice of God",
+  "text": "A girl who could hear the voice of God fought for her homeland, France..."
  },
  {
   "id": "ov14:007290",
   "jp": "フランスのために戦った……",
   "page": 313,
   "speaker": "c8",
-  "en": ""
+  "en": "fought for her homeland, France..."
  },
  {
   "id": "ov14:0072ac",
   "jp": "なのに、裏切られ処刑された。",
   "page": 314,
   "speaker": "c8",
-  "en": ""
+  "en": "And yet she was betrayed and",
+  "text": "And yet she was betrayed and executed. That's how it goes, isn't it?"
  },
  {
   "id": "ov14:0072cc",
   "jp": "そういう話でしたね……",
   "page": 314,
   "speaker": "c8",
-  "en": ""
+  "en": "executed. That's how it goes, isn't it?"
  },
  {
   "id": "ov14:0072e4",
   "jp": "じゃあ、もし生きてたら……",
   "page": 315,
   "speaker": "c12",
-  "en": ""
+  "en": "Then if she was alive... maybe she",
+  "text": "Then if she was alive... maybe she really is a \"witch\"..."
  },
  {
   "id": "ov14:007300",
   "jp": "本物の「魔女」なのかも……",
   "page": 315,
   "speaker": "c12",
-  "en": ""
+  "en": "really is a \"witch\"..."
  },
  {
   "id": "ov14:00731c",
   "jp": "ひとまず、あの男の子も",
   "page": 316,
   "speaker": "c10",
-  "en": ""
+  "en": "For now, I am glad that boy managed",
+  "text": "For now, I am glad that boy managed to escape safely."
  },
  {
   "id": "ov14:007334",
   "jp": "無事に逃げられて良かったわ。",
   "page": 316,
   "speaker": "c10",
-  "en": ""
+  "en": "to escape safely."
  },
  {
   "id": "ov14:007354",
   "jp": "あ、そうだ……大神さん。",
   "page": 317,
   "speaker": "c8",
-  "en": ""
+  "en": "Oh, that's right... Ogami-san. Let's do",
+  "text": "Oh, that's right... Ogami-san. Let's do that thing we always do!"
  },
  {
   "id": "ov14:007370",
   "jp": "いつものアレ、やりましょう！",
   "page": 317,
   "speaker": "c8",
-  "en": ""
+  "en": "that thing we always do!"
  },
  {
   "id": "ov14:007390",
   "jp": "アレ……って、何だっけ……？",
   "page": 318,
   "speaker": "c1",
-  "en": ""
+  "en": "That thing...? What was it again...? It's",
+  "text": "That thing...? What was it again...? It's gone clean out of my head..."
  },
  {
   "id": "ov14:0073b0",
   "jp": "ド忘れしちゃったぞ……",
   "page": 318,
   "speaker": "c1",
-  "en": ""
+  "en": "gone clean out of my head..."
  },
  {
   "id": "ov14:0073c8",
   "jp": "もう、お兄ちゃんったら！",
   "page": 319,
   "speaker": "c12",
-  "en": ""
+  "en": "Oh, Big Brother, honestly! Iris will help",
+  "text": "Oh, Big Brother, honestly! Iris will help you remember!"
  },
  {
   "id": "ov14:0073e4",
   "jp": "思い出すの、手伝ってあげる！",
   "page": 319,
   "speaker": "c12",
-  "en": ""
+  "en": "you remember!"
  },
  {
   "id": "ov14:007404",
   "jp": "あたまの中に浮かんでる文字を",
   "page": 320,
   "speaker": "c12",
-  "en": ""
+  "en": "Touch the letters floating in your",
+  "text": "Touch the letters floating in your head, one after another..."
  },
  {
   "id": "ov14:007424",
   "jp": "じゅんばんにタッチして……",
   "page": 320,
   "speaker": "c12",
-  "en": ""
+  "en": "head, one after another..."
  },
  {
   "id": "ov14:007440",
   "jp": "ひとつのコトバを作るんだよ！",
   "page": 321,
   "speaker": "c12",
-  "en": ""
+  "en": "And make them into one word! Get your",
+  "text": "And make them into one word! Get your stylus ready, okay?"
  },
  {
   "id": "ov14:007460",
   "jp": "タッチペンを用意してね！",
   "page": 321,
   "speaker": "c12",
-  "en": ""
+  "en": "stylus ready, okay?"
  },
  {
   "id": "ov14:00747c",
   "jp": "こんかいは「勝利のポーズ」の",
   "page": 322,
   "speaker": "c12",
-  "en": ""
+  "en": "This time it's \"Victory pose\", so you",
+  "text": "This time it's \"Victory pose\", so you say the \"POSE\" part, okay?"
  },
  {
   "id": "ov14:00749c",
   "jp": "「ポーズ」って言ってね！",
   "page": 322,
   "speaker": "c12",
-  "en": ""
+  "en": "say the \"POSE\" part, okay?"
  },
  {
   "id": "ov14:0074b8",
   "jp": "コトバができたら、赤い文字を",
   "page": 323,
   "speaker": "c12",
-  "en": ""
+  "en": "When your word is ready, touch the",
+  "text": "When your word is ready, touch the red letters and you're all done!"
  },
  {
   "id": "ov14:0074d8",
   "jp": "タッチすると完成だよ！",
   "page": 323,
   "speaker": "c12",
-  "en": ""
+  "en": "red letters and you're all done!"
  },
  {
   "id": "ov14:0074f0",
   "jp": "ありがとう、アイリス。",
   "page": 324,
   "speaker": "c1",
-  "en": ""
+  "en": "Thank you, Iris. Well then, once more...",
+  "text": "Thank you, Iris. Well then, once more..."
  },
  {
   "id": "ov14:007508",
   "jp": "じゃあ、あらためて……",
   "page": 324,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:00753c",
   "jp": "勝利のポーズ……",
-  "page": 325,
+  "page": 326,
   "speaker": "c1",
-  "en": ""
+  "en": "Victory pose... Strike it!",
+  "text": "Victory pose... Strike it!"
  },
  {
   "id": "ov14:007550",
   "jp": "決めっ！",
-  "page": 325,
+  "page": 326,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:00755c",
   "jp": "そうそう！",
-  "page": 326,
+  "page": 327,
   "speaker": "c12",
-  "en": ""
+  "en": "That's it, that's it!"
  },
  {
   "id": "ov14:0075d0",
   "jp": "……合ってる？",
-  "en": ""
+  "en": "...Is that right?"
  },
  {
   "id": "ov14:007520",
   "jp": "「勝利の……」",
-  "en": ""
+  "en": "\"Victory...\""
  },
  {
   "id": "ov14:007530",
   "jp": "ポーズ！",
-  "en": ""
+  "en": "POSE!"
  },
  {
   "id": "ov14:007568",
   "jp": "やればできるじゃない！",
-  "page": 326,
+  "page": 327,
   "speaker": "c12",
-  "en": ""
+  "en": "See, you can do it when you try!"
  },
  {
   "id": "ov14:007580",
   "jp": "ふふっ……ひさしぶりですね。",
-  "page": 327,
+  "page": 328,
   "speaker": "c8",
-  "en": ""
+  "en": "Hehe... It's been a while, hasn't it?"
  },
  {
   "id": "ov14:0075a0",
   "jp": "さあ、帝劇に戻りましょう。",
-  "page": 328,
+  "page": 329,
   "speaker": "c10",
-  "en": ""
+  "en": "Now, let us return to the Imperial[n]Theater.",
+  "text": "Now, let us return to the Imperial Theater."
  },
  {
   "id": "ov14:0075c0",
   "jp": "勝利のモギリ！",
-  "page": 329,
+  "page": 330,
   "speaker": "c1",
-  "en": ""
+  "row": 1,
+  "with": "%s",
+  "en": "Victory ticket taker!"
  },
  {
   "id": "ov14:0075e0",
   "jp": "勝利の%s",
-  "page": 330,
+  "page": 331,
   "speaker": "c1",
-  "en": ""
+  "row": 1,
+  "with": "%s",
+  "en": "Victory %s"
  },
  {
   "id": "ov14:0075ec",
   "jp": "もう、お兄ちゃん！",
-  "page": 331,
+  "page": 332,
   "speaker": "c12",
-  "en": ""
+  "en": "Oh, Big Brother! What are you saying?",
+  "text": "Oh, Big Brother! What are you saying?"
  },
  {
   "id": "ov14:007600",
   "jp": "なに言ってるの？",
-  "page": 331,
+  "page": 332,
   "speaker": "c12",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov14:007614",
   "jp": "ちゃんと「ポーズ」って",
-  "page": 332,
+  "page": 333,
   "speaker": "c12",
-  "en": ""
+  "en": "You have to say \"POSE\" like you're",
+  "text": "You have to say \"POSE\" like you're supposed to!"
  },
  {
   "id": "ov14:00762c",
   "jp": "言わなきゃダメじゃない！",
-  "page": 332,
+  "page": 333,
   "speaker": "c12",
-  "en": ""
+  "en": "supposed to!"
  },
  {
   "id": "ov14:007648",
   "jp": "ふふっ……",
-  "page": 333,
+  "page": 334,
   "speaker": "c10",
-  "en": ""
+  "en": "Hehe... Let us try that once more.",
+  "text": "Hehe... Let us try that once more."
  },
  {
   "id": "ov14:007654",
   "jp": "もう一度、やり直しね。",
-  "page": 333,
+  "page": 334,
   "speaker": "c10",
-  "en": ""
+  "en": " "
  }
 ]

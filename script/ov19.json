@@ -4,140 +4,150 @@
   "jp": "とうちゃくー！",
   "page": 1,
   "speaker": "c23",
-  "en": ""
+  "en": "We're heeere! Rika's first!!",
+  "text": "We're heeere! Rika's first!!"
  },
  {
   "id": "ov19:003170",
   "jp": "リカ、いちばんのりーっ!!",
   "page": 1,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:00318c",
   "jp": "お……やっと来たね。",
   "page": 2,
   "speaker": "c22",
-  "en": ""
+  "en": "Oh... You finally made it. You just",
+  "text": "Oh... You finally made it. You just missed Subaru..."
  },
  {
   "id": "ov19:0031a4",
   "jp": "昴と入れちがいになったか……",
   "page": 2,
   "speaker": "c22",
-  "en": ""
+  "en": "missed Subaru..."
  },
  {
   "id": "ov19:0031c4",
   "jp": "あにゃ……？",
   "page": 3,
   "speaker": "c23",
-  "en": ""
+  "en": "Nyah...? Ratchet and Sagitta are here.",
+  "text": "Nyah...? Ratchet and Sagitta are here."
  },
  {
   "id": "ov19:0031d4",
   "jp": "ラチェットとサジータがいる。",
   "page": 3,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:0031f4",
   "jp": "リカ、いちばんじゃなかった。",
   "page": 4,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika wasn't first. Rika will try harder",
+  "text": "Rika wasn't first. Rika will try harder next time!"
  },
  {
   "id": "ov19:003214",
   "jp": "次はがんばる！",
   "page": 4,
   "speaker": "c23",
-  "en": ""
+  "en": "next time!"
  },
  {
   "id": "ov19:003224",
   "jp": "そんなに地下から来る機会は",
   "page": 5,
   "speaker": "c24",
-  "en": ""
+  "en": "I don't think we'll have many chances",
+  "text": "I don't think we'll have many chances to come from underground..."
  },
  {
   "id": "ov19:003240",
   "jp": "ないと思いますけど……",
   "page": 5,
   "speaker": "c24",
-  "en": ""
+  "en": "to come from underground..."
  },
  {
   "id": "ov19:003258",
   "jp": "大河くん、それにみんな。",
   "page": 6,
   "speaker": "c26",
-  "en": ""
+  "en": "Taiga-kun, and all of you, too. I'm glad",
+  "text": "Taiga-kun, and all of you, too. I'm glad you're safe."
  },
  {
   "id": "ov19:003274",
   "jp": "無事でよかったわ。",
   "page": 6,
   "speaker": "c26",
-  "en": ""
+  "en": "you're safe."
  },
  {
   "id": "ov19:003288",
   "jp": "ラチェットさん、",
   "page": 7,
   "speaker": "c2",
-  "en": ""
+  "en": "Ratchet-san, what's going on?",
+  "text": "Ratchet-san, what's going on?"
  },
  {
   "id": "ov19:00329c",
   "jp": "何が起こっているんですか？",
   "page": 7,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:0032b8",
   "jp": "実は、日本でも大地震が起きて",
   "page": 8,
   "speaker": "c26",
-  "en": ""
+  "en": "There was a big quake in Japan, too,",
+  "text": "There was a big quake in Japan, too, and its abnormal spirit power..."
  },
  {
   "id": "ov19:0032d8",
   "jp": "その異常な霊力の影響で……",
   "page": 8,
   "speaker": "c26",
-  "en": ""
+  "en": "and its abnormal spirit power..."
  },
  {
   "id": "ov19:0032f4",
   "jp": "帝都の街が、迷宮のように",
   "page": 9,
   "speaker": "c26",
-  "en": ""
+  "en": "...seems to have turned the city of",
+  "text": "...seems to have turned the city of Tokyo into something like a maze."
  },
  {
   "id": "ov19:003310",
   "jp": "なってしまっているらしいの。",
   "page": 9,
   "speaker": "c26",
-  "en": ""
+  "en": "Tokyo into something like a maze."
  },
  {
   "id": "ov19:003330",
   "jp": "霊子水晶の異常も起きていて、",
   "page": 10,
   "speaker": "c26",
-  "en": ""
+  "en": "The spirit crystals are also acting up,",
+  "text": "The spirit crystals are also acting up, so they can't sortie in the Koubu."
  },
  {
   "id": "ov19:003350",
   "jp": "光武で出撃できないそうよ。",
   "page": 10,
   "speaker": "c26",
-  "en": ""
+  "en": "so they can't sortie in the Koubu."
  },
  {
   "id": "ov19:00336c",
@@ -146,7 +156,7 @@
   "speaker": "c21",
   "row": 1,
   "with": "スターも使えないってこと？",
-  "en": ""
+  "en": "Well then..."
  },
  {
   "id": "ov19:00337c",
@@ -155,2972 +165,3147 @@
   "speaker": "c21",
   "row": 2,
   "with": "それじゃあ……",
-  "en": ""
+  "en": "We can't use the STARs, either?"
  },
  {
   "id": "ov19:003398",
   "jp": "今朝ニュースで見た事件だね。",
   "page": 13,
   "speaker": "c22",
-  "en": ""
+  "en": "It was on the news today, right?",
+  "text": "It was on the news today, right? \"Mystery Swordswoman in Tokyo\"..."
  },
  {
   "id": "ov19:0033b8",
   "jp": "帝都に謎の女剣士、現わる……",
   "page": 13,
   "speaker": "c22",
-  "en": ""
+  "en": "\"Mystery Swordswoman in Tokyo\"..."
  },
  {
   "id": "ov19:0033d8",
   "jp": "謎の女剣士……？",
   "page": 14,
   "speaker": "c2",
-  "en": ""
+  "en": "A mystery swordswoman...? Could that",
+  "text": "A mystery swordswoman...? Could that be...?"
  },
  {
   "id": "ov19:0033ec",
   "jp": "それって……",
   "page": 14,
   "speaker": "c2",
-  "en": ""
+  "en": "be...?"
  },
  {
   "id": "ov19:0033fc",
   "jp": "まさか、ジェミニ……",
   "page": 15,
   "speaker": "c2",
-  "en": ""
+  "en": "Don't tell me it's you, Gemini..."
  },
  {
   "id": "ov19:003434",
   "jp": "フッ……",
   "page": 16,
   "speaker": "c21",
-  "en": ""
+  "en": "Hah... You've found me out, so I have",
+  "text": "Hah... You've found me out, so I have no choice!!"
  },
  {
   "id": "ov19:003440",
   "jp": "バレてしまってはしかたない!!",
   "page": 16,
   "speaker": "c21",
-  "en": ""
+  "en": "no choice!!"
  },
  {
   "id": "ov19:003460",
   "jp": "ジェミニ・チョーップ!!",
   "page": 17,
   "speaker": "c21",
-  "en": ""
+  "en": "Gemini Chooop!!"
  },
  {
   "id": "ov19:003478",
   "jp": "あいたっ！",
   "page": 18,
   "speaker": "c2",
-  "en": ""
+  "en": "Ouch! Wh-What was that for!?",
+  "text": "Ouch! Wh-What was that for!?"
  },
  {
   "id": "ov19:003484",
   "jp": "な、なにするんだよっ!!",
   "page": 18,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:00349c",
   "jp": "ゴメン……新次郎の目が",
   "page": 19,
   "speaker": "c21",
-  "en": ""
+  "en": "Sorry... Your eyes looked so serious,",
+  "text": "Sorry... Your eyes looked so serious, Shinjiro, I just had to..."
  },
  {
   "id": "ov19:0034b4",
   "jp": "本気っぽかったから、つい……",
   "page": 19,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro, I just had to..."
  },
  {
   "id": "ov19:003414",
   "jp": "事件にどう関係あるんですか？",
   "page": 20,
   "speaker": "c2",
-  "en": ""
+  "en": "What does she have to do with it?",
+  "text": "What does she have to do with it? Don't tell me she caused it all..."
  },
  {
   "id": "ov19:0034d4",
   "jp": "まさか、そいつが犯人とか……",
   "page": 20,
   "speaker": "c2",
-  "en": ""
+  "en": "Don't tell me she caused it all..."
  },
  {
   "id": "ov19:0034f4",
   "jp": "地震との関連性は、",
   "page": 21,
   "speaker": "c26",
-  "en": ""
+  "en": "For now, it isn't clear whether she is",
+  "text": "For now, it isn't clear whether she is connected to the earthquake."
  },
  {
   "id": "ov19:003508",
   "jp": "今のところ不明のようね。",
   "page": 21,
   "speaker": "c26",
-  "en": ""
+  "en": "connected to the earthquake."
  },
  {
   "id": "ov19:003524",
   "jp": "…………",
   "page": 22,
   "speaker": "c2",
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov19:003530",
   "jp": "えーいっ！　気になるから、",
   "page": 25,
   "speaker": "c22",
-  "en": ""
+  "en": "Aaargh! Now I'm curious, so don't stop",
+  "text": "Aaargh! Now I'm curious, so don't stop halfway through!!"
  },
  {
   "id": "ov19:00354c",
   "jp": "言いかけてやめるんじゃない!!",
   "page": 25,
   "speaker": "c22",
-  "en": ""
+  "en": "halfway through!!"
  },
  {
   "id": "ov19:00356c",
   "jp": "……それで、話を戻すけど",
   "page": 26,
   "speaker": "c26",
-  "en": ""
+  "en": "...Now, back to the subject. The",
+  "text": "...Now, back to the subject. The earthquake here in New York, too..."
  },
  {
   "id": "ov19:003588",
   "jp": "さっき紐育で起きた地震も……",
   "page": 26,
   "speaker": "c26",
-  "en": ""
+  "en": "earthquake here in New York, too..."
  },
  {
   "id": "ov19:0035a8",
   "jp": "帝都で起きている現象と",
   "page": 27,
   "speaker": "c26",
-  "en": ""
+  "en": "is very likely the same phenomenon",
+  "text": "is very likely the same phenomenon that's happening in Tokyo, I think."
  },
  {
   "id": "ov19:0035c0",
   "jp": "同じ可能性が高いと思うの。",
   "page": 27,
   "speaker": "c26",
-  "en": ""
+  "en": "that's happening in Tokyo, I think."
  },
  {
   "id": "ov19:0035dc",
   "jp": "……だから、紐育の街も",
   "page": 28,
   "speaker": "c2",
-  "en": ""
+  "en": "...So that's why New York has turned",
+  "text": "...So that's why New York has turned into a kind of maze, too..."
  },
  {
   "id": "ov19:0035f4",
   "jp": "迷宮のようになったと……",
   "page": 28,
   "speaker": "c2",
-  "en": ""
+  "en": "into a kind of maze, too..."
  },
  {
   "id": "ov19:003610",
   "jp": "それじゃ、その女剣士ってのも",
   "page": 29,
   "speaker": "c22",
-  "en": ""
+  "en": "So this swordswoman's gonna show up",
+  "text": "So this swordswoman's gonna show up here in New York, too?"
  },
  {
   "id": "ov19:003630",
   "jp": "この紐育に現れるってことか？",
   "page": 29,
   "speaker": "c22",
-  "en": ""
+  "en": "here in New York, too?"
  },
  {
   "id": "ov19:003650",
   "jp": "わからないけど……",
   "page": 30,
   "speaker": "c26",
-  "en": ""
+  "en": "I don't know... but I think there's a",
+  "text": "I don't know... but I think there's a good chance of it."
  },
  {
   "id": "ov19:003664",
   "jp": "その可能性は高いと思うわ。",
   "page": 30,
   "speaker": "c26",
-  "en": ""
+  "en": "good chance of it."
  },
  {
   "id": "ov19:003680",
   "jp": "それと、大河くん。",
   "page": 31,
   "speaker": "c26",
-  "en": ""
+  "en": "One more thing, Taiga-kun. This will be",
+  "text": "One more thing, Taiga-kun. This will be hard for you to hear..."
  },
  {
   "id": "ov19:003694",
   "jp": "あなたにはつらい話だけど……",
   "page": 31,
   "speaker": "c26",
-  "en": ""
+  "en": "hard for you to hear..."
  },
  {
   "id": "ov19:0036b4",
   "jp": "大神一郎……あなたの叔父が、",
   "page": 32,
   "speaker": "c26",
-  "en": ""
+  "en": "Ichiro Ogami... Your uncle was... struck",
+  "text": "Ichiro Ogami... Your uncle was... struck down by that swordswoman."
  },
  {
   "id": "ov19:0036d4",
   "jp": "その女剣士に……倒されたわ。",
   "page": 32,
   "speaker": "c26",
-  "en": ""
+  "en": "down by that swordswoman."
  },
  {
   "id": "ov19:0036f4",
   "jp": "えっ……!!",
   "page": 33,
   "speaker": "c2",
-  "en": ""
+  "en": "What...!! U-Uncle Ichiro was...!?",
+  "text": "What...!! U-Uncle Ichiro was...!?"
  },
  {
   "id": "ov19:003700",
   "jp": "い、一郎叔父が……!?",
   "page": 33,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:003718",
   "jp": "かなりの重傷らしくて……",
   "page": 34,
   "speaker": "c26",
-  "en": ""
+  "en": "He's badly hurt... He's in emergency",
+  "text": "He's badly hurt... He's in emergency care in the Imperial Theater infirmary."
  },
  {
   "id": "ov19:003734",
   "jp": "帝劇の医務室で緊急治療中よ。",
   "page": 34,
   "speaker": "c26",
-  "en": ""
+  "en": "care in the Imperial Theater infirmary."
  },
  {
   "id": "ov19:003754",
   "jp": "一郎叔父がやられるなんて……",
   "page": 35,
   "speaker": "c2",
-  "en": ""
+  "en": "To think Uncle Ichiro could lose... Who",
+  "text": "To think Uncle Ichiro could lose... Who is that swordswoman!?"
  },
  {
   "id": "ov19:003774",
   "jp": "その女剣士、何者なんだ!?",
   "page": 35,
   "speaker": "c2",
-  "en": ""
+  "en": "is that swordswoman!?"
  },
  {
   "id": "ov19:003790",
   "jp": "『ジャンヌ・ダルク』……",
   "page": 36,
   "speaker": "c26",
-  "en": ""
+  "en": "Jeanne d'Arc... That's what she calls",
+  "text": "Jeanne d'Arc... That's what she calls herself, it seems."
  },
  {
   "id": "ov19:0037ac",
   "jp": "そう名乗っているらしいわ。",
   "page": 36,
   "speaker": "c26",
-  "en": ""
+  "en": "herself, it seems."
  },
  {
   "id": "ov19:0037c8",
   "jp": "相手の目的がわからないから、",
   "page": 37,
   "speaker": "c26",
-  "en": ""
+  "en": "We don't know what she's after, so",
+  "text": "We don't know what she's after, so please be very careful."
  },
  {
   "id": "ov19:0037e8",
   "jp": "行動には十分注意してね。",
   "page": 37,
   "speaker": "c26",
-  "en": ""
+  "en": "please be very careful."
  },
  {
   "id": "ov19:003804",
   "jp": "はい……",
   "page": 38,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes, ma'am..."
  },
  {
   "id": "ov19:003810",
   "jp": "あれ……？",
   "page": 39,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh...? By the way, where's",
+  "text": "Huh...? By the way, where's Sunny-san?"
  },
  {
   "id": "ov19:00381c",
   "jp": "ところで、サニーさんは？",
   "page": 39,
   "speaker": "c2",
-  "en": ""
+  "en": "Sunny-san?"
  },
  {
   "id": "ov19:003838",
   "jp": "それが……まだ来ないのよ。",
   "page": 40,
   "speaker": "c26",
-  "en": ""
+  "en": "Well... he still isn't here. I did contact",
+  "text": "Well... he still isn't here. I did contact him, but..."
  },
  {
   "id": "ov19:003854",
   "jp": "連絡はしたんだけど……",
   "page": 40,
   "speaker": "c26",
-  "en": ""
+  "en": "him, but..."
  },
  {
   "id": "ov19:00386c",
   "jp": "大河くん……悪いけど、",
   "page": 41,
   "speaker": "c26",
-  "en": ""
+  "en": "Taiga-kun... I'm sorry, but would you",
+  "text": "Taiga-kun... I'm sorry, but would you go and check on him?"
  },
  {
   "id": "ov19:003884",
   "jp": "様子を見に行ってくれない？",
   "page": 41,
   "speaker": "c26",
-  "en": ""
+  "en": "go and check on him?"
  },
  {
   "id": "ov19:0038a0",
   "jp": "え……",
   "page": 42,
   "speaker": "c2",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "ov19:0038a8",
   "jp": "わかりました！",
   "page": 43,
   "speaker": "c2",
-  "en": ""
+  "en": "Understood! I'll go and look for him.",
+  "text": "Understood! I'll go and look for him."
  },
  {
   "id": "ov19:0038cc",
   "jp": "探しに行ってきます。",
   "page": 43,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:0038e4",
   "jp": "ありがとう、大河くん。",
   "page": 44,
   "speaker": "c26",
-  "en": ""
+  "en": "Thank you, Taiga-kun. I'm sorry our",
+  "text": "Thank you, Taiga-kun. I'm sorry our commander is such a handful."
  },
  {
   "id": "ov19:0038fc",
   "jp": "手のかかる司令で悪いわね。",
   "page": 44,
   "speaker": "c26",
-  "en": ""
+  "en": "commander is such a handful."
  },
  {
   "id": "ov19:0038b8",
   "jp": "ぼくがですか……!?",
   "page": 45,
   "speaker": "c2",
-  "en": ""
+  "en": "You want me to go...!? But I only just",
+  "text": "You want me to go...!? But I only just got here..."
  },
  {
   "id": "ov19:003918",
   "jp": "いま来たばっかりなのに……",
   "page": 45,
   "speaker": "c2",
-  "en": ""
+  "en": "got here..."
  },
  {
   "id": "ov19:003934",
   "jp": "大河くん、サニーはあれでも",
   "page": 46,
   "speaker": "c26",
-  "en": ""
+  "en": "Taiga-kun, Sunny may be the way he",
+  "text": "Taiga-kun, Sunny may be the way he is, but he's still your boss."
  },
  {
   "id": "ov19:003950",
   "jp": "あなたの上司なのよ。",
   "page": 46,
   "speaker": "c26",
-  "en": ""
+  "en": "is, but he's still your boss."
  },
  {
   "id": "ov19:003968",
   "jp": "上司の面倒を見るのは、",
   "page": 47,
   "speaker": "c26",
-  "en": ""
+  "en": "Looking after the boss is only",
+  "text": "Looking after the boss is only natural for a subordinate, isn't it?"
  },
  {
   "id": "ov19:003980",
   "jp": "部下として当然のことでしょ？",
   "page": 47,
   "speaker": "c26",
-  "en": ""
+  "en": "natural for a subordinate, isn't it?"
  },
  {
   "id": "ov19:0039a0",
   "jp": "そ、そうかなぁ……",
   "page": 48,
   "speaker": "c2",
-  "en": ""
+  "en": "I-Is it really...?"
  },
  {
   "id": "ov19:0039b4",
   "jp": "大河くん……あなたの気持ち、",
   "page": 50,
   "speaker": "c26",
-  "en": ""
+  "en": "Taiga-kun... I understand how you",
+  "text": "Taiga-kun... I understand how you feel, very, very well..."
  },
  {
   "id": "ov19:0039d4",
   "jp": "とってもよくわかるわ……",
   "page": 50,
   "speaker": "c26",
-  "en": ""
+  "en": "feel, very, very well..."
  },
  {
   "id": "ov19:0039f0",
   "jp": "でも、行ってちょうだい。",
   "page": 51,
   "speaker": "c26",
-  "en": ""
+  "en": "But please go. We can't manage",
+  "text": "But please go. We can't manage without our commander."
  },
  {
   "id": "ov19:003a0c",
   "jp": "司令がいないと困るのよ。",
   "page": 51,
   "speaker": "c26",
-  "en": ""
+  "en": "without our commander."
  },
  {
   "id": "ov19:003a28",
   "jp": "自宅の場所は知ってるわね？",
   "page": 52,
   "speaker": "c26",
-  "en": ""
+  "en": "You know where his home is, don't",
+  "text": "You know where his home is, don't you? It's deep inside Central Park."
  },
  {
   "id": "ov19:003a44",
   "jp": "セントラルパークの奥よ。",
   "page": 52,
   "speaker": "c26",
-  "en": ""
+  "en": "you? It's deep inside Central Park."
  },
  {
   "id": "ov19:003a60",
   "jp": "……と言っても、きっと",
   "page": 53,
   "speaker": "c26",
-  "en": ""
+  "en": "...Though I'm sure that has turned into",
+  "text": "...Though I'm sure that has turned into a maze, too."
  },
  {
   "id": "ov19:003a78",
   "jp": "迷宮化してるんでしょうけど。",
   "page": 53,
   "speaker": "c26",
-  "en": ""
+  "en": "a maze, too."
  },
  {
   "id": "ov19:003a98",
   "jp": "それと、昴が先に向かったわ。",
   "page": 54,
   "speaker": "c26",
-  "en": ""
+  "en": "Also, Subaru has gone on ahead. Join",
+  "text": "Also, Subaru has gone on ahead. Join up when you find each other."
  },
  {
   "id": "ov19:003ab8",
   "jp": "見つけたら合流してね。",
   "page": 54,
   "speaker": "c26",
-  "en": ""
+  "en": "up when you find each other."
  },
  {
   "id": "ov19:003ad0",
   "jp": "新次郎、ボクも行くよ！",
   "page": 55,
   "speaker": "c21",
-  "en": ""
+  "en": "Shinjiro, I'm coming, too!"
  },
  {
   "id": "ov19:003ae8",
   "jp": "リカも行くっ！",
   "page": 56,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika's going, too!"
  },
  {
   "id": "ov19:003af8",
   "jp": "わ、わたしも……",
   "page": 57,
   "speaker": "c24",
-  "en": ""
+  "en": "M-Me, too..."
  },
  {
   "id": "ov19:003b0c",
   "jp": "おいおい、そんなに大勢で",
   "page": 58,
   "speaker": "c22",
-  "en": ""
+  "en": "Hey, hey, you don't need that many",
+  "text": "Hey, hey, you don't need that many people, do you?"
  },
  {
   "id": "ov19:003b28",
   "jp": "行かなくてもいいだろ？",
   "page": 58,
   "speaker": "c22",
-  "en": ""
+  "en": "people, do you?"
  },
  {
   "id": "ov19:003b40",
   "jp": "よし……ここは代表して、",
   "page": 59,
   "speaker": "c22",
-  "en": ""
+  "en": "All right... I'll go, as the",
+  "text": "All right... I'll go, as the representative for everyone."
  },
  {
   "id": "ov19:003b5c",
   "jp": "あたしが行ってやるよ。",
   "page": 59,
   "speaker": "c22",
-  "en": ""
+  "en": "representative for everyone."
  },
  {
   "id": "ov19:003b74",
   "jp": "えーっ!?　なんでだ!?",
   "page": 60,
   "speaker": "c23",
-  "en": ""
+  "en": "Whaaat!? Why!? No fair, Sagitta!",
+  "text": "Whaaat!? Why!? No fair, Sagitta!"
  },
  {
   "id": "ov19:003b8c",
   "jp": "ずるいぞ、サジータ！",
   "page": 60,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:003ba4",
   "jp": "な、なに言ってんだよ。",
   "page": 61,
   "speaker": "c22",
-  "en": ""
+  "en": "Wh-What are you talking about?",
+  "text": "Wh-What are you talking about? Shinjiro, you're fine with that, right?"
  },
  {
   "id": "ov19:003bbc",
   "jp": "新次郎、それでいいよな？",
   "page": 61,
   "speaker": "c22",
-  "en": ""
+  "en": "Shinjiro, you're fine with that, right?"
  },
  {
   "id": "ov19:003c04",
   "jp": "行きましょう、サジータさん。",
-  "page": 63,
+  "page": 64,
   "speaker": "c2",
-  "en": ""
+  "row": 2,
+  "with": "%s",
+  "en": "Let's go, Sagitta-san."
  },
  {
   "id": "ov19:003c24",
   "jp": "そうこなくちゃ！",
-  "page": 64,
+  "page": 65,
   "speaker": "c22",
-  "en": ""
+  "en": "That's what I like to hear! Okay then,",
+  "text": "That's what I like to hear! Okay then, let's get going."
  },
  {
   "id": "ov19:003c38",
   "jp": "さあ、それじゃ行こうか。",
-  "page": 64,
+  "page": 65,
   "speaker": "c22",
-  "en": ""
+  "en": "let's get going."
  },
  {
   "id": "ov19:003c54",
   "jp": "いいよ！",
-  "page": 65,
+  "page": 66,
   "speaker": "c2",
-  "en": ""
+  "en": "YES WAY!",
+  "text": "YES WAY![n]Let's go, Sagitta-san."
  },
  {
   "id": "ov19:003c60",
   "jp": "行こう、サジータさん。",
-  "page": 65,
+  "page": 66,
   "speaker": "c2",
-  "en": ""
+  "en": "Let's go, Sagitta-san."
  },
  {
   "id": "ov19:003c78",
   "jp": "……なんか態度デカイのが",
-  "page": 66,
+  "page": 67,
   "speaker": "c22",
-  "en": ""
+  "en": "...That cocky attitude kinda bugs me,",
+  "text": "...That cocky attitude kinda bugs me, but oh well..."
  },
  {
   "id": "ov19:003c94",
   "jp": "気になるけど、まあいいか……",
-  "page": 66,
+  "page": 67,
   "speaker": "c22",
-  "en": ""
+  "en": "but oh well..."
  },
  {
   "id": "ov19:003cb4",
   "jp": "いやですよ！",
-  "page": 67,
+  "page": 68,
   "speaker": "c2",
-  "en": ""
+  "en": "NO MA'AM!",
+  "text": "NO MA'AM![n]Why should I go with Sagitta-san...?"
  },
  {
   "id": "ov19:003cd0",
   "jp": "どうして、サジータさんと……",
-  "page": 67,
+  "page": 68,
   "speaker": "c2",
-  "en": ""
+  "en": "Why should I go with Sagitta-san...?"
  },
  {
   "id": "ov19:003cf0",
   "jp": "おいおい、ずいぶん",
-  "page": 68,
+  "page": 69,
   "speaker": "c22",
-  "en": ""
+  "en": "Hey, hey, that's some way to talk to",
+  "text": "Hey, hey, that's some way to talk to me."
  },
  {
   "id": "ov19:003d04",
   "jp": "言ってくれるじゃないか。",
-  "page": 68,
+  "page": 69,
   "speaker": "c22",
-  "en": ""
+  "en": "me."
  },
  {
   "id": "ov19:003bd8",
   "jp": "いいですよ！",
-  "en": ""
+  "en": "YES MA'AM!"
  },
  {
   "id": "ov19:003be8",
   "jp": "いいです！",
-  "en": ""
+  "en": "YES YES MA'AM!"
  },
  {
   "id": "ov19:003bf4",
   "jp": "よいです！",
-  "en": ""
+  "en": "YES YES YES!"
  },
  {
   "id": "ov19:003cc4",
   "jp": "いやです！",
-  "en": ""
+  "en": "NO NO MA'AM!"
  },
  {
   "id": "ov19:003d20",
   "jp": "大河くん、私からもお願いよ。",
-  "page": 69,
+  "page": 70,
   "speaker": "c26",
-  "en": ""
+  "en": "Taiga-kun, I'm asking you, too. Please",
+  "text": "Taiga-kun, I'm asking you, too. Please go with Sagitta."
  },
  {
   "id": "ov19:003d40",
   "jp": "サジータと行ってちょうだい。",
-  "page": 69,
+  "page": 70,
   "speaker": "c26",
-  "en": ""
+  "en": "go with Sagitta."
  },
  {
   "id": "ov19:003d60",
   "jp": "いやよ！",
-  "page": 70,
+  "page": 71,
   "speaker": "c2",
-  "en": ""
+  "en": "NO WAY!",
+  "text": "NO WAY![n]Never, ever!!"
  },
  {
   "id": "ov19:003d6c",
   "jp": "ぜったい、いやっ!!",
-  "page": 70,
+  "page": 71,
   "speaker": "c2",
-  "en": ""
+  "en": "Never, ever!!"
  },
  {
   "id": "ov19:003d80",
   "jp": "……なんで女言葉なんだよ。",
-  "page": 71,
+  "page": 72,
   "speaker": "c22",
-  "en": ""
+  "en": "...Why are you talking like a girl? Have",
+  "text": "...Why are you talking like a girl? Have you finally had an awakening?"
  },
  {
   "id": "ov19:003d9c",
   "jp": "ついに、目覚めちまったのか？",
-  "page": 71,
+  "page": 72,
   "speaker": "c22",
-  "en": ""
+  "en": "you finally had an awakening?"
  },
  {
   "id": "ov19:003dbc",
   "jp": "いいや！",
-  "page": 73,
+  "page": 74,
   "speaker": "c2",
-  "en": ""
+  "en": "YES NO!"
  },
  {
   "id": "ov19:003dc8",
   "jp": "いいや……お断りなのか？",
-  "page": 74,
+  "page": 75,
   "speaker": "c22",
-  "en": ""
+  "en": "Yes, no... Is that a refusal? Or a",
+  "text": "Yes, no... Is that a refusal? Or a \"yeah, sure\"?"
  },
  {
   "id": "ov19:003de4",
   "jp": "それとも、まあいいやなのか？",
-  "page": 74,
+  "page": 75,
   "speaker": "c22",
-  "en": ""
+  "en": "\"yeah, sure\"?"
  },
  {
   "id": "ov19:003e04",
   "jp": "いでよ！",
-  "page": 76,
+  "page": 77,
   "speaker": "c2",
-  "en": ""
+  "en": "COME!",
+  "text": "COME![n]O Sagitta, my faithful servant...!"
  },
  {
   "id": "ov19:003e10",
   "jp": "我がしもべ、サジータよ……！",
-  "page": 76,
+  "page": 77,
   "speaker": "c2",
-  "en": ""
+  "en": "O Sagitta, my faithful servant...!"
  },
  {
   "id": "ov19:003e30",
   "jp": "誰がしもべだ……!!",
-  "page": 77,
+  "page": 78,
   "speaker": "c22",
-  "en": ""
+  "en": "Who are you calling a servant...!? You",
+  "text": "Who are you calling a servant...!? You want a fist in the face...!?"
  },
  {
   "id": "ov19:003e44",
   "jp": "グーで殴られたいのか……!?",
-  "page": 77,
+  "page": 78,
   "speaker": "c22",
-  "en": ""
+  "en": "want a fist in the face...!?"
  },
  {
   "id": "ov19:003e60",
   "jp": "結局、ＯＫなんだろ？",
-  "page": 78,
+  "page": 79,
   "speaker": "c22",
-  "en": ""
+  "en": "So in the end, it's OK, right? You sure",
+  "text": "So in the end, it's OK, right? You sure talk in circles."
  },
  {
   "id": "ov19:003e78",
   "jp": "言い方が回りくどいんだよ。",
-  "page": 78,
+  "page": 79,
   "speaker": "c22",
-  "en": ""
+  "en": "talk in circles."
  },
  {
   "id": "ov19:003e94",
   "jp": "やすいよ！",
-  "page": 79,
+  "page": 80,
   "speaker": "c2",
-  "en": ""
+  "en": "DEAL!",
+  "text": "DEAL![n]Everything must go!!"
  },
  {
   "id": "ov19:003ea0",
   "jp": "大安売りだよ!!",
-  "page": 79,
+  "page": 80,
   "speaker": "c2",
-  "en": ""
+  "en": "Everything must go!!"
  },
  {
   "id": "ov19:003eb0",
   "jp": "な、なにがだよ……",
-  "page": 80,
+  "page": 81,
   "speaker": "c22",
-  "en": ""
+  "en": "Wh-What must go...? What are you, a",
+  "text": "Wh-What must go...? What are you, a store clerk!?"
  },
  {
   "id": "ov19:003ec4",
   "jp": "スーパーの店員か、お前は！",
-  "page": 80,
+  "page": 81,
   "speaker": "c22",
-  "en": ""
+  "en": "store clerk!?"
  },
  {
   "id": "ov19:003ee0",
   "jp": "いい！",
-  "page": 82,
+  "page": 83,
   "speaker": "c2",
-  "en": ""
+  "en": "YES!",
+  "text": "YES![n]That's a good one, Sagitta-san."
  },
  {
   "id": "ov19:003ee8",
   "jp": "それいいね、サジータさん。",
-  "page": 82,
+  "page": 83,
   "speaker": "c2",
-  "en": ""
+  "en": "That's a good one, Sagitta-san."
  },
  {
   "id": "ov19:003f04",
   "jp": "いや！",
-  "page": 84,
+  "page": 85,
   "speaker": "c2",
-  "en": ""
+  "en": "NO!",
+  "text": "NO![n]As if I'd go with Sagitta-san..."
  },
  {
   "id": "ov19:003f0c",
   "jp": "サジータさんとなんて……",
-  "page": 84,
+  "page": 85,
   "speaker": "c2",
-  "en": ""
+  "en": "As if I'd go with Sagitta-san..."
  },
  {
   "id": "ov19:003f2c",
   "jp": "しんじろう！",
-  "page": 87,
+  "page": 88,
   "speaker": "c2",
-  "en": ""
+  "en": "Shinjiro!"
  },
  {
   "id": "ov19:003f3c",
   "jp": "はぁ……？",
-  "page": 88,
+  "page": 90,
   "speaker": "c22",
-  "en": ""
+  "en": "Huh...? What are you talking about,",
+  "text": "Huh...? What are you talking about, Shinjiro?"
  },
  {
   "id": "ov19:003f48",
   "jp": "なに言ってんだ、新次郎？",
-  "page": 88,
+  "page": 90,
   "speaker": "c22",
-  "en": ""
+  "en": "Shinjiro?"
  },
  {
   "id": "ov19:003f64",
   "jp": "ぶーっ！",
-  "page": 90,
+  "page": 92,
   "speaker": "c23",
-  "en": ""
+  "en": "Boo! Only Sagitta gets to go! No fair!",
+  "text": "Boo! Only Sagitta gets to go! No fair!"
  },
  {
   "id": "ov19:003f70",
   "jp": "サジータだけ、ずるいぞ！",
-  "page": 90,
+  "page": 92,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:003f8c",
   "jp": "リカたちには、紐育市警の",
-  "page": 91,
+  "page": 93,
   "speaker": "c26",
-  "en": ""
+  "en": "Rika, I'd like the rest of you to go and",
+  "text": "Rika, I'd like the rest of you to go and help the New York police."
  },
  {
   "id": "ov19:003fa8",
   "jp": "応援に行ってもらうわ。",
-  "page": 91,
+  "page": 93,
   "speaker": "c26",
-  "en": ""
+  "en": "help the New York police."
  },
  {
   "id": "ov19:003fc0",
   "jp": "大規模な災害だから、人手が",
-  "page": 92,
+  "page": 94,
   "speaker": "c26",
-  "en": ""
+  "en": "It's a major disaster, so they're short",
+  "text": "It's a major disaster, so they're short of hands. I'm counting on you."
  },
  {
   "id": "ov19:003fdc",
   "jp": "足りないらしいの。頼むわね。",
-  "page": 92,
+  "page": 94,
   "speaker": "c26",
-  "en": ""
+  "en": "of hands. I'm counting on you."
  },
  {
   "id": "ov19:003ffc",
   "jp": "わかった！",
-  "page": 93,
+  "page": 95,
   "speaker": "c23",
-  "en": ""
+  "en": "Got it! Rika's off!!",
+  "text": "Got it! Rika's off!!"
  },
  {
   "id": "ov19:004008",
   "jp": "リカ、行ってくるなっ!!",
-  "page": 93,
+  "page": 95,
   "speaker": "c23",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:004020",
   "jp": "あっ……待って、リカ！",
-  "page": 94,
+  "page": 96,
   "speaker": "c26",
-  "en": ""
+  "en": "Ah... Wait, Rika! You haven't been",
+  "text": "Ah... Wait, Rika! You haven't been ordered to move out yet!"
  },
  {
   "id": "ov19:004038",
   "jp": "出撃命令がまだよ！",
-  "page": 94,
+  "page": 96,
   "speaker": "c26",
-  "en": ""
+  "en": "ordered to move out yet!"
  },
  {
   "id": "ov19:00404c",
   "jp": "リカ、もどってきた。",
-  "page": 95,
+  "page": 97,
   "speaker": "c23",
-  "en": ""
+  "en": "Rika's back. Hurry up and give the",
+  "text": "Rika's back. Hurry up and give the order, Shinjiro!"
  },
  {
   "id": "ov19:004064",
   "jp": "はやく命令しろ、しんじろー！",
-  "page": 95,
+  "page": 97,
   "speaker": "c23",
-  "en": ""
+  "en": "order, Shinjiro!"
  },
  {
   "id": "ov19:004084",
   "jp": "う、うん……",
-  "page": 96,
+  "page": 98,
   "speaker": "c2",
   "row": 1,
   "with": "それじゃあ……",
-  "en": ""
+  "en": "O-Okay..."
  },
  {
   "id": "ov19:004094",
   "jp": "紐育華撃団・星組、出撃です！",
-  "page": 97,
+  "page": 99,
   "speaker": "c2",
   "row": 1,
   "with": "みなさん、がんばりましょう!!",
-  "en": ""
+  "en": "New York Combat Revue, Star Division!"
  },
  {
   "id": "ov19:0040d4",
   "jp": "みなさん、がんばりましょう!!",
-  "page": 98,
+  "page": 100,
   "speaker": "c2",
   "row": 2,
   "with": "紐育華撃団・星組、出撃です！",
-  "en": ""
+  "en": "Move out! Everyone, let's do our best!!"
  },
  {
   "id": "ov19:0040f4",
   "jp": "イエッサー!!",
-  "page": 99,
+  "page": 101,
   "speaker": "c21",
-  "en": ""
+  "en": "Yessir!!"
  },
  {
   "id": "ov19:0040b4",
   "jp": "サジータさん、行きましょう！",
-  "page": 100,
+  "page": 102,
   "speaker": "c2",
-  "en": ""
+  "en": "Sagitta-san, let's go!"
  },
  {
   "id": "ov19:004104",
   "jp": "ああ、さっさとサニーサイドの",
-  "page": 101,
+  "page": 103,
   "speaker": "c22",
-  "en": ""
+  "en": "Yeah, let's hurry up and go catch",
+  "text": "Yeah, let's hurry up and go catch that Sunnyside!"
  },
  {
   "id": "ov19:004124",
   "jp": "ヤツを捕まえに行こうぜ！",
-  "page": 101,
+  "page": 103,
   "speaker": "c22",
-  "en": ""
+  "en": "that Sunnyside!"
  },
  {
   "id": "ov19:004140",
   "jp": "えーと……出撃命令ですよね。",
-  "page": 102,
+  "page": 104,
   "speaker": "c2",
-  "en": ""
+  "en": "Um... The order to move out, right?",
+  "text": "Um... The order to move out, right? How did it go again?"
  },
  {
   "id": "ov19:004160",
   "jp": "どんなふうに言うんだっけ？",
-  "page": 102,
+  "page": 104,
   "speaker": "c2",
-  "en": ""
+  "en": "How did it go again?"
  },
  {
   "id": "ov19:00417c",
   "jp": "しっかりしてよ、新次郎……",
-  "page": 103,
+  "page": 105,
   "speaker": "c21",
-  "en": ""
+  "en": "Get it together, Shinjiro... It goes like",
+  "text": "Get it together, Shinjiro... It goes like this."
  },
  {
   "id": "ov19:004198",
   "jp": "こうだよ。",
-  "page": 103,
+  "page": 105,
   "speaker": "c21",
-  "en": ""
+  "en": "this."
  },
  {
   "id": "ov19:0041a4",
   "jp": "みんな、がんばろう!!",
-  "page": 105,
+  "page": 107,
   "speaker": "c21",
   "row": 2,
   "with": "紐育華撃団・星組、出撃です！",
-  "en": ""
+  "en": "Move out! Let's all do our best!!"
  },
  {
   "id": "ov19:0041bc",
   "jp": "いえっさー!!",
-  "page": 106,
+  "page": 108,
   "speaker": "c23",
-  "en": ""
+  "en": "Yessiree!!"
  },
  {
   "id": "ov19:0041cc",
   "jp": "あっ……",
-  "page": 107,
+  "page": 109,
   "speaker": "c2",
-  "en": ""
+  "en": "Ah... W-Wait for me, everyone!",
+  "text": "Ah... W-Wait for me, everyone!"
  },
  {
   "id": "ov19:0041d8",
   "jp": "ま、待ってよ、みんな！",
-  "page": 107,
+  "page": 109,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:0041f0",
   "jp": "セントラルパークに",
-  "page": 108,
+  "page": 110,
   "speaker": "c2",
-  "en": ""
+  "en": "Well, we've arrived at Central Park,",
+  "text": "Well, we've arrived at Central Park, but..."
  },
  {
   "id": "ov19:004204",
   "jp": "着きましたけど……",
-  "page": 108,
+  "page": 110,
   "speaker": "c2",
-  "en": ""
+  "en": "but..."
  },
  {
   "id": "ov19:004218",
   "jp": "ラチェットの予想通り、",
-  "page": 109,
+  "page": 111,
   "speaker": "c22",
-  "en": ""
+  "en": "Just like Ratchet figured, this place",
+  "text": "Just like Ratchet figured, this place is a maze now, too."
  },
  {
   "id": "ov19:004230",
   "jp": "ここも迷宮になってるな。",
-  "page": 109,
+  "page": 111,
   "speaker": "c22",
-  "en": ""
+  "en": "is a maze now, too."
  },
  {
   "id": "ov19:00424c",
   "jp": "昴さんは、先に向かったと",
-  "page": 110,
+  "page": 112,
   "speaker": "c2",
-  "en": ""
+  "en": "She said Subaru-san went on ahead,",
+  "text": "She said Subaru-san went on ahead, didn't she?"
  },
  {
   "id": "ov19:004268",
   "jp": "言ってましたよね。",
-  "page": 110,
+  "page": 112,
   "speaker": "c2",
-  "en": ""
+  "en": "didn't she?"
  },
  {
   "id": "ov19:00427c",
   "jp": "まあ、アイツのことだから",
-  "page": 111,
+  "page": 113,
   "speaker": "c22",
-  "en": ""
+  "en": "Well, knowing Subaru, we're bound to",
+  "text": "Well, knowing Subaru, we're bound to run into each other somewhere."
  },
  {
   "id": "ov19:004298",
   "jp": "どっかで出くわすだろうよ。",
-  "page": 111,
+  "page": 113,
   "speaker": "c22",
-  "en": ""
+  "en": "run into each other somewhere."
  },
  {
   "id": "ov19:0042b4",
   "jp": "さっさとこの迷宮を抜けて、",
-  "page": 112,
+  "page": 114,
   "speaker": "c22",
-  "en": ""
+  "en": "Let's get out of this maze and over",
+  "text": "Let's get out of this maze and over to Sunnyside's place, quick!!"
  },
  {
   "id": "ov19:0042d0",
   "jp": "サニーサイドの家に行こうぜ!!",
-  "page": 112,
+  "page": 114,
   "speaker": "c22",
-  "en": ""
+  "en": "to Sunnyside's place, quick!!"
  },
  {
   "id": "ov19:0042f0",
   "jp": "はい！",
-  "page": 113,
+  "page": 115,
   "speaker": "c2",
-  "en": ""
+  "en": "Right!"
  },
  {
   "id": "ov19:0042f8",
   "jp": "あぶない、サジータさん！",
-  "page": 114,
+  "page": 116,
   "speaker": "c2",
-  "en": ""
+  "en": "Look out, Sagitta-san!"
  },
  {
   "id": "ov19:004314",
   "jp": "バーディクト・チェイン！",
-  "page": 115,
+  "page": 117,
   "speaker": "c22",
-  "en": ""
+  "en": "Verdict Chain!"
  },
  {
   "id": "ov19:004330",
   "jp": "す、すごい……",
-  "page": 116,
+  "page": 118,
   "speaker": "c2",
-  "en": ""
+  "en": "A-Amazing..."
  },
  {
   "id": "ov19:004340",
   "jp": "あたしを取り囲もうなんて、",
-  "page": 117,
+  "page": 119,
   "speaker": "c22",
-  "en": ""
+  "en": "You're a thousand years too early to",
+  "text": "You're a thousand years too early to surround me!!"
  },
  {
   "id": "ov19:00435c",
   "jp": "１０００年早いんだよ!!",
-  "page": 117,
+  "page": 119,
   "speaker": "c22",
-  "en": ""
+  "en": "surround me!!"
  },
  {
   "id": "ov19:004374",
   "jp": "さあ、行くよ新次郎!!",
-  "page": 118,
+  "page": 120,
   "speaker": "c22",
-  "en": ""
+  "en": "Come on, let's go, Shinjiro!!"
  },
  {
   "id": "ov19:00438c",
   "jp": "はい……!!",
-  "page": 119,
+  "page": 121,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes, ma'am...!!"
  },
  {
   "id": "ov19:004398",
   "jp": "うわっ、向こうから",
-  "page": 120,
+  "page": 122,
   "speaker": "c2",
-  "en": ""
+  "en": "Whoa, there's a whole crowd of",
+  "text": "Whoa, there's a whole crowd of monsters coming from over there..."
  },
  {
   "id": "ov19:0043ac",
   "jp": "魔物がぞろぞろやってきた……",
-  "page": 120,
+  "page": 122,
   "speaker": "c2",
-  "en": ""
+  "en": "monsters coming from over there..."
  },
  {
   "id": "ov19:0043cc",
   "jp": "サジータさんも、",
-  "page": 121,
+  "page": 123,
   "speaker": "c2",
-  "en": ""
+  "en": "Please help me beat them,",
+  "text": "Please help me beat them, Sagitta-san."
  },
  {
   "id": "ov19:0043e0",
   "jp": "倒すの手伝ってくださいよ。",
-  "page": 121,
+  "page": 123,
   "speaker": "c2",
-  "en": ""
+  "en": "Sagitta-san."
  },
  {
   "id": "ov19:0043fc",
   "jp": "おいおい、",
-  "page": 122,
+  "page": 124,
   "speaker": "c22",
-  "en": ""
+  "en": "Hey, hey, don't ask for the",
+  "text": "Hey, hey, don't ask for the impossible..."
  },
  {
   "id": "ov19:004408",
   "jp": "無茶言うんじゃないよ……",
-  "page": 122,
+  "page": 124,
   "speaker": "c22",
-  "en": ""
+  "en": "impossible..."
  },
  {
   "id": "ov19:004424",
   "jp": "こんなせまい通路じゃ、",
-  "page": 123,
+  "page": 125,
   "speaker": "c22",
-  "en": ""
+  "en": "In a passage this narrow, there's",
+  "text": "In a passage this narrow, there's barely room for one to stand, right?"
  },
  {
   "id": "ov19:00443c",
   "jp": "ひとり立つので精一杯だろ？",
-  "page": 123,
+  "page": 125,
   "speaker": "c22",
-  "en": ""
+  "en": "barely room for one to stand, right?"
  },
  {
   "id": "ov19:004458",
   "jp": "えぇっ……",
-  "page": 124,
+  "page": 126,
   "speaker": "c2",
-  "en": ""
+  "en": "Whaaat...!? You're not going to help",
+  "text": "Whaaat...!? You're not going to help me!?"
  },
  {
   "id": "ov19:004464",
   "jp": "助けてくれないんですか!?",
-  "page": 124,
+  "page": 126,
   "speaker": "c2",
-  "en": ""
+  "en": "me!?"
  },
  {
   "id": "ov19:004480",
   "jp": "いや、そりゃ",
-  "page": 125,
+  "page": 127,
   "speaker": "c22",
-  "en": ""
+  "en": "Look, it's not that I don't want to help",
+  "text": "Look, it's not that I don't want to help you..."
  },
  {
   "id": "ov19:004490",
   "jp": "助けてやりたいけどさ……",
-  "page": 125,
+  "page": 127,
   "speaker": "c22",
-  "en": ""
+  "en": "you..."
  },
  {
   "id": "ov19:0044ac",
   "jp": "あたしが攻撃したら、",
-  "page": 126,
+  "page": 128,
   "speaker": "c22",
-  "en": ""
+  "en": "If I attack, I'll end up hitting you too,",
+  "text": "If I attack, I'll end up hitting you too, Shinjiro."
  },
  {
   "id": "ov19:0044c4",
   "jp": "新次郎にも当たっちまうよ。",
-  "page": 126,
+  "page": 128,
   "speaker": "c22",
-  "en": ""
+  "en": "Shinjiro."
  },
  {
   "id": "ov19:0044e0",
   "jp": "それでもいいならやるけど、",
-  "page": 127,
+  "page": 129,
   "speaker": "c22",
-  "en": ""
+  "en": "If you're okay with that, I'll do it. Well,",
+  "text": "If you're okay with that, I'll do it. Well, are you?"
  },
  {
   "id": "ov19:0044fc",
   "jp": "いいのか？",
-  "page": 127,
+  "page": 129,
   "speaker": "c22",
-  "en": ""
+  "en": "are you?"
  },
  {
   "id": "ov19:004508",
   "jp": "それでもいいです！",
-  "page": 128,
+  "page": 130,
   "speaker": "c2",
-  "en": ""
+  "en": "I'm okay with that!"
  },
  {
   "id": "ov19:004530",
   "jp": "いや……いいって言われても、",
-  "page": 129,
+  "page": 131,
   "speaker": "c22",
-  "en": ""
+  "en": "No... You may be okay with it, but I'm",
+  "text": "No... You may be okay with it, but I'm not."
  },
  {
   "id": "ov19:004550",
   "jp": "あたしがイヤなんだよ。",
-  "page": 129,
+  "page": 131,
   "speaker": "c22",
-  "en": ""
+  "en": "not."
  },
  {
   "id": "ov19:004568",
   "jp": "ほら……なんだか、",
-  "page": 130,
+  "page": 132,
   "speaker": "c22",
   "row": 1,
   "with": "イジメてるみたいじゃないか。",
-  "en": ""
+  "en": "See...? It's kind of like"
  },
  {
   "id": "ov19:00457c",
   "jp": "イジメてるみたいじゃないか。",
-  "page": 131,
+  "page": 133,
   "speaker": "c22",
   "row": 2,
   "with": "ほら……なんだか、",
-  "en": ""
+  "en": "I'm bullying you or something."
  },
  {
   "id": "ov19:00459c",
   "jp": "大丈夫です！　昔は母さんに",
-  "page": 132,
+  "page": 134,
   "speaker": "c2",
-  "en": ""
+  "en": "I'll be fine! Mother used to drill me",
+  "text": "I'll be fine! Mother used to drill me hard every day!"
  },
  {
   "id": "ov19:0045b8",
   "jp": "毎日しごかれてましたから！",
-  "page": 132,
+  "page": 134,
   "speaker": "c2",
-  "en": ""
+  "en": "hard every day!"
  },
  {
   "id": "ov19:0045d4",
   "jp": "いや、そうじゃなくて……",
-  "page": 133,
+  "page": 135,
   "speaker": "c22",
-  "en": ""
+  "en": "No, that's not the point... Anyway, I",
+  "text": "No, that's not the point... Anyway, I refuse!"
  },
  {
   "id": "ov19:0045f0",
   "jp": "とにかく、お断りだ！",
-  "page": 133,
+  "page": 135,
   "speaker": "c22",
-  "en": ""
+  "en": "refuse!"
  },
  {
   "id": "ov19:004608",
   "jp": "そんなあ……",
-  "page": 134,
+  "page": 136,
   "speaker": "c2",
-  "en": ""
+  "en": "Oh, no..."
  },
  {
   "id": "ov19:00451c",
   "jp": "そんなのイヤです！",
-  "page": 135,
+  "page": 137,
   "speaker": "c2",
-  "en": ""
+  "en": "I don't want that! It looks like it'd",
+  "text": "I don't want that! It looks like it'd hurt!"
  },
  {
   "id": "ov19:004618",
   "jp": "痛そうじゃないですか！",
-  "page": 135,
+  "page": 137,
   "speaker": "c2",
-  "en": ""
+  "en": "hurt!"
  },
  {
   "id": "ov19:004630",
   "jp": "そりゃ、そうだろ……",
-  "page": 136,
+  "page": 138,
   "speaker": "c22",
-  "en": ""
+  "en": "Well, of course it would... I'm kinda",
+  "text": "Well, of course it would... I'm kinda relieved to hear that."
  },
  {
   "id": "ov19:004648",
   "jp": "ちょっと安心したよ。",
-  "page": 136,
+  "page": 138,
   "speaker": "c22",
-  "en": ""
+  "en": "relieved to hear that."
  },
  {
   "id": "ov19:004660",
   "jp": "だから無茶だって言ったんだ。",
-  "page": 137,
+  "page": 139,
   "speaker": "c22",
-  "en": ""
+  "en": "That's why I said it's impossible. You'll",
+  "text": "That's why I said it's impossible. You'll have to beat them, kiddo!!"
  },
  {
   "id": "ov19:004680",
   "jp": "坊やが倒すしかないよ!!",
-  "page": 137,
+  "page": 139,
   "speaker": "c22",
-  "en": ""
+  "en": "have to beat them, kiddo!!"
  },
  {
   "id": "ov19:004698",
   "jp": "ううっ……",
-  "page": 139,
+  "page": 141,
   "speaker": "c2",
-  "en": ""
+  "en": "Ugh..."
  },
  {
   "id": "ov19:0046a4",
   "jp": "ああ、そんな泣きそうな顔",
-  "page": 140,
+  "page": 142,
   "speaker": "c22",
-  "en": ""
+  "en": "Ahh, don't look at me like you're about",
+  "text": "Ahh, don't look at me like you're about to cry..."
  },
  {
   "id": "ov19:0046c0",
   "jp": "しないでくれよ……",
-  "page": 140,
+  "page": 142,
   "speaker": "c22",
-  "en": ""
+  "en": "to cry..."
  },
  {
   "id": "ov19:0046d4",
   "jp": "なんだか、あたしが",
-  "page": 141,
+  "page": 143,
   "speaker": "c22",
   "row": 1,
   "with": "イジメてるみたいじゃないか。",
-  "en": ""
+  "en": "It feels kind of like"
  },
  {
   "id": "ov19:0046e8",
   "jp": "す、すいません……",
-  "page": 142,
+  "page": 144,
   "speaker": "c2",
-  "en": ""
+  "en": "I-I'm sorry..."
  },
  {
   "id": "ov19:0046fc",
   "jp": "こうなったら、やるしかない！",
-  "page": 143,
+  "page": 145,
   "speaker": "c2",
-  "en": ""
+  "en": "Then I'll just have to do it! Here I",
+  "text": "Then I'll just have to do it! Here I come, monsters...!!"
  },
  {
   "id": "ov19:00471c",
   "jp": "いくぞ、化け物ども……!!",
-  "page": 143,
+  "page": 145,
   "speaker": "c2",
-  "en": ""
+  "en": "come, monsters...!!"
  },
  {
   "id": "ov19:004738",
   "jp": "昴は見た……",
-  "page": 144,
+  "page": 146,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru saw: Taiga, in the middle of a",
+  "text": "Subaru saw: Taiga, in the middle of a hard fight..."
  },
  {
   "id": "ov19:004748",
   "jp": "苦戦している大河を……",
-  "page": 144,
+  "page": 146,
   "speaker": "c25",
-  "en": ""
+  "en": "hard fight..."
  },
  {
   "id": "ov19:004760",
   "jp": "昴さん！",
-  "page": 145,
+  "page": 147,
   "speaker": "c2",
-  "en": ""
+  "en": "Subaru-san! How did you get here",
+  "text": "Subaru-san! How did you get here just now...?"
  },
  {
   "id": "ov19:00476c",
   "jp": "いま、どうやってここへ……？",
-  "page": 145,
+  "page": 147,
   "speaker": "c2",
-  "en": ""
+  "en": "just now...?"
  },
  {
   "id": "ov19:00478c",
   "jp": "僕は、敵も味方もすり抜けて",
-  "page": 146,
+  "page": 148,
   "speaker": "c25",
-  "en": ""
+  "en": "I can attack in a straight line, slipping",
+  "text": "I can attack in a straight line, slipping past friend and foe alike."
  },
  {
   "id": "ov19:0047a8",
   "jp": "一直線に攻撃ができる。",
-  "page": 146,
+  "page": 148,
   "speaker": "c25",
-  "en": ""
+  "en": "past friend and foe alike."
  },
  {
   "id": "ov19:0047c0",
   "jp": "誰かとちがって、今みたいな",
-  "page": 147,
+  "page": 149,
   "speaker": "c25",
-  "en": ""
+  "en": "Unlike a certain someone, I can cover",
+  "text": "Unlike a certain someone, I can cover Taiga even here..."
  },
  {
   "id": "ov19:0047dc",
   "jp": "状況でも大河を援護できる……",
-  "page": 147,
+  "page": 149,
   "speaker": "c25",
-  "en": ""
+  "en": "Taiga even here..."
  },
  {
   "id": "ov19:0047fc",
   "jp": "ああ……？",
-  "page": 148,
+  "page": 150,
   "speaker": "c22",
-  "en": ""
+  "en": "Huh...? Subaru, you always gotta say",
+  "text": "Huh...? Subaru, you always gotta say one thing too many!"
  },
  {
   "id": "ov19:004808",
   "jp": "昴、お前ひと言多いんだよ！",
-  "page": 148,
+  "page": 150,
   "speaker": "c22",
-  "en": ""
+  "en": "one thing too many!"
  },
  {
   "id": "ov19:004824",
   "jp": "それとも、なにか？",
-  "page": 149,
+  "page": 151,
   "speaker": "c22",
-  "en": ""
+  "en": "Or what? Are you trying to pick a",
+  "text": "Or what? Are you trying to pick a fight with me?"
  },
  {
   "id": "ov19:004838",
   "jp": "あたしにケンカ売ってんのか？",
-  "page": 149,
+  "page": 151,
   "speaker": "c22",
-  "en": ""
+  "en": "fight with me?"
  },
  {
   "id": "ov19:004858",
   "jp": "昴は答える……",
-  "page": 150,
+  "page": 152,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru answers: Sagitta is quick to",
+  "text": "Subaru answers: Sagitta is quick to lose her temper."
  },
  {
   "id": "ov19:004868",
   "jp": "サジータは血の気が多い、と。",
-  "page": 150,
+  "page": 152,
   "speaker": "c25",
-  "en": ""
+  "en": "lose her temper."
  },
  {
   "id": "ov19:004888",
   "jp": "よーしっ、わかった！",
-  "page": 151,
+  "page": 153,
   "speaker": "c22",
-  "en": ""
+  "en": "All right, fine! You want a fight, you've",
+  "text": "All right, fine! You want a fight, you've got one!"
  },
  {
   "id": "ov19:0048a0",
   "jp": "そのケンカ、買ってやるよ！",
-  "page": 151,
+  "page": 153,
   "speaker": "c22",
-  "en": ""
+  "en": "got one!"
  },
  {
   "id": "ov19:0048bc",
   "jp": "ちょ、ちょっと……",
-  "page": 152,
+  "page": 154,
   "speaker": "c2",
-  "en": ""
+  "en": "H-Hold on..."
  },
  {
   "id": "ov19:0048d0",
   "jp": "ケンカはやめてください！",
-  "page": 153,
+  "page": 155,
   "speaker": "c2",
   "row": 1,
   "with": "今はそんな場合じゃないです！",
-  "en": ""
+  "en": "Please stop fighting!"
  },
  {
   "id": "ov19:004924",
   "jp": "今はそんな場合じゃないです！",
-  "page": 154,
+  "page": 156,
   "speaker": "c2",
   "row": 2,
   "with": "ケンカはやめてください！",
-  "en": ""
+  "en": "This is no time for that!"
  },
  {
   "id": "ov19:004944",
   "jp": "大河の言う通りだ……",
-  "page": 155,
+  "page": 157,
   "speaker": "c25",
-  "en": ""
+  "en": "It is as Taiga says... Sagitta, you",
+  "text": "It is as Taiga says... Sagitta, you should reflect on that."
  },
  {
   "id": "ov19:00495c",
   "jp": "サジータ、反省するんだね。",
-  "page": 155,
+  "page": 157,
   "speaker": "c25",
-  "en": ""
+  "en": "should reflect on that."
  },
  {
   "id": "ov19:004978",
   "jp": "クッ……！",
-  "page": 156,
+  "page": 158,
   "speaker": "c22",
-  "en": ""
+  "en": "Ngh...! Look who's talking...!!",
+  "text": "Ngh...! Look who's talking...!!"
  },
  {
   "id": "ov19:004984",
   "jp": "お前が言うなよっ……!!",
-  "page": 156,
+  "page": 158,
   "speaker": "c22",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:0048ec",
   "jp": "ふたりともやめてください！",
-  "page": 157,
+  "page": 159,
   "speaker": "c2",
   "row": 1,
   "with": "今はそんな場合じゃないです！",
-  "en": ""
+  "en": "Please stop it, both of you!"
  },
  {
   "id": "ov19:00499c",
   "jp": "そうそう、新次郎の言う通り。",
-  "page": 158,
+  "page": 160,
   "speaker": "c22",
-  "en": ""
+  "en": "Yeah, yeah, just like Shinjiro says.",
+  "text": "Yeah, yeah, just like Shinjiro says. Reflect on that, Subaru."
  },
  {
   "id": "ov19:0049bc",
   "jp": "昴、反省しな。",
-  "page": 158,
+  "page": 160,
   "speaker": "c22",
-  "en": ""
+  "en": "Reflect on that, Subaru."
  },
  {
   "id": "ov19:0049cc",
   "jp": "昴は、たしかに聞いた……",
-  "page": 159,
+  "page": 161,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru certainly heard the words:",
+  "text": "Subaru certainly heard the words: \"both of you\"."
  },
  {
   "id": "ov19:0049e8",
   "jp": "「ふたりとも」……と。",
-  "page": 159,
+  "page": 161,
   "speaker": "c25",
-  "en": ""
+  "en": "\"both of you\"."
  },
  {
   "id": "ov19:004908",
   "jp": "ぼくのために争わないで！",
-  "page": 160,
+  "page": 162,
   "speaker": "c2",
-  "en": ""
+  "en": "Don't fight over me! I'm counting on",
+  "text": "Don't fight over me! I'm counting on both of you!!"
  },
  {
   "id": "ov19:004a00",
   "jp": "ふたりとも、頼りにしてます!!",
-  "page": 160,
+  "page": 162,
   "speaker": "c2",
-  "en": ""
+  "en": "both of you!!"
  },
  {
   "id": "ov19:004a20",
   "jp": "あ……そ、そうか？",
-  "page": 161,
+  "page": 163,
   "speaker": "c22",
-  "en": ""
+  "en": "Ah... Y-You are? Well, in that case... I",
+  "text": "Ah... Y-You are? Well, in that case... I guess..."
  },
  {
   "id": "ov19:004a34",
   "jp": "うん、それなら……まあ……",
-  "page": 161,
+  "page": 163,
   "speaker": "c22",
-  "en": ""
+  "en": "guess..."
  },
  {
   "id": "ov19:004a50",
   "jp": "昴は思った……",
-  "page": 162,
+  "page": 164,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru thought: It is not for Taiga's",
+  "text": "Subaru thought: It is not for Taiga's sake in particular."
  },
  {
   "id": "ov19:004a60",
   "jp": "別に大河のためではない、と。",
-  "page": 162,
+  "page": 164,
   "speaker": "c25",
-  "en": ""
+  "en": "sake in particular."
  },
  {
   "id": "ov19:004a80",
   "jp": "か、母さん……ぼくは、",
-  "page": 163,
+  "page": 165,
   "speaker": "c2",
-  "en": ""
+  "en": "M-Mother... What am I supposed to",
+  "text": "M-Mother... What am I supposed to do...?"
  },
  {
   "id": "ov19:004a98",
   "jp": "どうすればいいんですか……",
-  "page": 163,
+  "page": 165,
   "speaker": "c2",
-  "en": ""
+  "en": "do...?"
  },
  {
   "id": "ov19:004ab4",
   "jp": "あー、新次郎……",
-  "page": 164,
+  "page": 166,
   "speaker": "c22",
-  "en": ""
+  "en": "Ahh, Shinjiro... Don't take it so hard.",
+  "text": "Ahh, Shinjiro... Don't take it so hard."
  },
  {
   "id": "ov19:004ac8",
   "jp": "そんなに思い詰めるなよ。",
-  "page": 164,
+  "page": 166,
   "speaker": "c22",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:004ae4",
   "jp": "冗談だから……なっ、昴？",
-  "page": 165,
+  "page": 167,
   "speaker": "c22",
-  "en": ""
+  "en": "We're just joking... Right, Subaru?"
  },
  {
   "id": "ov19:004b00",
   "jp": "フッ……",
-  "page": 166,
+  "page": 168,
   "speaker": "c25",
-  "en": ""
+  "en": "Hmph... We will leave it at that.",
+  "text": "Hmph... We will leave it at that."
  },
  {
   "id": "ov19:004b0c",
   "jp": "そういうことにしておくよ。",
-  "page": 166,
+  "page": 168,
   "speaker": "c25",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:004b28",
   "jp": "さて……それじゃ、",
-  "page": 167,
+  "page": 169,
   "speaker": "c25",
-  "en": ""
+  "en": "Now then... I will open up a path for",
+  "text": "Now then... I will open up a path for us..."
  },
  {
   "id": "ov19:004b3c",
   "jp": "僕が突破口を作ろう……",
-  "page": 167,
+  "page": 169,
   "speaker": "c25",
-  "en": ""
+  "en": "us..."
  },
  {
   "id": "ov19:004b54",
   "jp": "大河、サジータ……",
-  "page": 168,
+  "page": 170,
   "speaker": "c25",
-  "en": ""
+  "en": "Taiga, Sagitta... Keep up and follow",
+  "text": "Taiga, Sagitta... Keep up and follow me."
  },
  {
   "id": "ov19:004b68",
   "jp": "遅れずについてきてくれ。",
-  "page": 168,
+  "page": 170,
   "speaker": "c25",
-  "en": ""
+  "en": "me."
  },
  {
   "id": "ov19:004b84",
   "jp": "はい……",
-  "page": 169,
+  "page": 171,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes, sir... Thank you very much!",
+  "text": "Yes, sir... Thank you very much!"
  },
  {
   "id": "ov19:004b90",
   "jp": "ありがとうございます！",
-  "page": 169,
+  "page": 171,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:004ba8",
   "jp": "はいはい……",
-  "page": 170,
+  "page": 172,
   "speaker": "c22",
-  "en": ""
+  "en": "Yeah, yeah... Thank you sooo much.",
+  "text": "Yeah, yeah... Thank you sooo much."
  },
  {
   "id": "ov19:004bb8",
   "jp": "ありがとうございますー。",
-  "page": 170,
+  "page": 172,
   "speaker": "c22",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:004bd4",
   "jp": "あれは……！",
-  "page": 171,
+  "page": 173,
   "speaker": "c2",
-  "en": ""
+  "en": "That's...!"
  },
  {
   "id": "ov19:004be4",
   "jp": "蒸気で動く……",
-  "page": 172,
+  "page": 174,
   "speaker": "c22",
-  "en": ""
+  "en": "A steam-powered... crab...?",
+  "text": "A steam-powered... crab...?"
  },
  {
   "id": "ov19:004bf4",
   "jp": "カニ……か？",
-  "page": 172,
+  "page": 174,
   "speaker": "c22",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:004c04",
   "jp": "おもしろい……",
-  "page": 173,
+  "page": 175,
   "speaker": "c22",
-  "en": ""
+  "en": "Interesting... I'll boil it whole!",
+  "text": "Interesting... I'll boil it whole!"
  },
  {
   "id": "ov19:004c14",
   "jp": "丸ごとボイルしてやるよ！",
-  "page": 173,
+  "page": 175,
   "speaker": "c22",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:004c30",
   "jp": "昴は忠告する。",
-  "page": 174,
+  "page": 176,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru warns: Carelessness is the",
+  "text": "Subaru warns: Carelessness is the greatest enemy."
  },
  {
   "id": "ov19:004c40",
   "jp": "油断大敵……と。",
-  "page": 174,
+  "page": 176,
   "speaker": "c25",
-  "en": ""
+  "en": "greatest enemy."
  },
  {
   "id": "ov19:004c54",
   "jp": "わかってるよ！",
-  "page": 175,
+  "page": 177,
   "speaker": "c22",
-  "en": ""
+  "en": "I know that!"
  },
  {
   "id": "ov19:004c64",
   "jp": "来ます！",
-  "page": 176,
+  "page": 178,
   "speaker": "c2",
-  "en": ""
+  "en": "Here it comes!"
  },
  {
   "id": "ov19:004c70",
   "jp": "よしっ……!!",
-  "page": 177,
+  "page": 179,
   "speaker": "c2",
-  "en": ""
+  "en": "All right...!!"
  },
  {
   "id": "ov19:004c80",
   "jp": "やったな、新次郎。",
-  "page": 178,
+  "page": 180,
   "speaker": "c22",
-  "en": ""
+  "en": "You did it, Shinjiro. Look, that seems",
+  "text": "You did it, Shinjiro. Look, that seems to be the exit."
  },
  {
   "id": "ov19:004c94",
   "jp": "さあ、そこが出口みたいだぜ。",
-  "page": 178,
+  "page": 180,
   "speaker": "c22",
-  "en": ""
+  "en": "to be the exit."
  },
  {
   "id": "ov19:004cb4",
   "jp": "昴は言った……",
-  "page": 179,
+  "page": 181,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru said: There is something to do",
+  "text": "Subaru said: There is something to do before that."
  },
  {
   "id": "ov19:004cc4",
   "jp": "その前にやることがある、と。",
-  "page": 179,
+  "page": 181,
   "speaker": "c25",
-  "en": ""
+  "en": "before that."
  },
  {
   "id": "ov19:004ce4",
   "jp": "なるほど……昴の言う通りだ。",
-  "page": 180,
+  "page": 182,
   "speaker": "c22",
-  "en": ""
+  "en": "I see... Subaru's right. All right, here",
+  "text": "I see... Subaru's right. All right, here goes..."
  },
  {
   "id": "ov19:004d04",
   "jp": "それじゃ、いくぜ……",
-  "page": 180,
+  "page": 182,
   "speaker": "c22",
-  "en": ""
+  "en": "goes..."
  },
  {
   "id": "ov19:004d1c",
   "jp": "勝利のポーズ……",
-  "page": 181,
+  "page": 183,
   "speaker": "c22",
-  "en": ""
+  "en": "Victory pose..."
  },
  {
   "id": "ov19:004d30",
   "jp": "決めっ……!!",
-  "page": 182,
+  "page": 184,
   "speaker": "c2",
-  "en": ""
+  "en": "Strike it!!"
  },
  {
   "id": "ov19:004d40",
   "jp": "着いたぞ……",
-  "page": 183,
+  "page": 185,
   "speaker": "c2",
-  "en": ""
+  "en": "We're here... This is Sunny-san's",
+  "text": "We're here... This is Sunny-san's house."
  },
  {
   "id": "ov19:004d50",
   "jp": "ここがサニーさんの家だ。",
-  "page": 183,
+  "page": 185,
   "speaker": "c2",
-  "en": ""
+  "en": "house."
  },
  {
   "id": "ov19:004d6c",
   "jp": "あいかわらず、あたしには",
-  "page": 184,
+  "page": 186,
   "speaker": "c22",
-  "en": ""
+  "en": "Same as ever, his taste is beyond me.",
+  "text": "Same as ever, his taste is beyond me."
  },
  {
   "id": "ov19:004d88",
   "jp": "理解できないセンスだね。",
-  "page": 184,
+  "page": 186,
   "speaker": "c22",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:004da4",
   "jp": "サニーさんが心配です……",
-  "page": 185,
+  "page": 187,
   "speaker": "c2",
-  "en": ""
+  "en": "I'm worried about Sunny-san... Let's",
+  "text": "I'm worried about Sunny-san... Let's go!"
  },
  {
   "id": "ov19:004dc0",
   "jp": "行きましょう！",
-  "page": 185,
+  "page": 187,
   "speaker": "c2",
-  "en": ""
+  "en": "go!"
  },
  {
   "id": "ov19:004dd0",
   "jp": "サニーさん……いませんか？",
-  "page": 186,
+  "page": 188,
   "speaker": "c2",
-  "en": ""
+  "en": "Sunny-san... Are you there?"
  },
  {
   "id": "ov19:004dec",
   "jp": "あっ……サニーさん！",
-  "page": 187,
+  "page": 189,
   "speaker": "c2",
-  "en": ""
+  "en": "Ah... Sunny-san!"
  },
  {
   "id": "ov19:004e04",
   "jp": "やあ、大河くん。",
-  "page": 188,
+  "page": 190,
   "speaker": "c125",
-  "en": ""
+  "en": "Hi there, Taiga-kun. And you've got",
+  "text": "Hi there, Taiga-kun. And you've got Sagitta and Subaru with you?"
  },
  {
   "id": "ov19:004e18",
   "jp": "サジータに、昴も一緒かい？",
-  "page": 188,
+  "page": 190,
   "speaker": "c125",
-  "en": ""
+  "en": "Sagitta and Subaru with you?"
  },
  {
   "id": "ov19:004e34",
   "jp": "サニーさん、",
-  "page": 189,
+  "page": 191,
   "speaker": "c2",
-  "en": ""
+  "en": "Sunny-san, you're all right!",
+  "text": "Sunny-san, you're all right!"
  },
  {
   "id": "ov19:004e44",
   "jp": "無事だったんですね！",
-  "page": 189,
+  "page": 191,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:004e5c",
   "jp": "ああ、まあ……無事だね。",
-  "page": 190,
+  "page": 192,
   "speaker": "c125",
-  "en": ""
+  "en": "Yeah, well... I'm all right, I guess. Did",
+  "text": "Yeah, well... I'm all right, I guess. Did you come looking for me?"
  },
  {
   "id": "ov19:004e78",
   "jp": "ひょっとして、探しに来た？",
-  "page": 190,
+  "page": 192,
   "speaker": "c125",
-  "en": ""
+  "en": "you come looking for me?"
  },
  {
   "id": "ov19:004e94",
   "jp": "アンタ、シアターに連絡も",
-  "page": 191,
+  "page": 193,
   "speaker": "c22",
-  "en": ""
+  "en": "What are you doing here, without so",
+  "text": "What are you doing here, without so much as a call to the Theater!?"
  },
  {
   "id": "ov19:004eb0",
   "jp": "よこさないで、何してるんだ!?",
-  "page": 191,
+  "page": 193,
   "speaker": "c22",
-  "en": ""
+  "en": "much as a call to the Theater!?"
  },
  {
   "id": "ov19:004ed0",
   "jp": "まあまあ、そう怒らないでよ。",
-  "page": 192,
+  "page": 194,
   "speaker": "c125",
-  "en": ""
+  "en": "Now, now, don't be so angry. My back",
+  "text": "Now, now, don't be so angry. My back can feel it."
  },
  {
   "id": "ov19:004ef0",
   "jp": "コシにひびくからさ。",
-  "page": 192,
+  "page": 194,
   "speaker": "c125",
-  "en": ""
+  "en": "can feel it."
  },
  {
   "id": "ov19:004f08",
   "jp": "腰に……？",
-  "page": 193,
+  "page": 195,
   "speaker": "c2",
-  "en": ""
+  "en": "Your back...? Could it be...?",
+  "text": "Your back...? Could it be...?"
  },
  {
   "id": "ov19:004f14",
   "jp": "もしかして……",
-  "page": 193,
+  "page": 195,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:004f24",
   "jp": "どっきり腰ですか……？",
-  "page": 194,
+  "page": 196,
   "speaker": "c2",
-  "en": ""
+  "en": "Is it a startled back...?"
  },
  {
   "id": "ov19:004f6c",
   "jp": "ドッキリゴシ……？",
-  "page": 195,
+  "page": 197,
   "speaker": "c125",
   "row": 1,
   "with": "なんだい、それは……？",
-  "en": ""
+  "en": "A startled back...?"
  },
  {
   "id": "ov19:004f80",
   "jp": "なんだい、それは……？",
-  "page": 196,
+  "page": 198,
   "speaker": "c125",
   "row": 2,
   "with": "ドッキリゴシ……？",
-  "en": ""
+  "en": "What in the world is that...?"
  },
  {
   "id": "ov19:004f98",
   "jp": "どっきりしたあまり、",
-  "page": 197,
+  "page": 199,
   "speaker": "c2",
-  "en": ""
+  "en": "It's when you're so startled that your",
+  "text": "It's when you're so startled that your back gives out!"
  },
  {
   "id": "ov19:004fb0",
   "jp": "腰が抜けてしまうことです！",
-  "page": 197,
+  "page": 199,
   "speaker": "c2",
-  "en": ""
+  "en": "back gives out!"
  },
  {
   "id": "ov19:004fcc",
   "jp": "大河……君が言いたいのは、",
-  "page": 198,
+  "page": 200,
   "speaker": "c25",
-  "en": ""
+  "en": "Taiga... Do you perhaps mean a",
+  "text": "Taiga... Do you perhaps mean a \"strained back\"?"
  },
  {
   "id": "ov19:004fe8",
   "jp": "「ぎっくり腰」じゃないか？",
-  "page": 198,
+  "page": 200,
   "speaker": "c25",
-  "en": ""
+  "en": "\"strained back\"?"
  },
  {
   "id": "ov19:005004",
   "jp": "ギックリゴシ……？",
-  "page": 199,
+  "page": 201,
   "speaker": "c125",
-  "en": ""
+  "en": "A strained back...?"
  },
  {
   "id": "ov19:005018",
   "jp": "急性の腰痛の総称だ。",
-  "page": 200,
+  "page": 202,
   "speaker": "c25",
   "row": 1,
   "with": "魔女の一撃……とも言われる。",
-  "en": ""
+  "en": "A general term for sudden back pain."
  },
  {
   "id": "ov19:005030",
   "jp": "魔女の一撃……とも言われる。",
-  "page": 201,
+  "page": 203,
   "speaker": "c25",
   "row": 2,
   "with": "急性の腰痛の総称だ。",
-  "en": ""
+  "en": "Also called... the witch's blow."
  },
  {
   "id": "ov19:004f3c",
   "jp": "へっぴり腰ですか……？",
-  "page": 202,
+  "page": 204,
   "speaker": "c2",
-  "en": ""
+  "en": "Is it a spineless back...?"
  },
  {
   "id": "ov19:005050",
   "jp": "ヘッピリゴシ……？",
-  "page": 203,
+  "page": 205,
   "speaker": "c125",
   "row": 1,
   "with": "なんだい、それは……？",
-  "en": ""
+  "en": "A spineless back...?"
  },
  {
   "id": "ov19:005064",
   "jp": "え……？　えーと……あれ？",
-  "page": 204,
+  "page": 206,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh...? Um... Wait... It's when someone",
+  "text": "Huh...? Um... Wait... It's when someone acts like a wimp... I think?"
  },
  {
   "id": "ov19:005080",
   "jp": "情けない態度のこと……かな？",
-  "page": 204,
+  "page": 206,
   "speaker": "c2",
-  "en": ""
+  "en": "acts like a wimp... I think?"
  },
  {
   "id": "ov19:0050a0",
   "jp": "アハハ……！",
-  "page": 205,
+  "page": 207,
   "speaker": "c22",
-  "en": ""
+  "en": "Ahaha...! You tell him, Shinjiro!",
+  "text": "Ahaha...! You tell him, Shinjiro!"
  },
  {
   "id": "ov19:0050b0",
   "jp": "言うねえ、新次郎！",
-  "page": 205,
+  "page": 207,
   "speaker": "c22",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:0050c4",
   "jp": "昴は思った……",
-  "page": 206,
+  "page": 208,
   "speaker": "c25",
   "row": 1,
   "with": "あながち間違いではない、と。",
-  "en": ""
+  "en": "Subaru thought:"
  },
  {
   "id": "ov19:0050d4",
   "jp": "あながち間違いではない、と。",
-  "page": 207,
+  "page": 209,
   "speaker": "c25",
   "row": 2,
   "with": "昴は思った……",
-  "en": ""
+  "en": "That is not entirely wrong."
  },
  {
   "id": "ov19:0050f4",
   "jp": "正確には……ぎっくり腰。",
-  "page": 208,
+  "page": 210,
   "speaker": "c25",
   "row": 1,
   "with": "魔女の一撃……とも言われる。",
-  "en": ""
+  "en": "To be exact... a strained back."
  },
  {
   "id": "ov19:004f54",
   "jp": "ぎっくり腰ですか……？",
-  "page": 209,
+  "page": 211,
   "speaker": "c2",
-  "en": ""
+  "en": "Is it a strained back...?"
  },
  {
   "id": "ov19:005110",
   "jp": "あれ……なんだったっけ。",
-  "page": 212,
+  "page": 214,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh... What was it called again?",
+  "text": "Huh... What was it called again? Scared... Startled..."
  },
  {
   "id": "ov19:00512c",
   "jp": "びっくり……どっきり……",
-  "page": 212,
+  "page": 214,
   "speaker": "c2",
-  "en": ""
+  "en": "Scared... Startled..."
  },
  {
   "id": "ov19:005148",
   "jp": "へえ、魔女の一撃……ね。",
-  "page": 216,
+  "page": 218,
   "speaker": "c125",
-  "en": ""
+  "en": "Ohh, the witch's blow, huh? Now that's",
+  "text": "Ohh, the witch's blow, huh? Now that's a perfect fit."
  },
  {
   "id": "ov19:005164",
   "jp": "そりゃまさにピッタリだ。",
-  "page": 216,
+  "page": 218,
   "speaker": "c125",
-  "en": ""
+  "en": "a perfect fit."
  },
  {
   "id": "ov19:005180",
   "jp": "え……？",
-  "page": 217,
+  "page": 219,
   "speaker": "c2",
-  "en": ""
+  "en": "Huh...? What do you mean?",
+  "text": "Huh...? What do you mean?"
  },
  {
   "id": "ov19:00518c",
   "jp": "どういうことですか？",
-  "page": 217,
+  "page": 219,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:0051a4",
   "jp": "朝、大きな地震があっただろ？",
-  "page": 218,
+  "page": 220,
   "speaker": "c125",
-  "en": ""
+  "en": "There was a big earthquake this",
+  "text": "There was a big earthquake this morning, right? Well, right after that..."
  },
  {
   "id": "ov19:0051c4",
   "jp": "その直後のことだけどね……",
-  "page": 218,
+  "page": 220,
   "speaker": "c125",
-  "en": ""
+  "en": "morning, right? Well, right after that..."
  },
  {
   "id": "ov19:0051e0",
   "jp": "この部屋に突然、女性と",
-  "page": 219,
+  "page": 221,
   "speaker": "c125",
-  "en": ""
+  "en": "A woman and a huge man like a bull",
+  "text": "A woman and a huge man like a bull suddenly appeared in this room."
  },
  {
   "id": "ov19:0051f8",
   "jp": "牛のような大男が現れてさ。",
-  "page": 219,
+  "page": 221,
   "speaker": "c125",
-  "en": ""
+  "en": "suddenly appeared in this room."
  },
  {
   "id": "ov19:005214",
   "jp": "で、女性がボクに言うんだ。",
-  "page": 220,
+  "page": 222,
   "speaker": "c125",
-  "en": ""
+  "en": "And the woman says to me, \"Give me",
+  "text": "And the woman says to me, \"Give me the ring.\""
  },
  {
   "id": "ov19:005230",
   "jp": "「指輪をよこしなさい」って。",
-  "page": 220,
+  "page": 222,
   "speaker": "c125",
-  "en": ""
+  "en": "the ring.\""
  },
  {
   "id": "ov19:005250",
   "jp": "ふっ……",
-  "page": 221,
+  "page": 223,
   "speaker": "c25",
-  "en": ""
+  "en": "Heh... How passionate.",
+  "text": "Heh... How passionate."
  },
  {
   "id": "ov19:00525c",
   "jp": "それは、情熱的だね。",
-  "page": 221,
+  "page": 223,
   "speaker": "c25",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:005274",
   "jp": "だろ……？　似たような",
-  "page": 222,
+  "page": 224,
   "speaker": "c125",
-  "en": ""
+  "en": "Isn't it...? I've had plenty of similar",
+  "text": "Isn't it...? I've had plenty of similar experiences, but..."
  },
  {
   "id": "ov19:00528c",
   "jp": "経験は何度もあるけどさ……",
-  "page": 222,
+  "page": 224,
   "speaker": "c125",
-  "en": ""
+  "en": "experiences, but..."
  },
  {
   "id": "ov19:0052a8",
   "jp": "初対面の女性にそんなことを",
-  "page": 223,
+  "page": 225,
   "speaker": "c125",
-  "en": ""
+  "en": "It's the first time a woman said that to",
+  "text": "It's the first time a woman said that to me the moment we met."
  },
  {
   "id": "ov19:0052c4",
   "jp": "言われたのは、初めてだよ。",
-  "page": 223,
+  "page": 225,
   "speaker": "c125",
-  "en": ""
+  "en": "me the moment we met."
  },
  {
   "id": "ov19:0052e0",
   "jp": "しかも、ボクの鼻先に思いきり",
-  "page": 224,
+  "page": 226,
   "speaker": "c125",
-  "en": ""
+  "en": "And with her sword stuck right under",
+  "text": "And with her sword stuck right under my nose, no less."
  },
  {
   "id": "ov19:005300",
   "jp": "剣をつきつけて、ね。",
-  "page": 224,
+  "page": 226,
   "speaker": "c125",
-  "en": ""
+  "en": "my nose, no less."
  },
  {
   "id": "ov19:005318",
   "jp": "それで……",
-  "page": 225,
+  "page": 227,
   "speaker": "c22",
-  "en": ""
+  "en": "So... You got startled, and strained",
+  "text": "So... You got startled, and strained your back?"
  },
  {
   "id": "ov19:005324",
   "jp": "ビックリして、ギックリ腰か？",
-  "page": 225,
+  "page": 227,
   "speaker": "c22",
-  "en": ""
+  "en": "your back?"
  },
  {
   "id": "ov19:005344",
   "jp": "いやぁ、いきなりだったから",
-  "page": 226,
+  "page": 228,
   "speaker": "c125",
-  "en": ""
+  "en": "Well, it was so sudden, I jumped and",
+  "text": "Well, it was so sudden, I jumped and banged my back."
  },
  {
   "id": "ov19:005360",
   "jp": "驚いてコシを打っちゃってね。",
-  "page": 226,
+  "page": 228,
   "speaker": "c125",
-  "en": ""
+  "en": "banged my back."
  },
  {
   "id": "ov19:005380",
   "jp": "まさに魔女の一撃だよ。あまり",
-  "page": 227,
+  "page": 229,
   "speaker": "c125",
-  "en": ""
+  "en": "A witch's blow, all right. Not exactly",
+  "text": "A witch's blow, all right. Not exactly cool, is it?"
  },
  {
   "id": "ov19:0053a0",
   "jp": "カッコイイもんじゃないだろ？",
-  "page": 227,
+  "page": 229,
   "speaker": "c125",
-  "en": ""
+  "en": "cool, is it?"
  },
  {
   "id": "ov19:0053c0",
   "jp": "だから、連絡しなかったんだ。",
-  "page": 228,
+  "page": 230,
   "speaker": "c125",
-  "en": ""
+  "en": "That's why I didn't call. Did I make you",
+  "text": "That's why I didn't call. Did I make you all worry?"
  },
  {
   "id": "ov19:0053e0",
   "jp": "みんなには心配かけたかな？",
-  "page": 228,
+  "page": 230,
   "speaker": "c125",
-  "en": ""
+  "en": "all worry?"
  },
  {
   "id": "ov19:0053fc",
   "jp": "それはいいんですけど……",
-  "page": 229,
+  "page": 231,
   "speaker": "c2",
-  "en": ""
+  "en": "That's all right, but... in the end, did",
+  "text": "That's all right, but... in the end, did you give them the ring?"
  },
  {
   "id": "ov19:005418",
   "jp": "結局、指輪は渡したんですか？",
-  "page": 229,
+  "page": 231,
   "speaker": "c2",
-  "en": ""
+  "en": "you give them the ring?"
  },
  {
   "id": "ov19:005438",
   "jp": "って言うか……",
-  "page": 230,
+  "page": 232,
   "speaker": "c22",
-  "en": ""
+  "en": "I mean... What is this ring, anyway?",
+  "text": "I mean... What is this ring, anyway?"
  },
  {
   "id": "ov19:005448",
   "jp": "何だよ、その指輪ってさ？",
-  "page": 230,
+  "page": 232,
   "speaker": "c22",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:005464",
   "jp": "これなんだけど……探してた",
-  "page": 231,
+  "page": 233,
   "speaker": "c125",
-  "en": ""
+  "en": "It's this one... but it seems it wasn't",
+  "text": "It's this one... but it seems it wasn't the ring they were looking for."
  },
  {
   "id": "ov19:005480",
   "jp": "指輪じゃなかったらしくて。",
-  "page": 231,
+  "page": 233,
   "speaker": "c125",
-  "en": ""
+  "en": "the ring they were looking for."
  },
  {
   "id": "ov19:00549c",
   "jp": "牛くんが、ゴミ呼ばわりして",
-  "page": 232,
+  "page": 234,
   "speaker": "c125",
-  "en": ""
+  "en": "Mr. Bull called it trash, got mad and",
+  "text": "Mr. Bull called it trash, got mad and threw it at me."
  },
  {
   "id": "ov19:0054b8",
   "jp": "怒って投げつけていったよ。",
-  "page": 232,
+  "page": 234,
   "speaker": "c125",
-  "en": ""
+  "en": "threw it at me."
  },
  {
   "id": "ov19:0054d4",
   "jp": "昴は感じる……",
-  "page": 233,
+  "page": 235,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru senses: This is no ordinary",
+  "text": "Subaru senses: This is no ordinary ring."
  },
  {
   "id": "ov19:0054e4",
   "jp": "これは、ただの指輪ではない。",
-  "page": 233,
+  "page": 235,
   "speaker": "c25",
-  "en": ""
+  "en": "ring."
  },
  {
   "id": "ov19:005504",
   "jp": "古ぼけた指輪だが、",
-  "page": 234,
+  "page": 236,
   "speaker": "c25",
-  "en": ""
+  "en": "It is a timeworn ring, but I sense great",
+  "text": "It is a timeworn ring, but I sense great history and value in it."
  },
  {
   "id": "ov19:005518",
   "jp": "とても歴史と価値を感じる。",
-  "page": 234,
+  "page": 236,
   "speaker": "c25",
-  "en": ""
+  "en": "history and value in it."
  },
  {
   "id": "ov19:005534",
   "jp": "そうかぁ……？",
-  "page": 235,
+  "page": 237,
   "speaker": "c22",
-  "en": ""
+  "en": "You think so...? It's just some",
+  "text": "You think so...? It's just some timeworn ring, isn't it?"
  },
  {
   "id": "ov19:005544",
   "jp": "ただの古ぼけた指輪だろ？",
-  "page": 235,
+  "page": 237,
   "speaker": "c22",
-  "en": ""
+  "en": "timeworn ring, isn't it?"
  },
  {
   "id": "ov19:005560",
   "jp": "それなら、こっちの",
-  "page": 236,
+  "page": 238,
   "speaker": "c22",
-  "en": ""
+  "en": "If you ask me, this diamond ring here",
+  "text": "If you ask me, this diamond ring here is better."
  },
  {
   "id": "ov19:005574",
   "jp": "ダイヤの指輪の方がいいだろ。",
-  "page": 236,
+  "page": 238,
   "speaker": "c22",
-  "en": ""
+  "en": "is better."
  },
  {
   "id": "ov19:005594",
   "jp": "金銭的価値しか計れない者ほど",
-  "page": 238,
+  "page": 240,
   "speaker": "c25",
-  "en": ""
+  "en": "No one is as pitiful as those who",
+  "text": "No one is as pitiful as those who measure worth only in money."
  },
  {
   "id": "ov19:0055b4",
   "jp": "あわれな者はいない……と。",
-  "page": 238,
+  "page": 240,
   "speaker": "c25",
-  "en": ""
+  "en": "measure worth only in money."
  },
  {
   "id": "ov19:0055d0",
   "jp": "それじゃ聞いてみようぜ……",
-  "page": 239,
+  "page": 241,
   "speaker": "c22",
-  "en": ""
+  "en": "Then let's ask someone... Hey, Shinjiro!",
+  "text": "Then let's ask someone... Hey, Shinjiro!"
  },
  {
   "id": "ov19:0055ec",
   "jp": "おいっ、新次郎！",
-  "page": 239,
+  "page": 241,
   "speaker": "c22",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:005600",
   "jp": "わひゃあっ!!",
-  "page": 240,
+  "page": 242,
   "speaker": "c2",
-  "en": ""
+  "en": "Eeep!! Y-You're asking me...?",
+  "text": "Eeep!! Y-You're asking me...?"
  },
  {
   "id": "ov19:005610",
   "jp": "ぼ、ぼくですか……？",
-  "page": 240,
+  "page": 242,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:005628",
   "jp": "あたしの指輪と昴の指輪……",
-  "page": 241,
+  "page": 243,
   "speaker": "c22",
-  "en": ""
+  "en": "My ring and Subaru's ring... Which one",
+  "text": "My ring and Subaru's ring... Which one do you think is worth more?"
  },
  {
   "id": "ov19:005644",
   "jp": "どっちが価値があると思う？",
-  "page": 241,
+  "page": 243,
   "speaker": "c22",
-  "en": ""
+  "en": "do you think is worth more?"
  },
  {
   "id": "ov19:005660",
   "jp": "って言うか、それはどっちも",
-  "page": 242,
+  "page": 244,
   "speaker": "c125",
-  "en": ""
+  "en": "I mean, they're both my rings, you",
+  "text": "I mean, they're both my rings, you know."
  },
  {
   "id": "ov19:00567c",
   "jp": "ボクの指輪だけどね。",
-  "page": 242,
+  "page": 244,
   "speaker": "c125",
-  "en": ""
+  "en": "know."
  },
  {
   "id": "ov19:005694",
   "jp": "え、えーと……",
-  "page": 243,
+  "page": 245,
   "speaker": "c2",
-  "en": ""
+  "en": "U-Um..."
  },
  {
   "id": "ov19:0056e0",
   "jp": "うーん……",
-  "page": 244,
+  "page": 246,
   "speaker": "c2",
   "row": 1,
   "with": "ダイヤの指輪かな？",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "ov19:0056a4",
   "jp": "ダイヤの指輪かな？",
-  "page": 245,
+  "page": 247,
   "speaker": "c2",
   "row": 2,
   "with": "うーん……",
-  "en": ""
+  "en": "The diamond ring, maybe?"
  },
  {
   "id": "ov19:0056ec",
   "jp": "そうかそうか……さすが",
-  "page": 246,
+  "page": 248,
   "speaker": "c22",
-  "en": ""
+  "en": "I see, I see... That's our Shinjiro,",
+  "text": "I see, I see... That's our Shinjiro, you've got a good eye!"
  },
  {
   "id": "ov19:005704",
   "jp": "新次郎、見る目があるな！",
-  "page": 246,
+  "page": 248,
   "speaker": "c22",
-  "en": ""
+  "en": "you've got a good eye!"
  },
  {
   "id": "ov19:005720",
   "jp": "昴は、失望した……",
-  "page": 247,
+  "page": 249,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru is disappointed: Taiga has no",
+  "text": "Subaru is disappointed: Taiga has no eye for value."
  },
  {
   "id": "ov19:005734",
   "jp": "大河の見る目の無さに。",
-  "page": 247,
+  "page": 249,
   "speaker": "c25",
-  "en": ""
+  "en": "eye for value."
  },
  {
   "id": "ov19:00574c",
   "jp": "と、とにかくサニーさんも",
-  "page": 248,
+  "page": 250,
   "speaker": "c2",
-  "en": ""
+  "en": "A-Anyway, Sunny-san is safe and",
+  "text": "A-Anyway, Sunny-san is safe and sound, so..."
  },
  {
   "id": "ov19:005768",
   "jp": "無事だったことですし……",
-  "page": 248,
+  "page": 250,
   "speaker": "c2",
-  "en": ""
+  "en": "sound, so..."
  },
  {
   "id": "ov19:005784",
   "jp": "いったん、シアターに",
-  "page": 249,
+  "page": 251,
   "speaker": "c2",
-  "en": ""
+  "en": "let's go back to the Theater for now!",
+  "text": "let's go back to the Theater for now!"
  },
  {
   "id": "ov19:00579c",
   "jp": "戻りましょう！",
-  "page": 249,
+  "page": 251,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:0057ac",
   "jp": "ああ……そうだ、大河くん。",
-  "page": 250,
+  "page": 252,
   "speaker": "c125",
-  "en": ""
+  "en": "Yeah... Oh, right, Taiga-kun. You can",
+  "text": "Yeah... Oh, right, Taiga-kun. You can have that ring."
  },
  {
   "id": "ov19:0057c8",
   "jp": "その指輪、あげるよ。",
-  "page": 250,
+  "page": 252,
   "speaker": "c125",
-  "en": ""
+  "en": "have that ring."
  },
  {
   "id": "ov19:0057e0",
   "jp": "サジータが言ったとおり、",
-  "page": 251,
+  "page": 253,
   "speaker": "c125",
-  "en": ""
+  "en": "Just like Sagitta said, that one is",
+  "text": "Just like Sagitta said, that one is very expensive."
  },
  {
   "id": "ov19:0057fc",
   "jp": "それはとても高価なものだ。",
-  "page": 251,
+  "page": 253,
   "speaker": "c125",
-  "en": ""
+  "en": "very expensive."
  },
  {
   "id": "ov19:005818",
   "jp": "ボクの指輪だってことを忘れず",
-  "page": 252,
+  "page": 254,
   "speaker": "c125",
-  "en": ""
+  "en": "Don't forget that it's my ring, and",
+  "text": "Don't forget that it's my ring, and take good care of it."
  },
  {
   "id": "ov19:005838",
   "jp": "大事に使ってくれよ。",
-  "page": 252,
+  "page": 254,
   "speaker": "c125",
-  "en": ""
+  "en": "take good care of it."
  },
  {
   "id": "ov19:0056b8",
   "jp": "歴史的な指輪かな？",
-  "page": 254,
+  "page": 256,
   "speaker": "c2",
   "row": 2,
   "with": "うーん……",
-  "en": ""
+  "en": "The historic ring, maybe?"
  },
  {
   "id": "ov19:005850",
   "jp": "昴は安心した……",
-  "page": 255,
+  "page": 257,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru is relieved: Taiga's eyes are",
+  "text": "Subaru is relieved: Taiga's eyes are not just for show."
  },
  {
   "id": "ov19:005864",
   "jp": "大河の目は節穴ではない。",
-  "page": 255,
+  "page": 257,
   "speaker": "c25",
-  "en": ""
+  "en": "not just for show."
  },
  {
   "id": "ov19:005880",
   "jp": "クッ……！",
-  "page": 256,
+  "page": 258,
   "speaker": "c22",
-  "en": ""
+  "en": "Ngh...! Even you're siding with Subaru,",
+  "text": "Ngh...! Even you're siding with Subaru, Shinjiro!?"
  },
  {
   "id": "ov19:00588c",
   "jp": "新次郎まで昴の肩を持つのか!?",
-  "page": 256,
+  "page": 258,
   "speaker": "c22",
-  "en": ""
+  "en": "Shinjiro!?"
  },
  {
   "id": "ov19:0058ac",
   "jp": "昴が言った通り、それは",
-  "page": 260,
+  "page": 262,
   "speaker": "c125",
-  "en": ""
+  "en": "Just like Subaru said, that one is",
+  "text": "Just like Subaru said, that one is worth a great deal."
  },
  {
   "id": "ov19:0058c4",
   "jp": "とても価値のあるものだ。",
-  "page": 260,
+  "page": 262,
   "speaker": "c125",
-  "en": ""
+  "en": "worth a great deal."
  },
  {
   "id": "ov19:0056cc",
   "jp": "どっちも……かな？",
-  "page": 262,
+  "page": 264,
   "speaker": "c2",
-  "en": ""
+  "en": "Both of them... maybe?"
  },
  {
   "id": "ov19:0058e0",
   "jp": "はぁ……やっぱりな。",
-  "page": 263,
+  "page": 265,
   "speaker": "c22",
-  "en": ""
+  "en": "Haah... Figures. I knew you'd say",
+  "text": "Haah... Figures. I knew you'd say that..."
  },
  {
   "id": "ov19:0058f8",
   "jp": "そう答えると思ったよ……",
-  "page": 263,
+  "page": 265,
   "speaker": "c22",
-  "en": ""
+  "en": "that..."
  },
  {
   "id": "ov19:005914",
   "jp": "確かに、どちらの指輪にも",
-  "page": 264,
+  "page": 266,
   "speaker": "c25",
-  "en": ""
+  "en": "It is true, each of the rings has a",
+  "text": "It is true, each of the rings has a certain value of its own."
  },
  {
   "id": "ov19:005930",
   "jp": "それなりの価値はあるだろう。",
-  "page": 264,
+  "page": 266,
   "speaker": "c25",
-  "en": ""
+  "en": "certain value of its own."
  },
  {
   "id": "ov19:005950",
   "jp": "どっちか気に入った方を",
-  "page": 265,
+  "page": 267,
   "speaker": "c125",
-  "en": ""
+  "en": "I was thinking of giving you whichever",
+  "text": "I was thinking of giving you whichever one you liked, but..."
  },
  {
   "id": "ov19:005968",
   "jp": "あげようかと思ったけど……",
-  "page": 265,
+  "page": 267,
   "speaker": "c125",
-  "en": ""
+  "en": "one you liked, but..."
  },
  {
   "id": "ov19:005984",
   "jp": "さすがに両方ってわけには",
-  "page": 266,
+  "page": 268,
   "speaker": "c125",
-  "en": ""
+  "en": "I can't very well let you have both.",
+  "text": "I can't very well let you have both."
  },
  {
   "id": "ov19:0059a0",
   "jp": "いかないな。",
-  "page": 266,
+  "page": 268,
   "speaker": "c125",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:0059b0",
   "jp": "えっ、そうだったんですか……",
-  "page": 267,
+  "page": 269,
   "speaker": "c2",
-  "en": ""
+  "en": "Oh, you were...?"
  },
  {
   "id": "ov19:0059d0",
   "jp": "さあ、シアターに戻ろうか。",
-  "page": 268,
+  "page": 270,
   "speaker": "c125",
   "row": 1,
   "with": "今日はボクのオゴリだよ！",
-  "en": ""
+  "en": "Now, let's go back to the Theater."
  },
  {
   "id": "ov19:0059ec",
   "jp": "今日はボクのオゴリだよ！",
-  "page": 269,
+  "page": 271,
   "speaker": "c125",
   "row": 2,
   "with": "さあ、シアターに戻ろうか。",
-  "en": ""
+  "en": "Today, it's all on me!"
  },
  {
   "id": "ov19:005a08",
   "jp": "わ、わかりませんよ……",
-  "page": 270,
+  "page": 272,
   "speaker": "c2",
-  "en": ""
+  "en": "I-I have no idea... How could I know",
+  "text": "I-I have no idea... How could I know that...?"
  },
  {
   "id": "ov19:005a20",
   "jp": "そんなこと……",
-  "page": 270,
+  "page": 272,
   "speaker": "c2",
-  "en": ""
+  "en": "that...?"
  },
  {
   "id": "ov19:005a30",
   "jp": "やれやれ……",
-  "page": 271,
+  "page": 273,
   "speaker": "c22",
-  "en": ""
+  "en": "Good grief... It was a waste of breath",
+  "text": "Good grief... It was a waste of breath to ask."
  },
  {
   "id": "ov19:005a40",
   "jp": "聞くだけムダだったか。",
-  "page": 271,
+  "page": 273,
   "speaker": "c22",
-  "en": ""
+  "en": "to ask."
  },
  {
   "id": "ov19:005a58",
   "jp": "そうそう、来てくれたおわびに",
-  "page": 274,
+  "page": 276,
   "speaker": "c125",
   "row": 1,
   "with": "今日はボクのオゴリだよ！",
-  "en": ""
+  "en": "Oh, and sorry I made you come here..."
  },
  {
   "id": "ov19:005a78",
   "jp": "ありがとうございます！",
-  "page": 275,
+  "page": 277,
   "speaker": "c2",
-  "en": ""
+  "en": "Thank you very much!"
  },
  {
   "id": "ov19:005a90",
   "jp": "あー、疲れた……",
-  "page": 276,
+  "page": 278,
   "speaker": "c22",
-  "en": ""
+  "en": "Ahh, I'm beat... Okay, let's hurry up",
+  "text": "Ahh, I'm beat... Okay, let's hurry up and go home!"
  },
  {
   "id": "ov19:005aa4",
   "jp": "んじゃ、さっさと帰ろうぜ！",
-  "page": 276,
+  "page": 278,
   "speaker": "c22",
-  "en": ""
+  "en": "and go home!"
  },
  {
   "id": "ov19:005ac0",
   "jp": "はいっ……!!",
-  "page": 277,
+  "page": 279,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes, ma'am...!!"
  },
  {
   "id": "ov19:005ad0",
   "jp": "……あれ？",
-  "page": 278,
+  "page": 280,
   "speaker": "c125",
-  "en": ""
+  "en": "...Huh? But I've got a strained back.",
+  "text": "...Huh? But I've got a strained back."
  },
  {
   "id": "ov19:005adc",
   "jp": "ボク、ぎっくり腰なんだけど。",
-  "page": 278,
+  "page": 280,
   "speaker": "c125",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov19:005afc",
   "jp": "だれも、背負ってくれないの？",
-  "page": 279,
+  "page": 281,
   "speaker": "c125",
-  "en": ""
+  "en": "Isn't anyone going to carry me? Boo",
+  "text": "Isn't anyone going to carry me? Boo hoo..."
  },
  {
   "id": "ov19:005b1c",
   "jp": "トホホ……",
-  "page": 279,
+  "page": 281,
   "speaker": "c125",
-  "en": ""
+  "en": "hoo..."
  }
 ]

@@ -53,7 +53,7 @@ def draw(im, wood, text):
     for n, line in enumerate(lines):
         ink = gfx.mask(line, gfx.SMALL)
         assert ink.width <= TEXT, line
-        gfx.letter(new, ((new.width - ink.width) // 2, 2 + 8 * n), ink, light, light if n == 0 else colour, edge)
+        gfx.letter(new, ((new.width - ink.width) // 2, 1 + 8 * n), ink, light, light if n == 0 else colour, edge)
     return new
 
 

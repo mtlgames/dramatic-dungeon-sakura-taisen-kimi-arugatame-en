@@ -1,0 +1,5 @@
+# Small graphics. source (ROM path or CPK id), Japanese, English (| = line break).
+1179	タッチペンの準備をしてね！	Get your stylus ready!
+EF_CHR_028_yuri.ntft	ウワサですよ！	Rumor|has it!
+mainStatus/Character0.ncgr	金	G
+icon/itemicon.NCGR	ミス	MISS

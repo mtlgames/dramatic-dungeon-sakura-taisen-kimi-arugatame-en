@@ -17,6 +17,7 @@ import ndspy.rom
 import cpk
 import engine
 import gfx
+import gfx_lips
 import insert
 import ndsrom
 from check_rom import ROOT, check
@@ -45,7 +46,7 @@ def build(text=None):
     orig = ROM.read_bytes()
     rom = ndspy.rom.NintendoDSRom(orig)
     art = {} if text is None else gfx.edits(lambda f: cpk_file(rom, f) if isinstance(f, int) else bytes(rom.getFileByName(f)))
-    rom.setFileByName(CPK, cpk.rebuild(rom.getFileByName(CPK), {f: b for f, b in art.items() if isinstance(f, int)}))
+    rom.setFileByName(CPK, cpk.rebuild(rom.getFileByName(CPK), {str(f): b for f, b in art.items() if isinstance(f, int)}))
     for f, b in art.items():
         if not isinstance(f, int):
             rom.setFileByName(f, b)
@@ -80,18 +81,23 @@ def put_text(rom, en):
     rom.arm9OverlayTable = ndspy.code.saveOverlayTable(ovs)
     code = ndspy.code.MainCodeFile(rom.arm9, ARM9_BASE)
     data, block = insert.arm9(src["arm9"], en, engine.RES_BASE)
+    patches = []
+    for make in (gfx_lips.word_code, engine.tag_code, engine.fit_code):
+        block = block.ljust(len(block) + 3 & ~3, b"\0")
+        new, more = make(engine.RES_BASE + len(block), src["arm9"])
+        block += new
+        patches += more
     fontfile, _ = engine.font(bytes(rom.getFileByName(engine.FONT)), src["arm9"])
     rom.setFileByName(engine.FONT, fontfile)
     parts, at = {}, 0
     for s in code.sections:
         parts[s.ramAddress] = data[at:at + len(s.data)]
         at += len(s.data)
-    engine.apply(parts, len(block))
+    engine.apply(parts, len(block), patches)
     for s in code.sections:
         s.data = bytes(parts[s.ramAddress])
-    if block:
-        block = block.ljust(len(block) + 31 & ~31, b"\0")
-        code.sections.append(ndspy.code.MainCodeFile.Section(block, engine.RES_BASE, 0))
+    block = block.ljust(len(block) + 31 & ~31, b"\0")
+    code.sections.append(ndspy.code.MainCodeFile.Section(block, engine.RES_BASE, 0))
     rom.arm9 = code.save()
 
 

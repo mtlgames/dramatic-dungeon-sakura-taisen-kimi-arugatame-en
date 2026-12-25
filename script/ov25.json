@@ -4,674 +4,715 @@
   "jp": "それでは、集まった情報から",
   "page": 1,
   "speaker": "c125",
-  "en": ""
+  "en": "All right, let's go over where we",
+  "text": "All right, let's go over where we stand, based on what we've gathered."
  },
  {
   "id": "ov25:00221c",
   "jp": "現在の状況を確認しよう。",
   "page": 1,
   "speaker": "c125",
-  "en": ""
+  "en": "stand, based on what we've gathered."
  },
  {
   "id": "ov25:002238",
   "jp": "さて、あらためて確認して",
   "page": 2,
   "speaker": "c125",
-  "en": ""
+  "en": "Now then, is there anything you'd like",
+  "text": "Now then, is there anything you'd like to go over again?"
  },
  {
   "id": "ov25:002254",
   "jp": "おきたいことはあるかな？",
   "page": 2,
   "speaker": "c125",
-  "en": ""
+  "en": "to go over again?"
  },
  {
   "id": "ov25:002270",
   "jp": "そうですね……",
   "page": 3,
   "speaker": "c2",
-  "en": ""
+  "en": "That's true..."
  },
  {
   "id": "ov25:0022c8",
   "jp": "ジャンヌが生きているのは",
   "page": 4,
   "speaker": "c2",
-  "en": ""
+  "en": "Why is Jeanne alive?",
+  "text": "Why is Jeanne alive?"
  },
  {
   "id": "ov25:0022e4",
   "jp": "なぜでしょうか？",
   "page": 4,
   "speaker": "c2",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:0022f8",
   "jp": "彼女は、数百年前に生きていた",
   "page": 5,
   "speaker": "c2",
-  "en": ""
+  "en": "She should be a French heroine who",
+  "text": "She should be a French heroine who lived hundreds of years ago."
  },
  {
   "id": "ov25:002318",
   "jp": "フランスの英雄のはずです。",
   "page": 5,
   "speaker": "c2",
-  "en": ""
+  "en": "lived hundreds of years ago."
  },
  {
   "id": "ov25:002334",
   "jp": "そう……彼女は祖国のために",
   "page": 6,
   "speaker": "c10",
-  "en": ""
+  "en": "Yes... She fought for her homeland,",
+  "text": "Yes... She fought for her homeland, was betrayed, and was executed."
  },
  {
   "id": "ov25:002350",
   "jp": "戦い、裏切られ、処刑された。",
   "page": 6,
   "speaker": "c10",
-  "en": ""
+  "en": "was betrayed, and was executed."
  },
  {
   "id": "ov25:002370",
   "jp": "歴史ではそういうことになって",
   "page": 7,
   "speaker": "c10",
-  "en": ""
+  "en": "So history tells us. The truth, it",
+  "text": "So history tells us. The truth, it seems, is different."
  },
  {
   "id": "ov25:002390",
   "jp": "いるけど、事実は違うようね。",
   "page": 7,
   "speaker": "c10",
-  "en": ""
+  "en": "seems, is different."
  },
  {
   "id": "ov25:0023b0",
   "jp": "処刑を逃れていた……ジル達が",
   "page": 8,
   "speaker": "c8",
-  "en": ""
+  "en": "So she escaped her execution... Did",
+  "text": "So she escaped her execution... Did Gilles and the others help her?"
  },
  {
   "id": "ov25:0023d0",
   "jp": "手助けしたんでしょうか。",
   "page": 8,
   "speaker": "c8",
-  "en": ""
+  "en": "Gilles and the others help her?"
  },
  {
   "id": "ov25:0023ec",
   "jp": "そして、ほとぼりが冷めるまで",
   "page": 9,
   "speaker": "c15",
-  "en": ""
+  "en": "Then she slept for 500 years, until",
+  "text": "Then she slept for 500 years, until the world had moved on."
  },
  {
   "id": "ov25:00240c",
   "jp": "５００年もの間、眠っていた。",
   "page": 9,
   "speaker": "c15",
-  "en": ""
+  "en": "the world had moved on."
  },
  {
   "id": "ov25:00242c",
   "jp": "５００年も生きていられたのは",
   "page": 10,
   "speaker": "c15",
-  "en": ""
+  "en": "She lived for 500 years because of a",
+  "text": "She lived for 500 years because of a drug made by Gilles, an alchemist..."
  },
  {
   "id": "ov25:00244c",
   "jp": "錬金術師のジルが作った薬……",
   "page": 10,
   "speaker": "c15",
-  "en": ""
+  "en": "drug made by Gilles, an alchemist..."
  },
  {
   "id": "ov25:00246c",
   "jp": "『生命の霊薬』が持つ、",
   "page": 11,
   "speaker": "c15",
-  "en": ""
+  "en": "The Elixir of Life. It grants eternal",
+  "text": "The Elixir of Life. It grants eternal youth and immortality."
  },
  {
   "id": "ov25:002484",
   "jp": "不老不死の効果によるもの。",
   "page": 11,
   "speaker": "c15",
-  "en": ""
+  "en": "youth and immortality."
  },
  {
   "id": "ov25:0024a0",
   "jp": "５００年の薬の効果が切れて、",
   "page": 12,
   "speaker": "c2",
-  "en": ""
+  "en": "The drug wore off after 500 years,",
+  "text": "The drug wore off after 500 years, and she awoke in our time... I see."
  },
  {
   "id": "ov25:0024c0",
   "jp": "現代によみがえった……か。",
   "page": 12,
   "speaker": "c2",
-  "en": ""
+  "en": "and she awoke in our time... I see."
  },
  {
   "id": "ov25:0024dc",
   "jp": "ジャンヌたちの目的は",
   "page": 13,
   "speaker": "c2",
-  "en": ""
+  "en": "What are Jeanne and the others",
+  "text": "What are Jeanne and the others after?"
  },
  {
   "id": "ov25:0024f4",
   "jp": "なんでしょうか？",
   "page": 13,
   "speaker": "c2",
-  "en": ""
+  "en": "after?"
  },
  {
   "id": "ov25:002508",
   "jp": "帝都で奪った生命の霊薬、紐育",
   "page": 14,
   "speaker": "c22",
-  "en": ""
+  "en": "The Elixir of Life stolen in Tokyo, the",
+  "text": "The Elixir of Life stolen in Tokyo, the Ouroboros Ring in New York..."
  },
  {
   "id": "ov25:002528",
   "jp": "で奪ったウロボロスの指輪……",
   "page": 14,
   "speaker": "c22",
-  "en": ""
+  "en": "Ouroboros Ring in New York..."
  },
  {
   "id": "ov25:002548",
   "jp": "この２つを錬成することで完成",
   "page": 15,
   "speaker": "c22",
-  "en": ""
+  "en": "Transmute the two together, and you",
+  "text": "Transmute the two together, and you get... the Philosopher's Stone, I'd say."
  },
  {
   "id": "ov25:002568",
   "jp": "する……賢者の石、だろうね。",
   "page": 15,
   "speaker": "c22",
-  "en": ""
+  "en": "get... the Philosopher's Stone, I'd say."
  },
  {
   "id": "ov25:002588",
   "jp": "エメラルド碑文は……",
   "page": 16,
   "speaker": "c25",
-  "en": ""
+  "en": "As for the Emerald Tablet..."
  },
  {
   "id": "ov25:0025a0",
   "jp": "残念ながら、敵の手によって",
   "page": 17,
   "speaker": "c25",
-  "en": ""
+  "en": "Regrettably, the enemy has already",
+  "text": "Regrettably, the enemy has already deciphered it."
  },
  {
   "id": "ov25:0025bc",
   "jp": "すでに解読されてしまった。",
   "page": 17,
   "speaker": "c25",
-  "en": ""
+  "en": "deciphered it."
  },
  {
   "id": "ov25:0025d8",
   "jp": "ジャンヌの言葉から察すると、",
   "page": 18,
   "speaker": "c24",
-  "en": ""
+  "en": "Judging from Jeanne's words, the",
+  "text": "Judging from Jeanne's words, the transmutation needs a certain place..."
  },
  {
   "id": "ov25:0025f8",
   "jp": "錬成には特定の場所が必要……",
   "page": 18,
   "speaker": "c24",
-  "en": ""
+  "en": "transmutation needs a certain place..."
  },
  {
   "id": "ov25:002618",
   "jp": "それは……南極、という所まで",
   "page": 19,
   "speaker": "c24",
-  "en": ""
+  "en": "And that is... the South Pole. That",
+  "text": "And that is... the South Pole. That much we have learned, haven't we?"
  },
  {
   "id": "ov25:002638",
   "jp": "分かったんですよね。",
   "page": 19,
   "speaker": "c24",
-  "en": ""
+  "en": "much we have learned, haven't we?"
  },
  {
   "id": "ov25:002650",
   "jp": "南極なら、数年前にフランスも",
   "page": 20,
   "speaker": "c122",
-  "en": ""
+  "en": "The Antarctic? Just a few years ago,",
+  "text": "The Antarctic? Just a few years ago, France laid claim to land there, too."
  },
  {
   "id": "ov25:002670",
   "jp": "領土権を主張したばかりさ。",
   "page": 20,
   "speaker": "c122",
-  "en": ""
+  "en": "France laid claim to land there, too."
  },
  {
   "id": "ov25:00268c",
   "jp": "賢人機関が、フランス政府に",
   "page": 21,
   "speaker": "c122",
-  "en": ""
+  "en": "The Council of Sages pushed the",
+  "text": "The Council of Sages pushed the French government hard for that..."
  },
  {
   "id": "ov25:0026a8",
   "jp": "強く働きかけていたのは……",
   "page": 21,
   "speaker": "c122",
-  "en": ""
+  "en": "French government hard for that..."
  },
  {
   "id": "ov25:0026c4",
   "jp": "どうやら、気まぐれっていう",
   "page": 22,
   "speaker": "c122",
-  "en": ""
+  "en": "and it looks like it wasn't just some",
+  "text": "and it looks like it wasn't just some passing whim of theirs, either."
  },
  {
   "id": "ov25:0026e0",
   "jp": "わけでもなかったみたいだね。",
   "page": 22,
   "speaker": "c122",
-  "en": ""
+  "en": "passing whim of theirs, either."
  },
  {
   "id": "ov25:002700",
   "jp": "特にありません……",
   "page": 23,
   "speaker": "c2",
-  "en": ""
+  "en": "Nothing in particular... I understand",
+  "text": "Nothing in particular... I understand the situation."
  },
  {
   "id": "ov25:002714",
   "jp": "状況はわかりました。",
   "page": 23,
   "speaker": "c2",
-  "en": ""
+  "en": "the situation."
  },
  {
   "id": "ov25:00272c",
   "jp": "ジャンヌは、神に代わる存在に",
   "page": 24,
   "speaker": "c8",
-  "en": ""
+  "en": "Jeanne said... that she would become",
+  "text": "Jeanne said... that she would become a being to take God's place."
  },
  {
   "id": "ov25:00274c",
   "jp": "なる……そう言っていました。",
   "page": 24,
   "speaker": "c8",
-  "en": ""
+  "en": "a being to take God's place."
  },
  {
   "id": "ov25:00276c",
   "jp": "そして、不滅の命を得るために",
   "page": 25,
   "speaker": "c8",
-  "en": ""
+  "en": "And to gain immortal life, she means to",
+  "text": "And to gain immortal life, she means to finish the Philosopher's Stone..."
  },
  {
   "id": "ov25:00278c",
   "jp": "賢者の石を完成させようと……",
   "page": 25,
   "speaker": "c8",
-  "en": ""
+  "en": "finish the Philosopher's Stone..."
  },
  {
   "id": "ov25:0027ac",
   "jp": "人には、人の使命があります。",
   "page": 26,
   "speaker": "c16",
-  "en": ""
+  "en": "People have a mission as people. No",
+  "text": "People have a mission as people. No one can take the Lord's place!"
  },
  {
   "id": "ov25:0027cc",
   "jp": "神に代わることはできません。",
   "page": 26,
   "speaker": "c16",
-  "en": ""
+  "en": "one can take the Lord's place!"
  },
  {
   "id": "ov25:0027ec",
   "jp": "ジャンヌは本当にそんな事を",
   "page": 27,
   "speaker": "c16",
-  "en": ""
+  "en": "I wonder if that's what Jeanne really",
+  "text": "I wonder if that's what Jeanne really and truly wants..."
  },
  {
   "id": "ov25:002808",
   "jp": "望んでいるのでしょうか……？",
   "page": 27,
   "speaker": "c16",
-  "en": ""
+  "en": "and truly wants..."
  },
  {
   "id": "ov25:002828",
   "jp": "わからない……だが、",
   "page": 28,
   "speaker": "c1",
-  "en": ""
+  "en": "I don't know... But we can't just leave",
+  "text": "I don't know... But we can't just leave this alone."
  },
  {
   "id": "ov25:002840",
   "jp": "放っておくことはできない。",
   "page": 28,
   "speaker": "c1",
-  "en": ""
+  "en": "this alone."
  },
  {
   "id": "ov25:00285c",
   "jp": "何としても、賢者の石の完成を",
   "page": 29,
   "speaker": "c1",
-  "en": ""
+  "en": "Whatever it takes, we must stop the",
+  "text": "Whatever it takes, we must stop the making of the Philosopher's Stone!"
  },
  {
   "id": "ov25:00287c",
   "jp": "食い止めなくては……！",
   "page": 29,
   "speaker": "c1",
-  "en": ""
+  "en": "making of the Philosopher's Stone!"
  },
  {
   "id": "ov25:002894",
   "jp": "よし……これが最後の戦いと",
   "page": 30,
   "speaker": "c121",
-  "en": ""
+  "en": "All right... I reckon this'll be the last",
+  "text": "All right... I reckon this'll be the last battle."
  },
  {
   "id": "ov25:0028b0",
   "jp": "なるだろう。",
   "page": 30,
   "speaker": "c121",
-  "en": ""
+  "en": "battle."
  },
  {
   "id": "ov25:0028c0",
   "jp": "まず、今回の指揮を二人のうち",
   "page": 31,
   "speaker": "c121",
-  "en": ""
+  "en": "First off, you two decide which one of",
+  "text": "First off, you two decide which one of you takes command this time."
  },
  {
   "id": "ov25:0028e0",
   "jp": "どちらがとるか、決めてくれ。",
   "page": 31,
   "speaker": "c121",
-  "en": ""
+  "en": "you takes command this time."
  },
  {
   "id": "ov25:002900",
   "jp": "では……",
   "page": 33,
   "speaker": "c2",
-  "en": ""
+  "en": "In that case..."
  },
  {
   "id": "ov25:002940",
   "jp": "大神一郎、出撃します！",
   "page": 34,
   "speaker": "c1",
-  "en": ""
+  "en": "Ichiro Ogami, moving out! Shinjiro, take",
+  "text": "Ichiro Ogami, moving out! Shinjiro, take care of everyone."
  },
  {
   "id": "ov25:002958",
   "jp": "新次郎、みんなを頼むぞ。",
   "page": 34,
   "speaker": "c1",
-  "en": ""
+  "en": "care of everyone."
  },
  {
   "id": "ov25:002974",
   "jp": "はい、わかりました！",
   "page": 35,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes, sir. I understand!"
  },
  {
   "id": "ov25:00298c",
   "jp": "よし、二人とも……",
   "page": 36,
   "speaker": "c121",
-  "en": ""
+  "en": "All right, both of you... I'm damn well",
+  "text": "All right, both of you... I'm damn well counting on you!"
  },
  {
   "id": "ov25:0029a0",
   "jp": "しっかり頼んだぞ！",
   "page": 36,
   "speaker": "c121",
-  "en": ""
+  "en": "counting on you!"
  },
  {
   "id": "ov25:0029b4",
   "jp": "了解!!",
   "page": 37,
   "speaker": "c1",
-  "en": ""
+  "en": "Roger!!"
  },
  {
   "id": "ov25:0029bc",
   "jp": "大河新次郎、出撃します！",
   "page": 38,
   "speaker": "c2",
-  "en": ""
+  "en": "Shinjiro Taiga, moving out! Uncle Ichiro,",
+  "text": "Shinjiro Taiga, moving out! Uncle Ichiro, please look after everyone."
  },
  {
   "id": "ov25:0029d8",
   "jp": "一郎叔父、みんなを頼みます。",
   "page": 38,
   "speaker": "c2",
-  "en": ""
+  "en": "please look after everyone."
  },
  {
   "id": "ov25:0029f8",
   "jp": "ああ、わかった。",
   "page": 39,
   "speaker": "c1",
-  "en": ""
+  "en": "Yeah, understood. Leave it to me...!",
+  "text": "Yeah, understood. Leave it to me...!"
  },
  {
   "id": "ov25:002a0c",
   "jp": "まかせておけ……！",
   "page": 39,
   "speaker": "c1",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:002a20",
   "jp": "了解です!!",
   "page": 41,
   "speaker": "c2",
-  "en": ""
+  "en": "Yes, sir!!"
  },
  {
   "id": "ov25:002a2c",
   "jp": "それじゃ次に、連れていく",
   "page": 42,
   "speaker": "c122",
-  "en": ""
+  "en": "Next, then, decide which members",
+  "text": "Next, then, decide which members you'll take with you."
  },
  {
   "id": "ov25:002a48",
   "jp": "隊員を決めておくれ。",
   "page": 42,
   "speaker": "c122",
-  "en": ""
+  "en": "you'll take with you."
  },
  {
   "id": "ov25:002a60",
   "jp": "すべての準備が整ったら、",
   "page": 43,
   "speaker": "c122",
-  "en": ""
+  "en": "Once everything is ready, we'll send",
+  "text": "Once everything is ready, we'll send the Ahab to the South Pole."
  },
  {
   "id": "ov25:002a7c",
   "jp": "エイハブを南極へ向かわせる。",
   "page": 43,
   "speaker": "c122",
-  "en": ""
+  "en": "the Ahab to the South Pole."
  },
  {
   "id": "ov25:002a9c",
   "jp": "サニー司令、エイハブの準備は",
   "page": 44,
   "speaker": "c122",
-  "en": ""
+  "en": "Commander Sunny, I trust you to see",
+  "text": "Commander Sunny, I trust you to see to the Ahab's preparations."
  },
  {
   "id": "ov25:002abc",
   "jp": "よろしく頼んだよ。",
   "page": 44,
   "speaker": "c122",
-  "en": ""
+  "en": "to the Ahab's preparations."
  },
  {
   "id": "ov25:002ad0",
   "jp": "万全です。それじゃ大神くん、",
   "page": 45,
   "speaker": "c125",
-  "en": ""
+  "en": "All set and ready! So, Ogami-kun,"
  },
  {
   "id": "ov25:002af0",
   "jp": "万全です。それじゃ大河くん、",
   "page": 46,
   "speaker": "c125",
-  "en": ""
+  "en": "All set and ready! So, Taiga-kun,"
  },
  {
   "id": "ov25:002280",
   "jp": "ジャンヌが生きていた理由は？",
-  "en": ""
+  "en": "Why was Jeanne still alive?"
  },
  {
   "id": "ov25:0022a0",
   "jp": "ジャンヌの目的は？",
-  "en": ""
+  "en": "What is Jeanne after?"
  },
  {
   "id": "ov25:0022b4",
   "jp": "特にありません。",
-  "en": ""
+  "en": "Nothing in particular."
  },
  {
   "id": "ov25:00290c",
   "jp": "大神一郎、出撃します!!",
-  "en": ""
+  "en": "Ichiro Ogami, moving out!!"
  },
  {
   "id": "ov25:002924",
   "jp": "大河新次郎、出撃します!!",
-  "en": ""
+  "en": "Shinjiro Taiga, moving out!!"
  },
  {
   "id": "ov25:002b10",
   "jp": "準備ができたら声をかけてね。",
   "page": 46,
   "speaker": "c125",
-  "en": ""
+  "en": "give me a shout when you're ready."
  },
  {
   "id": "ov25:002b30",
   "jp": "はい……！",
   "page": 47,
-  "en": ""
+  "en": "Yes, sir...!"
  },
  {
   "id": "ov25:002b3c",
   "jp": "大神よ。引退した俺から言える",
   "page": 48,
   "speaker": "c121",
-  "en": ""
+  "en": "Listen, Ogami. I'm retired. There's",
+  "text": "Listen, Ogami. I'm retired. There's nothing left for me to tell you."
  },
  {
   "id": "ov25:002b5c",
   "jp": "ことはもう、何もねぇ。",
   "page": 48,
   "speaker": "c121",
-  "en": ""
+  "en": "nothing left for me to tell you."
  },
  {
   "id": "ov25:002b74",
   "jp": "大河よ、お前なら大丈夫だ。",
   "page": 49,
   "speaker": "c121",
-  "en": ""
+  "en": "Listen, Taiga. You'll be fine. I believe",
+  "text": "Listen, Taiga. You'll be fine. I believe you'll do a damn good job."
  },
  {
   "id": "ov25:002b90",
   "jp": "立派にやれると信じてるぜ。",
   "page": 49,
   "speaker": "c121",
-  "en": ""
+  "en": "you'll do a damn good job."
  },
  {
   "id": "ov25:002bac",
   "jp": "いまやるべき事はひとつ……",
   "page": 50,
   "speaker": "c121",
-  "en": ""
+  "en": "One job left... Stop them from",
+  "text": "One job left... Stop them from completing the Philosopher's Stone."
  },
  {
   "id": "ov25:002bc8",
   "jp": "賢者の石の完成阻止、だ。",
   "page": 50,
   "speaker": "c121",
-  "en": ""
+  "en": "completing the Philosopher's Stone."
  },
  {
   "id": "ov25:002be4",
   "jp": "敵の攻撃も、これまで以上に",
   "page": 51,
   "speaker": "c121",
-  "en": ""
+  "en": "The enemy's bound to hit us harder",
+  "text": "The enemy's bound to hit us harder than they ever have before."
  },
  {
   "id": "ov25:002c00",
   "jp": "激しさを増すにちがいない。",
   "page": 51,
   "speaker": "c121",
-  "en": ""
+  "en": "than they ever have before."
  },
  {
   "id": "ov25:002c1c",
   "jp": "これが最後の戦いだ……",
   "page": 52,
   "speaker": "c121",
-  "en": ""
+  "en": "This is the last battle... Go in there",
+  "text": "This is the last battle... Go in there with all the fight you've got!"
  },
  {
   "id": "ov25:002c34",
   "jp": "気合いを入れてゆけ！",
   "page": 52,
   "speaker": "c121",
-  "en": ""
+  "en": "with all the fight you've got!"
  },
  {
   "id": "ov25:002c4c",
   "jp": "はい……！",
   "page": 53,
-  "en": ""
+  "en": "Yes, sir...!"
  },
  {
   "id": "ov25:002c58",
@@ -680,7 +721,7 @@
   "speaker": "c122",
   "row": 1,
   "with": "サニー司令に報告するんだよ。",
-  "en": ""
+  "en": "Once you're all prepared, Monsieur,"
  },
  {
   "id": "ov25:002c74",
@@ -689,21 +730,22 @@
   "speaker": "c122",
   "row": 2,
   "with": "ムッシュ、準備ができたら",
-  "en": ""
+  "en": "report to Commander Sunny."
  },
  {
   "id": "ov25:002c94",
   "jp": "みんなムッシュを信頼してる。",
   "page": 56,
   "speaker": "c122",
-  "en": ""
+  "en": "Everyone puts their trust in you,",
+  "text": "Everyone puts their trust in you, Monsieur. Go and give it your best."
  },
  {
   "id": "ov25:002cb4",
   "jp": "がんばっておいでよ。",
   "page": 56,
   "speaker": "c122",
-  "en": ""
+  "en": "Monsieur. Go and give it your best."
  },
  {
   "id": "ov25:002ccc",
@@ -712,398 +754,426 @@
   "speaker": "c122",
   "row": 1,
   "with": "サニー司令に報告するんだよ。",
-  "en": ""
+  "en": "Once you're ready, Monsieur Taiga,"
  },
  {
   "id": "ov25:002cec",
   "jp": "正直言って、最初は",
   "page": 58,
   "speaker": "c122",
-  "en": ""
+  "en": "To be honest, at first you struck me",
+  "text": "To be honest, at first you struck me as a little unreliable..."
  },
  {
   "id": "ov25:002d00",
   "jp": "頼りなくも感じたけどさ……",
   "page": 58,
   "speaker": "c122",
-  "en": ""
+  "en": "as a little unreliable..."
  },
  {
   "id": "ov25:002d1c",
   "jp": "「紐育を救った男」はダテじゃ",
   "page": 59,
   "speaker": "c122",
-  "en": ""
+  "en": "But \"the man who saved New York\" is",
+  "text": "But \"the man who saved New York\" is no idle title... I'm counting on you."
  },
  {
   "id": "ov25:002d3c",
   "jp": "ないね……よろしく頼んだよ。",
   "page": 59,
   "speaker": "c122",
-  "en": ""
+  "en": "no idle title... I'm counting on you."
  },
  {
   "id": "ov25:002d5c",
   "jp": "はい……！",
   "page": 60,
-  "en": ""
+  "en": "Yes, sir...!"
  },
  {
   "id": "ov25:002d68",
   "jp": "ここが南極……",
   "page": 61,
   "speaker": "c1",
-  "en": ""
+  "en": "So this is the South Pole... The end of",
+  "text": "So this is the South Pole... The end of the world... huh."
  },
  {
   "id": "ov25:002d78",
   "jp": "世界の果て……か。",
   "page": 61,
   "speaker": "c1",
-  "en": ""
+  "en": "the world... huh."
  },
  {
   "id": "ov25:002d8c",
   "jp": "ここが南極なんですね。",
   "page": 62,
   "speaker": "c2",
-  "en": ""
+  "en": "So this is the South Pole. There's",
+  "text": "So this is the South Pole. There's nothing but snow and ice..."
  },
  {
   "id": "ov25:002da4",
   "jp": "雪と氷しかない……",
   "page": 62,
   "speaker": "c2",
-  "en": ""
+  "en": "nothing but snow and ice..."
  },
  {
   "id": "ov25:002db8",
   "jp": "仙台も雪は多いですけど……",
   "page": 63,
   "speaker": "c8",
-  "en": ""
+  "en": "We get a lot of snow in Sendai, too,",
+  "text": "We get a lot of snow in Sendai, too, but... this is overwhelming..."
  },
  {
   "id": "ov25:002dd4",
   "jp": "これは圧倒的ですね……",
   "page": 63,
   "speaker": "c8",
-  "en": ""
+  "en": "but... this is overwhelming..."
  },
  {
   "id": "ov25:002dec",
   "jp": "こんな寒い所で……まったく、",
   "page": 64,
   "speaker": "c9",
-  "en": ""
+  "en": "To such a cold place... Honestly, what",
+  "text": "To such a cold place... Honestly, what a nuisance those people are."
  },
  {
   "id": "ov25:002e0c",
   "jp": "はた迷惑な方たちですわね。",
   "page": 64,
   "speaker": "c9",
-  "en": ""
+  "en": "a nuisance those people are."
  },
  {
   "id": "ov25:002e28",
   "jp": "北極に近いロシアを思い出す",
   "page": 65,
   "speaker": "c10",
-  "en": ""
+  "en": "It reminds me of Russia, so near the",
+  "text": "It reminds me of Russia, so near the North Pole... How strange."
  },
  {
   "id": "ov25:002e44",
   "jp": "なんて……不思議ね。",
   "page": 65,
   "speaker": "c10",
-  "en": ""
+  "en": "North Pole... How strange."
  },
  {
   "id": "ov25:002e5c",
   "jp": "すげぇ……なんだ、あれ!?",
   "page": 66,
   "speaker": "c11",
-  "en": ""
+  "en": "Whoa... What the heck is that!? There's",
+  "text": "Whoa... What the heck is that!? There's this huge mountain of ice...!"
  },
  {
   "id": "ov25:002e78",
   "jp": "でっかい氷の山があるぜ……！",
   "page": 66,
   "speaker": "c11",
-  "en": ""
+  "en": "this huge mountain of ice...!"
  },
  {
   "id": "ov25:002e98",
   "jp": "わぁ……氷がキラキラしてる！",
   "page": 67,
   "speaker": "c12",
-  "en": ""
+  "en": "Wow... The ice is all sparkly! It's really,",
+  "text": "Wow... The ice is all sparkly! It's really, really pretty..."
  },
  {
   "id": "ov25:002eb8",
   "jp": "すっごくキレイ……",
   "page": 67,
   "speaker": "c12",
-  "en": ""
+  "en": "really pretty..."
  },
  {
   "id": "ov25:002ecc",
   "jp": "こないな寒い所でウチの発明品",
   "page": 68,
   "speaker": "c13",
-  "en": ""
+  "en": "Will my inventions even work right in a",
+  "text": "Will my inventions even work right in a place this cold, I wonder...?"
  },
  {
   "id": "ov25:002eec",
   "jp": "キチンと動くんやろか……",
   "page": 68,
   "speaker": "c13",
-  "en": ""
+  "en": "place this cold, I wonder...?"
  },
  {
   "id": "ov25:002f08",
   "jp": "イタリア生まれのわたしには",
   "page": 69,
   "speaker": "c14",
-  "en": ""
+  "en": "I was born in Italy. This cold is too",
+  "text": "I was born in Italy. This cold is too much for meee!"
  },
  {
   "id": "ov25:002f24",
   "jp": "たまらない寒さでーす！",
   "page": 69,
   "speaker": "c14",
-  "en": ""
+  "en": "much for meee!"
  },
  {
   "id": "ov25:002f3c",
   "jp": "南極……９８％が氷の大陸。",
   "page": 70,
   "speaker": "c15",
-  "en": ""
+  "en": "Antarctica... 98 percent ice. To think I",
+  "text": "Antarctica... 98 percent ice. To think I would see it with my own eyes..."
  },
  {
   "id": "ov25:002f58",
   "jp": "この目で見られるなんて……",
   "page": 70,
   "speaker": "c15",
-  "en": ""
+  "en": "would see it with my own eyes..."
  },
  {
   "id": "ov25:002f74",
   "jp": "すごい……いちめんの氷……",
   "page": 71,
   "speaker": "c16",
-  "en": ""
+  "en": "Amazing... Ice everywhere... I want to",
+  "text": "Amazing... Ice everywhere... I want to pour syrup on it and eat it!"
  },
  {
   "id": "ov25:002f90",
   "jp": "シロップかけて食べたいです。",
   "page": 71,
   "speaker": "c16",
-  "en": ""
+  "en": "pour syrup on it and eat it!"
  },
  {
   "id": "ov25:002fb0",
   "jp": "すばらしい……",
   "page": 72,
   "speaker": "c17",
-  "en": ""
+  "en": "Magnificent... The very continent may",
+  "text": "Magnificent... The very continent may be called a work of art."
  },
  {
   "id": "ov25:002fc0",
   "jp": "大陸自体が芸術品と言えるな。",
   "page": 72,
   "speaker": "c17",
-  "en": ""
+  "en": "be called a work of art."
  },
  {
   "id": "ov25:002fe0",
   "jp": "まるで、大自然のマジックを",
   "page": 73,
   "speaker": "c18",
-  "en": ""
+  "en": "It's like watching Mother Nature do a",
+  "text": "It's like watching Mother Nature do a magic trick...!"
  },
  {
   "id": "ov25:002ffc",
   "jp": "見てるみたいだよ……！",
   "page": 73,
   "speaker": "c18",
-  "en": ""
+  "en": "magic trick...!"
  },
  {
   "id": "ov25:003014",
   "jp": "ううっ、寒すぎるぜ……",
   "page": 74,
   "speaker": "c19",
-  "en": ""
+  "en": "Brrr, it's way too cold... Forget it, I'm",
+  "text": "Brrr, it's way too cold... Forget it, I'm not going!"
  },
  {
   "id": "ov25:00302c",
   "jp": "やっぱりアタシは行かないよ！",
   "page": 74,
   "speaker": "c19",
-  "en": ""
+  "en": "not going!"
  },
  {
   "id": "ov25:00304c",
   "jp": "こんな極寒の地に、いったい",
   "page": 75,
   "speaker": "c20",
-  "en": ""
+  "en": "In a land of such bitter cold,",
+  "text": "In a land of such bitter cold, whatever could there be...?"
  },
  {
   "id": "ov25:003068",
   "jp": "何があると言うのでしょう……",
   "page": 75,
   "speaker": "c20",
-  "en": ""
+  "en": "whatever could there be...?"
  },
  {
   "id": "ov25:003088",
   "jp": "地球にこんな場所があるなんて",
   "page": 76,
   "speaker": "c21",
-  "en": ""
+  "en": "Wow, I never even imagined there was a",
+  "text": "Wow, I never even imagined there was a place like this on Earth..."
  },
  {
   "id": "ov25:0030a8",
   "jp": "想像したこともなかったよ……",
   "page": 76,
   "speaker": "c21",
-  "en": ""
+  "en": "place like this on Earth..."
  },
  {
   "id": "ov25:0030c8",
   "jp": "フッ、南極に立つ弁護士なんて",
   "page": 77,
   "speaker": "c22",
-  "en": ""
+  "en": "Heh. I must be the first lawyer ever",
+  "text": "Heh. I must be the first lawyer ever to stand at the South Pole."
  },
  {
   "id": "ov25:0030e8",
   "jp": "あたしが初めてだろうね。",
   "page": 77,
   "speaker": "c22",
-  "en": ""
+  "en": "to stand at the South Pole."
  },
  {
   "id": "ov25:003104",
   "jp": "うおーっ!!　さむいぞっ!!",
   "page": 78,
   "speaker": "c23",
-  "en": ""
+  "en": "Whoooa!! It's cooold!! Is there any food",
+  "text": "Whoooa!! It's cooold!! Is there any food in a place like this!?"
  },
  {
   "id": "ov25:003120",
   "jp": "こんなとこにゴハンあるのか!?",
   "page": 78,
   "speaker": "c23",
-  "en": ""
+  "en": "in a place like this!?"
  },
  {
   "id": "ov25:003140",
   "jp": "きれいなのに、力強い……",
   "page": 79,
   "speaker": "c24",
-  "en": ""
+  "en": "It's so beautiful, and yet so",
+  "text": "It's so beautiful, and yet so powerful... I'm truly overwhelmed."
  },
  {
   "id": "ov25:00315c",
   "jp": "本当に圧倒されてしまいます。",
   "page": 79,
   "speaker": "c24",
-  "en": ""
+  "en": "powerful... I'm truly overwhelmed."
  },
  {
   "id": "ov25:00317c",
   "jp": "昴は感じた……",
   "page": 80,
   "speaker": "c25",
-  "en": ""
+  "en": "Subaru sensed it... A presence",
+  "text": "Subaru sensed it... A presence stronger than any before."
  },
  {
   "id": "ov25:00318c",
   "jp": "これまでにない強い気配を。",
   "page": 80,
   "speaker": "c25",
-  "en": ""
+  "en": "stronger than any before."
  },
  {
   "id": "ov25:0031a8",
   "jp": "まもなく、南極点上空ですぅ！",
   "page": 81,
   "speaker": "c34",
-  "en": ""
+  "en": "We'll be right above the South Pole[n]sooon!",
+  "text": "We'll be right above the South Pole sooon!"
  },
  {
   "id": "ov25:0031c8",
   "jp": "吹雪による視界不良のため、",
   "page": 82,
   "speaker": "c33",
-  "en": ""
+  "en": "Visibility is poor due to the blizzard. A",
+  "text": "Visibility is poor due to the blizzard. A visual landing is impossible."
  },
  {
   "id": "ov25:0031e4",
   "jp": "目視での着陸は不可能です。",
   "page": 82,
   "speaker": "c33",
-  "en": ""
+  "en": "visual landing is impossible."
  },
  {
   "id": "ov25:003200",
   "jp": "しかし、すごい風景だね……",
   "page": 83,
   "speaker": "c122",
-  "en": ""
+  "en": "What a sight, though... Like a hell",
+  "text": "What a sight, though... Like a hell made of ice... A Frozen Hell."
  },
  {
   "id": "ov25:00321c",
   "jp": "まるで氷の地獄……氷獄だよ。",
   "page": 83,
   "speaker": "c122",
-  "en": ""
+  "en": "made of ice... A Frozen Hell."
  },
  {
   "id": "ov25:00323c",
   "jp": "付近の着陸可能ポイントを",
   "page": 84,
   "speaker": "c36",
-  "en": ""
+  "en": "Searching for a possible landing point",
+  "text": "Searching for a possible landing point nearby!"
  },
  {
   "id": "ov25:003258",
   "jp": "検索します！",
   "page": 84,
   "speaker": "c36",
-  "en": ""
+  "en": "nearby!"
  },
  {
   "id": "ov25:003268",
   "jp": "……ありました！",
   "page": 85,
   "speaker": "c36",
-  "en": ""
+  "en": "...Found one! It looks like we can get",
+  "text": "...Found one! It looks like we can get in around there."
  },
  {
   "id": "ov25:00327c",
   "jp": "あのあたりから入れそうです。",
   "page": 85,
   "speaker": "c36",
-  "en": ""
+  "en": "in around there."
  },
  {
   "id": "ov25:00329c",
   "jp": "よし、着陸準備に入ろう。",
   "page": 86,
   "speaker": "c125",
-  "en": ""
+  "en": "All right, let's prepare to land.",
+  "text": "All right, let's prepare to land. Everybody, stay in your seats."
  },
  {
   "id": "ov25:0032b8",
   "jp": "みんな、席に座っててくれよ。",
   "page": 86,
   "speaker": "c125",
-  "en": ""
+  "en": "Everybody, stay in your seats."
  },
  {
   "id": "ov25:0032d8",
@@ -1111,7 +1181,7 @@
   "page": 87,
   "row": 1,
   "with": "イエッサー！",
-  "en": ""
+  "en": "Roger!"
  },
  {
   "id": "ov25:0032e0",
@@ -1119,7 +1189,7 @@
   "page": 88,
   "row": 2,
   "with": "了解！",
-  "en": ""
+  "en": "Yessir!"
  },
  {
   "id": "ov25:0032f0",
@@ -1127,7 +1197,7 @@
   "page": 89,
   "row": 1,
   "with": "できそうだな。",
-  "en": ""
+  "en": "It looks like we can get inside"
  },
  {
   "id": "ov25:003308",
@@ -1135,7 +1205,7 @@
   "page": 90,
   "row": 2,
   "with": "ここから中に入ることが",
-  "en": ""
+  "en": "from here, all right."
  },
  {
   "id": "ov25:003318",
@@ -1143,7 +1213,7 @@
   "page": 92,
   "row": 2,
   "with": "ここから中に入ることが",
-  "en": ""
+  "en": "from here."
  },
  {
   "id": "ov25:003328",
@@ -1151,7 +1221,7 @@
   "page": 93,
   "row": 1,
   "with": "すごい霊力を感じます。",
-  "en": ""
+  "en": "This place..."
  },
  {
   "id": "ov25:003334",
@@ -1159,19 +1229,20 @@
   "page": 94,
   "row": 2,
   "with": "ここは……",
-  "en": ""
+  "en": "I sense incredible spirit power."
  },
  {
   "id": "ov25:00334c",
   "jp": "まあ……",
   "page": 95,
-  "en": ""
+  "en": "My... What incredible spirit power...",
+  "text": "My... What incredible spirit power..."
  },
  {
   "id": "ov25:003358",
   "jp": "すごい霊力ですわね……",
   "page": 95,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:003370",
@@ -1179,49 +1250,51 @@
   "page": 96,
   "row": 1,
   "with": "すごい霊力を感じます。",
-  "en": ""
+  "en": "This is..."
  },
  {
   "id": "ov25:00337c",
   "jp": "くっ、こいつは……",
   "page": 97,
-  "en": ""
+  "en": "Whoa, this stuff... That's some crazy",
+  "text": "Whoa, this stuff... That's some crazy spirit power..."
  },
  {
   "id": "ov25:003390",
   "jp": "なんて霊力だ……",
   "page": 97,
-  "en": ""
+  "en": "spirit power..."
  },
  {
   "id": "ov25:0033a4",
   "jp": "お兄ちゃん……",
   "page": 98,
-  "en": ""
+  "en": "Big Brother..."
  },
  {
   "id": "ov25:0033b4",
   "jp": "新ちゃん……",
   "page": 98,
-  "en": ""
+  "en": "Shin-chan..."
  },
  {
   "id": "ov25:0033c4",
   "jp": "すごい霊力を感じるよ……",
   "page": 98,
-  "en": ""
+  "en": "Iris feels amazing spirit power..."
  },
  {
   "id": "ov25:0033e0",
   "jp": "なんや……",
   "page": 99,
-  "en": ""
+  "en": "What's this...? I'm sensin' a whole heap",
+  "text": "What's this...? I'm sensin' a whole heap of spirit power..."
  },
  {
   "id": "ov25:0033ec",
   "jp": "えらい霊力を感じるで……",
   "page": 99,
-  "en": ""
+  "en": "of spirit power..."
  },
  {
   "id": "ov25:003408",
@@ -1229,145 +1302,155 @@
   "page": 101,
   "row": 2,
   "with": "これは……",
-  "en": ""
+  "en": "Incredible spirit powerrr!"
  },
  {
   "id": "ov25:00341c",
   "jp": "非常に強い霊力を感じる。",
   "page": 102,
-  "en": ""
+  "en": "I sense extremely strong spirit power.",
+  "text": "I sense extremely strong spirit power. This is the place. No doubt."
  },
  {
   "id": "ov25:003438",
   "jp": "ここでまちがいないよ。",
   "page": 102,
-  "en": ""
+  "en": "This is the place. No doubt."
  },
  {
   "id": "ov25:003450",
   "jp": "大神さん……中から、",
   "page": 103,
-  "en": ""
+  "en": "Ogami-san... From inside,"
  },
  {
   "id": "ov25:003468",
   "jp": "大河さん……中から、",
   "page": 103,
-  "en": ""
+  "en": "Taiga-san... From inside,"
  },
  {
   "id": "ov25:003480",
   "jp": "とても強い霊力を感じます。",
   "page": 103,
-  "en": ""
+  "en": "I can feel very strong spirit power!"
  },
  {
   "id": "ov25:00349c",
   "jp": "くっ……",
   "page": 104,
-  "en": ""
+  "en": "Ngh... What powerful spirit power...",
+  "text": "Ngh... What powerful spirit power..."
  },
  {
   "id": "ov25:0034a8",
   "jp": "なんと強い霊力だ……",
   "page": 104,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:0034c0",
   "jp": "わあ……",
   "page": 105,
-  "en": ""
+  "en": "Wow... I can feel super strong spirit",
+  "text": "Wow... I can feel super strong spirit power!"
  },
  {
   "id": "ov25:0034cc",
   "jp": "すごく強い霊力を感じるよ。",
   "page": 105,
-  "en": ""
+  "en": "power!"
  },
  {
   "id": "ov25:0034e8",
   "jp": "ふん……この霊力は、",
   "page": 106,
-  "en": ""
+  "en": "Hmph... This spirit power's nothing to",
+  "text": "Hmph... This spirit power's nothing to sneeze at..."
  },
  {
   "id": "ov25:003500",
   "jp": "なかなかのものだね……",
   "page": 106,
-  "en": ""
+  "en": "sneeze at..."
  },
  {
   "id": "ov25:003518",
   "jp": "これは……中から、",
   "page": 107,
-  "en": ""
+  "en": "This is... From inside, I sense very",
+  "text": "This is... From inside, I sense very strong spirit power..."
  },
  {
   "id": "ov25:00352c",
   "jp": "とても強い霊力を感じます……",
   "page": 107,
-  "en": ""
+  "en": "strong spirit power..."
  },
  {
   "id": "ov25:00354c",
   "jp": "これは……霊力を感じるよ。",
   "page": 108,
-  "en": ""
+  "en": "Whoa... I can feel spirit power. And it's",
+  "text": "Whoa... I can feel spirit power. And it's really strong, too..."
  },
  {
   "id": "ov25:003568",
   "jp": "それも、すごく強い……",
   "page": 108,
-  "en": ""
+  "en": "really strong, too..."
  },
  {
   "id": "ov25:003580",
   "jp": "かなりの霊力だ……",
   "page": 109,
-  "en": ""
+  "en": "That's some serious spirit power... This",
+  "text": "That's some serious spirit power... This is the place, no question."
  },
  {
   "id": "ov25:003594",
   "jp": "ここでまちがいないね。",
   "page": 109,
-  "en": ""
+  "en": "is the place, no question."
  },
  {
   "id": "ov25:0035ac",
   "jp": "リカ、わかるぞっ……！",
   "page": 110,
-  "en": ""
+  "en": "Rika can tell...! This is the smell of",
+  "text": "Rika can tell...! This is the smell of spirit power!"
  },
  {
   "id": "ov25:0035c4",
   "jp": "これは、霊力のニオイだな！",
   "page": 110,
-  "en": ""
+  "en": "spirit power!"
  },
  {
   "id": "ov25:0035e0",
   "jp": "とても強い霊力です……",
   "page": 111,
-  "en": ""
+  "en": "Such strong spirit power... There's no",
+  "text": "Such strong spirit power... There's no mistake. This is the place."
  },
  {
   "id": "ov25:0035f8",
   "jp": "ここでまちがいありません。",
   "page": 111,
-  "en": ""
+  "en": "mistake. This is the place."
  },
  {
   "id": "ov25:003614",
   "jp": "昴は感じる……",
   "page": 112,
-  "en": ""
+  "en": "Subaru senses it... Very strong spirit",
+  "text": "Subaru senses it... Very strong spirit power, from within."
  },
  {
   "id": "ov25:003624",
   "jp": "中から、とても強い霊力を。",
   "page": 112,
-  "en": ""
+  "en": "power, from within."
  },
  {
   "id": "ov25:003640",
@@ -1375,7 +1458,7 @@
   "page": 113,
   "row": 1,
   "with": "何とかしなければ……",
-  "en": ""
+  "en": "The Philosopher's Stone's nearly done,"
  },
  {
   "id": "ov25:003658",
@@ -1383,7 +1466,7 @@
   "page": 114,
   "row": 2,
   "with": "賢者の石が完成する前に",
-  "en": ""
+  "en": "we have to do something..."
  },
  {
   "id": "ov25:003670",
@@ -1391,7 +1474,7 @@
   "page": 115,
   "row": 1,
   "with": "賢者の石が完成する前に",
-  "en": ""
+  "en": "All right... Let's move!"
  },
  {
   "id": "ov25:003684",
@@ -1399,37 +1482,39 @@
   "page": 116,
   "row": 3,
   "with": "賢者の石が完成する前に",
-  "en": ""
+  "en": "we've got to do something..."
  },
  {
   "id": "ov25:003698",
   "jp": "よし……行こう！",
   "page": 117,
-  "en": ""
+  "en": "All right... Let's go!"
  },
  {
   "id": "ov25:0036ac",
   "jp": "了解……！",
   "page": 118,
-  "en": ""
+  "en": "Understood...!",
+  "text": "Understood...![n]Okaaay!"
  },
  {
   "id": "ov25:0036b8",
   "jp": "りょーかい！",
   "page": 118,
-  "en": ""
+  "en": "Okaaay!"
  },
  {
   "id": "ov25:0036c8",
   "jp": "了解や……！",
   "page": 119,
-  "en": ""
+  "en": "Got it...!",
+  "text": "Got it...![n]Understoood...!"
  },
  {
   "id": "ov25:0036d8",
   "jp": "了解でーす……！",
   "page": 119,
-  "en": ""
+  "en": "Understoood...!"
  },
  {
   "id": "ov25:0036ec",
@@ -1437,397 +1522,422 @@
   "page": 121,
   "row": 2,
   "with": "イエッサー！",
-  "en": ""
+  "en": "Yessiree!"
  },
  {
   "id": "ov25:0036fc",
   "jp": "待ちな……！",
   "page": 122,
   "speaker": "c100",
-  "en": ""
+  "en": "Hold it right there...!"
  },
  {
   "id": "ov25:00370c",
   "jp": "こんな地の果てまで追ってくる",
   "page": 123,
   "speaker": "c100",
-  "en": ""
+  "en": "Chasing us to the end of the earth",
+  "text": "Chasing us to the end of the earth like this... You're damn stubborn..."
  },
  {
   "id": "ov25:00372c",
   "jp": "とは、あきれた執念だぜ……",
   "page": 123,
   "speaker": "c100",
-  "en": ""
+  "en": "like this... You're damn stubborn..."
  },
  {
   "id": "ov25:003748",
   "jp": "俺の名は、ラ・イール！",
   "page": 124,
   "speaker": "c100",
-  "en": ""
+  "en": "The name's La Hire! Battalion",
+  "text": "The name's La Hire! Battalion commander in the army of Orleans."
  },
  {
   "id": "ov25:003760",
   "jp": "オルレアン軍、大隊長だ。",
   "page": 124,
   "speaker": "c100",
-  "en": ""
+  "en": "commander in the army of Orleans."
  },
  {
   "id": "ov25:00377c",
   "jp": "お前が、ジャンヌが言っていた",
   "page": 125,
   "speaker": "c100",
-  "en": ""
+  "en": "So you're the one Jeanne told us",
+  "text": "So you're the one Jeanne told us about, Ichiro Ogami... right?"
  },
  {
   "id": "ov25:00379c",
   "jp": "大神一郎……だな。",
   "page": 125,
   "speaker": "c100",
-  "en": ""
+  "en": "about, Ichiro Ogami... right?"
  },
  {
   "id": "ov25:0037b0",
   "jp": "そうだ……",
   "page": 126,
   "speaker": "c1",
-  "en": ""
+  "en": "That's right... I won't let you people",
+  "text": "That's right... I won't let you people have your way."
  },
  {
   "id": "ov25:0037bc",
   "jp": "貴様たちの好きにはさせない。",
   "page": 126,
   "speaker": "c1",
-  "en": ""
+  "en": "have your way."
  },
  {
   "id": "ov25:0037dc",
   "jp": "ガッハッハ……たがいに、",
   "page": 127,
   "speaker": "c100",
-  "en": ""
+  "en": "Gah hah hah... Looks like neither of",
+  "text": "Gah hah hah... Looks like neither of us is gonna back down!"
  },
  {
   "id": "ov25:0037f8",
   "jp": "ゆずる気はねぇようだな！",
   "page": 127,
   "speaker": "c100",
-  "en": ""
+  "en": "us is gonna back down!"
  },
  {
   "id": "ov25:003814",
   "jp": "ならば、言葉はいらねぇ……",
   "page": 128,
   "speaker": "c100",
-  "en": ""
+  "en": "Then we don't need words... Come and",
+  "text": "Then we don't need words... Come and get me!"
  },
  {
   "id": "ov25:003830",
   "jp": "かかってきやがれ！",
   "page": 128,
   "speaker": "c100",
-  "en": ""
+  "en": "get me!"
  },
  {
   "id": "ov25:003844",
   "jp": "生命の霊薬で得た不死の力、",
   "page": 129,
   "speaker": "c100",
-  "en": ""
+  "en": "I'll show you the immortal power I got",
+  "text": "I'll show you the immortal power I got from the Elixir of Life...!"
  },
  {
   "id": "ov25:003860",
   "jp": "見せてやるぜ……！",
   "page": 129,
   "speaker": "c100",
-  "en": ""
+  "en": "from the Elixir of Life...!"
  },
  {
   "id": "ov25:003874",
   "jp": "……行くぞ！",
   "page": 130,
   "speaker": "c1",
-  "en": ""
+  "en": "...Here I come!"
  },
  {
   "id": "ov25:003884",
   "jp": "摩天楼では後れをとったが……",
   "page": 130,
   "speaker": "c1",
-  "en": ""
+  "en": "You beat me back at the skyscraper,"
  },
  {
   "id": "ov25:0038a4",
   "jp": "二度目はねぇぞ。",
   "page": 130,
   "speaker": "c1",
-  "en": ""
+  "en": "but there won't be a second time."
  },
  {
   "id": "ov25:0038b8",
   "jp": "遊びは終わりだ、大河新次郎。",
   "page": 131,
   "speaker": "c1",
-  "en": ""
+  "en": "Playtime's over, Shinjiro Taiga.",
+  "text": "Playtime's over, Shinjiro Taiga.[n]Playtime's over."
  },
  {
   "id": "ov25:0038d8",
   "jp": "遊びは終わりだ。",
   "page": 131,
   "speaker": "c1",
-  "en": ""
+  "en": "Playtime's over."
  },
  {
   "id": "ov25:0038ec",
   "jp": "遊びは終わりだ、サニーサイド。",
   "page": 132,
   "speaker": "c1",
-  "en": ""
+  "en": "Playtime's over, Sunnyside. If you're",
+  "text": "Playtime's over, Sunnyside. If you're gonna turn back, do it now."
  },
  {
   "id": "ov25:00390c",
   "jp": "引き返すなら今だぞ？",
   "page": 132,
   "speaker": "c1",
-  "en": ""
+  "en": "gonna turn back, do it now."
  },
  {
   "id": "ov25:003924",
   "jp": "引き返したりしない……",
   "page": 133,
   "speaker": "c2",
-  "en": ""
+  "en": "I'm not turning back... I won't let you",
+  "text": "I'm not turning back... I won't let you have your way."
  },
  {
   "id": "ov25:00393c",
   "jp": "お前たちの好きにはさせない。",
   "page": 133,
   "speaker": "c2",
-  "en": ""
+  "en": "have your way."
  },
  {
   "id": "ov25:00395c",
   "jp": "行きます……！",
   "page": 137,
   "speaker": "c2",
-  "en": ""
+  "en": "Here I come...!"
  },
  {
   "id": "ov25:00396c",
   "jp": "了解……！",
   "page": 138,
-  "en": ""
+  "en": "Understood...!",
+  "text": "Understood...![n]Okaaay!"
  },
  {
   "id": "ov25:003978",
   "jp": "りょーかい！",
   "page": 138,
-  "en": ""
+  "en": "Okaaay!"
  },
  {
   "id": "ov25:003988",
   "jp": "了解や……！",
   "page": 139,
-  "en": ""
+  "en": "Got it...!",
+  "text": "Got it...![n]Understoood...!"
  },
  {
   "id": "ov25:003998",
   "jp": "了解でーす……！",
   "page": 139,
-  "en": ""
+  "en": "Understoood...!"
  },
  {
   "id": "ov25:0039ac",
   "jp": "イエッサー！",
   "page": 140,
-  "en": ""
+  "en": "Yessir!",
+  "text": "Yessir![n]Yessiree!"
  },
  {
   "id": "ov25:0039bc",
   "jp": "いえっさー！",
   "page": 140,
-  "en": ""
+  "en": "Yessiree!"
  },
  {
   "id": "ov25:0039cc",
   "jp": "ガハッ……!!",
   "page": 141,
   "speaker": "c100",
-  "en": ""
+  "en": "Gahah...!! No... way...",
+  "text": "Gahah...!! No... way..."
  },
  {
   "id": "ov25:0039dc",
   "jp": "バカ……な……",
   "page": 141,
   "speaker": "c100",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:0039ec",
   "jp": "なぜ……",
   "page": 142,
   "speaker": "c100",
-  "en": ""
+  "en": "How... I've got... the power of",
+  "text": "How... I've got... the power of immortality..."
  },
  {
   "id": "ov25:0039f8",
   "jp": "不死の力を得た、オレが……",
   "page": 142,
   "speaker": "c100",
-  "en": ""
+  "en": "immortality..."
  },
  {
   "id": "ov25:003a14",
   "jp": "体の……力が……",
   "page": 143,
   "speaker": "c100",
-  "en": ""
+  "en": "My strength... is draining... out of me...",
+  "text": "My strength... is draining... out of me..."
  },
  {
   "id": "ov25:003a28",
   "jp": "抜けて……いく……",
   "page": 143,
   "speaker": "c100",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:003a3c",
   "jp": "ま……まさか……",
   "page": 144,
   "speaker": "c100",
-  "en": ""
+  "en": "It... It can't be... Gilles... that",
+  "text": "It... It can't be... Gilles... that bastard..."
  },
  {
   "id": "ov25:003a50",
   "jp": "ジルの……ヤツ……",
   "page": 144,
   "speaker": "c100",
-  "en": ""
+  "en": "bastard..."
  },
  {
   "id": "ov25:003a64",
   "jp": "ジル……ジル・ド・レイか。",
   "page": 145,
-  "en": ""
+  "en": "Gilles... Gilles de Rais? Did something",
+  "text": "Gilles... Gilles de Rais? Did something happen...?"
  },
  {
   "id": "ov25:003a80",
   "jp": "何かあったのか……？",
   "page": 145,
-  "en": ""
+  "en": "happen...?"
  },
  {
   "id": "ov25:003a98",
   "jp": "……こうしてはいられない。",
   "page": 146,
-  "en": ""
+  "en": "...We can't waste time here. Let's",
+  "text": "...We can't waste time here. Let's press on...!"
  },
  {
   "id": "ov25:003ab4",
   "jp": "先に進むぞ……！",
   "page": 146,
-  "en": ""
+  "en": "press on...!"
  },
  {
   "id": "ov25:003ac8",
   "jp": "こうしちゃいられない……",
   "page": 147,
-  "en": ""
+  "en": "We can't waste time here... Let's keep",
+  "text": "We can't waste time here... Let's keep going...!"
  },
  {
   "id": "ov25:003ae4",
   "jp": "先に進もう……！",
   "page": 147,
-  "en": ""
+  "en": "going...!"
  },
  {
   "id": "ov25:003af8",
   "jp": "デュノア……！",
   "page": 148,
-  "en": ""
+  "en": "Dunois...!"
  },
  {
   "id": "ov25:003b08",
   "jp": "ラ・イールにやられたと",
   "page": 149,
-  "en": ""
+  "en": "I heard La Hire had finished you off...",
+  "text": "I heard La Hire had finished you off... So you're all right."
  },
  {
   "id": "ov25:003b20",
   "jp": "聞いたが……無事だったのか。",
   "page": 149,
-  "en": ""
+  "en": "So you're all right."
  },
  {
   "id": "ov25:003b40",
   "jp": "ラ・イールにやられたかと……",
   "page": 150,
-  "en": ""
+  "en": "I thought La Hire had finished you",
+  "text": "I thought La Hire had finished you off... So you're all right."
  },
  {
   "id": "ov25:003b60",
   "jp": "無事だったのか。",
   "page": 150,
-  "en": ""
+  "en": "off... So you're all right."
  },
  {
   "id": "ov25:003b74",
   "jp": "ジャンヌ……の……",
   "page": 151,
   "speaker": "c99",
-  "en": ""
+  "en": "Jeanne... is..."
  },
  {
   "id": "ov25:003b88",
   "jp": "なに……？",
   "page": 152,
-  "en": ""
+  "en": "What...?"
  },
  {
   "id": "ov25:003b94",
   "jp": "ジャンヌが……どうした？",
   "page": 153,
-  "en": ""
+  "en": "Jeanne...? What about her?",
+  "text": "Jeanne...? What about her?[n]Huh...?"
  },
  {
   "id": "ov25:003bb0",
   "jp": "え……？",
   "page": 153,
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "ov25:003bbc",
   "jp": "ジャンヌが……どうしたんだ？",
   "page": 154,
-  "en": ""
+  "en": "Jeanne...? What about Jeanne?"
  },
  {
   "id": "ov25:003bdc",
   "jp": "ジャンヌの……ジャマを……",
   "page": 155,
   "speaker": "c99",
-  "en": ""
+  "en": "Don't get... in Jeanne's... way...",
+  "text": "Don't get... in Jeanne's... way..."
  },
  {
   "id": "ov25:003bf8",
   "jp": "する……な……",
   "page": 155,
   "speaker": "c99",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:003c08",
   "jp": "くっ……様子がおかしい！",
   "page": 156,
-  "en": ""
+  "en": "Ngh... Something's wrong with him!",
+  "text": "Ngh... Something's wrong with him! Dunois...!!"
  },
  {
   "id": "ov25:003c24",
   "jp": "デュノア……!!",
   "page": 156,
-  "en": ""
+  "en": "Dunois...!!"
  },
  {
   "id": "ov25:003c34",
@@ -1835,7 +1945,7 @@
   "page": 157,
   "row": 1,
   "with": "していたんじゃなかったのか！",
-  "en": ""
+  "en": "You were trying to stop Jeanne,"
  },
  {
   "id": "ov25:003c54",
@@ -1843,7 +1953,7 @@
   "page": 158,
   "row": 2,
   "with": "お前は、ジャンヌを止めようと",
-  "en": ""
+  "en": "or was I wrong about that!?"
  },
  {
   "id": "ov25:003c74",
@@ -1851,7 +1961,7 @@
   "page": 159,
   "row": 1,
   "with": "言ったのは、ウソだったのか!?",
-  "en": ""
+  "en": "You asked us to stop her..."
  },
  {
   "id": "ov25:003c94",
@@ -1859,7 +1969,7 @@
   "page": 160,
   "row": 2,
   "with": "俺たちに、彼女を止めてくれと",
-  "en": ""
+  "en": "Are you saying that was a lie!?"
  },
  {
   "id": "ov25:003cb4",
@@ -1867,7 +1977,7 @@
   "page": 162,
   "row": 2,
   "with": "お前は、ジャンヌを止めようと",
-  "en": ""
+  "en": "weren't you!?"
  },
  {
   "id": "ov25:003ccc",
@@ -1875,339 +1985,353 @@
   "page": 163,
   "row": 1,
   "with": "言ったのは、ウソだったのか!?",
-  "en": ""
+  "en": "You asked me to stop her..."
  },
  {
   "id": "ov25:003ce8",
   "jp": "ぐ……ぐああっ……!!",
   "page": 164,
   "speaker": "c99",
-  "en": ""
+  "en": "Gh... Gwaaah...!!"
  },
  {
   "id": "ov25:003d00",
   "jp": "殺……す……！",
   "page": 165,
   "speaker": "c99",
-  "en": ""
+  "en": "Kill... you...!"
  },
  {
   "id": "ov25:003d10",
   "jp": "くそっ……",
   "page": 166,
-  "en": ""
+  "en": "Blast it... Do we have to fight him...!?",
+  "text": "Blast it... Do we have to fight him...!?"
  },
  {
   "id": "ov25:003d1c",
   "jp": "戦うしかないのか……!!",
   "page": 166,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:003d34",
   "jp": "うお……おおお……",
   "page": 167,
   "speaker": "c99",
-  "en": ""
+  "en": "Uoh... Ooooh..."
  },
  {
   "id": "ov25:003d48",
   "jp": "ジャン……ヌ……",
   "page": 168,
   "speaker": "c99",
-  "en": ""
+  "en": "Jean... ne... Stop... this...",
+  "text": "Jean... ne... Stop... this..."
  },
  {
   "id": "ov25:003d5c",
   "jp": "やめ……る……んだ……",
   "page": 168,
   "speaker": "c99",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:003d74",
   "jp": "ぐおお……おおおっ……",
   "page": 169,
   "speaker": "c99",
-  "en": ""
+  "en": "Guoooh... Ooooh..."
  },
  {
   "id": "ov25:003d8c",
   "jp": "デュノア……!!",
   "page": 170,
-  "en": ""
+  "en": "Dunois...!!"
  },
  {
   "id": "ov25:003d9c",
   "jp": "目を覚ませ！",
   "page": 171,
-  "en": ""
+  "en": "Wake up! Get a hold of yourself...!!",
+  "text": "Wake up! Get a hold of yourself...!!"
  },
  {
   "id": "ov25:003dac",
   "jp": "しっかりするんだ……!!",
   "page": 171,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:003dc4",
   "jp": "デュノア……！",
   "page": 172,
-  "en": ""
+  "en": "Dunois...!"
  },
  {
   "id": "ov25:003dd4",
   "jp": "……",
   "page": 173,
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov25:003ddc",
   "jp": "うおおぉぉぉぉぉっ……",
   "page": 175,
   "speaker": "c99",
-  "en": ""
+  "en": "Uooooooooh... Ooooooooooh...!!",
+  "text": "Uooooooooh... Ooooooooooh...!!"
  },
  {
   "id": "ov25:003df4",
   "jp": "おおおおおぉぉぉぉっ……!!",
   "page": 175,
   "speaker": "c99",
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:003e10",
   "jp": "……デュノア。",
   "page": 176,
-  "en": ""
+  "en": "...Dunois."
  },
  {
   "id": "ov25:003e20",
   "jp": "大神……一郎……か。",
   "page": 177,
   "speaker": "c99",
-  "en": ""
+  "en": "Ichiro... Ogami... is it you?"
  },
  {
   "id": "ov25:003e38",
   "jp": "大河……新次郎……か。",
   "page": 177,
   "speaker": "c99",
-  "en": ""
+  "en": "Shinjiro... Taiga... is it you?"
  },
  {
   "id": "ov25:003e50",
   "jp": "俺はいったい……なぜ……",
   "page": 177,
   "speaker": "c99",
-  "en": ""
+  "en": "What was I... Why..."
  },
  {
   "id": "ov25:003e6c",
   "jp": "お前と……剣を……",
   "page": 178,
   "speaker": "c99",
-  "en": ""
+  "en": "I never meant... to cross swords... with",
+  "text": "I never meant... to cross swords... with you..."
  },
  {
   "id": "ov25:003e80",
   "jp": "交えるつもりは……なかった。",
   "page": 178,
   "speaker": "c99",
-  "en": ""
+  "en": "you..."
  },
  {
   "id": "ov25:003ea0",
   "jp": "ジャンヌへの……忠誠心が……",
   "page": 179,
   "speaker": "c99",
-  "en": ""
+  "en": "My loyalty... to Jeanne... took",
+  "text": "My loyalty... to Jeanne... took control... of my mind..."
  },
  {
   "id": "ov25:003ec0",
   "jp": "俺の頭を……支配して……",
   "page": 179,
   "speaker": "c99",
-  "en": ""
+  "en": "control... of my mind..."
  },
  {
   "id": "ov25:003edc",
   "jp": "……もういい。",
   "page": 180,
-  "en": ""
+  "en": "...That's enough. Stay there and rest",
+  "text": "...That's enough. Stay there and rest quietly."
  },
  {
   "id": "ov25:003eec",
   "jp": "そこで大人しくしているんだ。",
   "page": 180,
-  "en": ""
+  "en": "quietly."
  },
  {
   "id": "ov25:003f0c",
   "jp": "デュノア……もういいよ。",
   "page": 181,
-  "en": ""
+  "en": "Dunois... it's all right now. Please, just",
+  "text": "Dunois... it's all right now. Please, just stay there and rest."
  },
  {
   "id": "ov25:003f28",
   "jp": "そこで大人しくしていてくれ。",
   "page": 181,
-  "en": ""
+  "en": "stay there and rest."
  },
  {
   "id": "ov25:003f48",
   "jp": "言われずとも……俺の身体は、",
   "page": 182,
   "speaker": "c99",
-  "en": ""
+  "en": "You need not tell me... My body... has",
+  "text": "You need not tell me... My body... has long since... rotted away..."
  },
  {
   "id": "ov25:003f68",
   "jp": "とうに……朽ち果てている……",
   "page": 182,
   "speaker": "c99",
-  "en": ""
+  "en": "long since... rotted away..."
  },
  {
   "id": "ov25:003f88",
   "jp": "もう動くことは……できない。",
   "page": 183,
   "speaker": "c99",
-  "en": ""
+  "en": "I can... no longer move."
  },
  {
   "id": "ov25:003fa8",
   "jp": "頼みが……ある……",
   "page": 184,
   "speaker": "c99",
-  "en": ""
+  "en": "I have... a request... Will you... hear me",
+  "text": "I have... a request... Will you... hear me out...?"
  },
  {
   "id": "ov25:003fbc",
   "jp": "聞いては……くれないか……",
   "page": 184,
   "speaker": "c99",
-  "en": ""
+  "en": "out...?"
  },
  {
   "id": "ov25:003fd8",
   "jp": "……なんだ？",
   "page": 185,
-  "en": ""
+  "en": "...What is it?"
  },
  {
   "id": "ov25:003fe8",
   "jp": "彼女を……ジャンヌを……",
   "page": 186,
   "speaker": "c99",
-  "en": ""
+  "en": "Please... set her... set Jeanne..."
  },
  {
   "id": "ov25:004004",
   "jp": "神の、鎖……呪縛から……",
   "page": 187,
   "speaker": "c99",
-  "en": ""
+  "en": "free from... God's chains... from the",
+  "text": "free from... God's chains... from the spell... that binds her..."
  },
  {
   "id": "ov25:004020",
   "jp": "解き放って……やってくれ……",
   "page": 187,
   "speaker": "c99",
-  "en": ""
+  "en": "spell... that binds her..."
  },
  {
   "id": "ov25:004040",
   "jp": "デュノア……",
   "page": 188,
-  "en": ""
+  "en": "Dunois..."
  },
  {
   "id": "ov25:004050",
   "jp": "わかった……まかせてくれ。",
   "page": 189,
-  "en": ""
+  "en": "All right... Leave it to me."
  },
  {
   "id": "ov25:004084",
   "jp": "%s……",
   "page": 190,
-  "en": ""
+  "en": "%s..."
  },
  {
   "id": "ov25:00406c",
   "jp": "……保証はできない。",
   "page": 191,
-  "en": ""
+  "en": "...I can't promise anything."
  },
  {
   "id": "ov25:00408c",
   "jp": "当然だな……",
   "page": 192,
   "speaker": "c19",
-  "en": ""
+  "en": "Well, obviously..."
  },
  {
   "id": "ov25:00409c",
   "jp": "フッ……",
   "page": 193,
   "speaker": "c25",
-  "en": ""
+  "en": "Heh..."
  },
  {
   "id": "ov25:0040a8",
   "jp": "そうか……",
   "page": 194,
   "speaker": "c99",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "ov25:0040b4",
   "jp": "だが、",
   "page": 195,
-  "en": ""
+  "en": "But I'll do everything I can.",
+  "text": "But I'll do everything I can."
  },
  {
   "id": "ov25:0040bc",
   "jp": "できる限りのことはしよう。",
   "page": 195,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:0040d8",
   "jp": "でも……",
   "page": 196,
-  "en": ""
+  "en": "But... I'll do everything I can.",
+  "text": "But... I'll do everything I can."
  },
  {
   "id": "ov25:0040e4",
   "jp": "できる限りのことはする。",
   "page": 196,
-  "en": ""
+  "en": " "
  },
  {
   "id": "ov25:004100",
   "jp": "…………",
   "page": 197,
-  "en": ""
+  "en": "......"
  },
  {
   "id": "ov25:00410c",
   "jp": "すまない……頼んだぞ……",
   "page": 198,
   "speaker": "c99",
-  "en": ""
+  "en": "Thank you... I'm counting... on you..."
  },
  {
   "id": "ov25:004128",
   "jp": "……行こう。",
   "page": 199,
-  "en": ""
+  "en": "...Let's go. We have to stop Jeanne...!",
+  "text": "...Let's go. We have to stop Jeanne...!"
  },
  {
   "id": "ov25:004138",
   "jp": "ジャンヌを止めるんだ……！",
   "page": 199,
-  "en": ""
+  "en": " "
  }
 ]

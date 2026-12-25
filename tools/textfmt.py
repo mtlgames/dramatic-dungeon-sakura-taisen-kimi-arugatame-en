@@ -178,25 +178,28 @@ def story_lines(d, base, strings):
         elif target in (PAGE_WAIT, CLOSE):  # what follows CLOSE without a speaker call is narration
             speaker = None if target == CLOSE else speaker
             pages.append([])
-        elif target == SHOW_LINE and r0 and r0 - base in strings:
+        elif target == SHOW_LINE:
             last = pages[-1]
+            # not ours to translate ("%s", or a name from RAM), but it takes a line of the box
+            o = r0 - base if r0 and r0 - base in strings else decode(cstr(d, r0 - base)) if r0 and 0 <= r0 - base < len(d) else "%s"
             # a box holds two lines: a longer page is the branches of an if (one text per captain), split at the jumps
             if len(last) >= 2 and any(d[i + 1] >> 3 == 0x1C for i in range(last[-1][0] + 4, at, 2)):
                 pages.append([])
-            pages[-1].append((at, r0 - base, speaker))
+            pages[-1].append((at, o, speaker))
     boxes = {}
     for lines in pages:
         for _, o, _ in lines:
             boxes.setdefault(o, set()).add(tuple(x[1] for x in lines))
     out, page = {}, 0
     for lines in filter(None, pages):
-        shared = any(len(boxes[o]) > 1 for _, o, _ in lines)
+        shared = any(isinstance(o, str) or len(boxes[o]) > 1 for _, o, _ in lines)
         page += 1
         for n, (at, o, who) in enumerate(lines):
-            if o not in out:
+            if o not in out and not isinstance(o, str):
                 page += shared and n > 0
+                beside = lines[n - 1 if n else 1][1] if len(lines) > 1 else ""
                 out[o] = at, {"page": page, **({} if who is None else {"speaker": f"c{who}"}),
-                              **({"row": n + 1, "with": decode(cstr(d, lines[n - 1 if n else 1][1]))}
+                              **({"row": n + 1, "with": beside if isinstance(beside, str) else decode(cstr(d, beside))}
                                  if shared and len(lines) > 1 else {})}
     return out
 
