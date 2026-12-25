@@ -1,6 +1,8 @@
 """check.py: the repo's one-command check (the pre-commit hook runs it). Exit 1 when anything fails.
 
-The test files run side by side; each one's output is printed when it is done."""
+The test files run side by side; each one's output is printed when it is done.
+--fit (phase 7's check) adds the width gate and tools/translated.py (final text, polish list ticked); both need the
+proof shots and story reports of work/, which aren't in git."""
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -20,4 +22,6 @@ if __name__ == "__main__":
     files = sorted((ROOT / "tests").glob("test_*.py"))
     with ThreadPoolExecutor(4) as ex:
         codes = list(ex.map(run, [["tools/batches.py", "lint"]] + [["-m", "pytest", "-q", str(f)] for f in files]))
+    if "--fit" in sys.argv:
+        codes += [run(["tools/boxgate.py"]), run(["tools/translated.py"])]
     sys.exit(1 if any(codes) or not files else 0)

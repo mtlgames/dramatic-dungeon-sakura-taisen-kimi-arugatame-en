@@ -5,7 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Setup:    `git config core.hooksPath tools/hooks`; `python -X utf8 tools/setup_check.py` proves the setup
 - Build:    `python -X utf8 tools/build.py`        -> build/sakura-kimi-arugatame_en.nds (from phase 3; checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--fit` adds width gate + translated.py)
 - Smoke:    `python -X utf8 tools/smoke.py`  (cold boot of the build to the title menu, or of the dump while there is no build)
 - Extract:  `python -X utf8 tools/extract.py`   -> `script/*.json` from the dump; keeps `en` (`docs/re/text.md`)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/sakura-kimi-arugatame_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 5000 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene; `docs/re/scripts.md`)

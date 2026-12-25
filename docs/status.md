@@ -2,7 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Phase 6 (translate) is done and proved by `tools/translated.py`.
+- **Phase:** 8. QA in the emulator: not started. Phase 7 is done: `tools/check.py --fit` (tests incl.
+  `tests/test_rom.py`: the English build writes only text, pointers, engine patch sites and redrawn files; width gate;
+  `tools/translated.py`). Review agent for phase 8 (harness setting): `antigravity:gemini-4-neon-high`.
 - **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`), phase 2 (debug tool: `tools/debug/`, 160 scenes, string
   viewer; `docs/re/scripts.md`), phase 3 (identity build), phase 4 (extract to `script/*.json`), phase 5 (proportional
   ASCII engine, marker build, width gate `tools/boxgate.py`; `docs/re/text.md`).
@@ -14,8 +16,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   verdict stale: run `tools/review.py --story`, which reviews the changed chapters and writes the verdicts (never by
   hand), settle its Minor findings in `docs/polish.md`, then run `tools/translated.py`. `batches.py fix` copies English to lines with the same Japanese
   and speaker and prints each copy: read them, a reply can be wrong in the other scene.
-- **Next:** phase 7 (`tools/romdiff`-style check of writes outside allowed ranges, one-command check; `docs/polish.md`
-  is already ticked), then the emulator tour of phase 8.
+- **Next:** phase 8, the emulator tour: routes through changed scenes via the debug tool, visual-QA verdicts
+  (`qa_gate.py`), graphics rows in cold-boot shots, stress saves, `textcover.py`.
 - **To look at in phase 8:**
   - Kotodama tag row of gear in the item window (tags past x 220 aren't drawn) and the slot rule.
   - The password keyboard and revival passwords are kana (data, not text): they stay; check that the pages read well.
