@@ -68,3 +68,18 @@ Unpointed Japanese listed in `NOT_SCRIPT` in the test. Eight of them are 8-chara
 - Freed Japanese is reused first. Overlays may grow 0x4000 past 0x2284760 (end of the largest); ARM9 text that no longer
   fits goes into an autoload block at 0x2288760 (up to 0x10000) and the arena start moves past it.
 - Lowest free heap seen: 0x4C948 bytes. CITR/CAMPDATA and the ROM can grow.
+
+## English on top of the engine (phase 6)
+- Units (`tools/units.py`): the pages of one box are one unit in the batches; `script/*.json` holds the box's English as
+  `text` on its first entry and the wrapped lines as `en`. A line the compiler shares between boxes, or one drawn beside
+  a variable, is a unit of its own with `row` (1/2) and `with` (what stands beside it).
+- Story calls: page wait 0x20E5B14, close 0x20E5B20, speaker without a face 0x20E5B2C, speaker with a face 0x20E5B38,
+  portrait by number (phone calls) 0x20E5B4C; `%s` slot n is the 64 bytes at `0x20733E0(n)`.
+- Menu windows grow to their longest line when first drawn (`tools/asm/fit.s`, called from `draw(w)` 0x2020D00): window
+  struct 0x1CC bytes at `*(0x21D0ED4) + 4`: +4 layer, +0xA item count, +0x14 x, +0x16 y, +0x18 w, +0x1A h, +0x30 items
+  of 0x2D8 bytes (+0 texts, +8 x/y pairs, +0x20 string pointers).
+- Kotodama tags on gear: slots cost = the Japanese length (a rule, table built in `engine.tag_code`), block width = the
+  English text (`tools/asm/tags.s`). shortcut: tags past x 220 aren't drawn.
+- Word puzzles: `tools/gfx_lips.py` (set record 0xEC bytes at 0x2157C0C: characters +0x18, then 8 floats each of scale x,
+  scale y, turn, turn, x, y), start 0x20E6434(set), taps in order 0x2028500, live preview 0x2028438.
+- Never write a bare `%` in English: most strings go through printf (`batches.py check` flags it).

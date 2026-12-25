@@ -19,5 +19,5 @@ def run(args):
 if __name__ == "__main__":
     files = sorted((ROOT / "tests").glob("test_*.py"))
     with ThreadPoolExecutor(4) as ex:
-        codes = list(ex.map(run, [["-m", "pytest", "-q", str(f)] for f in files]))
+        codes = list(ex.map(run, [["tools/batches.py", "lint"]] + [["-m", "pytest", "-q", str(f)] for f in files]))
     sys.exit(1 if any(codes) or not files else 0)

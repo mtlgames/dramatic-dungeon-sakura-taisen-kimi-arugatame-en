@@ -461,8 +461,8 @@
   "jp": "い、いかん……",
   "page": 43,
   "speaker": "c1",
-  "en": "Oh, no... My body... won't... obey me...!!",
-  "text": "Oh, no... My body... won't... obey me...!!"
+  "en": "N-No... My body... won't... obey me...!!",
+  "text": "N-No... My body... won't... obey me...!!"
  },
  {
   "id": "ov06:001934",
@@ -1307,14 +1307,14 @@
   "page": 107,
   "speaker": "c13",
   "en": "Th-That's you, Ogami-han!? What're",
-  "text": "Th-That's you, Ogami-han!? What're you up to in there...!?"
+  "text": "Th-That's you, Ogami-han!? What're you up to over there...!?"
  },
  {
   "id": "ov06:002374",
   "jp": "そこでなにしとるんや……!?",
   "page": 107,
   "speaker": "c13",
-  "en": "you up to in there...!?"
+  "en": "you up to over there...!?"
  },
  {
   "id": "ov06:002390",
@@ -1618,15 +1618,15 @@
   "jp": "帝撃司令、大神一郎……",
   "page": 134,
   "speaker": "c31",
-  "en": "Ichiro Ogami, Combat Revue chief,",
-  "text": "Ichiro Ogami, Combat Revue chief, nabbed for peeping... What a scoop!"
+  "en": "Imperial Combat Revue Commander",
+  "text": "Imperial Combat Revue Commander Ichiro Ogami, caught peeping! A scoop!"
  },
  {
   "id": "ov06:0026e4",
   "jp": "ノゾキで逮捕……スクープね。",
   "page": 134,
   "speaker": "c31",
-  "en": "nabbed for peeping... What a scoop!"
+  "en": "Ichiro Ogami, caught peeping! A scoop!"
  },
  {
   "id": "ov06:002704",

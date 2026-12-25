@@ -3857,14 +3857,14 @@
   "speaker": "c30",
   "row": 1,
   "with": "向かっていただけますか？",
-  "en": "Ogami-san, Fukagawa Manor, at once."
+  "en": "Ogami-san, to Fukagawa Manor now..."
  },
  {
   "id": "ov01:006a10",
   "jp": "ああ、わかった。",
   "page": 332,
   "speaker": "c1",
-  "en": "Sure, leave it to me."
+  "en": "Yeah, got it."
  },
  {
   "id": "ov01:006a24",
@@ -4007,7 +4007,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "向かっていただけますか？",
-  "en": "Ogami-san, it's Notre-Dame."
+  "en": "Ogami-san, to Notre-Dame..."
  },
  {
   "id": "ov01:006c40",
@@ -4025,7 +4025,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ああ……了解だ！",
-  "en": "Taiga-san, it's Notre-Dame."
+  "en": "Taiga-san, to Notre-Dame..."
  },
  {
   "id": "ov01:006c74",
@@ -4105,7 +4105,7 @@
   "jp": "いっちょ、やりますか！",
   "page": 356,
   "speaker": "c31",
-  "en": "Well, let's give it a go!"
+  "en": "All right, let's do this!"
  },
  {
   "id": "ov01:006d70",
@@ -5067,15 +5067,15 @@
   "jp": "うれしい！　イチローちゃん、",
   "page": 440,
   "speaker": "c147",
-  "en": "I'm so happy! Ichiro-chan, you",
-  "text": "I'm so happy! Ichiro-chan, you remembered us, you sweet thaaang!"
+  "en": "I'm so happy! Ichiro-chan, you really",
+  "text": "I'm so happy! Ichiro-chan, you really remeeembered us!"
  },
  {
   "id": "ov01:007b70",
   "jp": "覚えててくれたのね～ん！",
   "page": 440,
   "speaker": "c147",
-  "en": "remembered us, you sweet thaaang!"
+  "en": "remeeembered us!"
  },
  {
   "id": "ov01:007b8c",
@@ -5398,15 +5398,15 @@
   "jp": "次の渋谷には、花組を３人まで",
   "page": 465,
   "speaker": "c29",
-  "en": "For Shibuya, freely pick up to three",
-  "text": "For Shibuya, freely pick up to three of the Flower Division to take."
+  "en": "For Shibuya, you're free to pick up to",
+  "text": "For Shibuya, you're free to pick up to three from the Flower Division."
  },
  {
   "id": "ov01:008004",
   "jp": "自由に選んで連れて行って。",
   "page": 465,
   "speaker": "c29",
-  "en": "of the Flower Division to take."
+  "en": "three from the Flower Division."
  },
  {
   "id": "ov01:008020",
@@ -5429,13 +5429,13 @@
   "page": 467,
   "speaker": "c29",
   "en": "To have someone you've chosen stay",
-  "text": "To have someone you've chosen stay behind, give a \"Standby Order.\""
+  "text": "To have someone you've chosen stay behind, give a \"Wait Order.\""
  },
  {
   "id": "ov01:008078",
   "jp": "「待機命令」を出してね。",
   "page": 467,
   "speaker": "c29",
-  "en": "behind, give a \"Standby Order.\""
+  "en": "behind, give a \"Wait Order.\""
  }
 ]

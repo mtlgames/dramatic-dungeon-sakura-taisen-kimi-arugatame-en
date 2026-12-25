@@ -1,6 +1,6 @@
-# Translation reviewer brief - <Game title>
+# Translation reviewer brief - Dramatic Dungeon: Sakura Taisen - Kimi Arugatame (NDS)
 
-You review one batch of a JP->`<target language>` fan translation. Read-only: no edits, no git, no subagents.
+You review one batch of a JP->English fan translation. Read-only: no edits, no git, no subagents.
 The check tool already enforced ids, control codes, encoding, width, glossary spellings and stub lines: judge
 translation quality. Return the report as your final message; the controller saves it.
 

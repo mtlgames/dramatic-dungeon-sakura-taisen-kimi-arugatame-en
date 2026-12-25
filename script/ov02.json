@@ -802,7 +802,7 @@
   "jp": "きゅ～……",
   "page": 64,
   "speaker": "c133",
-  "en": "Kyuuu..."
+  "en": "Squeak..."
  },
  {
   "id": "ov02:00290c",
@@ -1347,8 +1347,8 @@
   "jp": "ジャンヌたちは、錬金術で",
   "page": 113,
   "speaker": "c24",
-  "en": "I hear Jeanne means to make the",
-  "text": "I hear Jeanne means to make the Philosopher's Stone with alchemy..."
+  "en": "Jeanne's group plans to make the",
+  "text": "Jeanne's group plans to make the Philosopher's Stone with alchemy..."
  },
  {
   "id": "ov02:003004",
@@ -1444,7 +1444,7 @@
   "jp": "九条昴……参る！",
   "page": 121,
   "speaker": "c25",
-  "en": "Subaru Kujo... Here I come!"
+  "en": "Subaru Kujo... I shall go!"
  },
  {
   "id": "ov02:00315c",
@@ -2152,7 +2152,7 @@
   "speaker": "c26",
   "row": 1,
   "with": "ください……期待してますよ。",
-  "en": "Go and do your duty, free of worry."
+  "en": "Go and do your duty without worry,"
  },
  {
   "id": "ov02:003a40",
@@ -2161,7 +2161,7 @@
   "speaker": "c26",
   "row": 2,
   "with": "心おきなく、任務を果たして",
-  "en": "Please... We're expecting great things."
+  "en": "please. We're expecting great things."
  },
  {
   "id": "ov02:003a60",
@@ -2179,7 +2179,7 @@
   "speaker": "c26",
   "row": 2,
   "with": "心おきなく、任務を果たして",
-  "en": "All right...? I'm expecting great things."
+  "en": "all right? I'm expecting great things."
  },
  {
   "id": "ov02:003a9c",
@@ -2283,15 +2283,15 @@
   "jp": "ふふっ……",
   "page": 201,
   "speaker": "c35",
-  "en": "Hehe... It gets my heart pounding,",
-  "text": "Hehe... It gets my heart pounding, honey!"
+  "en": "Hehe... My heart's pounding, honey!",
+  "text": "Hehe... My heart's pounding, honey!"
  },
  {
   "id": "ov02:003c00",
   "jp": "胸が鳴るわぁん!!",
   "page": 201,
   "speaker": "c35",
-  "en": "honey!"
+  "en": " "
  },
  {
   "id": "ov02:003c14",
@@ -2854,15 +2854,15 @@
   "jp": "にゃうんっ、ステキですねぇ。",
   "page": 257,
   "speaker": "c36",
-  "en": "Meow, that's wonderful! I'm so",
-  "text": "Meow, that's wonderful! I'm so jealous..."
+  "en": "Ooh, that's wonderful! I'm so jealous...",
+  "text": "Ooh, that's wonderful! I'm so jealous..."
  },
  {
   "id": "ov02:004418",
   "jp": "いいなぁ……",
   "page": 257,
   "speaker": "c36",
-  "en": "jealous..."
+  "en": " "
  },
  {
   "id": "ov02:004428",
@@ -2915,15 +2915,15 @@
   "jp": "わたし、ずっとずっと",
   "page": 263,
   "speaker": "c36",
-  "en": "I've been dreaming of this place for",
-  "text": "I've been dreaming of this place for ever and ever!"
+  "en": "I've been dreaming of this place",
+  "text": "I've been dreaming of this place forever and ever!"
  },
  {
   "id": "ov02:0044f4",
   "jp": "憧れだったんです！",
   "page": 263,
   "speaker": "c36",
-  "en": "ever and ever!"
+  "en": "forever and ever!"
  },
  {
   "id": "ov02:004508",

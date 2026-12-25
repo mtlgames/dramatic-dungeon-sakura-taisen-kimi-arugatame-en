@@ -27463,8 +27463,8 @@
  {
   "id": "citr:05341",
   "jp": "常に特殊攻撃を行ってくる。",
-  "en": "It always uses its special attack.",
-  "text": "It always uses its special attack."
+  "en": "It always uses its trick attack.",
+  "text": "It always uses its trick attack."
  },
  {
   "id": "citr:05342",
@@ -27597,8 +27597,8 @@
  {
   "id": "citr:05367",
   "jp": "常に特殊攻撃を行ってくる。",
-  "en": "It always uses its special attack.",
-  "text": "It always uses its special attack."
+  "en": "It always uses its trick attack.",
+  "text": "It always uses its trick attack."
  },
  {
   "id": "citr:05368",
@@ -27731,8 +27731,8 @@
  {
   "id": "citr:05393",
   "jp": "常に特殊攻撃を行ってくる。",
-  "en": "It always uses its special attack.",
-  "text": "It always uses its special attack."
+  "en": "It always uses its trick attack.",
+  "text": "It always uses its trick attack."
  },
  {
   "id": "citr:05394",
@@ -27865,8 +27865,8 @@
  {
   "id": "citr:05419",
   "jp": "常に特殊攻撃を行ってくる。",
-  "en": "It always uses its special attack.",
-  "text": "It always uses its special attack."
+  "en": "It always uses its trick attack.",
+  "text": "It always uses its trick attack."
  },
  {
   "id": "citr:05420",
@@ -28020,7 +28020,7 @@
  {
   "id": "citr:05449",
   "jp": "【今後予定されている特殊攻撃】",
-  "en": "<Special Attack Planned for the Future>"
+  "en": "<Trick Attack Planned for the Future>"
  },
  {
   "id": "citr:05450",
@@ -28051,8 +28051,8 @@
  {
   "id": "citr:05455",
   "jp": "・水棲",
-  "en": "- Lives in water",
-  "text": "- Lives in water"
+  "en": "- Aquatic",
+  "text": "- Aquatic"
  },
  {
   "id": "citr:05456",
@@ -28185,8 +28185,8 @@
  {
   "id": "citr:05481",
   "jp": "・水棲",
-  "en": "- Lives in water",
-  "text": "- Lives in water[n]- Recovers in water"
+  "en": "- Aquatic",
+  "text": "- Aquatic[n]- Recovers in water"
  },
  {
   "id": "citr:05482",
@@ -28319,8 +28319,8 @@
  {
   "id": "citr:05507",
   "jp": "・水棲",
-  "en": "- Lives in water",
-  "text": "- Lives in water[n]- Recovers in water"
+  "en": "- Aquatic",
+  "text": "- Aquatic[n]- Recovers in water"
  },
  {
   "id": "citr:05508",
@@ -28453,8 +28453,8 @@
  {
   "id": "citr:05533",
   "jp": "・水棲",
-  "en": "- Lives in water",
-  "text": "- Lives in water[n]- Recovers in water"
+  "en": "- Aquatic",
+  "text": "- Aquatic[n]- Recovers in water"
  },
  {
   "id": "citr:05534",
@@ -33407,8 +33407,8 @@
  {
   "id": "citr:06495",
   "jp": "・水棲",
-  "en": "- Lives in water",
-  "text": "- Lives in water[n]- Weak to fire"
+  "en": "- Aquatic",
+  "text": "- Aquatic[n]- Weak to fire"
  },
  {
   "id": "citr:06496",
@@ -33541,8 +33541,8 @@
  {
   "id": "citr:06521",
   "jp": "・水棲",
-  "en": "- Lives in water",
-  "text": "- Lives in water[n]- Weak to fire"
+  "en": "- Aquatic",
+  "text": "- Aquatic[n]- Weak to fire"
  },
  {
   "id": "citr:06522",
@@ -33675,8 +33675,8 @@
  {
   "id": "citr:06547",
   "jp": "・水棲",
-  "en": "- Lives in water",
-  "text": "- Lives in water[n]- Weak to fire"
+  "en": "- Aquatic",
+  "text": "- Aquatic[n]- Weak to fire"
  },
  {
   "id": "citr:06548",
@@ -33809,8 +33809,8 @@
  {
   "id": "citr:06573",
   "jp": "・水棲",
-  "en": "- Lives in water",
-  "text": "- Lives in water[n]- Weak to fire"
+  "en": "- Aquatic",
+  "text": "- Aquatic[n]- Weak to fire"
  },
  {
   "id": "citr:06574",

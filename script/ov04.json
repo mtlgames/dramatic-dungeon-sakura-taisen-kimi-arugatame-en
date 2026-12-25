@@ -293,8 +293,8 @@
   "jp": "取りにいきたいんやけど、ウチ",
   "page": 27,
   "speaker": "c13",
-  "en": "I want to go fetch it, but I'd be awful",
-  "text": "I want to go fetch it, but I'd be awful nervous all by myself..."
+  "en": "I want to go get it, but I'd be too",
+  "text": "I want to go get it, but I'd be too nervous all by myself..."
  },
  {
   "id": "ov04:0020e8",
@@ -323,15 +323,15 @@
   "jp": "おおきに、大神はん！",
   "page": 29,
   "speaker": "c13",
-  "en": "Thanks a bunch, Ogami-han! I'm much",
-  "text": "Thanks a bunch, Ogami-han! I'm much obliged!"
+  "en": "Thanks a bunch, Ogami-han! I",
+  "text": "Thanks a bunch, Ogami-han! I appreciate it!"
  },
  {
   "id": "ov04:002170",
   "jp": "感謝するで！",
   "page": 29,
   "speaker": "c13",
-  "en": "obliged!"
+  "en": "appreciate it!"
  },
  {
   "id": "ov04:002120",
@@ -1073,7 +1073,7 @@
   "jp": "それじゃ、さよーならーっ！",
   "page": 101,
   "speaker": "c88",
-  "en": "And now... farewelllll!"
+  "en": "And now... fareweeell!"
  },
  {
   "id": "ov04:002adc",
@@ -1962,8 +1962,8 @@
   "jp": "あら～、隊長さーん！",
   "page": 174,
   "speaker": "c14",
-  "en": "Oh myyy, Captain-saaan! Are you on",
-  "text": "Oh myyy, Captain-saaan! Are you on patrooool?"
+  "en": "Oh my, Captain-san! Are you on",
+  "text": "Oh my, Captain-san! Are you on patrooool?"
  },
  {
   "id": "ov04:003600",
@@ -2038,8 +2038,8 @@
   "jp": "さてと……それじゃ、",
   "page": 180,
   "speaker": "c14",
-  "en": "Well then... Now I must be gooone.",
-  "text": "Well then... Now I must be gooone."
+  "en": "Well then... I will be going nooow.",
+  "text": "Well then... I will be going nooow."
  },
  {
   "id": "ov04:003710",
@@ -2303,15 +2303,15 @@
   "jp": "花組さんのいない舞台は、",
   "page": 200,
   "speaker": "c30",
-  "en": "Without the Flower Division, Ogami-san,",
-  "text": "Without the Flower Division, Ogami-san, the stage is a lonely place..."
+  "en": "Without the Flower Division, the stage",
+  "text": "Without the Flower Division, the stage is such a lonely place..."
  },
  {
   "id": "ov04:003a78",
   "jp": "寂しいものですね……",
   "page": 200,
   "speaker": "c30",
-  "en": "the stage is a lonely place..."
+  "en": "is such a lonely place..."
  },
  {
   "id": "ov04:003a90",

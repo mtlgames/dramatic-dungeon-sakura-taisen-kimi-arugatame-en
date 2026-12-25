@@ -120,14 +120,14 @@
   "page": 10,
   "speaker": "c16",
   "en": "People can't become God. That's...",
-  "text": "People can't become God. That's... that's just being conceited."
+  "text": "People can't become God. That's... sheer arrogance."
  },
  {
   "id": "ov03:001ac8",
   "jp": "それは……思い上がりです。",
   "page": 10,
   "speaker": "c16",
-  "en": "that's just being conceited."
+  "en": "sheer arrogance."
  },
  {
   "id": "ov03:001ae4",
@@ -410,30 +410,30 @@
   "jp": "賢者の石の完成を阻止するため",
   "page": 33,
   "speaker": "c17",
-  "en": "We pursue Jeanne to prevent the",
-  "text": "We pursue Jeanne to prevent the Philosopher's Stone's completion, yes?"
+  "en": "We pursue Jeanne's forces to stop",
+  "text": "We pursue Jeanne's forces to stop the Philosopher's Stone, surely?"
  },
  {
   "id": "ov03:001e84",
   "jp": "ジャンヌたちを追うのだろう？",
   "page": 33,
   "speaker": "c17",
-  "en": "Philosopher's Stone's completion, yes?"
+  "en": "the Philosopher's Stone, surely?"
  },
  {
   "id": "ov03:001ea4",
   "jp": "未知の土地だ……不安が",
   "page": 34,
   "speaker": "c17",
-  "en": "It is unknown land... I would lie if I",
-  "text": "It is unknown land... I would lie if I claimed to have no misgivings..."
+  "en": "It is unknown land... I would be lying if",
+  "text": "It is unknown land... I would be lying if I claimed no misgivings..."
  },
  {
   "id": "ov03:001ebc",
   "jp": "無いと言えばウソになるが……",
   "page": 34,
   "speaker": "c17",
-  "en": "claimed to have no misgivings..."
+  "en": "I claimed no misgivings..."
  },
  {
   "id": "ov03:001edc",
@@ -1219,7 +1219,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "きっと大丈夫ですよね。",
-  "en": "But if I am with you, Taiga-san..."
+  "en": "But if it is you, Taiga-san..."
  },
  {
   "id": "ov03:002944",
@@ -1538,8 +1538,8 @@
   "jp": "これからは花組と星組全員から",
   "page": 129,
   "speaker": "c33",
-  "en": "You may now pick allies from all the",
-  "text": "You may now pick allies from all the Flower Division and Star Division."
+  "en": "You may now choose from all of the",
+  "text": "You may now choose from all of the Flower Division and Star Division."
  },
  {
   "id": "ov03:002d88",
@@ -2028,7 +2028,7 @@
   "speaker": "c34",
   "row": 2,
   "with": "あーあ、あたしも大神さんと",
-  "en": "go along with you, tooo..."
+  "en": "go along with you, too..."
  },
  {
   "id": "ov03:0033ec",
@@ -2262,15 +2262,15 @@
   "jp": "今回の任務から、全華撃団の",
   "page": 205,
   "speaker": "c122",
-  "en": "From this mission on, you choose allies",
-  "text": "From this mission on, you choose allies from every Combat Revue."
+  "en": "From this mission on, you can pick",
+  "text": "From this mission on, you can pick allies from any Combat Revue."
  },
  {
   "id": "ov03:0036b4",
   "jp": "隊員から同行者を選ぶんだ。",
   "page": 205,
   "speaker": "c122",
-  "en": "from every Combat Revue."
+  "en": "allies from any Combat Revue."
  },
  {
   "id": "ov03:0036d0",

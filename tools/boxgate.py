@@ -64,6 +64,21 @@ def choices():
     return found & set(entries())
 
 
+def questions():
+    """[ids of the choices of one question]: runs of set_choice(n, str) with n counting up."""
+    out = []
+    for src, d in textfmt.load_rom(markers.ROM).items():
+        if src[:2] in ("ov", "ar"):
+            base, last = textfmt.ARM9_BASE if src == "arm9" else textfmt.OVL_BASE, None
+            for _, to, n, text, *_ in textfmt.thumb_calls(d, base):
+                if to == SET_CHOICE and text and text >= base:
+                    if last is None or n is None or n <= last:
+                        out.append([])
+                    last = n
+                    out[-1].append(f"{src}:{text - base:06x}")
+    return out
+
+
 def group(id_):
     src, num = id_.split(":")
     jp = entries()[id_]["jp"]
@@ -144,6 +159,10 @@ def main():
     for i in choices() & set(es):  # the game finds the picked choice by comparing texts
         same.setdefault((i.split(":")[0], es[i]["jp"]), {})[i] = es[i]["en"]
     errors += [f"{' '.join(sorted(d))}: same choice, different English" for d in same.values() if len(set(d.values())) > 1]
+    for q in questions():  # ... over the length of the text it asks for
+        texts = {i: es[i]["en"] for i in q if i in es and es[i]["en"]}
+        errors += [f"{b}: begins with all of the choice {a}: {tb!r}" for a, ta in texts.items() for b, tb in texts.items()
+                   if ta != tb and tb.startswith(ta)]
     out = ROOT / "work/boxes"
     out.mkdir(parents=True, exist_ok=True)
     (out / "text.tsv").write_text("".join(f"{i}\t{of[i]}\t{e['jp']}\t{e['en']}\n".replace("[n]", "\\n")

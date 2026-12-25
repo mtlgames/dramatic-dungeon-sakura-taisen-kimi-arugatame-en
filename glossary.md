@@ -200,6 +200,38 @@ Item, monster and skill names live in `script/arm9.json`; `batches.py split` cop
 | 百年戦争 | Hundred Years' War | | | |
 | 識別 | identify / identified / Identify | | | |
 | 戦略的撤退 | Strategic Retreat / strategic retreat | | | |
+| 北大路花火 | Hanabi Kitaoji / Hanabi | | short form in one move title | |
+| 北大路 | Kitaoji | |  | |
+| 花の都 | City of Flowers | | Paris | |
+| パスワード救助 | Password Rescue | | menu | |
+| 配信パス | Event Pass | | menu | |
+| 待機命令 | Wait Order | | menu | |
+| 協力攻撃 | Team Attack | | 合体攻撃 is Joint Attack | |
+| 特殊攻撃 | Trick Attack | | monsters; 必殺攻撃 is Special Attack | |
+| カウンター攻撃 | Counterattack | |  | |
+| 怨霊子機関 | vengeful spirit engine | |  | |
+| 巨神 | titan | |  | |
+| 霊子砲 | spirit cannon | |  | |
+| 医療ポッド | medical pod | |  | |
+| 桜花放神 | Oka Hoshin | |  | |
+| 北辰一刀流 | Hokushin Itto | |  | |
+| 破邪の血 | evil-smiting blood | |  | |
+| ラインゴルト | Rheingold | |  | |
+| スネグーラチカ | Snegurochka | |  | |
+| イリス・ジャルダン | Iris Jardin | |  | |
+| グロース・ヴァーグ | Grosse Vague | |  | |
+| 星龍計画 | Seiryu Project | |  | |
+| 明冶戦争 | Meiji War | |  | |
+| 花札 | hanafuda | |  | |
+| 本所七不思議 | Seven Wonders of Honjo | |  | |
+| 錦糸町 | Kinshicho | |  | |
+| 魔法弾 | magic bullet | |  | |
+| 呪い | curse | |  | |
+| 呪われ | cursed | |  | |
+| 爆睡 | Deep Sleep | | 混乱 confusion, 睡眠 sleep, 封印 sealing, 氷結 freeze, 鈍足 slowness | |
+| 空振 | Whiff | |  | |
+| 水棲 | Aquatic | |  | |
+| おにぎり | rice ball | |  | |
 
 ## Decisions from earlier batches
 - Special attack names stay in romaji (Hepburn, no macrons), as shouted by the cast.

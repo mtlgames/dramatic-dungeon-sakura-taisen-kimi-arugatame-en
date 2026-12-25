@@ -3807,12 +3807,12 @@
  {
   "id": "arm9:1782ac",
   "jp": "手が袋に はまっていて",
-  "en": "Your hand is stuck in the bag."
+  "en": "has a hand stuck in the bag"
  },
  {
   "id": "arm9:1782c4",
   "jp": "%sを ひろえない。",
-  "en": "You can't pick up %s."
+  "en": "and can't pick up %s."
  },
  {
   "id": "arm9:1782d8",
@@ -4013,7 +4013,7 @@
  {
   "id": "arm9:1785b0",
   "jp": "%sに",
-  "en": "On %s,"
+  "en": "opened %s"
  },
  {
   "id": "arm9:1785b8",
@@ -4213,7 +4213,7 @@
  {
   "id": "arm9:1788f8",
   "jp": "呪われていて 書き込むことができない！",
-  "en": "is cursed and can't be written on!"
+  "en": "Cursed! It can't be written on!"
  },
  {
   "id": "arm9:178920",
@@ -9385,8 +9385,7 @@
  {
   "id": "arm9:186a4c",
   "jp": "%s・%sの 協力攻撃！",
-  "en": "%s and %s's Cooperative[n]Attack!",
-  "text": "%s and %s's Cooperative Attack!"
+  "en": "%s and %s's Team Attack!"
  },
  {
   "id": "arm9:186a60",
@@ -10062,7 +10061,7 @@
  {
   "id": "arm9:1875e8",
   "jp": "乱心のロッドを 振った！",
-  "en": "swung the Madness Rod!"
+  "en": "swung the Frenzy Rod!"
  },
  {
   "id": "arm9:187600",
@@ -10122,7 +10121,7 @@
  {
   "id": "arm9:187714",
   "jp": "乱心した！",
-  "en": "went mad!"
+  "en": "went into a frenzy!"
  },
  {
   "id": "arm9:187720",
@@ -23877,7 +23876,7 @@
  {
   "id": "arm9:1a7b50",
   "jp": "%sは 乱心した！",
-  "en": "%s went mad!"
+  "en": "%s went into a frenzy!"
  },
  {
   "id": "arm9:1a7b60",
@@ -23902,12 +23901,12 @@
  {
   "id": "arm9:1a7bc4",
   "jp": "%sに",
-  "en": "On %s,"
+  "en": "opened %s"
  },
  {
   "id": "arm9:1a7bcc",
   "jp": "%sを 入れた。",
-  "en": "Put %s inside."
+  "en": "and put %s inside."
  },
  {
   "id": "arm9:1a7bdc",

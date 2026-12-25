@@ -79,7 +79,7 @@ Dry run: `python -X utf8 tools/batches.py fit "text" --id <id>`.
   (`grep -h -A1 '"jp": "合体攻撃' script/arm9.json`; the English is the `en` below it).
 - msg: the pieces of one sentence are neighbours in the file and in the log (`%sを ` + `%s に 使った！`). Read the whole run, then
   write pieces that join in that order ("%s is " + "used on %s!"). Past tense, no article before `%s`.
-- `ポイント` = "points", `金 %d` = "%d gold", `レベル%d` = "level %d", `ターン` = "turn", `フロア` = "floor", `部屋` = "room", `マス` = "space",
+- `ポイント` = "points", `金 %d` = "%d gold", `レベル%d` = "level %d", `ターン` = "turn", `フロア` = "floor", `部屋` = "room", `マス` = "tile",
   `仲間` = "ally", `魔物` = "monster", `快心の一撃` = "critical hit", `混乱` = "confused", `眠り` = "asleep", `暗闇` = "blinded".
 - voice: at most 2 short lines, in character (style reference). A special attack shouted in kana with a line break and
   blanks is `Roko Mekkyaku:[n]    Kaito Ranma!`: romaji, same spelling as the glossary or the skill name in `script/arm9.json`.
