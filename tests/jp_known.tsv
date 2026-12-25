@@ -1,0 +1,3 @@
+# Japanese the built ROM keeps on purpose (tests/test_rom.py): file, offset (hex) of a run, why
+arm9	177258	kana order of the password keyboard (data, not text)
+arm9	1772f8	the same, katakana

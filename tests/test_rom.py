@@ -1,5 +1,6 @@
 """Phase 7: the English build writes nothing outside redrawn files, text, pointer slots and engine patch sites."""
 import io
+import struct
 import sys
 from pathlib import Path
 
@@ -9,11 +10,18 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import boxgate  # noqa: E402
 import build  # noqa: E402
 import engine  # noqa: E402
 import gfx  # noqa: E402
 import gfx_lips  # noqa: E402
-from textfmt import ARM9_BASE, OVL_BASE, ROM, cstr, entries, load_rom, pointers  # noqa: E402
+import insert  # noqa: E402
+from skill import SCRIPTS  # noqa: E402
+from textfmt import (ARM9_BASE, ARM9_TEXT, MIC_LISTS, OVL_BASE, ROM, arm9_slots, cstr, entries,  # noqa: E402
+                     load_rom, mic_words, offset_table, pointers)
+
+sys.path.append(str(SCRIPTS))
+import jp_left  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not ROM.exists(), reason="no dump")
 
@@ -22,7 +30,10 @@ pytestmark = pytest.mark.skipif(not ROM.exists(), reason="no dump")
 def roms():
     orig = ndspy.rom.NintendoDSRom(ROM.read_bytes())
     art = gfx.edits(lambda f: build.cpk_file(orig, f) if isinstance(f, int) else bytes(orig.getFileByName(f)))
-    return orig, ndspy.rom.NintendoDSRom(build.build(build.script_text())), art
+    raw = build.build(build.script_text())
+    new = ndspy.rom.NintendoDSRom(raw)
+    new.raw = raw
+    return orig, new, art
 
 
 def changed(a, b):
@@ -37,6 +48,86 @@ def text_bytes(d, base, name):
         ok.update(range(o, o + (e["max"] + 1 if "max" in e else len(cstr(d, o)) + 4 & ~3)))
         ok.update(i for r in refs.get(o, []) for i in range(r, r + 4))
     return ok
+
+
+def test_cart_size(roms):
+    rom = roms[1].raw
+    assert len(rom) == 0x20000 << rom[0x14] >= struct.unpack_from("<I", rom, 0x80)[0]
+
+
+def code_images(rom):
+    """(name, bytes, address -> offset) of a ROM's offset tables and code images, laid out as load_rom does."""
+    for f in ("CAMPDATA", "CITR"):
+        yield f.lower(), bytes(rom.getFileByName(f"text/{f}.DAT")), None
+    sections = ndspy.code.MainCodeFile(rom.arm9, ARM9_BASE).sections
+    starts = [sum(len(t.data) for t in sections[:i]) for i in range(len(sections))]
+
+    def arm9_at(a):
+        return next((o + a - s.ramAddress for o, s in zip(starts, sections)
+                     if s.ramAddress <= a < s.ramAddress + len(s.data)), -1)
+
+    yield "arm9", b"".join(bytes(s.data) for s in sections), arm9_at
+    for i, ov in sorted(rom.loadArm9Overlays(range(1, 35)).items()):
+        yield f"ov{i:02}", bytes(ov.data), lambda a: a - OVL_BASE
+
+
+def test_pointers(roms):
+    """Every slot that pointed at a translated string points at its English."""
+    new = {name: (d, at) for name, d, at in code_images(roms[1])}
+    en, mic, bad = build.script_text(), mic_words(), []
+    for name, d in load_rom().items():
+        if name in ("campdata", "citr"):
+            continue  # offset tables: test_japanese_left reads every string
+        out, offset = new[name]
+        base = ARM9_BASE if name == "arm9" else OVL_BASE
+        refs = pointers(d, base)
+        for e in entries(name, d):
+            want = en.get(e["id"])
+            if want is None or "max" in e:
+                continue
+            slots = refs.get(e["off"], [])
+            reading = en.get(e["id"] + ":reading")
+            for r in slots:
+                if name == "arm9" and e["off"] in mic and MIC_LISTS[0] <= r < MIC_LISTS[1]:
+                    continue
+                text = reading if reading is not None and r + 4 in slots else want
+                if cstr(out, offset(struct.unpack_from("<I", out, r)[0])) != insert.to_game(text):
+                    bad.append(f"{e['id']} slot {r:#x}")
+    assert not bad, f"{len(bad)}: {bad[:10]}"
+
+
+def test_japanese_left(roms):
+    """jp_left.py over what the game can reach in the built ROM. tests/jp_known.tsv: what stays, with the reason."""
+    known = {}
+    for ln in (ROOT / "tests/jp_known.tsv").read_text(encoding="utf-8").splitlines():
+        if ln and not ln.startswith("#"):
+            name, off, _ = ln.split("\t")
+            known.setdefault(name, set()).add(int(off, 16))
+    left = []
+    old = load_rom()
+    # not translated: the words the microphone listens for and the leftover debug menus
+    kept = set(mic_words()) | {int(i[5:], 16) for i in boxgate.entries()
+                               if i.startswith("arm9:") and boxgate.group(i) == "debug"}
+    known.setdefault("arm9", set()).update(o + i for o in kept for i in range(len(cstr(old["arm9"], o))))
+    for name, d, offset in code_images(roms[1]):
+        if offset is None:
+            targets = [(4 * i, o) for i, o in enumerate(offset_table(d))]
+        else:
+            # pointer slots of the dump (a word that only looks like a pointer in the build's new data isn't one),
+            # plus the strings inline in tables
+            lo, hi = ARM9_TEXT if name == "arm9" else (0, len(old[name]))
+            base = ARM9_BASE if name == "arm9" else OVL_BASE
+            targets = [(r, offset(struct.unpack_from("<I", d, r)[0]))
+                       for o, refs in pointers(old[name], base).items() if lo <= o < hi for r in refs]
+            if name == "arm9":
+                targets += [(o, o) for o, _ in arm9_slots(old[name])]
+            # below the text is code: a slot that came to point there holds a chance word, not a string
+            targets = [(r, t) for r, t in targets if t >= lo]
+        reach = jp_left.slot_reach([(t, r) for r, t in targets], d)
+        for s, e in jp_left.scan_dbcs(d, jp_left.sjis_char, reach, 0, len(d), 2):
+            if not any(s - 2 <= k < e for k in known.get(name, ())):
+                left.append(f"{name}\t{s:06x}\t{d[s:e].decode('cp932', 'replace')}")
+    assert not left, f"{len(left)} Japanese runs:\n" + "\n".join(left[:80])
 
 
 def test_files(roms):

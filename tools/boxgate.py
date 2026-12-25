@@ -103,7 +103,7 @@ def group(id_):
         return "effect_icon"
     if a in pointed()[0]:
         return "item_effect"
-    if 0x1A71E4 <= a <= 0x1A729D:
+    if 0x1A71CC <= a <= 0x1A729D:
         return "verb"
     got = [g for lo, hi, g in table() if lo <= a <= hi and (lo == hi or not 0x188220 <= a <= 0x19778B)]
     if 0x188220 <= a <= 0x19778B and not got:
@@ -122,9 +122,43 @@ def boxes():
 
 
 def width(line, widths):
-    """Pixels of one line; numbers at their field width, a variable %s as nothing."""
-    # shortcut: %s counts 0 px, count the widest name once names are translated (messages wrap by themselves at a space)
+    """Pixels of one line; numbers at their field width, a variable %s as nothing (var_px adds those)."""
     return markers.px(NUMBER.sub(lambda m: "0" * int(m[1] or 1), line).replace("%s", ""), widths)
+
+
+# The longest English a %s can take, by what fills it (px)
+NAME, KOTODAMA, PLACE, ITEM, MONSTER = 56, 109, 120, 122, 124
+SCREEN = 232  # a window's text may take this much of the 256 px screen
+# boxes where a %s is not checked: messages wrap by themselves; books and composed names are built from the pieces
+# shortcut: two-part names ("%s %s") and item prefixes ("Blank: %s") are not measured; do it if the tour shows a cut one
+UNCHECKED = {"msg", "book", "msg_name", "item_name"}
+# what each %s of a string is, when it is not a person's name (dialogue, choice) or the widest thing there is
+VARS = {
+    "arm9:178044": NAME, "arm9:1782f8": NAME, "arm9:17878c": NAME, "arm9:1787b0": NAME, "arm9:178d5c": NAME,
+    "arm9:1789c8": NAME, "arm9:178a80": 20,  # ON / OFF
+    "arm9:178ad0": 83,  # a party order's name
+    "arm9:17d698": 0, "arm9:17d724": 0, "arm9:17d72c": 0,  # two-part names (see UNCHECKED)
+    "arm9:17db10": ITEM, "arm9:1aa2c0": 72, "arm9:1aa3a8": 72,  # 72: a nickname of six full-width letters
+    "arm9:1783e8": PLACE,"arm9:17a028": PLACE, "arm9:17a034": PLACE, "arm9:17a0b8": PLACE, "arm9:17a124": PLACE,
+    "arm9:17a15c": PLACE, "arm9:17a154": PLACE, "arm9:17a1ac": PLACE, "arm9:17a310": PLACE, "arm9:17a5cc": PLACE,
+    "arm9:1ad774": PLACE, "arm9:17c1d0": PLACE,
+    "arm9:1ad8cc": ITEM, "arm9:1ad8fc": ITEM, "arm9:1ad91c": ITEM, "arm9:1ad94c": ITEM, "arm9:1ad968": ITEM,
+    "arm9:1ae0ec": ITEM, "arm9:1ae11c": ITEM, "arm9:1ae148": KOTODAMA,
+    "ov09:002b9c": ITEM, "ov09:002bcc": ITEM, "ov09:002bf8": ITEM, "ov09:002c00": KOTODAMA,
+    "ov10:0031d0": ITEM, "ov10:003200": ITEM, "ov10:00322c": ITEM, "ov10:003234": KOTODAMA,
+}
+
+
+def var_px(id_, group_, line):
+    """Room to leave for the %s of a line: the longest value of each."""
+    if group_ in UNCHECKED:
+        return 0
+    return line.count("%s") * VARS.get(id_, NAME if group_ in ("dialogue", "choice") else MONSTER)
+
+
+def limit(group_, line, box):
+    """Pixels a line may take: a menu window (wN) grows to a long line when drawn (asm/fit.s), up to the screen."""
+    return max(box, SCREEN) if group_[0] == "w" and "%s" in line else box
 
 
 def widths():
@@ -152,9 +186,13 @@ def main():
     errors += [f"{i}: no group" for i, g in of.items() if not g]
     for i, e in es.items():
         if e["en"] and of[i] in box:
-            for n, ln in enumerate(e["en"].split("[n]")):
-                if width(ln, wide) > box[of[i]]["px"]:
-                    errors.append(f"{i} line {n + 1}: {width(ln, wide)} px, {of[i]} takes {box[of[i]]['px']}")
+            rows = re.sub(r"(\[n\])+$", "", e["en"]).split("[n]")
+            if box[of[i]]["lines"] and len(rows) > box[of[i]]["lines"]:
+                errors.append(f"{i}: {len(rows)} lines, {of[i]} takes {box[of[i]]['lines']}")
+            for n, ln in enumerate(rows):
+                px = width(ln, wide) + var_px(i, of[i], ln)
+                if px > limit(of[i], ln, box[of[i]]["px"]):
+                    errors.append(f"{i} line {n + 1}: {px} px, {of[i]} takes {box[of[i]]['px']}: {ln!r}")
     same = {}
     for i in choices() & set(es):  # the game finds the picked choice by comparing texts
         same.setdefault((i.split(":")[0], es[i]["jp"]), {})[i] = es[i]["en"]

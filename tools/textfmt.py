@@ -139,11 +139,11 @@ def thumb_calls(d, base):
 
 def arm9_slots(d):
     """Strings stored inline in tables, with no pointer of their own: (offset, field size with the NUL)."""
-    # character table: 36-byte records, name in the 16 bytes at +16
-    for i in range(37):
-        yield 0x18B7F8 + 36 * i, 16
+    # character table: 36-byte records, name in the 16 bytes at +20
+    for i in range(38):
+        yield 0x18B7D4 + 36 * i, 16
     # command verbs: [u8 kind][name], each record padded to 4 bytes
-    o = 0x1A71E4
+    o = 0x1A71CC
     while o < 0x1A72A4:
         end = d.index(b"\0", o + 1)
         size = (end + 1 - o + 3) & ~3

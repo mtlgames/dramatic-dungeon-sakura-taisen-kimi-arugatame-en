@@ -36,7 +36,8 @@ def script_text():
           for e in json.loads(f.read_text(encoding="utf-8")) if e["en"]}
     for reading, name in item_readings().items():
         if name := en.get(f"arm9:{name:06x}"):
-            en[f"arm9:{reading:06x}"] = name.translate(FULL_WIDTH)
+            # reading == name: one string, two pointer slots (insert.image gives each its own)
+            en[f"arm9:{reading:06x}" + (":reading" if f"arm9:{reading:06x}" in en else "")] = name.translate(FULL_WIDTH)
     return en
 
 

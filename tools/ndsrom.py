@@ -30,10 +30,15 @@ def save(rom, orig):
 		end = max(struct.unpack_from("<%dI" % (size // 4), out, fat)[1::2], default=used)
 		del out[end:]
 		struct.pack_into("<I", out, 0x80, end)
+	size = len(orig)
+	if len(out) > size:  # outgrew the cart: next chip size (128 KiB << header 0x14), so card reads aren't masked
+		while 0x20000 << out[0x14] < len(out):
+			out[0x14] += 1
+		size = 0x20000 << out[0x14]
 	if orig[0xBE:0xC0] == b"\0\0":  # reserved in retail headers
 		out[0xBE:0xC0] = crc_fill(out[:0xBE], out[0xC0:0x15E], struct.unpack_from("<H", orig, 0x15E)[0])
 	struct.pack_into("<H", out, 0x15E, _common.crc16(out[:0x15E]))
-	return bytes(out + b"\xff" * (len(orig) - len(out)))
+	return bytes(out + b"\xff" * (size - len(out)))
 
 
 def crc_fill(head, tail, want):

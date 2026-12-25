@@ -42,12 +42,17 @@ def image(d, base, name, en, spill):
             d[o:o + size] = new.ljust(size, b"\0")
             used[o:o + size] = b"\1" * size
         else:
-            todo.setdefault(new, []).append(o)
+            slots = refs.get(o, [])
             if o in mic:  # the speech recognition still needs the kana; only the other pointers change
                 used[o:o + n] = b"\1" * n
-                refs[o] = [r for r in refs[o] if not MIC_LISTS[0] <= r < MIC_LISTS[1]]
+                slots = [r for r in slots if not MIC_LISTS[0] <= r < MIC_LISTS[1]]
             else:
                 free[o:o + n] = b"\1" * n
+            if (reading := en.get(e["id"] + ":reading")) is not None:  # item record: [reading][name] slots
+                first = [r for r in slots if r + 4 in slots]
+                slots = [r for r in slots if r not in first]
+                todo.setdefault(reading, []).extend(first)
+            todo.setdefault(new, []).extend(slots)
     spans, i = [], 0
     while (i := free.find(1, i)) >= 0:  # runs of free bytes, 4-aligned, with the zero padding behind each string
         j = i
@@ -57,7 +62,7 @@ def image(d, base, name, en, spill):
         i = max(j, i + 1)
     for a, b in spans:
         d[a:b] = bytes(max(0, b - a))
-    for new, offs in sorted(todo.items(), key=lambda t: -len(t[0])):
+    for new, slots in sorted(todo.items(), key=lambda t: -len(t[0])):
         data = new + b"\0"
         span = next((s for s in spans if s[1] - s[0] >= len(data)), None)
         if span:
@@ -68,9 +73,8 @@ def image(d, base, name, en, spill):
         else:
             addr = spill[0] + len(spill[1])
             spill[1].extend(data.ljust(len(data) + 3 & ~3, b"\0"))
-        for o in offs:
-            for r in refs[o]:
-                struct.pack_into("<I", d, r, addr)
+        for r in slots:
+            struct.pack_into("<I", d, r, addr)
     return d
 
 

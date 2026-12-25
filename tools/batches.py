@@ -111,7 +111,9 @@ def made():
     refs = textfmt.pointers(textfmt.load_rom()["arm9"], textfmt.ARM9_BASE)
     lo, hi = textfmt.MIC_LISTS
     mic = {o for o in textfmt.mic_words() if all(lo <= r < hi for r in refs[o])}
-    return {f"arm9:{o:06x}" for o in mic | set(textfmt.item_readings())}
+    # some items (Kohran's inventions) use one string as reading and name: that one is translated
+    readings = {r for r, name in textfmt.item_readings().items() if r != name}
+    return {f"arm9:{o:06x}" for o in mic | readings}
 
 
 def twin(unit):

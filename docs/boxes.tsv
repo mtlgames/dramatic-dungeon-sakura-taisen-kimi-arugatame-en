@@ -40,7 +40,7 @@ w96	px	130	work/qa/shots/box_w96.png	1 line; window of 96 px that grows to its t
 w112	px	180	work/qa/shots/box_w112.png	1 line; window of 112 px that grows to its text (engine.FIT_CODE)
 w120	px	120	work/qa/shots/box_w120.png	1 line; opened by calling 0x207A464
 w128	px	128	work/qa/shots/box_w128.png	1 line
-w144	px	196	work/qa/shots/box_w144.png	2 lines; window of 144 px that grows to its text (engine.FIT_CODE)
+w144	px	196	work/qa/shots/box_w144.png	3 lines; window of 144 px that grows to its text (engine.FIT_CODE)
 w152	px	152	work/qa/shots/box_w152.png	x
 w160	px	160	work/qa/shots/box_w160.png	x
 w176	px	176	work/qa/shots/box_w176.png	x

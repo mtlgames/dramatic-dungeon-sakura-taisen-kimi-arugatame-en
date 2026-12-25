@@ -12,8 +12,8 @@ Shift-JIS (cp932), NUL-terminated. CITR also holds ASCII names ("Ichiro Ogami");
 | `text/CITR.DAT` | u32 offset table (7565), then strings, zero padding | names, profiles, item / monster / skill text | verified (rebuild test) |
 | overlays 1-34 (all load at 0x227C3C0, uncompressed) | Thumb code with u32 absolute pointers (literal pools, tables) to strings in the same overlay | story / event scripts, one string per box line | verified (extraction + coverage test) |
 | `arm9.bin` 0x150000-0x1B0000 | u32 absolute pointers | menus, dungeon messages, items | verified (coverage test) |
-| `arm9.bin` 0x18B7F8 | 37 records of 36 bytes, name in 16 bytes at +0 | character / object names | field size is a guess from the zero fill |
-| `arm9.bin` 0x1A71E4-0x1A72A4 | `[u8 kind][name]` padded to 4 (all 8 bytes) | item command verbs | verified (drawn in the item command window); how code walks it is unknown |
+| `arm9.bin` 0x18B7C0 | 38 records of 36 bytes, name in 16 bytes at +20 (first 0x18B7D4) | character / object names | field size is a guess from the zero fill |
+| `arm9.bin` 0x1A71CC-0x1A72A4 | `[u8 kind][name]` padded to 4 (all 8 bytes) | item command verbs | verified (drawn in the item command window); how code walks it is unknown |
 | overlays 35-37, CPK, other NitroFS files | - | no kana runs (CPK entries scanned decompressed) | verified by scan |
 
 ## Extraction (`tools/extract.py` -> `script/<source>.json`, codec and locations in `tools/textfmt.py`)
@@ -82,4 +82,7 @@ Unpointed Japanese listed in `NOT_SCRIPT` in the test. Eight of them are 8-chara
   English text (`tools/asm/tags.s`). shortcut: tags past x 220 aren't drawn.
 - Word puzzles: `tools/gfx_lips.py` (set record 0xEC bytes at 0x2157C0C: characters +0x18, then 8 floats each of scale x,
   scale y, turn, turn, x, y), start 0x20E6434(set), taps in order 0x2028500, live preview 0x2028438.
+- Each line of a multi-line unit is printf'd on its own: its English takes the same `%s` / `%d` as its Japanese.
+- A `%s` is checked at the longest value of what fills it (`boxgate.VARS`); menu windows may grow to 232 px.
+- Item records (56 bytes, 0x19A900-0x19F140) start `[reading][name]`; 18 point both at one string, insert splits them.
 - Never write a bare `%` in English: most strings go through printf (`batches.py check` flags it).

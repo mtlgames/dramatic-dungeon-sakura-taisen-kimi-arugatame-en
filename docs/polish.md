@@ -23,3 +23,6 @@ line is unticked. Settled ones are summed up per round; wordings that are final 
   introduction.
 - [x] Story pass, round 11 (ov21 alone, `ok`): both declined. ov21:0030fc again; ov21:005894 "strap yourself to
   something" is what 体を固定して says.
+- [x] Phase 7 review fixes (new item names, reworded %s lines): all five Minor applied (arm9:197f28, 1982ac, 1ad8cc,
+  ov14:0054d0, 00571c).
+- [x] Story pass after those fixes: arm9:18ab9c declined ("Here I come" reads naturally for a battle call).

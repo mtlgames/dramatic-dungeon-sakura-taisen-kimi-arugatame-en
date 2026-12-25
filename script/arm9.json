@@ -3898,7 +3898,7 @@
  {
   "id": "arm9:1783e8",
   "jp": "あきらめて%sへ戻りますか？",
-  "en": "Give up and return to %s?"
+  "en": "Give up and go to %s?"
  },
  {
   "id": "arm9:178404",
@@ -4294,7 +4294,7 @@
  {
   "id": "arm9:178a44",
   "jp": "%sのようだけど",
-  "en": "It looks like %s, but"
+  "en": "Looks like %s, but"
  },
  {
   "id": "arm9:178a5c",
@@ -5158,15 +5158,15 @@
   "jp": "目的地は、",
   "page": 17,
   "speaker": "c27",
-  "en": "The destination is %s.",
-  "text": "The destination is %s."
+  "en": "Your destination:",
+  "text": "Your destination:[n]%s."
  },
  {
   "id": "arm9:17a034",
   "jp": "%sだ。",
   "page": 17,
   "speaker": "c27",
-  "en": " "
+  "en": "%s."
  },
  {
   "id": "arm9:17a03c",
@@ -5245,30 +5245,30 @@
   "jp": "%sには%d個の",
   "page": 26,
   "speaker": "c27",
-  "en": "For %s, you can only bring in",
-  "text": "For %s, you can only bring in %d items."
+  "en": "%s: only %d",
+  "text": "%s: only %d[n]items. No more than that."
  },
  {
   "id": "arm9:17a134",
   "jp": "アイテムしか持ちこめないぞ。",
   "page": 26,
   "speaker": "c27",
-  "en": "%d items."
+  "en": "items. No more than that."
  },
  {
   "id": "arm9:17a154",
   "jp": "%sには",
   "page": 27,
   "speaker": "c27",
-  "en": "You can't bring any items into",
-  "text": "You can't bring any items into %s."
+  "en": "At %s,",
+  "text": "At %s,[n]you can't bring any items."
  },
  {
   "id": "arm9:17a15c",
   "jp": "アイテムを持ちこめないぞ。",
   "page": 27,
   "speaker": "c27",
-  "en": "%s."
+  "en": "you can't bring any items."
  },
  {
   "id": "arm9:17a178",
@@ -5401,15 +5401,15 @@
   "jp": "%sでの救助を",
   "page": 39,
   "speaker": "c27",
-  "en": "Cancel the rescue at %s?",
-  "text": "Cancel the rescue at %s?"
+  "en": "Rescue at %s:",
+  "text": "Rescue at %s:[n]cancel it?"
  },
  {
   "id": "arm9:17a320",
   "jp": "キャンセルするか？",
   "page": 39,
   "speaker": "c27",
-  "en": " "
+  "en": "cancel it?"
  },
  {
   "id": "arm9:17a334",
@@ -5621,15 +5621,15 @@
   "jp": "%sでの",
   "page": 70,
   "speaker": "c27",
-  "en": "Cancel the quest at %s?",
-  "text": "Cancel the quest at %s?"
+  "en": "Quest at %s:",
+  "text": "Quest at %s:[n]cancel it?"
  },
  {
   "id": "arm9:17a5d4",
   "jp": "クエストをキャンセルするか？",
   "page": 70,
   "speaker": "c27",
-  "en": " "
+  "en": "cancel it?"
  },
  {
   "id": "arm9:17a5f4",
@@ -7548,17 +7548,17 @@
  {
   "id": "arm9:17d6b0",
   "jp": "にせ%sに倒された",
-  "en": "Defeated by Fake %s"
+  "en": "Lost to Fake %s"
  },
  {
   "id": "arm9:17d6c4",
   "jp": "%sの呪いで倒れた",
-  "en": "Fell to the curse of %s"
+  "en": "Cursed by %s"
  },
  {
   "id": "arm9:17d6d8",
   "jp": "にせ%sの呪いで倒れた",
-  "en": "Fell to the curse of Fake %s"
+  "en": "Fake %s curse"
  },
  {
   "id": "arm9:17d6f0",
@@ -7568,7 +7568,7 @@
  {
   "id": "arm9:17d700",
   "jp": "にせ%sが爆発した",
-  "en": "Fake %s exploded"
+  "en": "Fake %s blew up"
  },
  {
   "id": "arm9:17d714",
@@ -7795,15 +7795,15 @@
   "jp": "ほら、%s。",
   "page": 109,
   "speaker": "c27",
-  "en": "Here, %s. It's %s!",
-  "text": "Here, %s. It's %s!"
+  "en": "Here, %s.",
+  "text": "Here, %s.[n]It's %s!"
  },
  {
   "id": "arm9:17db10",
   "jp": "%sだ！",
   "page": 109,
   "speaker": "c27",
-  "en": " "
+  "en": "It's %s!"
  },
  {
   "id": "arm9:17db18",
@@ -15454,6 +15454,12 @@
   "en": "Just leave your back to me!"
  },
  {
+  "id": "arm9:18b7d4",
+  "jp": "謎の影",
+  "max": 15,
+  "en": "Unknown Shadow"
+ },
+ {
   "id": "arm9:18b7f8",
   "jp": "大神",
   "max": 15,
@@ -17752,7 +17758,7 @@
  {
   "id": "arm9:197938",
   "jp": "なし",
-  "en": ""
+  "en": "None"
  },
  {
   "id": "arm9:197940",
@@ -18562,7 +18568,7 @@
  {
   "id": "arm9:197f28",
   "jp": "しんそく",
-  "en": "Swift"
+  "en": "Speedy"
  },
  {
   "id": "arm9:197f34",
@@ -18937,7 +18943,7 @@
  {
   "id": "arm9:1982ac",
   "jp": "ぎうれつ",
-  "en": "Queue"
+  "en": "Line-Up"
  },
  {
   "id": "arm9:1982b8",
@@ -19407,7 +19413,7 @@
  {
   "id": "arm9:198714",
   "jp": "げきどくん",
-  "en": ""
+  "en": "Rage-kun"
  },
  {
   "id": "arm9:198720",
@@ -19432,7 +19438,7 @@
  {
   "id": "arm9:198750",
   "jp": "そだつくん",
-  "en": ""
+  "en": "Grow-kun"
  },
  {
   "id": "arm9:19875c",
@@ -19612,7 +19618,7 @@
  {
   "id": "arm9:198930",
   "jp": "よわまるくん",
-  "en": ""
+  "en": "Weaken-kun"
  },
  {
   "id": "arm9:198940",
@@ -19917,12 +19923,12 @@
  {
   "id": "arm9:198d00",
   "jp": "はつめいくん",
-  "en": ""
+  "en": "Invention-kun"
  },
  {
   "id": "arm9:198d10",
   "jp": "からぶりくん",
-  "en": ""
+  "en": "Whiff-kun"
  },
  {
   "id": "arm9:198d20",
@@ -19937,7 +19943,7 @@
  {
   "id": "arm9:198d40",
   "jp": "ぶっとびくん",
-  "en": ""
+  "en": "Blast-Off-kun"
  },
  {
   "id": "arm9:198d50",
@@ -19952,7 +19958,7 @@
  {
   "id": "arm9:198d70",
   "jp": "すっきりくん",
-  "en": ""
+  "en": "Refresh-kun"
  },
  {
   "id": "arm9:198d80",
@@ -19972,17 +19978,17 @@
  {
   "id": "arm9:198db0",
   "jp": "こうたいくん",
-  "en": ""
+  "en": "Swap-kun"
  },
  {
   "id": "arm9:198dc0",
   "jp": "ふういんくん",
-  "en": ""
+  "en": "Sealing-kun"
  },
  {
   "id": "arm9:198dd0",
   "jp": "どんそくくん",
-  "en": ""
+  "en": "Slow-kun"
  },
  {
   "id": "arm9:198de0",
@@ -20007,7 +20013,7 @@
  {
   "id": "arm9:198e20",
   "jp": "でんげきくん",
-  "en": ""
+  "en": "Shock-kun"
  },
  {
   "id": "arm9:198e30",
@@ -20017,7 +20023,7 @@
  {
   "id": "arm9:198e40",
   "jp": "かべほりくん",
-  "en": ""
+  "en": "Wall-Dig-kun"
  },
  {
   "id": "arm9:198e50",
@@ -20037,7 +20043,7 @@
  {
   "id": "arm9:198e80",
   "jp": "みえないくん",
-  "en": ""
+  "en": "Invisible-kun"
  },
  {
   "id": "arm9:198e90",
@@ -20112,7 +20118,7 @@
  {
   "id": "arm9:198f70",
   "jp": "わすれるくん",
-  "en": ""
+  "en": "Forget-kun"
  },
  {
   "id": "arm9:198f80",
@@ -20473,7 +20479,7 @@
  {
   "id": "arm9:1993f0",
   "jp": "しゅんそくくん",
-  "en": ""
+  "en": "Speedy-kun"
  },
  {
   "id": "arm9:199400",
@@ -20508,12 +20514,12 @@
  {
   "id": "arm9:199460",
   "jp": "ぎょうれつくん",
-  "en": ""
+  "en": "Line-Up-kun"
  },
  {
   "id": "arm9:199470",
   "jp": "どはつてんくん",
-  "en": ""
+  "en": "Fury-kun"
  },
  {
   "id": "arm9:199480",
@@ -23508,6 +23514,24 @@
   "text": "Spirit water that gently heals your wounded body. You recover [c:0B]100 points[c:01] of HP. It even cures confusion. Drink it when your HP is full to raise your maximum HP by [c:0B]4 points[c:01]."
  },
  {
+  "id": "arm9:1a71cd",
+  "jp": "使う",
+  "max": 6,
+  "en": "Use"
+ },
+ {
+  "id": "arm9:1a71d5",
+  "jp": "飲む",
+  "max": 6,
+  "en": "Drink"
+ },
+ {
+  "id": "arm9:1a71dd",
+  "jp": "読む",
+  "max": 6,
+  "en": "Read"
+ },
+ {
   "id": "arm9:1a71e5",
   "jp": "装備",
   "max": 6,
@@ -25699,15 +25723,15 @@
   "jp": "お前のニックネームは、",
   "page": 118,
   "speaker": "c27",
-  "en": "Your nickname is now \"%s\".",
-  "text": "Your nickname is now \"%s\"."
+  "en": "Your new nickname is",
+  "text": "Your new nickname is[n]\"%s\". There you go."
  },
  {
   "id": "arm9:1aa3a8",
   "jp": "「%s」になったぞ。",
   "page": 118,
   "speaker": "c27",
-  "en": " "
+  "en": "\"%s\". There you go."
  },
  {
   "id": "arm9:1aa3bc",
@@ -27682,14 +27706,14 @@
   "id": "arm9:1ad8cc",
   "jp": "%sッス。",
   "page": 225,
-  "en": "Here's %s, boss. Come again",
-  "text": "Here's %s, boss. Come again anytime!"
+  "en": "Here's %s!",
+  "text": "Here's %s![n]Come again, boss!"
  },
  {
   "id": "arm9:1ad8d8",
   "jp": "またヨロシクッス。",
   "page": 225,
-  "en": "anytime!"
+  "en": "Come again, boss!"
  },
  {
   "id": "arm9:1ad8ec",
@@ -27731,14 +27755,14 @@
   "id": "arm9:1ad968",
   "jp": "%sは",
   "page": 226,
-  "en": "%s can't be toughened up",
-  "text": "%s can't be toughened up any more, boss."
+  "en": "%s is maxed",
+  "text": "%s is maxed[n]out, boss. No more."
  },
  {
   "id": "arm9:1ad970",
   "jp": "もう鍛えられないッス。",
   "page": 226,
-  "en": "any more, boss."
+  "en": "out, boss. No more."
  },
  {
   "id": "arm9:1ad988",
@@ -28326,7 +28350,7 @@
  {
   "id": "arm9:1ae148",
   "jp": "%sの言霊を消せばいいんだな？",
-  "en": "Erase the %s Kotodama, right?"
+  "en": "Erase the %s Kotodama?"
  },
  {
   "id": "arm9:1ae168",

@@ -18,6 +18,7 @@ SPEAKERS |= {1: "Ogami", 2: "Shinjiro", 99: "Dunois", 100: "LaHire", 101: "Gille
              137: "MadameTarebou", 138: "Laura", 139: "Colette", 140: "FatherLeno", 141: "Evian", 145: "Kotone",
              146: "Kikunojo", 147: "Onohiko"}
 BLANK = " 　"
+PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdsuxX]")
 PERSON, MONSTER = (120, 20, 831), (831, 26, 7565)  # CITR records: first index, lines per record, end
 # line offsets inside a record: (first line, lines that flow together)
 PERSON_PARTS = [(i, 1) for i in range(5)] + [(5, 5), (10, 1), (11, 4), (15, 1), (16, 1), (17, 3)]
@@ -83,6 +84,8 @@ def room(g, parts, name):
     if len(parts) > 1:
         return len(parts)
     jp = len(re.sub(r"(\[n\])+$", "", parts[0]["jp"]).split("[n]"))
+    if g == "choice":  # also shown as a line of dialogue sometimes: the smaller box wins
+        return 1
     if name[:2] == "ov" and "page" in parts[0]:
         return 1 if "row" in parts[0] else 2
     return max(jp, {"item_desc": 4, "msg": 2, "voice": 2, "top_desc": 3}.get(g, 1))
@@ -114,15 +117,25 @@ def lay_out(unit, text, widths):
     rows = wrap(re.sub(r"(\[n\])+$", "", text) if tail else text, box, widths)
     if unit["cap"] == 1 and "%s" in text:  # one line: the name's width is checked by the gate, not here
         rows = text.split("[n]")
-    wide = [r for r in rows if boxgate.width(r, widths) > box]
+    ids = [p["id"] for p in unit["parts"]] if len(unit["parts"]) > 1 else []
+    px_ = [boxgate.width(r, widths) + boxgate.var_px((ids[n:] or [unit["id"]])[0], unit["box"], r)
+           for n, r in enumerate(rows)]
+    wide = [(n, r) for n, r in zip(px_, rows) if n > boxgate.limit(unit["box"], r, box)]
     bad = None
     if wide:
-        bad = f"{max(boxgate.width(r, widths) for r in wide)} px, a line takes {box}: {wide[0]!r}"
+        bad = f"{wide[0][0]} px, a line takes {box}: {wide[0][1]!r}"
     elif len(rows) > unit["cap"]:
         bad = f"{len(rows)} lines of {box} px, room for {unit['cap']}"
     if len(unit["parts"]) == 1:
-        return ["[n]".join(rows) + tail], bad
-    return (rows + [" "] * len(unit["parts"]))[:len(unit["parts"])], bad
+        out = ["[n]".join(rows) + tail]
+    else:
+        out = (rows + [""] * len(unit["parts"]))[:len(unit["parts"])]
+        # "" would leave the Japanese in place (build.script_text drops it)
+        out = [row or (" " if part["jp"] else "") for row, part in zip(out, unit["parts"])]
+    for part, row in zip(unit["parts"], out):  # each line is printf'd on its own
+        if not bad and PRINTF.findall(part["jp"]) != PRINTF.findall(row):
+            bad = f"line {part['id']} must take {PRINTF.findall(part['jp'])}: {row!r}"
+    return out, bad
 
 
 def store(unit, text, widths):
