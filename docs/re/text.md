@@ -8,20 +8,30 @@ Shift-JIS (cp932), NUL-terminated. CITR also holds ASCII names ("Ichiro Ogami");
 ## Where the text is
 | Source | Format | Content | State |
 |---|---|---|---|
-| `text/CAMPDATA.DAT` | u32 offset table (703), then strings | tutorial / help pages | verified (`tests/test_recon.py`) |
-| `text/CITR.DAT` | u32 offset table (7565), then strings | names, profiles, item / monster / skill text | format verified; content sampled |
-| overlays 1-34 (all load at 0x227C3C0, uncompressed) | Thumb code with u32 absolute pointers (literal pools, tables) to strings in the same overlay | story / event scripts, one string per box line | pointer form verified (ov01); lines go to `show_line` (`scripts.md`) |
-| `arm9.bin` (0x2000000) | u32 absolute pointers | menus, dungeon messages, items (about 5,400 pointed-at strings, some noise) | counted by pointer scan, not read one by one |
-| overlays 35-37 | code | only scan noise and network debug strings seen | guess: no game text |
+| `text/CAMPDATA.DAT` | u32 offset table (703), then strings, zero padding | tutorial / help pages | verified (rebuild test) |
+| `text/CITR.DAT` | u32 offset table (7565), then strings, zero padding | names, profiles, item / monster / skill text | verified (rebuild test) |
+| overlays 1-34 (all load at 0x227C3C0, uncompressed) | Thumb code with u32 absolute pointers (literal pools, tables) to strings in the same overlay | story / event scripts, one string per box line | verified (extraction + coverage test) |
+| `arm9.bin` 0x150000-0x1B0000 | u32 absolute pointers | menus, dungeon messages, items | verified (coverage test) |
+| `arm9.bin` 0x18B7F8 | 37 records of 36 bytes, name in 16 bytes at +0 | character / object names | field size is a guess from the zero fill |
+| `arm9.bin` 0x1A71EC-0x1A72A4 | `[u8 kind][name]` padded to 4 | command verbs | guess: how code walks it is unknown |
+| overlays 35-37, CPK, other NitroFS files | - | no kana runs (CPK entries scanned decompressed) | verified by scan |
 
-Rough total: under 17,000 pointed-at strings / 190k characters, duplicates and noise included.
-Extraction must be by pointer (and offset table), then a coverage pass for Shift-JIS runs nothing points at.
-No Shift-JIS text in the CPK (a scan for hiragana runs in every raw non-audio entry hit nothing; compressed
-entries were not scanned).
+## Extraction (`tools/extract.py` -> `script/<source>.json`, codec and locations in `tools/textfmt.py`)
+- About 25,000 entries `{id, jp, en}`; id = `citr:<index>` or `<arm9|ovNN>:<offset hex>`. Proven by `tests/test_extract.py`.
+- Story overlays are listed in code order. Lines shown by `show_line` carry `page` (same number = same box page) and
+  `speaker` (`cNN`: first argument of the last speaker call; which id is which character is not mapped yet).
+- `max` on ARM9 table entries = the field's byte limit.
+- A few pointers go into the tail of another string (shared suffix): both are entries; insert writes each.
+- No overlay word points at an ARM9 string.
+
+## Not script
+Unpointed Japanese listed in `NOT_SCRIPT` in the test. Eight of them are 8-character labels of 236-byte records
+(0x157C24...), padded with a "12345678" template: guess, internal labels never drawn; recheck in the phase-8 tour.
 
 ## Control codes
 - `%s`, `%d` (ARM9), `\n` (0x0A): verified by presence.
-- `01 xx` pairs in CAMPDATA (01 01/02/03/05/06/07/0D/0E): guess: colour / style switches.
+- `01 xx` pairs (xx 01-0F): guess: colour / style switches. In `script/`: `[c:XX]`.
+- `13 " r,g;"` (overlays 9/10, ARM9) and `0D` (ARM9) occur; meaning unknown. In `script/`: `[13] 0,4;`, `[r]`; newline `[n]`.
 
 ## Fonts (`font/`)
 - `LD937714.dat`: 1885 records of 2-byte SJIS code + 18 bytes = 12x12 1bpp (verified count and codes). No ASCII codes.
