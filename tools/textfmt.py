@@ -3,6 +3,7 @@
 Codec: cp932 with control bytes as bracket tokens. [n] newline, [r] CR, [c:XX] colour (01 XX), [XX] any other byte
 (also the second spelling cp932 has for some characters), so encode(decode(b)) == b for every string.
 """
+import functools
 import re
 import struct
 from pathlib import Path
@@ -147,6 +148,7 @@ def arm9_slots(d):
         o += size
 
 
+@functools.lru_cache(maxsize=1)
 def load_rom(path=ROM):
     """source name -> bytes: the two offset-table files, the decompressed ARM9 and overlays 1-34."""
     rom = ndspy.rom.NintendoDSRom.fromFile(str(path))
