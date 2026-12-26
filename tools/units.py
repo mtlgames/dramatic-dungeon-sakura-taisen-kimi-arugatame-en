@@ -99,13 +99,13 @@ def wrap(text, limit, widths):
     """Greedy wrap at spaces; [n] is a forced break. Colour codes take no width."""
     out = []
     for para in text.split("[n]"):
-        row = ""
-        for word in para.split(" "):
+        row, *words = para.split(" ")  # leading spaces stay: they centre a line
+        for word in words:
             if row.strip() and px(f"{row} {word}", widths) > limit:
                 out.append(row)
                 row = word
             else:
-                row = f"{row} {word}" if row else word
+                row = f"{row} {word}"
         out.append(row)
     return out
 

@@ -19,3 +19,5 @@
 - graphics.md: small pixel fonts at double height: double only the capitals' rows, or dots and tails cost 2 rows each and lose their outline on a 16-row strip (`gfx.tall_mask`).
 - platform-nds.md: `ndsrom.save` left header 0x14 (device capacity) alone when a build outgrew the cart; `tools/ndsrom.py` now raises it and pads (belongs in the skill's `scripts/ndsrom.py`).
 - pipeline.md (checks): each game line is printf'd on its own, so a unit's wrapped English must keep every line's `%s`/`%d`; an emptied line (`""`) left the Japanese in the build. `jp_left.slot_reach` takes (target, slot).
+- translation.md (story pass): chapter files show a unit's text without the trailing [n] the build adds back; the reviewer reports it as dropped. The brief now says so.
+- translation.md (batches.py fix): after a wrapper fix, a fix equal to the stored `text` is skipped, so the old `en` stays; check the diff. The wrapper also stripped leading spaces used to centre a line.

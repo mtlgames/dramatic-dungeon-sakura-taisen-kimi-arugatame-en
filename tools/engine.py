@@ -36,6 +36,8 @@ CELLS_CODE = ("20b50021114dad680278401c002a18d0802a08d2202a09d3203a0c235a43aa18d
               "0278002ae6d0401c3b2af9d1e2e7481d02494843000c20bdc40b1d02ab2a0000")
 CELL_CALLS = [0x202172C, 0x2043FA2, 0x2043FAC, 0x2072EC8, 0x20742C0, 0x20748F4, 0x207D966, 0x20A567E, 0x20A5686,
               0x20DF16C, 0x20DF174, 0x20E93F6, 0x20E941E, 0x20EA3C6, 0x20EA62A]
+# the same calls in overlays ({overlay: addresses}): their copies of the "erase the Kotodama?" window
+OVL_CELL_CALLS = {9: [0x227D56E, 0x227D596], 10: [0x227D882, 0x227D8AA]}
 # Kotodama tags. The game takes the name's length for its slots on the gear (a rule) and for its coloured block (a look):
 # TAG_SLOTS returns the Japanese length from a table, so the rules stay; the blocks fit the English.
 TAG_NAMES, TAG_COUNT = 0x219EAB8, 115

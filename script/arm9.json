@@ -3652,7 +3652,7 @@
  {
   "id": "arm9:178044",
   "jp": "%sの秘技書",
-  "en": "Secret Arts Book: %s"
+  "en": "Secret Book: %s"
  },
  {
   "id": "arm9:178060",
@@ -4244,7 +4244,7 @@
  {
   "id": "arm9:1789c8",
   "jp": "【%sのひぎしょ】",
-  "en": "<Secret Arts Book: %s>"
+  "en": "<Secret Book: %s>"
  },
  {
   "id": "arm9:1789dc",
@@ -4730,7 +4730,7 @@
  {
   "id": "arm9:1795a0",
   "jp": "はい、[n]アタシのキモチよ。",
-  "en": "Here you go, honey. It comes with all my love."
+  "en": "Here you go, darling. It comes with all my love."
  },
  {
   "id": "arm9:1795bc",
@@ -4772,12 +4772,12 @@
  {
   "id": "arm9:1796bc",
   "jp": "他に御用は？[n]何でも言ってねぇん。",
-  "en": "Anything else? Ask me for anything, honeyyy."
+  "en": "Anything else? Ask me for anything, darling."
  },
  {
   "id": "arm9:1796e0",
   "jp": "あら？[n]持ち物がいっぱいみたいよ？",
-  "en": "Oh? Looks like your inventory is full, honey."
+  "en": "Oh? Looks like your inventory is full, darling."
  },
  {
   "id": "arm9:179704",
@@ -4813,7 +4813,7 @@
  {
   "id": "arm9:1797ec",
   "jp": "ごめんなさいね～[n]倉庫がいっぱいなのよ。",
-  "en": "I'm so sorryyy. The storeroom is full."
+  "en": "I'm sooo sorry. The storeroom is full."
  },
  {
   "id": "arm9:179814",
@@ -4865,13 +4865,12 @@
  {
   "id": "arm9:179990",
   "jp": "お預かりするわん。[n]いつでも取りに来てねん。",
-  "en": "I'll hold on to it, honey. Come get it anytime."
+  "en": "I'll hold on to it, darling. Come get it anytime."
  },
  {
   "id": "arm9:1799bc",
   "jp": "ここで待ってるわぁん。[n]いつでもいらして～。",
-  "en": "I'll be waiting right here, honey. Drop by[n]anytimeee.",
-  "text": "I'll be waiting right here, honey. Drop by anytimeee."
+  "en": "I'll be waiting right here, darling. Dooo drop by!"
  },
  {
   "id": "arm9:1799e8",
@@ -7846,7 +7845,7 @@
  {
   "id": "arm9:17dbb8",
   "jp": "ＳＯＳパスを伝えた友達が、見事に",
-  "en": "When a friend you gave your SOS Pass"
+  "en": "When a friend with your SOS Pass"
  },
  {
   "id": "arm9:17dbdc",
@@ -7856,7 +7855,7 @@
  {
   "id": "arm9:17dc00",
   "jp": "あなたを救助した時に表示される、",
-  "en": "to manages to rescue you, they get"
+  "en": "manages to rescue you, they get"
  },
  {
   "id": "arm9:17dc24",
@@ -9228,7 +9227,7 @@
  {
   "id": "arm9:1867f4",
   "jp": "ここ……までかっ……！",
-  "en": "Is this... as far as I go...!"
+  "en": "Is this... as far as I go...!?"
  },
  {
   "id": "arm9:18680c",
@@ -10018,7 +10017,7 @@
  {
   "id": "arm9:187534",
   "jp": "%sは ロックオンされた！",
-  "en": "%s was locked on to!"
+  "en": "%s was locked onto!"
  },
  {
   "id": "arm9:18754c",
@@ -17883,7 +17882,7 @@
  {
   "id": "arm9:197a20",
   "jp": "覚悟",
-  "en": "All-In"
+  "en": "Resolve"
  },
  {
   "id": "arm9:197a28",
@@ -18068,7 +18067,7 @@
  {
   "id": "arm9:197b70",
   "jp": "封霊弾",
-  "en": "Spirit-Sealing Bullet"
+  "en": "Spirit-Filled Bullet"
  },
  {
   "id": "arm9:197b78",
@@ -19048,7 +19047,7 @@
  {
   "id": "arm9:1983a8",
   "jp": "べんきう",
-  "en": "Study"
+  "en": "Bargain"
  },
  {
   "id": "arm9:1983b4",
@@ -19393,7 +19392,7 @@
  {
   "id": "arm9:1986e4",
   "jp": "勉強の指輪",
-  "en": "Study Ring"
+  "en": "Bargain Ring"
  },
  {
   "id": "arm9:1986f0",
@@ -27570,7 +27569,7 @@
  {
   "id": "arm9:1ad6d0",
   "jp": "シャノワールを見まわる",
-  "en": "Patrol the Chattes Noires"
+  "en": "Patrol Chattes Noires"
  },
  {
   "id": "arm9:1ad6e8",
@@ -28845,13 +28844,12 @@
  {
   "id": "arm9:1ae834",
   "jp": "%s%s[n]       を手に入れた！",
-  "en": "Obtained %s%s!"
+  "en": "%s%s[n]            was obtained!"
  },
  {
   "id": "arm9:1ae850",
   "jp": "%s%s[n]      を倉庫へ送った！",
-  "en": "Sent %s%s to the[n]Storeroom!",
-  "text": "Sent %s%s to the Storeroom!"
+  "en": "%s%s[n]   was sent to the Storeroom!"
  },
  {
   "id": "arm9:1ae86c",

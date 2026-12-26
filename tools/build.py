@@ -78,6 +78,12 @@ def put_text(rom, en):
         ov = ovs[i]
         ov.data, ov.bssSize = insert.overlay(ov.data, ov.bssSize, f"ov{i:02}", en, engine.RES_BASE)
         ov.ramSize = len(ov.data)
+        if calls := engine.OVL_CELL_CALLS.get(i):
+            ov.data = bytearray(ov.data)
+            for a in calls:
+                o = a - ov.ramAddress
+                assert ov.data[o:o + 4] == engine.bl(a, engine.STRLEN), hex(a)
+                ov.data[o:o + 4] = engine.bl(a, engine.CELLS)
         rom.files[ov.fileID] = ov.data
     rom.arm9OverlayTable = ndspy.code.saveOverlayTable(ovs)
     code = ndspy.code.MainCodeFile(rom.arm9, ARM9_BASE)

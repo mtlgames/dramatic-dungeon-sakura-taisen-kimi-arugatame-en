@@ -5,7 +5,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 8. QA in the emulator: not started. Phase 7 is done: `tools/check.py --fit` (tests incl.
   `tests/test_rom.py`: the English build writes only text, pointers, engine patch sites and redrawn files; width gate;
   `tools/translated.py`). Review agent for phase 8 (harness setting): `antigravity:gemini-4-neon-high`.
-  The phase 7 review's Critical and Important findings are fixed. `test_rom.py` now runs `jp_left.py` and checks
+  Both phase 7 reviews' Critical and Important findings are fixed (second round: overlay `strlen` calls of the
+  Kotodama-erase window, `%s` width gate, centred `%s%s` item messages; see these in the phase 8 tour). `test_rom.py` now runs `jp_left.py` and checks
   every pointer on the English build (`tests/jp_known.tsv` lists what stays). The ROM is a 128 MiB cart now (D12).
   Its two Minor findings are open: location banners say `Combat Revue` for 帝撃 (`gfx/banners.tsv`), and
   `test_gfx.py` has no `rectcover.py` check (some `docs/boxes.tsv` notes are still `x`).

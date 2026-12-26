@@ -144,6 +144,7 @@ VARS = {
     "arm9:1ad774": PLACE, "arm9:17c1d0": PLACE,
     "arm9:1ad8cc": ITEM, "arm9:1ad8fc": ITEM, "arm9:1ad91c": ITEM, "arm9:1ad94c": ITEM, "arm9:1ad968": ITEM,
     "arm9:1ae0ec": ITEM, "arm9:1ae11c": ITEM, "arm9:1ae148": KOTODAMA,
+    "arm9:1ae834": 70, "arm9:1ae850": 70,  # %s%s = centring spaces (6 px, up to 18 px) + item: 140 for the pair
     "ov09:002b9c": ITEM, "ov09:002bcc": ITEM, "ov09:002bf8": ITEM, "ov09:002c00": KOTODAMA,
     "ov10:0031d0": ITEM, "ov10:003200": ITEM, "ov10:00322c": ITEM, "ov10:003234": KOTODAMA,
 }
@@ -151,7 +152,7 @@ VARS = {
 
 def var_px(id_, group_, line):
     """Room to leave for the %s of a line: the longest value of each."""
-    if group_ in UNCHECKED:
+    if group_ in UNCHECKED and id_ not in VARS:
         return 0
     return line.count("%s") * VARS.get(id_, NAME if group_ in ("dialogue", "choice") else MONSTER)
 

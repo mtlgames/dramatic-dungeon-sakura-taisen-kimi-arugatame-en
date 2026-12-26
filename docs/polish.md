@@ -26,3 +26,6 @@ line is unticked. Settled ones are summed up per round; wordings that are final 
 - [x] Phase 7 review fixes (new item names, reworded %s lines): all five Minor applied (arm9:197f28, 1982ac, 1ad8cc,
   ov14:0054d0, 00571c).
 - [x] Story pass after those fixes: arm9:18ab9c declined ("Here I come" reads naturally for a battle call).
+- [x] Phase 7 second review fixes (%s item lines, Secret Book, Onohiko's "darling", two item names): the story pass's
+  Minor applied (arm9:178044, 17dbb8, 17dc00, 1797ec, 197a20, 1ad6d0, 1867f4, 187534). Declined: arm9:1a1a78 (leftover
+  debug item, never shown), 1aa754 (the build adds the trailing [n] back).

@@ -155,6 +155,10 @@ def test_overlays(roms):
         a, b = bytes(ov.data), bytes(ovs[i].data)
         assert ov.ramAddress == ovs[i].ramAddress and len(b) >= len(a), i
         bad = changed(a, b) - (text_bytes(a, OVL_BASE, f"ov{i:02}") if 1 <= i <= 34 else set())
+        for at in engine.OVL_CELL_CALLS.get(i, []):
+            o = at - ov.ramAddress
+            assert b[o:o + 4] == engine.bl(at, engine.CELLS), hex(at)
+            bad -= set(range(o, o + 4))
         assert not bad, f"ov{i:02}: {[hex(x) for x in sorted(bad)[:10]]}"
 
 
