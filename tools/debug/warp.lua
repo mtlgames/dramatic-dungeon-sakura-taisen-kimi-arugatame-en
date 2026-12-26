@@ -26,15 +26,30 @@ local MENUS = {
 }
 for n = 0, 9 do MENUS["boss" .. n] = { 10, down(n) .. "6 a;600 -" } end  -- the game's own leftover boss select
 
-local menu = MENUS[SCENE]
-local want = menu and menu[1] or SCENE and tonumber(SCENE:match("^s(%d+)$"))
-if SCENE and SCENE ~= "" and not (want or menu) then error("warp.lua: no scene " .. tostring(SCENE)) end
-if menu then THEN = menu[2] end
-local warped = not want
-
 local function press(route)
   for n, key in route:gmatch("(%d+) ([^;]+)") do L.press(key, tonumber(n)) end
 end
+
+-- 'step<n>': the story from step n (0-96) of the game's own progress switch (0x20E4642), with what the game itself does
+-- there: dungeon runs, base visits, end roll (step95), what follows the ending (step96)
+local step = SCENE and tonumber(SCENE:match("^step(%d+)$"))
+if step then
+  L.load_route(ROOT .. "tools/routes/boot.txt")
+  L.press("a", 6)
+  L.on_exec(0x20e4642, function()
+    if not step then return end
+    memory.setregister("arm9.r0", step)
+    L.log("WARP " .. SCENE .. " frame " .. L.frame)
+    step = nil
+    if THEN then L.press("-", SETTLE or 900); press(THEN) end
+  end)
+end
+
+local menu = MENUS[SCENE]
+local want = menu and menu[1] or SCENE and tonumber(SCENE:match("^s(%d+)$"))
+if SCENE and SCENE ~= "" and not (want or menu or step) then error("warp.lua: no scene " .. tostring(SCENE)) end
+if menu then THEN = menu[2] end
+local warped = not want
 
 if menu and not want then
   L.load_route(ROOT .. "tools/routes/boot.txt")
