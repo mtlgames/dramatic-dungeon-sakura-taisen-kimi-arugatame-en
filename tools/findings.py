@@ -23,7 +23,7 @@ def findings(text):
             level = m[1].lower()
         elif re.match(r"#+\s*Assessment", ln, re.I):
             level = None
-        elif level and re.match(r"\s*[-*\d.]+\s", ln):
+        elif level and re.match(rf"\s*(?:[-*\d.]+\s|`?{ID})", ln):  # codex writes no bullet
             if ids := re.findall(ID, ln.split(" - ")[0]) or re.findall(ID, ln)[:1]:
                 yield level, ids, ln.strip()
 

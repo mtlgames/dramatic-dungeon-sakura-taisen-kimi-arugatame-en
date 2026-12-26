@@ -423,15 +423,15 @@
   "jp": "二人とも、静かにしてくれ。",
   "page": 30,
   "speaker": "c1",
-  "en": "Quiet, you two. We're discussing",
-  "text": "Quiet, you two. We're discussing something important."
+  "en": "Quiet, you two.",
+  "text": "Quiet, you two.[n]We're discussing something important."
  },
  {
   "id": "ov17:002ca0",
   "jp": "大事な話をしているだろう？",
   "page": 30,
   "speaker": "c1",
-  "en": "something important."
+  "en": "We're discussing something important."
  },
  {
   "id": "ov17:002cbc",
@@ -497,15 +497,15 @@
   "jp": "あーあ、飽きてきた……",
   "page": 36,
   "speaker": "c1",
-  "en": "Ahh, I'm getting bored... Kayama, keep",
-  "text": "Ahh, I'm getting bored... Kayama, keep it short."
+  "en": "Ahh, I'm getting bored...",
+  "text": "Ahh, I'm getting bored...[n]Kayama, keep it short."
  },
  {
   "id": "ov17:002d68",
   "jp": "加山、手短に頼むよ。",
   "page": 36,
   "speaker": "c1",
-  "en": "it short."
+  "en": "Kayama, keep it short."
  },
  {
   "id": "ov17:002d80",
@@ -1229,7 +1229,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "ジャンヌ！",
-  "en": "Stop!"
+  "en": "Wait!"
  },
  {
   "id": "ov17:0036d8",
@@ -1310,15 +1310,15 @@
   "jp": "そんなことができるか！",
   "page": 100,
   "speaker": "c1",
-  "en": "Not a chance! We're getting it back,",
-  "text": "Not a chance! We're getting it back, no matter what!"
+  "en": "Not a chance!",
+  "text": "Not a chance![n]We're getting it back, no matter what!"
  },
  {
   "id": "ov17:0037e4",
   "jp": "かならず取り戻してみせる！",
   "page": 100,
   "speaker": "c1",
-  "en": "no matter what!"
+  "en": "We're getting it back, no matter what!"
  },
  {
   "id": "ov17:003800",
@@ -1435,22 +1435,22 @@
   "jp": "……正義のためだ。",
   "page": 111,
   "speaker": "c1",
-  "en": "...For the sake of justice. I can't",
-  "text": "...For the sake of justice. I can't turn a blind eye to evil!"
+  "en": "...For the sake of justice.",
+  "text": "...For the sake of justice.[n]I can't turn a blind eye to evil!"
  },
  {
   "id": "ov17:003948",
   "jp": "悪を見過ごすことはできない！",
   "page": 111,
   "speaker": "c1",
-  "en": "turn a blind eye to evil!"
+  "en": "I can't turn a blind eye to evil!"
  },
  {
   "id": "ov17:003968",
   "jp": "正義……か。",
   "page": 112,
   "speaker": "c99",
-  "en": "Justice... is it."
+  "en": "Justice... huh."
  },
  {
   "id": "ov17:003920",
@@ -1494,15 +1494,15 @@
   "jp": "……わからない。",
   "page": 116,
   "speaker": "c1",
-  "en": "...I don't know. My body moves before",
-  "text": "...I don't know. My body moves before I can think!"
+  "en": "...I don't know.",
+  "text": "...I don't know.[n]My body moves before I can think!"
  },
  {
   "id": "ov17:0039cc",
   "jp": "考える前に体が動くんだ！",
   "page": 116,
   "speaker": "c1",
-  "en": "I can think!"
+  "en": "My body moves before I can think!"
  },
  {
   "id": "ov17:0039e8",
@@ -1530,15 +1530,15 @@
   "jp": "そこをどくんだ！",
   "page": 121,
   "speaker": "c1",
-  "en": "Out of my way! I'll force my way past",
-  "text": "Out of my way! I'll force my way past you if I have to!"
+  "en": "Out of my way!",
+  "text": "Out of my way![n]I'll force my way past if I have to!"
  },
  {
   "id": "ov17:003a4c",
   "jp": "無理にでも通してもらうぞ！",
   "page": 121,
   "speaker": "c1",
-  "en": "you if I have to!"
+  "en": "I'll force my way past if I have to!"
  },
  {
   "id": "ov17:003a68",
@@ -1715,30 +1715,30 @@
   "jp": "……さすがだな。",
   "page": 143,
   "speaker": "c99",
-  "en": "...Impressive. There is no hesitation in",
-  "text": "...Impressive. There is no hesitation in your sword..."
+  "en": "...Impressive. Your blade never",
+  "text": "...Impressive. Your blade never wavers..."
  },
  {
   "id": "ov17:003c58",
   "jp": "お前の剣には迷いが無い……",
   "page": 143,
   "speaker": "c99",
-  "en": "your sword..."
+  "en": "wavers..."
  },
  {
   "id": "ov17:003c74",
   "jp": "それに比べて……俺の剣は",
   "page": 144,
   "speaker": "c99",
-  "en": "Compared to that... my sword is... full",
-  "text": "Compared to that... my sword is... full of hesitation..."
+  "en": "And mine... mine wavers... with every",
+  "text": "And mine... mine wavers... with every stroke..."
  },
  {
   "id": "ov17:003c90",
   "jp": "迷いだらけ……だ……",
   "page": 144,
   "speaker": "c99",
-  "en": "of hesitation..."
+  "en": "stroke..."
  },
  {
   "id": "ov17:003ca8",
@@ -1894,15 +1894,15 @@
   "jp": "良いのですか？　私は神に誓い",
   "page": 156,
   "speaker": "c28",
-  "en": "Are you certain? Before God, I do as I",
-  "text": "Are you certain? Before God, I do as I say."
+  "en": "Are you sure? I swear by God I shall",
+  "text": "Are you sure? I swear by God I shall do as I said."
  },
  {
   "id": "ov17:003e90",
   "jp": "言ったことは実行します。",
   "page": 156,
   "speaker": "c28",
-  "en": "say."
+  "en": "do as I said."
  },
  {
   "id": "ov17:003eac",
@@ -2199,7 +2199,7 @@
   "jp": "まずは……ひとつ……",
   "page": 182,
   "speaker": "c28",
-  "en": "That is... one..."
+  "en": "One... down..."
  },
  {
   "id": "ov17:004230",
@@ -2215,7 +2215,7 @@
   "page": 184,
   "row": 2,
   "with": "大神さあぁぁぁん……！",
-  "en": "Captain...!!"
+  "en": "Captaaain...!"
  },
  {
   "id": "ov17:004258",

@@ -99,7 +99,7 @@ Item, monster and skill names live in `script/arm9.json`; `batches.py split` cop
 | 紐育華撃団の盾 | New York Revue Shield | | | |
 | 帝国華撃団 | Imperial Combat Revue / Imperial Revue | | short form only in the shield's name | |
 | 巴里華撃団 | Paris Combat Revue / Paris Revue | | short form only in the shield's name | |
-| 紐育華撃団 | New York Combat Revue / New York Revue | | short form only in the shield's name | |
+| 紐育華撃団 | New York Combat Revue / New York Revue / New York-- | | short form only in the shield's name; ov20:0031e8 breaks off so that the inspector can mishear it | |
 | 帝国歌劇団 | Imperial Revue | | the stage troupe | |
 | 紐育歌劇団 | New York Revue | | | |
 | 帝撃 | Imperial Combat Revue | | | |
@@ -145,7 +145,7 @@ Item, monster and skill names live in `script/arm9.json`; `batches.py split` cop
 | 霊力 | spirit power | | | |
 | 降魔 | Kouma | | demon kind | |
 | 脇侍 | Wakiji | | steam-driven soldier | |
-| 隊長 | Captain / captain | | also the title used to address Ogami and Shinjiro | |
+| 隊長 | Captain / captain / Captaaain | | also the title used to address Ogami and Shinjiro | |
 | 副司令 | Vice Commander / vice commander | | | |
 | 錬金術 | alchemy / Alchemy | | | |
 | 錬金術師 | alchemist / Alchemist | | | |
@@ -162,7 +162,7 @@ Item, monster and skill names live in `script/arm9.json`; `batches.py split` cop
 | 隊長命令 | Captain's Orders | | | |
 | 封紙 | Seal | | paper charm, read to use | scroll |
 | 霊水 | Spirit Water / spirit water | | | |
-| 発明品 | invention / Invention | | Kohran's gadgets, fired like ammo | |
+| 発明品 | invention / Invention / Invent: | | Kohran's gadgets, fired like ammo; `Invent:` + nickname in item lists (16-byte buffer) | |
 | 満腹度 | Fullness / fullness | | | |
 | 腕力 | Strength / strength | | | |
 | 攻撃力 | Attack / attack | | | |

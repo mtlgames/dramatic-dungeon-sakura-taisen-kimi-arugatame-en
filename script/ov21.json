@@ -393,15 +393,15 @@
   "jp": "一郎叔父のほうこそ、",
   "page": 28,
   "speaker": "c2",
-  "en": "I'm just glad you're all right, Uncle",
-  "text": "I'm just glad you're all right, Uncle Ichiro!!"
+  "en": "The same goes for you!",
+  "text": "The same goes for you![n]I'm so glad you're safe, Uncle Ichiro!!"
  },
  {
   "id": "ov21:002e58",
   "jp": "ご無事で何よりです!!",
   "page": 28,
   "speaker": "c2",
-  "en": "Ichiro!!"
+  "en": "I'm so glad you're safe, Uncle Ichiro!!"
  },
  {
   "id": "ov21:002ebc",
@@ -423,15 +423,15 @@
   "jp": "死んでしまったんじゃ……？",
   "page": 30,
   "speaker": "c2",
-  "en": "Didn't you die...? Don't tell me... you're",
-  "text": "Didn't you die...? Don't tell me... you're a ghost!?"
+  "en": "Didn't you die...?",
+  "text": "Didn't you die...?[n]Don't tell me... you're a ghost!?"
  },
  {
   "id": "ov21:002ef4",
   "jp": "もしかして……ユーレイ!?",
   "page": 30,
   "speaker": "c2",
-  "en": "a ghost!?"
+  "en": "Don't tell me... you're a ghost!?"
  },
  {
   "id": "ov21:002f10",
@@ -468,15 +468,15 @@
   "jp": "なにしに来たんですか？",
   "page": 33,
   "speaker": "c2",
-  "en": "What did you come here for? Don't",
-  "text": "What did you come here for? Don't tell me... sightseeing!?"
+  "en": "What did you come here for?",
+  "text": "What did you come here for?[n]Don't tell me... sightseeing!?"
  },
  {
   "id": "ov21:002f74",
   "jp": "もしかして……観光!?",
   "page": 33,
   "speaker": "c2",
-  "en": "tell me... sightseeing!?"
+  "en": "Don't tell me... sightseeing!?"
  },
  {
   "id": "ov21:002f8c",
@@ -588,15 +588,15 @@
   "jp": "サジータ・ワインバーグだ。",
   "page": 41,
   "speaker": "c22",
-  "en": "I'm Sagitta Weinberg. Pleased to make",
-  "text": "I'm Sagitta Weinberg. Pleased to make your acquaintance."
+  "en": "I'm Sagitta Weinberg. Good to meet you.",
+  "text": "I'm Sagitta Weinberg. Good to meet you."
  },
  {
   "id": "ov21:003118",
   "jp": "以後よろしく。",
   "page": 41,
   "speaker": "c22",
-  "en": "your acquaintance."
+  "en": " "
  },
  {
   "id": "ov21:003128",
@@ -2406,15 +2406,15 @@
   "jp": "伝統の中にも",
   "page": 184,
   "speaker": "c25",
-  "en": "Something new, even within tradition...",
-  "text": "Something new, even within tradition... is it."
+  "en": "A new twist on tradition... I see.",
+  "text": "A new twist on tradition... I see."
  },
  {
   "id": "ov21:004894",
   "jp": "新しいものを……か。",
   "page": 184,
   "speaker": "c25",
-  "en": "is it."
+  "en": " "
  },
  {
   "id": "ov21:0048ac",
@@ -3392,15 +3392,15 @@
   "jp": "ぼくが降魔を倒します！",
   "page": 260,
   "speaker": "c2",
-  "en": "I'll fight the Kouma! At least the ones",
-  "text": "I'll fight the Kouma! At least the ones that land on the deck..."
+  "en": "I'll fight the Kouma!",
+  "text": "I'll fight the Kouma![n]At least the ones on the deck..."
  },
  {
   "id": "ov21:005588",
   "jp": "甲板に下りた降魔だけでも……",
   "page": 260,
   "speaker": "c2",
-  "en": "that land on the deck..."
+  "en": "At least the ones on the deck..."
  },
  {
   "id": "ov21:0055a8",
@@ -3437,15 +3437,15 @@
   "jp": "一郎叔父、お願いします！",
   "page": 263,
   "speaker": "c2",
-  "en": "Uncle Ichiro, please! Defeat the",
-  "text": "Uncle Ichiro, please! Defeat the Kouma for us!"
+  "en": "Uncle Ichiro, please!",
+  "text": "Uncle Ichiro, please![n]Defeat the Kouma for us!"
  },
  {
   "id": "ov21:00561c",
   "jp": "降魔を倒してください！",
   "page": 263,
   "speaker": "c2",
-  "en": "Kouma for us!"
+  "en": "Defeat the Kouma for us!"
  },
  {
   "id": "ov21:005634",

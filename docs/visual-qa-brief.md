@@ -25,12 +25,23 @@ A defect that repeats across lines or sheets is an `issue` on every sheet it sho
 or "nit" is never a reason for `ok`.
 
 Standing non-bugs, `ok`:
-- text still typing out (a line that stops mid-word with no orange arrow under the box), a box mid-fade or mid-scroll;
+- text still typing out (a line that stops mid-word with no orange arrow under the box), a box mid-fade or mid-scroll, an
+  empty dialogue or choice box between two pages;
+- a battle message whose first line has scrolled away ("was hit by X and / took N points of damage.");
+- the floor number on the top screen blank before the "F" outside a dungeon; a choice without a full stop;
 - a black or half-loaded map or scene after a warp; the same page twice in a row;
 - a portrait or a background that doesn't suit the line: the viewer shows all pages over one background;
 - the Japanese game logo (title screen and eyecatches), the round emblems with kanji on the top screen, the six order emblems
   (one kanji each, with the order's English name beside them), Japanese shop signs painted into backgrounds;
-- in the viewer, `%s` names are always "Coquelicot" and numbers 99, whoever is meant;
+- in `box_*`, names are always "Coquelicot" and numbers 99, whoever is meant (two in a row can touch), and lines break
+  where the text's real window, narrower than the viewer's, makes them; the "quotes" round Trick Attack names are original;
+- in `ovNN_*`, names and items put in by the game are blank (a blank row, "Good work, ."), a pink bar lies at the bottom
+  left of choice sheets, and two alternatives of one line can share a box or be split over two (half of it blank);
+- a short last line: the text area ends 8 px before the frame, so it didn't fit above (a word split in two is an issue);
+- word puzzles: a choice box with syllables or letters scattered on purpose ("PO S E !", "RIN KA FU ZAN");
+- a box that starts in lower case after "...": one sentence over two boxes ("You and I, Sakura-kun..." / "no matter what...");
+- "Lv." for level, "BM" for Black Market, "......" for a silence; the red mark on the paper Seal lying on the floor;
+- foreign speech on purpose: Orihime ("siesta", "Nippon", "smooth shipping", stretched words), Coquelicot, Ci, Rikaritta;
 - the name-entry and password keyboards list kana: they are data;
 - a sentence that goes on in the next box;
 - anything identical in the original's sheet.

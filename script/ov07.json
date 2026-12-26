@@ -79,15 +79,15 @@
   "jp": "うん、もちろんだよ！",
   "page": 6,
   "speaker": "c2",
-  "en": "Sure, of course I will! Let's go, Gemini!!",
-  "text": "Sure, of course I will! Let's go, Gemini!!"
+  "en": "Sure, of course I will!",
+  "text": "Sure, of course I will![n]Let's go, Gemini!!"
  },
  {
   "id": "ov07:0017e4",
   "jp": "行こう、ジェミニ!!",
   "page": 6,
   "speaker": "c2",
-  "en": " "
+  "en": "Let's go, Gemini!!"
  },
  {
   "id": "ov07:0017f8",
@@ -221,15 +221,15 @@
   "jp": "よし、行こう！",
   "page": 16,
   "speaker": "c2",
-  "en": "All right, let's go! Off to eat",
-  "text": "All right, let's go! Off to eat something \"legendary yummy\"...!"
+  "en": "All right, let's go!",
+  "text": "All right, let's go![n]Off to eat \"legendary yummy\" food!"
  },
  {
   "id": "ov07:00198c",
   "jp": "うまさ伝説級を食べに……！",
   "page": 16,
   "speaker": "c2",
-  "en": "something \"legendary yummy\"...!"
+  "en": "Off to eat \"legendary yummy\" food!"
  },
  {
   "id": "ov07:0019a8",
@@ -359,15 +359,15 @@
   "jp": "うん、いいよ。",
   "page": 29,
   "speaker": "c2",
-  "en": "Sure, okay. Shall we go, Anri-kun?",
-  "text": "Sure, okay. Shall we go, Anri-kun?"
+  "en": "Sure, okay.",
+  "text": "Sure, okay.[n]Shall we go, Anri-kun?"
  },
  {
   "id": "ov07:001b40",
   "jp": "行こうか、杏里くん。",
   "page": 29,
   "speaker": "c2",
-  "en": " "
+  "en": "Shall we go, Anri-kun?"
  },
  {
   "id": "ov07:001b58",
@@ -780,8 +780,8 @@
   "jp": "飛んでいってしまった……",
   "page": 65,
   "speaker": "c2",
-  "en": "It flew away... Well, back to my patrol.",
-  "text": "It flew away... Well, back to my patrol."
+  "en": "He flew off... Well, back to my patrol.",
+  "text": "He flew off... Well, back to my patrol."
  },
  {
   "id": "ov07:002090",
@@ -896,8 +896,8 @@
   "jp": "はい……",
   "page": 74,
   "speaker": "c2",
-  "en": "Yes... Thank you very much!",
-  "text": "Yes... Thank you very much!"
+  "en": "Yes, sir... Thank you!",
+  "text": "Yes, sir... Thank you!"
  },
  {
   "id": "ov07:0021fc",
@@ -989,15 +989,15 @@
   "jp": "はい、行きましょう！",
   "page": 81,
   "speaker": "c2",
-  "en": "Yes, let's go! I'm sorry to trouble you",
-  "text": "Yes, let's go! I'm sorry to trouble you for my sake."
+  "en": "Yes, ma'am!",
+  "text": "Yes, ma'am![n]Sorry to put you to so much trouble."
  },
  {
   "id": "ov07:002340",
   "jp": "ぼくのためにすみません。",
   "page": 81,
   "speaker": "c2",
-  "en": "for my sake."
+  "en": "Sorry to put you to so much trouble."
  },
  {
   "id": "ov07:00235c",
@@ -1019,15 +1019,15 @@
   "jp": "はい……じゃあ、作戦指令室に",
   "page": 83,
   "speaker": "c2",
-  "en": "Yes... Then I'll go back to the Command",
-  "text": "Yes... Then I'll go back to the Command Room and get ready to set out."
+  "en": "Yes, ma'am... I'll head back to the",
+  "text": "Yes, ma'am... I'll head back to the Command Room and get ready to go."
  },
  {
   "id": "ov07:0023ac",
   "jp": "もどって出発の準備をします。",
   "page": 83,
   "speaker": "c2",
-  "en": "Room and get ready to set out."
+  "en": "Command Room and get ready to go."
  },
  {
   "id": "ov07:002320",
@@ -1071,15 +1071,15 @@
   "jp": "はい……異常はないですね。",
   "page": 88,
   "speaker": "c2",
-  "en": "Yes... Nothing wrong here. Well then,",
-  "text": "Yes... Nothing wrong here. Well then, please excuse me."
+  "en": "Yes, ma'am... All clear here. Please",
+  "text": "Yes, ma'am... All clear here. Please excuse me."
  },
  {
   "id": "ov07:002448",
   "jp": "では、失礼します。",
   "page": 88,
   "speaker": "c2",
-  "en": "please excuse me."
+  "en": "excuse me."
  },
  {
   "id": "ov07:00245c",
@@ -1108,15 +1108,15 @@
   "jp": "ま、まずい……",
   "page": 92,
   "speaker": "c2",
-  "en": "Th-This is bad... My body... won't...",
-  "text": "Th-This is bad... My body... won't... obey me...!!"
+  "en": "N-No... My body... won't... obey me...!!",
+  "text": "N-No... My body... won't... obey me...!!"
  },
  {
   "id": "ov07:0024dc",
   "jp": "体が……勝手に……!!",
   "page": 92,
   "speaker": "c2",
-  "en": "obey me...!!"
+  "en": " "
  },
  {
   "id": "ov07:0024f4",
@@ -1587,15 +1587,15 @@
   "jp": "しっ、新次郎……!!",
   "page": 126,
   "speaker": "c22",
-  "en": "Sh-Shinjiro...!! Do you want to face",
-  "text": "Sh-Shinjiro...!! Do you want to face the judgment of the law!?"
+  "en": "Sh-Shinjiro...!! You want me to press",
+  "text": "Sh-Shinjiro...!! You want me to press charges!?"
  },
  {
   "id": "ov07:002a84",
   "jp": "法の裁きを受けたいのか!?",
   "page": 126,
   "speaker": "c22",
-  "en": "the judgment of the law!?"
+  "en": "charges!?"
  },
  {
   "id": "ov07:002aa0",
@@ -1674,8 +1674,8 @@
   "jp": "ボクたちのお風呂……",
   "page": 133,
   "speaker": "c18",
-  "en": "Were you peeping... on our bath...!?",
-  "text": "Were you peeping... on our bath...!?"
+  "en": "Were you watching us... bathe...!?",
+  "text": "Were you watching us... bathe...!?"
  },
  {
   "id": "ov07:002b7c",

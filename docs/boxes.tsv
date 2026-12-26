@@ -6,7 +6,7 @@ voice	px	196	work/qa/shots/box_voice.png	2 lines; ally's line in a dungeon, dial
 box	px	228	work/qa/shots/box_box.png	window fits itself to the text; 240 is the screen less the frame
 button	px	180	work/qa/shots/box_button.png	1 line; fits itself to the text, 16 px button icon in front
 top_name	px	82	work/qa/shots/box_top_name.png	1 line; top screen party list, HP and hunger to its right
-top_stat	px	86	work/qa/shots/box_top_stat.png	1 line; right-aligned after top_name
+top_stat	px	88	work/qa/shots/box_top_stat.png	1 line; right-aligned after top_name (longest name 56 px)
 top_desc	px	208	work/qa/shots/box_top_desc.png	top screen help text
 profile	px	160	work/qa/shots/box_profile.png	1 line; name, rank, unit and monster habit beside the portrait
 profile_stat	px	76	work/qa/shots/box_profile_stat.png	1 line; monster stats, two columns

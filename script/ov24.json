@@ -775,15 +775,15 @@
   "jp": "巴里にもヤマトナデシコが",
   "page": 54,
   "speaker": "c21",
-  "en": "I never thought there'd be a Yamato",
-  "text": "I never thought there'd be a Yamato nadeshiko in Paris, too!"
+  "en": "A Yamato nadeshiko in Paris! A true",
+  "text": "A Yamato nadeshiko in Paris! A true Japanese lady!"
  },
  {
   "id": "ov24:003940",
   "jp": "いるなんて、驚きだよ。",
   "page": 54,
   "speaker": "c21",
-  "en": "nadeshiko in Paris, too!"
+  "en": "Japanese lady!"
  },
  {
   "id": "ov24:003958",
@@ -856,15 +856,15 @@
   "jp": "あ、ああ……そうでした。",
   "page": 60,
   "speaker": "c1",
-  "en": "Oh, right... Paris Combat Revue, head",
-  "text": "Oh, right... Paris Combat Revue, head of the Arc de Triomphe branch..."
+  "en": "Ah, yes... Head of the Paris Combat",
+  "text": "Ah, yes... Head of the Paris Combat Revue's Arc de Triomphe branch..."
  },
  {
   "id": "ov24:003a48",
   "jp": "巴里華撃団・凱旋門支部長……",
   "page": 60,
   "speaker": "c1",
-  "en": "of the Arc de Triomphe branch..."
+  "en": "Revue's Arc de Triomphe branch..."
  },
  {
   "id": "ov24:003a68",
@@ -1647,22 +1647,22 @@
   "jp": "そうだな……",
   "page": 121,
   "speaker": "c1",
-  "en": "You're right..."
+  "en": "Let's see..."
  },
  {
   "id": "ov24:004490",
   "jp": "じゃあ、お言葉に甘えて……",
   "page": 122,
   "speaker": "c1",
-  "en": "Then I'll take you up on that... Let's",
-  "text": "Then I'll take you up on that... Let's go on with the party."
+  "en": "Then I'll take you up on that...",
+  "text": "Then I'll take you up on that...[n]Let's go on with the party."
  },
  {
   "id": "ov24:0044e8",
   "jp": "歓迎会を続けようか。",
   "page": 122,
   "speaker": "c1",
-  "en": "go on with the party."
+  "en": "Let's go on with the party."
  },
  {
   "id": "ov24:004500",
@@ -1719,15 +1719,15 @@
   "jp": "いや、俺も一緒に行くよ。",
   "page": 126,
   "speaker": "c1",
-  "en": "No, I'll come with you. Everyone, go",
-  "text": "No, I'll come with you. Everyone, go ahead and start without me."
+  "en": "No, I'll come with you.",
+  "text": "No, I'll come with you.[n]Everyone, please start without me."
  },
  {
   "id": "ov24:004594",
   "jp": "みんな、先に始めててくれ。",
   "page": 126,
   "speaker": "c1",
-  "en": "ahead and start without me."
+  "en": "Everyone, please start without me."
  },
  {
   "id": "ov24:0045b0",

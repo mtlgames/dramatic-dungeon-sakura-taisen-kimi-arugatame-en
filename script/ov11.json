@@ -67,15 +67,15 @@
   "jp": "よし、俺も一緒に行くよ。",
   "page": 6,
   "speaker": "c1",
-  "en": "All right, I'll go with you. A legendary",
-  "text": "All right, I'll go with you. A legendary weapon... Sounds amazing."
+  "en": "All right, I'll go with you.",
+  "text": "All right, I'll go with you.[n]A legendary weapon... Amazing."
  },
  {
   "id": "ov11:001238",
   "jp": "伝説の武器……すごそうだな。",
   "page": 6,
   "speaker": "c1",
-  "en": "weapon... Sounds amazing."
+  "en": "A legendary weapon... Amazing."
  },
  {
   "id": "ov11:001258",
@@ -225,15 +225,15 @@
   "jp": "わかった、一緒に行こう。",
   "page": 18,
   "speaker": "c1",
-  "en": "All right, let's go together. Moving",
-  "text": "All right, let's go together. Moving out to the Champs-Elysees!"
+  "en": "All right, let's go together.",
+  "text": "All right, let's go together.[n]Moving out to the Champs-Elysees!"
  },
  {
   "id": "ov11:001430",
   "jp": "シャンゼリゼに出撃だ。",
   "page": 18,
   "speaker": "c1",
-  "en": "out to the Champs-Elysees!"
+  "en": "Moving out to the Champs-Elysees!"
  },
  {
   "id": "ov11:001448",
@@ -1083,8 +1083,8 @@
   "jp": "ん……？　あの後ろ姿は、",
   "page": 85,
   "speaker": "c1",
-  "en": "Hm...? That figure... Could it be...?",
-  "text": "Hm...? That figure... Could it be...?"
+  "en": "Hm...? From behind, it looks like...",
+  "text": "Hm...? From behind, it looks like..."
  },
  {
   "id": "ov11:001f0c",

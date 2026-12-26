@@ -339,15 +339,15 @@
   "jp": "どちらさまでしたっけ？",
   "page": 30,
   "speaker": "c1",
-  "en": "Who might you be again? I feel like",
-  "text": "Who might you be again? I feel like I've seen you somewhere..."
+  "en": "Who might you be again?",
+  "text": "Who might you be again?[n]I feel like I've seen you somewhere..."
  },
  {
   "id": "ov22:002328",
   "jp": "どこかで見たような……",
   "page": 30,
   "speaker": "c1",
-  "en": "I've seen you somewhere..."
+  "en": "I feel like I've seen you somewhere..."
  },
  {
   "id": "ov22:002340",
@@ -1197,15 +1197,15 @@
   "jp": "へへっ、ひさしぶりだね！",
   "page": 95,
   "speaker": "c18",
-  "en": "Hehe, it's been a while! Coquelicot,",
-  "text": "Hehe, it's been a while! Coquelicot, here I gooo!!"
+  "en": "Hehe, it's been a while! Here comes",
+  "text": "Hehe, it's been a while! Here comes Coquelicot!!"
  },
  {
   "id": "ov22:002e54",
   "jp": "コクリコ、行っきまーす!!",
   "page": 95,
   "speaker": "c18",
-  "en": "here I gooo!!"
+  "en": "Coquelicot!!"
  },
  {
   "id": "ov22:002d64",
@@ -1449,8 +1449,8 @@
   "jp": "きゃあっ……!?",
   "page": 115,
   "speaker": "c16",
-  "en": "Eeek...!? Wh-Which one of them is the",
-  "text": "Eeek...!? Wh-Which one of them is the real me!?"
+  "en": "Eeek...!? Wh-Which one of us is the",
+  "text": "Eeek...!? Wh-Which one of us is the real me!?"
  },
  {
   "id": "ov22:003170",
@@ -1471,15 +1471,15 @@
   "jp": "きみが本物のエリカくんだよ。",
   "page": 117,
   "speaker": "c1",
-  "en": "You're the real Erica-kun. Please,",
-  "text": "You're the real Erica-kun. Please, calm down..."
+  "en": "You're the real Erica-kun.",
+  "text": "You're the real Erica-kun.[n]Please, calm down..."
  },
  {
   "id": "ov22:0031f8",
   "jp": "落ち着いてくれ……",
   "page": 117,
   "speaker": "c1",
-  "en": "calm down..."
+  "en": "Please, calm down..."
  },
  {
   "id": "ov22:00320c",
@@ -1546,15 +1546,15 @@
   "jp": "こ、これは悪夢だ……!!",
   "page": 122,
   "speaker": "c1",
-  "en": "Th-This is a nightmare...!! So many",
-  "text": "Th-This is a nightmare...!! So many Erica-kuns..."
+  "en": "Th-This is a nightmare...!!",
+  "text": "Th-This is a nightmare...!![n]So many Erica-kuns..."
  },
  {
   "id": "ov22:0032dc",
   "jp": "エリカくんが、こんなに……",
   "page": 122,
   "speaker": "c1",
-  "en": "Erica-kuns..."
+  "en": "So many Erica-kuns..."
  },
  {
   "id": "ov22:0032f8",

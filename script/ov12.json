@@ -79,15 +79,15 @@
   "jp": "よし、行こう！",
   "page": 6,
   "speaker": "c1",
-  "en": "All right, let's go! This treasure isn't",
-  "text": "All right, let's go! This treasure isn't stolen goods, is it?"
+  "en": "All right, let's go!",
+  "text": "All right, let's go![n]This treasure isn't stolen, is it?"
  },
  {
   "id": "ov12:0014e4",
   "jp": "お宝って、盗品じゃないよな？",
   "page": 6,
   "speaker": "c1",
-  "en": "stolen goods, is it?"
+  "en": "This treasure isn't stolen, is it?"
  },
  {
   "id": "ov12:001504",
@@ -266,15 +266,15 @@
   "jp": "よし、俺と一緒に行こう！",
   "page": 19,
   "speaker": "c1",
-  "en": "All right, let's go together! We'll do",
-  "text": "All right, let's go together! We'll do our best, Hanabi-kun."
+  "en": "All right, let's go together!",
+  "text": "All right, let's go together![n]We'll do our best, Hanabi-kun."
  },
  {
   "id": "ov12:001754",
   "jp": "がんばろう、花火くん。",
   "page": 19,
   "speaker": "c1",
-  "en": "our best, Hanabi-kun."
+  "en": "We'll do our best, Hanabi-kun."
  },
  {
   "id": "ov12:00176c",
@@ -1291,8 +1291,8 @@
   "jp": "ん……？　いまシャノワールに",
   "page": 108,
   "speaker": "c1",
-  "en": "Hm...? Someone just went into Chattes",
-  "text": "Hm...? Someone just went into Chattes Noires..."
+  "en": "Hm...? Someone's going into Chattes",
+  "text": "Hm...? Someone's going into Chattes Noires..."
  },
  {
   "id": "ov12:002428",
@@ -1808,8 +1808,8 @@
   "jp": "はい……",
   "page": 147,
   "speaker": "c1",
-  "en": "Yes... Understood!",
-  "text": "Yes... Understood!"
+  "en": "Yes, ma'am!",
+  "text": "Yes, ma'am!"
  },
  {
   "id": "ov12:002aa4",

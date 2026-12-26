@@ -29,3 +29,7 @@ line is unticked. Settled ones are summed up per round; wordings that are final 
 - [x] Phase 7 second review fixes (%s item lines, Secret Book, Onohiko's "darling", two item names): the story pass's
   Minor applied (arm9:178044, 17dbb8, 17dc00, 1797ec, 197a20, 1ad6d0, 1867f4, 187534). Declined: arm9:1a1a78 (leftover
   debug item, never shown), 1aa754 (the build adds the trailing [n] back).
+- [x] Phase 8 (codex reviews from here on): two-line answers broken after the sentence that is also a choice (55 units,
+  `tests/test_rom.py::test_choices_are_whole`). Story pass on the 22 changed chapters: all Minor applied but ov17:004248
+  ("Captain" is a glossary term). Copies to other scenes undone: ov02:003480, ov03:0021a8, ov19:004b84.
+- [x] Phase 8, second story pass: all 41 findings applied (arm9:19a5fc, citr:02539 shortened to fit).

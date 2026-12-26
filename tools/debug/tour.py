@@ -33,7 +33,7 @@ def main():
         out = Path(a.out) / s
         cmd = [sys.executable, "-X", "utf8", f"{SCRIPTS}/emu.py", a.rom, "--out", str(out), "--script",
                "tools/debug/warp.lua", "--script", "tools/debug/drawlog.lua", "--var", f"SCENE='{s}'", "--frames",
-               str(a.frames), "--shot-every", str(a.shot_every)]
+               str(a.frames), "--shot-every", str(a.shot_every), "--timeout", "1200"]  # slow when the machine is shared
         if s.startswith("s"):  # story scenes and shops: page through the text
             cmd += ["--mash", "30"]
         r = subprocess.run(cmd, cwd=ROOT, capture_output=True, encoding="utf-8", errors="replace")

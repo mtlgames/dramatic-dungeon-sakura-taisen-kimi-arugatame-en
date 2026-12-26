@@ -1241,15 +1241,15 @@
   "jp": "タイガー……あたしのお願い、",
   "page": 132,
   "speaker": "c35",
-  "en": "Tiger... Would you listen to a little",
-  "text": "Tiger... Would you listen to a little request of mine?"
+  "en": "Tiger... Can I ask you a favor?",
+  "text": "Tiger... Can I ask you a favor?"
  },
  {
   "id": "ov31:00474c",
   "jp": "聞いてくれるかしら？",
   "page": 132,
   "speaker": "c35",
-  "en": "request of mine?"
+  "en": " "
  },
  {
   "id": "ov31:004764",
@@ -1271,8 +1271,8 @@
   "jp": "あたし……",
   "page": 134,
   "speaker": "c35",
-  "en": "I... I really like you, Tiger.",
-  "text": "I... I really like you, Tiger."
+  "en": "I... I love you, Tiger.",
+  "text": "I... I love you, Tiger."
  },
  {
   "id": "ov31:0047a8",
@@ -1301,15 +1301,15 @@
   "jp": "そのまえに……逃げるのよ。",
   "page": 136,
   "speaker": "c35",
-  "en": "Before it does... run away. That's my",
-  "text": "Before it does... run away. That's my request..."
+  "en": "Before it does... run. That's all I ask...",
+  "text": "Before it does... run. That's all I ask..."
  },
  {
   "id": "ov31:00481c",
   "jp": "これが、あたしのお願い……",
   "page": 136,
   "speaker": "c35",
-  "en": "request..."
+  "en": " "
  },
  {
   "id": "ov31:004838",
@@ -2425,15 +2425,15 @@
   "jp": "見そこなったぞ、加山！",
   "page": 352,
   "speaker": "c1",
-  "en": "I misjudged you, Kayama! And you call",
-  "text": "I misjudged you, Kayama! And you call yourself a soldier!?"
+  "en": "I misjudged you, Kayama!",
+  "text": "I misjudged you, Kayama![n]And you call yourself a soldier!?"
  },
  {
   "id": "ov31:005668",
   "jp": "お前、それでも軍人なのか!!",
   "page": 352,
   "speaker": "c1",
-  "en": "yourself a soldier!?"
+  "en": "And you call yourself a soldier!?"
  },
  {
   "id": "ov31:005684",
@@ -2455,15 +2455,15 @@
   "jp": "それを……こんな氷ひとつに",
   "page": 354,
   "speaker": "c1",
-  "en": "And yet... to be broken by one little",
-  "text": "And yet... to be broken by one little block of ice..."
+  "en": "And now... one block of ice can tear",
+  "text": "And now... one block of ice can tear us apart?"
  },
  {
   "id": "ov31:0056dc",
   "jp": "壊されてしまうほど……",
   "page": 354,
   "speaker": "c1",
-  "en": "block of ice..."
+  "en": "us apart?"
  },
  {
   "id": "ov31:0056f4",
@@ -2641,15 +2641,15 @@
   "jp": "見そこないました、加山さん。",
   "page": 411,
   "speaker": "c2",
-  "en": "I misjudged you, Kayama-san. And you",
-  "text": "I misjudged you, Kayama-san. And you call yourself a man!?"
+  "en": "I misjudged you, Kayama-san.",
+  "text": "I misjudged you, Kayama-san.[n]And you call yourself a man!?"
  },
  {
   "id": "ov31:0058e4",
   "jp": "あなたは、それでも男ですか!!",
   "page": 411,
   "speaker": "c2",
-  "en": "call yourself a man!?"
+  "en": "And you call yourself a man!?"
  },
  {
   "id": "ov31:005904",
@@ -2757,15 +2757,15 @@
   "jp": "お前という友を亡くし……",
   "page": 436,
   "speaker": "c1",
-  "en": "losing a friend like you... could I really",
-  "text": "losing a friend like you... could I really live with a smile?"
+  "en": "after losing a friend like you... could I",
+  "text": "after losing a friend like you... could I ever smile again?"
  },
  {
   "id": "ov31:005a54",
   "jp": "笑顔で暮らせると思うのか？",
   "page": 436,
   "speaker": "c1",
-  "en": "live with a smile?"
+  "en": "ever smile again?"
  },
  {
   "id": "ov31:005a70",

@@ -8,12 +8,15 @@ text and engine are unchanged since its last good run is skipped. Exit 1 when a 
 """
 import argparse
 import hashlib
+import re
 import struct
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
+import boxgate  # noqa: E402
+import cover  # noqa: E402
 import textfmt  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
 
@@ -28,6 +31,7 @@ BOX, WAIT = 0x203B17C, 0x20E6360  # box(window, text) fitted to its text; wait(f
 FREE_WINDOW = 0x2073338, 0, 0
 BANNER, PICTURE = 0x20E6034, 0x20E68F0  # place banner by number; full-screen picture by number
 CARDS = 0xBB, 0xBC, 0xBD, 0xBE, 0xDF    # chapter cards, end card
+PUZZLE = 0x20E6434  # word puzzle by tile set; returns when its time is up
 
 
 def story(d, jp, ov):
@@ -79,15 +83,23 @@ def split(calls, size):
     return out
 
 
+CODE = re.compile(rb"%%|" + cover.PRINTF.pattern + rb"|%")
+
+
+def filled(m):
+    """A printf code as the game would draw it; the box call prints its text, so a plain % is doubled."""
+    if m[0] in (b"%", b"%%"):
+        return b"%%"
+    return m[0] % {b"s": b"Coquelicot", b"c": b"9"}.get(m[0][-1:], 99)
+
+
 def boxed(seen):
     """group -> [box call] for the strings not in `seen`, up to 8 lines each, printf codes filled in."""
-    import boxgate
-    import cover
     rows = {}
     for i, ls in cover.strings().items():
         if i in seen:
             continue
-        fill = [cover.PRINTF.sub(lambda m: b"Coquelicot" if m[0].endswith(b"s") else b"99", ln).replace(b"%", b"%%") for ln in ls]
+        fill = [CODE.sub(filled, ln) for ln in ls]
         group = rows.setdefault(boxgate.group(i), [])
         if not group or len(group[-1][1]) + len(fill) > 8:
             group.append(([], []))
@@ -114,6 +126,7 @@ def main():
              for n in range(0, len(boxes), a.block)}
     todo["pics_banners"] = [CLOSE, *(x for n in range(152) for x in ((BANNER, n, 1, f"@20:banner{n}"), (WAIT, 40, 0)))]
     todo["pics_cards"] = [CLOSE, *(x for n in CARDS for x in ((PICTURE, n, 1, f"@60:picture{n}"), (WAIT, 90, 0)))]
+    todo["pics_puzzles"] = [CLOSE, *((PUZZLE, n, 0, f"@120:puzzle{n}") for n in range(8))]
     if a.what:
         todo = {k: v for k, v in todo.items() if k.split("_")[0] in a.what or k in a.what}
     engine = b"".join(f.read_bytes() for f in [ROOT / "tools/engine.py", *sorted((ROOT / "tools/asm").glob("*.*"))])

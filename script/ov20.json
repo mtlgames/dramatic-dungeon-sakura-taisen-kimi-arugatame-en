@@ -679,15 +679,15 @@
   "jp": "あ、あの……ぼくは……",
   "page": 55,
   "speaker": "c2",
-  "en": "U-Um... I'm... with the New York Combat",
-  "text": "U-Um... I'm... with the New York Combat Revue..."
+  "en": "U-Um... I'm... with the New York--",
+  "text": "U-Um... I'm... with the New York--"
  },
  {
   "id": "ov20:003200",
   "jp": "紐育華撃団の……",
   "page": 55,
   "speaker": "c2",
-  "en": "Revue..."
+  "en": " "
  },
  {
   "id": "ov20:003214",
@@ -835,15 +835,15 @@
   "jp": "アイツらに期待しましょうよ！",
   "page": 67,
   "speaker": "c2",
-  "en": "Let's put our hopes in those guys! I'm",
-  "text": "Let's put our hopes in those guys! I'm sure they'll do something about it!"
+  "en": "Let's put our hopes in those guys!",
+  "text": "Let's put our hopes in those guys![n]I'm sure they'll do something about it!"
  },
  {
   "id": "ov20:00345c",
   "jp": "きっと何とかしてくれます！",
   "page": 67,
   "speaker": "c2",
-  "en": "sure they'll do something about it!"
+  "en": "I'm sure they'll do something about it!"
  },
  {
   "id": "ov20:003478",
@@ -1118,7 +1118,7 @@
   "jp": "貴様に名乗る名前はない!!",
   "page": 93,
   "speaker": "c2",
-  "en": "I owe the likes of you no name!!"
+  "en": "No name for the likes of you!!"
  },
  {
   "id": "ov20:0037bc",
@@ -2233,7 +2233,7 @@
   "speaker": "c100",
   "row": 2,
   "with": "それが、魔人の力……",
-  "en": "What they call eternal youth and life."
+  "en": "We never get old, and we never die!"
  },
  {
   "id": "ov20:00457c",

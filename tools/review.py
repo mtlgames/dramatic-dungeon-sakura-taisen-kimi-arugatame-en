@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 STORY = ROOT / "work/qa/story"
 GATE = Path(SKILL) / "scripts/qa_gate.py"
 MARK = "the text to review =====\n"
-AGENT = "antigravity:gemini-4-neon-high"
+AGENT = "codex"  # the CLI's own model and effort
 RULES = """
 Everything you need is in this message; don't open files or run commands. Reply with the report only, in the format of
 the brief. First line: `ENTRIES N`, N from the `## END - N entries` line. Quote ids exactly. In `suggested EN` write the

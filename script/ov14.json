@@ -732,15 +732,15 @@
   "jp": "流れを止めるのは良くない……",
   "page": 58,
   "speaker": "c15",
-  "en": "Stopping the flow is not good...",
-  "text": "Stopping the flow is not good... Besides, there's a blackout next."
+  "en": "Don't break the flow. Besides, there's",
+  "text": "Don't break the flow. Besides, there's a blackout coming up."
  },
  {
   "id": "ov14:004730",
   "jp": "それに、この後すぐ暗転だよ。",
   "page": 58,
   "speaker": "c15",
-  "en": "Besides, there's a blackout next."
+  "en": "a blackout coming up."
  },
  {
   "id": "ov14:004750",
@@ -2155,15 +2155,15 @@
   "jp": "帝国華撃団、出撃せよ！",
   "page": 171,
   "speaker": "c1",
-  "en": "Imperial Combat Revue, move out! I'm",
-  "text": "Imperial Combat Revue, move out! I'm counting on you, everyone!"
+  "en": "Imperial Combat Revue, move out!",
+  "text": "Imperial Combat Revue, move out![n]I'm counting on you, everyone!"
  },
  {
   "id": "ov14:005ac8",
   "jp": "みんな、頼んだぞ！",
   "page": 171,
   "speaker": "c1",
-  "en": "counting on you, everyone!"
+  "en": "I'm counting on you, everyone!"
  },
  {
   "id": "ov14:005adc",
@@ -3540,15 +3540,15 @@
   "jp": "ある物を求めて、この国に",
   "page": 279,
   "speaker": "c28",
-  "en": "Seeking a certain object, I crossed to",
-  "text": "Seeking a certain object, I crossed to this land and arrived on that stage."
+  "en": "I teleported to this land in search of",
+  "text": "I teleported to this land in search of something and arrived on that stage."
  },
  {
   "id": "ov14:006cf4",
   "jp": "転移した先があの舞台でした。",
   "page": 279,
   "speaker": "c28",
-  "en": "this land and arrived on that stage."
+  "en": "something and arrived on that stage."
  },
  {
   "id": "ov14:006d14",
@@ -3816,7 +3816,7 @@
   "jp": "大いなる、神罰を！",
   "page": 300,
   "speaker": "c28",
-  "en": "Let great divine punishment fall!"
+  "en": "Let the wrath of God fall!"
  },
  {
   "id": "ov14:007060",

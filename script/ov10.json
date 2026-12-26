@@ -485,15 +485,15 @@
   "jp": "ダンジョン探索でダイエットも",
   "page": 42,
   "speaker": "c34",
-  "en": "Exploring a dungeon's a workout",
-  "text": "Exploring a dungeon's a workout too--two birds with one stooone!"
+  "en": "I'll burn off the cake on the way! Two",
+  "text": "I'll burn off the cake on the way! Two birds with one stooone!"
  },
  {
   "id": "ov10:001f70",
   "jp": "できて、一石二鳥ですぅ！",
   "page": 42,
   "speaker": "c34",
-  "en": "too--two birds with one stooone!"
+  "en": "birds with one stooone!"
  },
  {
   "id": "ov10:001f8c",
@@ -677,15 +677,15 @@
   "jp": "一緒に、調べに行こうか。",
   "page": 58,
   "speaker": "c1",
-  "en": "Let's go and look into it together. I'll",
-  "text": "Let's go and look into it together. I'll keep you company, Mell-kun."
+  "en": "Let's go and look into it together.",
+  "text": "Let's go and look into it together.[n]I'll keep you company, Mell-kun."
  },
  {
   "id": "ov10:0021f4",
   "jp": "俺もつきあうよ、メルくん。",
   "page": 58,
   "speaker": "c1",
-  "en": "keep you company, Mell-kun."
+  "en": "I'll keep you company, Mell-kun."
  },
  {
   "id": "ov10:002210",
@@ -1769,15 +1769,15 @@
   "jp": "大神さん……いままで、",
   "page": 148,
   "speaker": "c20",
-  "en": "Ogami-san... Thank you for all you",
-  "text": "Ogami-san... Thank you for all you have done for me until now..."
+  "en": "Ogami-san... Thank you for",
+  "text": "Ogami-san... Thank you for everything... Farewell..."
  },
  {
   "id": "ov10:002f3c",
   "jp": "お世話になりました……",
   "page": 148,
   "speaker": "c20",
-  "en": "have done for me until now..."
+  "en": "everything... Farewell..."
  },
  {
   "id": "ov10:002f54",

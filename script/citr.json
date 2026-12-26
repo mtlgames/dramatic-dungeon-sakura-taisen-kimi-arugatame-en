@@ -628,7 +628,7 @@
   "id": "citr:00125",
   "jp": "幾度にも渡り、魔物から帝都・巴里を",
   "en": "A veteran captain who has saved Tokyo",
-  "text": "A veteran captain who has saved Tokyo and Paris from monsters time and again. Now commander of the Imperial Combat Revue. Hot-blooded and earnest, and yet his body often moves on its own..."
+  "text": "A veteran captain who has saved Tokyo and Paris from monsters time and again. Now commander of the Imperial Combat Revue. Hot-blooded and earnest, yet his body often won't obey him..."
  },
  {
   "id": "citr:00126",
@@ -643,12 +643,12 @@
  {
   "id": "citr:00128",
   "jp": "熱血漢で、真面目な性格。なのに、",
-  "en": "Revue. Hot-blooded and earnest, and yet"
+  "en": "Revue. Hot-blooded and earnest, yet his"
  },
  {
   "id": "citr:00129",
   "jp": "体が勝手に動くことがしばしば……",
-  "en": "his body often moves on its own..."
+  "en": "body often won't obey him..."
  },
  {
   "id": "citr:00130",
@@ -731,7 +731,7 @@
   "id": "citr:00145",
   "jp": "サムライの心を持つ大神一郎の甥。",
   "en": "Ichiro Ogami's nephew, with the heart of a",
-  "text": "Ichiro Ogami's nephew, with the heart of a samurai. Skipped grades at the naval academy and graduated first. A navy ensign. Earnest like his uncle, and his body often moves on its own, too..."
+  "text": "Ichiro Ogami's nephew, with the heart of a samurai. Skipped grades at the naval academy and graduated first. A navy ensign. Earnest like his uncle, and his body often won't obey him, too..."
  },
  {
   "id": "citr:00146",
@@ -751,7 +751,7 @@
  {
   "id": "citr:00149",
   "jp": "体が勝手に動くことがしばしば……",
-  "en": "body often moves on its own, too..."
+  "en": "body often won't obey him, too..."
  },
  {
   "id": "citr:00150",
@@ -936,28 +936,28 @@
  {
   "id": "citr:00185",
   "jp": "自他共に認める「帝劇のトップスタァ」",
-  "en": "The acknowledged \"Top Star of the",
-  "text": "The acknowledged \"Top Star of the Imperial Theater\", now sadly retired. A director of the family firm, Kanzaki Heavy Industries. A full master of the naginata. Proud, but kind at heart and hardworking."
+  "en": "Everyone agreed she was the Imperial",
+  "text": "Everyone agreed she was the Imperial Theater's top star, especially Sumire. Now sadly retired. A director of Kanzaki Heavy Industries and a master of the naginata. Proud but kind and hardworking."
  },
  {
   "id": "citr:00186",
   "jp": "だったが、惜しまれつつも引退。",
-  "en": "Imperial Theater\", now sadly retired. A"
+  "en": "Theater's top star, especially Sumire. Now"
  },
  {
   "id": "citr:00187",
   "jp": "実家・神崎重工の取締役を務めている。",
-  "en": "director of the family firm, Kanzaki Heavy"
+  "en": "sadly retired. A director of Kanzaki Heavy"
  },
  {
   "id": "citr:00188",
   "jp": "長刀は免許皆伝の腕前を持つ。",
-  "en": "Industries. A full master of the naginata."
+  "en": "Industries and a master of the naginata."
  },
  {
   "id": "citr:00189",
   "jp": "勝気だが根は優しく、努力家である。",
-  "en": "Proud, but kind at heart and hardworking."
+  "en": "Proud but kind and hardworking."
  },
  {
   "id": "citr:00190",
@@ -1350,12 +1350,12 @@
   "id": "citr:00265",
   "jp": "「発明はバクハツや！」を信念に持つ",
   "en": "The Imperial Theater's top inventor. Her",
-  "text": "The Imperial Theater's top inventor. Her creed: \"Inventin' is an explosion!\" Now and then she fails, blows up and gets charred black... Loves to entertain. Friendly and very considerate."
+  "text": "The Imperial Theater's top inventor. Her creed is \"Inventin' is a blast!\" Now and then she fails, blows up and gets charred black... Loves to entertain. Friendly and very considerate."
  },
  {
   "id": "citr:00266",
   "jp": "帝劇きっての発明家。たまに失敗し、",
-  "en": "creed: \"Inventin' is an explosion!\" Now and"
+  "en": "creed is \"Inventin' is a blast!\" Now and"
  },
  {
   "id": "citr:00267",
@@ -2996,28 +2996,28 @@
  {
   "id": "citr:00585",
   "jp": "先の戦いで殉職した前帝撃副司令の",
-  "en": "Sister of Ayame Fujieda, the vice",
-  "text": "Sister of Ayame Fujieda, the vice commander killed on duty in the last war. An army lieutenant. Took over the post to protect the Tokyo Ayame loved. A big sister who cares for everyone's hearts."
+  "en": "Younger sister of Ayame Fujieda, the vice",
+  "text": "Younger sister of Ayame Fujieda, the vice commander who fell in battle. An army lieutenant. Took over the post to protect the Tokyo Ayame loved. A big sister who cares for everyone's hearts."
  },
  {
   "id": "citr:00586",
   "jp": "藤枝あやめの妹。陸軍中尉でもある。",
-  "en": "commander killed on duty in the last war."
+  "en": "commander who fell in battle. An army"
  },
  {
   "id": "citr:00587",
   "jp": "あやめの跡を継ぎ、姉の愛した帝都を",
-  "en": "An army lieutenant. Took over the post to"
+  "en": "lieutenant. Took over the post to protect"
  },
  {
   "id": "citr:00588",
   "jp": "守るために副司令として着任する。",
-  "en": "protect the Tokyo Ayame loved. A big"
+  "en": "the Tokyo Ayame loved. A big sister who"
  },
  {
   "id": "citr:00589",
   "jp": "心のケアをしてくれるお姉さん的存在。",
-  "en": "sister who cares for everyone's hearts."
+  "en": "cares for everyone's hearts."
  },
  {
   "id": "citr:00590",
@@ -3573,18 +3573,18 @@
  {
   "id": "citr:00697",
   "jp": "パティシエを目指した腕前を活かし、",
-  "en": "Using skills from her pastry-chef days,",
-  "text": "Using skills from her pastry-chef days, she throws special attack pies that set monsters dancing."
+  "en": "Ci trained to be a pastry chef. Her",
+  "text": "Ci trained to be a pastry chef. Her custom-made attack pies set monsters dancing."
  },
  {
   "id": "citr:00698",
   "jp": "攻撃用に特注したパイを投げつけ、",
-  "en": "she throws special attack pies that set"
+  "en": "custom-made attack pies set monsters"
  },
  {
   "id": "citr:00699",
   "jp": "魔物を思わず踊らせてしまう。",
-  "en": "monsters dancing."
+  "en": "dancing."
  },
  {
   "id": "citr:00700",
@@ -4322,22 +4322,22 @@
   "id": "citr:00843",
   "jp": "蒸気式ギターによる隣接１マス攻撃。",
   "en": "Attacks 1 adjacent tile with a steam",
-  "text": "Attacks 1 adjacent tile with a steam guitar. Its taste in music differs from its model's: it seems to like songs where you smash the guitar with all your might."
+  "text": "Attacks 1 adjacent tile with a steam guitar. Unlike its model, it likes songs where you smash the guitar with all your might. That's the attack."
  },
  {
   "id": "citr:00844",
   "jp": "モデルの被験者とは曲の好みが異なり、",
-  "en": "guitar. Its taste in music differs from its"
+  "en": "guitar. Unlike its model, it likes songs"
  },
  {
   "id": "citr:00845",
   "jp": "ギターを力の限り叩きつけるような",
-  "en": "model's: it seems to like songs where you"
+  "en": "where you smash the guitar with all your"
  },
  {
   "id": "citr:00846",
   "jp": "曲が好みらしい。そんな攻撃。",
-  "en": "smash the guitar with all your might."
+  "en": "might. That's the attack."
  },
  {
   "id": "citr:00847",
@@ -4816,7 +4816,7 @@
  {
   "id": "citr:00939",
   "jp": "属性　　：　ROMANDO出張所代理代行",
-  "en": "Type: Deputy Manager, ROMANDO Branch"
+  "en": "Type: ROMANDO Branch Deputy's Deputy"
  },
  {
   "id": "citr:00940",
@@ -13026,18 +13026,18 @@
  {
   "id": "citr:02539",
   "jp": "からだをぷるぷるぷるんと揺らして、",
-  "en": "Shakes its body wobble-wobble-wobble to",
-  "text": "Shakes its body wobble-wobble-wobble to spread out the damage, and takes only 1 damage. Hard, for an eco-friendly life."
+  "en": "Shakes wobble-wobble-wobble to spread",
+  "text": "Shakes wobble-wobble-wobble to spread out the damage and takes only 1. Tough on blows, easy on the planet!"
  },
  {
   "id": "citr:02540",
   "jp": "ダメージを分散させ、１ダメージしか",
-  "en": "spread out the damage, and takes only 1"
+  "en": "out the damage and takes only 1. Tough"
  },
  {
   "id": "citr:02541",
   "jp": "当たらない。固さをエコライフに。",
-  "en": "damage. Hard, for an eco-friendly life."
+  "en": "on blows, easy on the planet!"
  },
  {
   "id": "citr:02542",
@@ -20067,7 +20067,7 @@
   "id": "citr:03905",
   "jp": "恋をした妄想狂の人形のお姫様。",
   "en": "A doll princess in love and lost in",
-  "text": "A doll princess in love and lost in fantasy. She can't forgive the prince who left her lonely, driving her to despair... \"What was my love for you...?\" Her fantasies have begun to run wild."
+  "text": "A doll princess in love and lost in fantasy. She can't forgive the prince who left her lonely and drove her to despair... \"What was all my love for...?\" Her fantasies have begun to run wild."
  },
  {
   "id": "citr:03906",
@@ -20077,12 +20077,12 @@
  {
   "id": "citr:03907",
   "jp": "追いやった王子が許せない……",
-  "en": "left her lonely, driving her to despair..."
+  "en": "left her lonely and drove her to despair..."
  },
  {
   "id": "citr:03908",
   "jp": "あなたへの想いは何だったの……",
-  "en": "\"What was my love for you...?\" Her"
+  "en": "\"What was all my love for...?\" Her"
  },
  {
   "id": "citr:03909",
@@ -27299,17 +27299,17 @@
   "id": "citr:05309",
   "jp": "最上位強化型ポーン。",
   "en": "The highest-grade enhanced Pawn. No",
-  "text": "The highest-grade enhanced Pawn. No longer a mere sacrifice, it fights as a knight's duty, unleashing great demonic power and attacking the weak instead of protecting them."
+  "text": "The highest-grade enhanced Pawn. No longer a mere sacrifice, it fights as any knight should, unleashing great demonic power and attacking the weak instead of protecting them."
  },
  {
   "id": "citr:05310",
   "jp": "捨て駒として役目ではもはやない。",
-  "en": "longer a mere sacrifice, it fights as a"
+  "en": "longer a mere sacrifice, it fights as any"
  },
  {
   "id": "citr:05311",
   "jp": "騎士のたしなみとして戦闘を行い、",
-  "en": "knight's duty, unleashing great demonic"
+  "en": "knight should, unleashing great demonic"
  },
  {
   "id": "citr:05312",
@@ -30913,7 +30913,7 @@
   "id": "citr:06011",
   "jp": "火力こそすべてを信念とする魔物。",
   "en": "A monster that believes firepower is",
-  "text": "A monster that believes firepower is everything. With countless bombs and a tough act, it is now feared as a \"Demon King\". So its heart goes ba-boom. What if they find out it is timid...?"
+  "text": "A monster that believes firepower is everything. With countless bombs and a tough act, it is now feared as a \"Demon King\". Even its heart goes baku-baku! What if they find out it's timid...?"
  },
  {
   "id": "citr:06012",
@@ -30928,12 +30928,12 @@
  {
   "id": "citr:06014",
   "jp": "恐れられている分、内心はバクバク。",
-  "en": "King\". So its heart goes ba-boom. What if"
+  "en": "King\". Even its heart goes baku-baku!"
  },
  {
   "id": "citr:06015",
   "jp": "気の弱さがバレたら、どうしよう……",
-  "en": "they find out it is timid...?"
+  "en": "What if they find out it's timid...?"
  },
  {
   "id": "citr:06016",
@@ -31047,7 +31047,7 @@
   "id": "citr:06037",
   "jp": "爆弾こそすべてを信念とする魔物。",
   "en": "A monster that believes bombs are",
-  "text": "A monster that believes bombs are everything. With countless bombs and an even tougher act, it is now feared as a \"Demon God\". To drown out its heart going ba-boom, it attacks more wildly than ever."
+  "text": "A monster that believes bombs are everything. With countless bombs and an even tougher act, it is now feared as a \"Demon God\". To drown out its baku-baku heart, it attacks everyone."
  },
  {
   "id": "citr:06038",
@@ -31062,12 +31062,12 @@
  {
   "id": "citr:06040",
   "jp": "内心のバクバクをはねのけるために、",
-  "en": "\"Demon God\". To drown out its heart going"
+  "en": "\"Demon God\". To drown out its baku-baku"
  },
  {
   "id": "citr:06041",
   "jp": "より無差別に攻撃を仕掛けてくる。",
-  "en": "ba-boom, it attacks more wildly than ever."
+  "en": "heart, it attacks everyone."
  },
  {
   "id": "citr:06042",
@@ -32119,7 +32119,7 @@
   "id": "citr:06245",
   "jp": "国宝級の魔物貴族でおじゃる。",
   "en": "We are a monster noble, a national",
-  "text": "We are a monster noble, a national treasure, forsooth. Lick Us and We are sweet... aye, sweet! Our alluring, ample, fluffy body bounces back all that flies at Us. Dost thou like Our sweet self?"
+  "text": "We are a monster noble, a national treasure, forsooth. Lick Us and We are sweet... aye, sweet! Our ample, fluffy body bounces back all that flies at Us. Dost thou fancy this sweet Marshmallord?"
  },
  {
   "id": "citr:06246",
@@ -32129,17 +32129,17 @@
  {
   "id": "citr:06247",
   "jp": "魅惑の豊満ふわふわボディでおじゃる。",
-  "en": "sweet... aye, sweet! Our alluring, ample,"
+  "en": "sweet... aye, sweet! Our ample, fluffy"
  },
  {
   "id": "citr:06248",
   "jp": "飛んできたモノをはね返すでおじゃる。",
-  "en": "fluffy body bounces back all that flies"
+  "en": "body bounces back all that flies at Us."
  },
  {
   "id": "citr:06249",
   "jp": "スイートなマロのことはお好きかな？",
-  "en": "at Us. Dost thou like Our sweet self?"
+  "en": "Dost thou fancy this sweet Marshmallord?"
  },
  {
   "id": "citr:06250",
@@ -32789,7 +32789,7 @@
   "id": "citr:06375",
   "jp": "最高の錬金術師によって生み出された",
   "en": "A doll monster, proud to be the creation",
-  "text": "A doll monster, proud to be the creation of the greatest alchemist. He was researching artificial life when the playing cards he used to kill time fell into the cauldron, and it was born."
+  "text": "A doll monster, proud to be the creation of the greatest alchemist. He was researching artificial life when a card from a game he played to pass the time fell into the cauldron, and it was born."
  },
  {
   "id": "citr:06376",
@@ -32799,17 +32799,17 @@
  {
   "id": "citr:06377",
   "jp": "人工生命の研究をしていた錬金術師が",
-  "en": "researching artificial life when the playing"
+  "en": "researching artificial life when a card"
  },
  {
   "id": "citr:06378",
   "jp": "暇つぶしに遊んでいたトランプが",
-  "en": "cards he used to kill time fell into the"
+  "en": "from a game he played to pass the time"
  },
  {
   "id": "citr:06379",
   "jp": "ナベに紛れ込んでしまい誕生した。",
-  "en": "cauldron, and it was born."
+  "en": "fell into the cauldron, and it was born."
  },
  {
   "id": "citr:06380",
@@ -34190,8 +34190,8 @@
  {
   "id": "citr:06647",
   "jp": "地面、持ちモノ、袋内の指輪を奪う。",
-  "en": "Steals rings from ground, you or bags.",
-  "text": "Steals rings from ground, you or bags.[n]\"Mirage Magic\"[n]Its lid's mirror reflects demonic power."
+  "en": "Steals rings from the floor, you or bags.",
+  "text": "Steals rings from the floor, you or bags.[n]\"Mirage Magic\"[n]Its lid's mirror reflects demonic power."
  },
  {
   "id": "citr:06648",
@@ -34397,7 +34397,7 @@
   "id": "citr:06687",
   "jp": "キラキラしているものを奪っていく",
   "en": "A cat-shaped Kouma that steals shiny",
-  "text": "A cat-shaped Kouma that steals shiny things. Its target is gold, and nothing else interests it. It poses as a cute cat to get close to people. Go to pet it, and it shows its true self and robs you."
+  "text": "A cat-shaped Kouma that steals shiny things. Its target is gold, and nothing else interests it. It poses as a cute cat. Try to pet it and it shows its true colors, purr-loining your gold."
  },
  {
   "id": "citr:06688",
@@ -34407,17 +34407,17 @@
  {
   "id": "citr:06689",
   "jp": "他に興味はない。かわいいネコの",
-  "en": "interests it. It poses as a cute cat to get"
+  "en": "interests it. It poses as a cute cat. Try"
  },
  {
   "id": "citr:06690",
   "jp": "フリをして人間に近づき、なでようと",
-  "en": "close to people. Go to pet it, and it shows"
+  "en": "to pet it and it shows its true colors,"
  },
  {
   "id": "citr:06691",
   "jp": "近づくと正体を現し、ネコババする。",
-  "en": "its true self and robs you."
+  "en": "purr-loining your gold."
  },
  {
   "id": "citr:06692",
@@ -34531,7 +34531,7 @@
   "id": "citr:06713",
   "jp": "キラキラしているものを奪っていく",
   "en": "A cat-shaped Kouma that steals shiny",
-  "text": "A cat-shaped Kouma that steals shiny things. Its target is gold, and nothing else interests it. It gets close to people without even posing as a cute cat, and robs them in a flash."
+  "text": "A cat-shaped Kouma that steals shiny things. Its target is gold, and nothing else interests it. It no longer bothers to act cute. It just walks up and purr-loins your gold in a flash."
  },
  {
   "id": "citr:06714",
@@ -34541,17 +34541,17 @@
  {
   "id": "citr:06715",
   "jp": "他に興味はない。かわいいネコの",
-  "en": "interests it. It gets close to people"
+  "en": "interests it. It no longer bothers to act"
  },
  {
   "id": "citr:06716",
   "jp": "フリをすることなく人間に近づき、",
-  "en": "without even posing as a cute cat, and"
+  "en": "cute. It just walks up and purr-loins your"
  },
  {
   "id": "citr:06717",
   "jp": "あっという間に、ネコババする。",
-  "en": "robs them in a flash."
+  "en": "gold in a flash."
  },
  {
   "id": "citr:06718",
@@ -38080,7 +38080,7 @@
  {
   "id": "citr:07411",
   "jp": "原子番号は79、元素記号はAuである。",
-  "en": "Its atomic number is 79, its symbol is Au."
+  "en": "Atomic number 79, chemical symbol Au."
  },
  {
   "id": "citr:07412",

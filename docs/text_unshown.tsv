@@ -1,0 +1,49 @@
+arm9:16218c	each letter is a %c; seen in box_00
+arm9:17a034	only a variable
+arm9:1ae834	first line is only variables; the rest seen in box_01
+arm9:1ae850	first line is only variables; the rest seen in box_00
+ov13:0025a4	only a variable
+ov14:0075e0	the variable is a puzzle word; seen in ov14_01
+ov24:003fc0	only a variable
+ov24:0042d0	the variable is a puzzle word; seen in ov24_00
+ov25:004084	only a variable
+ov26:004c28	only a variable
+ov33:004cb0	only a variable
+ov09:002bcc	only a variable
+arm9:178090	only variables
+arm9:162d4c	only a variable
+arm9:162d80	only a variable
+arm9:162e04	only a variable
+arm9:162e70	last line is only a variable; the rest seen in box_00
+arm9:1782a4	only a variable
+arm9:1788f0	only a variable
+arm9:17c570	only a variable
+arm9:17c620	only a variable
+arm9:17cd2c	only a variable
+arm9:17dae0	only a variable
+arm9:1865e4	only a variable
+arm9:186850	only a variable
+arm9:186bd8	only a variable
+arm9:187214	only a variable
+arm9:197794	only a variable
+arm9:1a79f0	only a variable
+arm9:1a7bbc	only a variable
+arm9:1a7d1c	only a variable
+arm9:1a82cc	only a variable
+arm9:1a856c	only a variable
+arm9:1a86d4	only a variable
+arm9:1a87d0	only a variable
+arm9:1a89d8	only a variable
+arm9:1a8b08	only a variable
+arm9:1a8be0	only a variable
+arm9:1a8c94	only a variable
+arm9:1a8d38	only a variable
+arm9:1a8da4	only a variable
+arm9:1a9a98	only a variable
+arm9:1a9ad0	only a variable
+arm9:1a9b7c	only variables
+arm9:1a9f64	only a variable
+arm9:19778c	only variables
+arm9:17d698	only variables
+arm9:17d724	only variables
+arm9:158b00	seen in box_00 with the number in its 5 columns

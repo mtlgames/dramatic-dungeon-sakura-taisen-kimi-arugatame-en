@@ -269,15 +269,15 @@
   "jp": "めんどうだなあ……",
   "page": 21,
   "speaker": "c1",
-  "en": "What a bother... How about we just",
-  "text": "What a bother... How about we just wait for Kanna to come back?"
+  "en": "What a bother...",
+  "text": "What a bother...[n]Why not wait until Kanna gets back?"
  },
  {
   "id": "ov15:0034e0",
   "jp": "カンナが戻るまで待ったら？",
   "page": 21,
   "speaker": "c1",
-  "en": "wait for Kanna to come back?"
+  "en": "Why not wait until Kanna gets back?"
  },
  {
   "id": "ov15:0034fc",
@@ -345,15 +345,15 @@
   "jp": "……って、だれが",
   "page": 28,
   "speaker": "c13",
-  "en": "...Wait, who's explodin' with",
-  "text": "...Wait, who's explodin' with suspiciousness here!?"
+  "en": "...Hey! Who're you calling explosively",
+  "text": "...Hey! Who're you calling explosively shady!?"
  },
  {
   "id": "ov15:0035c8",
   "jp": "怪しさ大爆発やねん！",
   "page": 28,
   "speaker": "c13",
-  "en": "suspiciousness here!?"
+  "en": "shady!?"
  },
  {
   "id": "ov15:0035e0",
@@ -503,15 +503,15 @@
   "jp": "「見まわり」とは……？",
   "page": 43,
   "speaker": "c1",
-  "en": "My \"patrol\"...? Was that part of my",
-  "text": "My \"patrol\"...? Was that part of my daily routine?"
+  "en": "My \"patrol\"...?",
+  "text": "My \"patrol\"...?[n]Was that part of my daily routine?"
  },
  {
   "id": "ov15:0037ec",
   "jp": "俺の日課でしたっけ？",
   "page": 43,
   "speaker": "c1",
-  "en": "daily routine?"
+  "en": "Was that part of my daily routine?"
  },
  {
   "id": "ov15:003804",
@@ -1354,15 +1354,15 @@
   "jp": "紅蘭に呼ばれたからね。",
   "page": 107,
   "speaker": "c1",
-  "en": "Kohran called me, so I came flying",
-  "text": "Kohran called me, so I came flying right over."
+  "en": "Well, Kohran called me.",
+  "text": "Well, Kohran called me.[n]I came flying right over."
  },
  {
   "id": "ov15:004368",
   "jp": "すぐに飛んできたんだ。",
   "page": 107,
   "speaker": "c1",
-  "en": "right over."
+  "en": "I came flying right over."
  },
  {
   "id": "ov15:004380",
@@ -1750,15 +1750,15 @@
   "jp": "カンナに会いにね。",
   "page": 135,
   "speaker": "c1",
-  "en": "I came to see you, Kanna. I'm glad",
-  "text": "I came to see you, Kanna. I'm glad you're safe."
+  "en": "I came to see you, Kanna.",
+  "text": "I came to see you, Kanna.[n]I'm glad you're safe."
  },
  {
   "id": "ov15:0048b8",
   "jp": "無事でよかったよ。",
   "page": 135,
   "speaker": "c1",
-  "en": "you're safe."
+  "en": "I'm glad you're safe."
  },
  {
   "id": "ov15:0048cc",
@@ -1810,15 +1810,15 @@
   "jp": "すみれくんに会いにね。",
   "page": 139,
   "speaker": "c1",
-  "en": "I came to see Sumire-kun. I just had",
-  "text": "I came to see Sumire-kun. I just had a feeling I'd find her..."
+  "en": "I came to see Sumire-kun.",
+  "text": "I came to see Sumire-kun.[n]I just had a feeling I'd find her..."
  },
  {
   "id": "ov15:00495c",
   "jp": "なんとなく会える気がして……",
   "page": 139,
   "speaker": "c1",
-  "en": "a feeling I'd find her..."
+  "en": "I just had a feeling I'd find her..."
  },
  {
   "id": "ov15:00497c",
@@ -1855,30 +1855,30 @@
   "jp": "これも仕事だからね。",
   "page": 142,
   "speaker": "c1",
-  "en": "Well, it's part of my job. It's tough",
-  "text": "Well, it's part of my job. It's tough being the captain."
+  "en": "Well, it's part of my job.",
+  "text": "Well, it's part of my job.[n]It's tough being the captain."
  },
  {
   "id": "ov15:0049ec",
   "jp": "隊長も大変だよ。",
   "page": 142,
   "speaker": "c1",
-  "en": "being the captain."
+  "en": "It's tough being the captain."
  },
  {
   "id": "ov15:004a00",
   "jp": "あ～ら、いたらぬ隊員が",
   "page": 143,
   "speaker": "c9",
-  "en": "Ohhh, do forgive us unworthy members",
-  "text": "Ohhh, do forgive us unworthy members for causing such trouble..."
+  "en": "Oh my, do forgive our wayward",
+  "text": "Oh my, do forgive our wayward teammate for the trouble..."
  },
  {
   "id": "ov15:004a18",
   "jp": "ご迷惑をおかけしまして……",
   "page": 143,
   "speaker": "c9",
-  "en": "for causing such trouble..."
+  "en": "teammate for the trouble..."
  },
  {
   "id": "ov15:004a34",

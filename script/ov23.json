@@ -265,15 +265,15 @@
   "jp": "ひさしぶりだね、メルくん。",
   "page": 20,
   "speaker": "c1",
-  "en": "It's been a while, Mell-kun. Have you",
-  "text": "It's been a while, Mell-kun. Have you been well?"
+  "en": "It's been a while, Mell-kun.",
+  "text": "It's been a while, Mell-kun.[n]Have you been well?"
  },
  {
   "id": "ov23:0043a4",
   "jp": "元気にしていたかい？",
   "page": 20,
   "speaker": "c1",
-  "en": "been well?"
+  "en": "Have you been well?"
  },
  {
   "id": "ov23:0043bc",
@@ -295,15 +295,15 @@
   "jp": "ひさしぶりだね、シーくん。",
   "page": 22,
   "speaker": "c1",
-  "en": "It's been a while, Ci-kun. You look",
-  "text": "It's been a while, Ci-kun. You look well."
+  "en": "It's been a while, Ci-kun.",
+  "text": "It's been a while, Ci-kun.[n]You look well."
  },
  {
   "id": "ov23:0043ec",
   "jp": "元気そうだね。",
   "page": 22,
   "speaker": "c1",
-  "en": "well."
+  "en": "You look well."
  },
  {
   "id": "ov23:0043fc",
@@ -795,15 +795,15 @@
   "jp": "わたしも行きます！",
   "page": 58,
   "speaker": "c16",
-  "en": "I'm going, too! I'd be worried with just",
-  "text": "I'm going, too! I'd be worried with just you, Ogami-san!"
+  "en": "I'm going, too! I'd worry if you went",
+  "text": "I'm going, too! I'd worry if you went alone, Ogami-san!"
  },
  {
   "id": "ov23:004aa8",
   "jp": "大神さんだけじゃ不安です！",
   "page": 58,
   "speaker": "c16",
-  "en": "you, Ogami-san!"
+  "en": "alone, Ogami-san!"
  },
  {
   "id": "ov23:004ac4",
@@ -932,15 +932,15 @@
   "jp": "はい！　やっぱり大神さん",
   "page": 69,
   "speaker": "c16",
-  "en": "Yes! It really is a worry with just you,",
-  "text": "Yes! It really is a worry with just you, isn't it, Ogami-san!"
+  "en": "Yes! You're worried about going alone",
+  "text": "Yes! You're worried about going alone too, right, Ogami-san?"
  },
  {
   "id": "ov23:004c8c",
   "jp": "だけじゃ不安ですもんね！",
   "page": 69,
   "speaker": "c16",
-  "en": "isn't it, Ogami-san!"
+  "en": "too, right, Ogami-san?"
  },
  {
   "id": "ov23:004ca8",
@@ -1001,30 +1001,30 @@
   "jp": "支配人も来てください！",
   "page": 75,
   "speaker": "c1",
-  "en": "Please come too, Manager! I'm nervous",
-  "text": "Please come too, Manager! I'm nervous on my own!"
+  "en": "Please come too, Manager!",
+  "text": "Please come too, Manager![n]I'm nervous on my own!"
  },
  {
   "id": "ov23:004d64",
   "jp": "俺ひとりじゃ不安です！",
   "page": 75,
   "speaker": "c1",
-  "en": "on my own!"
+  "en": "I'm nervous on my own!"
  },
  {
   "id": "ov23:004d7c",
   "jp": "バカお言いでないよ。人には",
   "page": 76,
   "speaker": "c122",
-  "en": "Don't be silly. To each their own work.",
-  "text": "Don't be silly. To each their own work."
+  "en": "Don't be silly. We've all got our jobs",
+  "text": "Don't be silly. We've all got our jobs to do."
  },
  {
   "id": "ov23:004d98",
   "jp": "人の仕事ってものがあるのさ。",
   "page": 76,
   "speaker": "c122",
-  "en": " "
+  "en": "to do."
  },
  {
   "id": "ov23:004db8",
@@ -1260,15 +1260,15 @@
   "jp": "びしょぬれだよ……!!",
   "page": 97,
   "speaker": "c1",
-  "en": "I'm soaking wet...!! Using a special",
-  "text": "I'm soaking wet...!! Using a special attack out of nowhere..."
+  "en": "I'm soaking wet...!!",
+  "text": "I'm soaking wet...!![n]A special attack out of nowhere..."
  },
  {
   "id": "ov23:00509c",
   "jp": "いきなり必殺攻撃なんて……",
   "page": 97,
   "speaker": "c1",
-  "en": "attack out of nowhere..."
+  "en": "A special attack out of nowhere..."
  },
  {
   "id": "ov23:0050b8",
@@ -1433,15 +1433,15 @@
   "jp": "ああ、今のところはな……",
   "page": 111,
   "speaker": "c17",
-  "en": "Yes, for the moment... But how long I",
-  "text": "Yes, for the moment... But how long I can hold, I do not know..."
+  "en": "Yes, for now... But how long I can hold",
+  "text": "Yes, for now... But how long I can hold out, I do not know..."
  },
  {
   "id": "ov23:0052b8",
   "jp": "しかし、いつまで持つか……",
   "page": 111,
   "speaker": "c17",
-  "en": "can hold, I do not know..."
+  "en": "out, I do not know..."
  },
  {
   "id": "ov23:0052d4",
@@ -1602,15 +1602,15 @@
   "jp": "無事でよかったよ。",
   "page": 126,
   "speaker": "c1",
-  "en": "I'm glad you're safe. Were you all",
-  "text": "I'm glad you're safe. Were you all right on your own?"
+  "en": "I'm glad you're safe.",
+  "text": "I'm glad you're safe.[n]Were you all right on your own?"
  },
  {
   "id": "ov23:0054e0",
   "jp": "一人で大丈夫だったかい？",
   "page": 126,
   "speaker": "c1",
-  "en": "right on your own?"
+  "en": "Were you all right on your own?"
  },
  {
   "id": "ov23:0054fc",
@@ -1647,15 +1647,15 @@
   "jp": "俺にも１本刺さったよ。",
   "page": 129,
   "speaker": "c1",
-  "en": "One of your arrows hit me, too. Could",
-  "text": "One of your arrows hit me, too. Could you pull it out?"
+  "en": "One of your arrows hit me, too.",
+  "text": "One of your arrows hit me, too.[n]Could you pull it out?"
  },
  {
   "id": "ov23:005560",
   "jp": "抜いてくれないか。",
   "page": 129,
   "speaker": "c1",
-  "en": "you pull it out?"
+  "en": "Could you pull it out?"
  },
  {
   "id": "ov23:005574",
@@ -1789,15 +1789,15 @@
   "jp": "よう、隊長じゃないか。",
   "page": 140,
   "speaker": "c19",
-  "en": "Yo, if it isn't the Captain. Fine place",
-  "text": "Yo, if it isn't the Captain. Fine place to run into you."
+  "en": "Well, if it isn't the Captain. Perfect",
+  "text": "Well, if it isn't the Captain. Perfect timing."
  },
  {
   "id": "ov23:005730",
   "jp": "いいところで会ったね。",
   "page": 140,
   "speaker": "c19",
-  "en": "to run into you."
+  "en": "timing."
  },
  {
   "id": "ov23:005748",
@@ -1905,15 +1905,15 @@
   "jp": "もちろんだ……だれだっけ？",
   "page": 150,
   "speaker": "c1",
-  "en": "Of course... Wait, who are you? You",
-  "text": "Of course... Wait, who are you? You look like a shady one..."
+  "en": "Of course... Wait, who are you?",
+  "text": "Of course... Wait, who are you?[n]You look like a shady one..."
  },
  {
   "id": "ov23:00589c",
   "jp": "悪そうなヤツだな……",
   "page": 150,
   "speaker": "c1",
-  "en": "look like a shady one..."
+  "en": "You look like a shady one..."
  },
  {
   "id": "ov23:0058b4",
@@ -2394,15 +2394,15 @@
   "jp": "グリシーヌが払ってくれるさ！",
   "page": 191,
   "speaker": "c1",
-  "en": "Glycine will pay for it! No, please, pay",
-  "text": "Glycine will pay for it! No, please, pay for it!!"
+  "en": "Glycine will pay for it!",
+  "text": "Glycine will pay for it![n]No, please, pay for it!!"
  },
  {
   "id": "ov23:005f18",
   "jp": "いや、払ってくれ!!",
   "page": 191,
   "speaker": "c1",
-  "en": "for it!!"
+  "en": "No, please, pay for it!!"
  },
  {
   "id": "ov23:005f2c",
@@ -2442,15 +2442,15 @@
   "jp": "花火くんも謝ってくれるかい？",
   "page": 195,
   "speaker": "c1",
-  "en": "Hanabi-kun, will you apologize with",
-  "text": "Hanabi-kun, will you apologize with me? I'm nervous on my own..."
+  "en": "Hanabi-kun, will you apologize too?",
+  "text": "Hanabi-kun, will you apologize too?[n]I'm nervous on my own..."
  },
  {
   "id": "ov23:005f94",
   "jp": "俺ひとりじゃ不安で……",
   "page": 195,
   "speaker": "c1",
-  "en": "me? I'm nervous on my own..."
+  "en": "I'm nervous on my own..."
  },
  {
   "id": "ov23:005fac",
@@ -2496,15 +2496,15 @@
   "jp": "ロベリアが壊したことに……",
   "page": 200,
   "speaker": "c1",
-  "en": "Let's say Lobelia broke it all... That",
-  "text": "Let's say Lobelia broke it all... That actually feels natural!"
+  "en": "Let's say Lobelia broke it all...",
+  "text": "Let's say Lobelia broke it all...[n]That actually feels natural!"
  },
  {
   "id": "ov23:006020",
   "jp": "それなら自然な気がする！",
   "page": 200,
   "speaker": "c1",
-  "en": "actually feels natural!"
+  "en": "That actually feels natural!"
  },
  {
   "id": "ov23:00603c",
@@ -2617,15 +2617,15 @@
   "jp": "大神さぁん、その辺りですぅ！",
   "page": 210,
   "speaker": "c13",
-  "en": "Ogami-saaan, it's right around there! A",
-  "text": "Ogami-saaan, it's right around there! A big spirit power reading!"
+  "en": "Ogami-saaan, it's right there! A huge",
+  "text": "Ogami-saaan, it's right there! A huge spirit power reading!"
  },
  {
   "id": "ov23:0061c8",
   "jp": "大きな霊力反応ですよぅ！",
   "page": 210,
   "speaker": "c13",
-  "en": "big spirit power reading!"
+  "en": "spirit power reading!"
  },
  {
   "id": "ov23:0061e4",
@@ -3230,15 +3230,15 @@
   "jp": "大神さぁん、みなさんと",
   "page": 258,
   "speaker": "c13",
-  "en": "Ogami-saaan, you've met up with",
-  "text": "Ogami-saaan, you've met up with everyone safe and sound!"
+  "en": "Ogami-saaan, you're all back together",
+  "text": "Ogami-saaan, you're all back together safe and sound!"
  },
  {
   "id": "ov23:0069cc",
   "jp": "無事に合流できたんですねぇ！",
   "page": 258,
   "speaker": "c13",
-  "en": "everyone safe and sound!"
+  "en": "safe and sound!"
  },
  {
   "id": "ov23:0069ec",

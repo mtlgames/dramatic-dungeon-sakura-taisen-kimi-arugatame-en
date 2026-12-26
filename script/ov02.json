@@ -269,15 +269,15 @@
   "jp": "ほら、ルーブル美術館で１つ",
   "page": 20,
   "speaker": "c21",
-  "en": "Look, I already got one of them",
-  "text": "Look, I already got one of them stamped at the Louvre!"
+  "en": "Look! I got this one at the Louvre!",
+  "text": "Look! I got this one at the Louvre!"
  },
  {
   "id": "ov02:002268",
   "jp": "押してもらったんだよ。",
   "page": 20,
   "speaker": "c21",
-  "en": "stamped at the Louvre!"
+  "en": " "
  },
  {
   "id": "ov02:002280",
@@ -434,15 +434,15 @@
   "jp": "ああそうだ、そこの地下倉庫に",
   "page": 36,
   "speaker": "c22",
-  "en": "Oh, right. There are some weirdos in",
-  "text": "Oh, right. There are some weirdos in the basement storeroom there..."
+  "en": "Oh, right. We've got some weirdos in",
+  "text": "Oh, right. We've got some weirdos in our basement storeroom..."
  },
  {
   "id": "ov02:002468",
   "jp": "変なヤツらがいてさ……",
   "page": 36,
   "speaker": "c22",
-  "en": "the basement storeroom there..."
+  "en": "our basement storeroom..."
  },
  {
   "id": "ov02:002480",
@@ -569,7 +569,7 @@
   "jp": "は、はい……！",
   "page": 45,
   "speaker": "c2",
-  "en": "Y-Yes...!"
+  "en": "Y-Yes, ma'am!"
  },
  {
   "id": "ov02:002634",
@@ -631,7 +631,7 @@
   "jp": "はい……！",
   "page": 51,
   "speaker": "c2",
-  "en": "Yes...!"
+  "en": "Yes, ma'am!"
  },
  {
   "id": "ov02:0026d8",
@@ -1871,14 +1871,14 @@
   "id": "ov02:0036a0",
   "jp": "もう少し待ってください。",
   "page": 161,
-  "en": "Please wait a little longer. There's",
-  "text": "Please wait a little longer. There's something I want to check."
+  "en": "Please wait a little longer.",
+  "text": "Please wait a little longer.[n]There's something I want to check."
  },
  {
   "id": "ov02:0036d4",
   "jp": "確認したいことがあります。",
   "page": 161,
-  "en": "something I want to check."
+  "en": "There's something I want to check."
  },
  {
   "id": "ov02:0036f0",
@@ -2080,15 +2080,15 @@
   "jp": "たしかに、セントラルパークの",
   "page": 181,
   "speaker": "c26",
-  "en": "It's true that he tried to exterminate",
-  "text": "It's true that he tried to exterminate the birds in Central Park..."
+  "en": "The mayor did try to wipe out the",
+  "text": "The mayor did try to wipe out the birds in Central Park..."
  },
  {
   "id": "ov02:00393c",
   "jp": "鳥を駆除しようとしたり……",
   "page": 181,
   "speaker": "c26",
-  "en": "the birds in Central Park..."
+  "en": "birds in Central Park..."
  },
  {
   "id": "ov02:003958",

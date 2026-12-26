@@ -15,7 +15,7 @@ D1-D9 come from the owner's standing answers for harness runs.
 | D5 | 2026-12-26 | Graphics text left in Japanese | none (default), list | Translate all (titles, menus, banners, cards); the Japanese logo stays only if it has no official English version |
 | D6 | 2026-12-26 | Specs and plans | need approval, pre-approved | Pre-approved; go through every checkpoint |
 | D7 | 2026-12-26 | Saves or savestates from the user | - | None provided; build the debug tool |
-| D8 | 2026-12-26 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high` through the skill's `review_agent.py` (harness setting) |
+| D8 | 2026-12-26 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high` through the skill's `review_agent.py` up to phase 7; from phase 8 `codex` with its configured model (harness setting, 2026-12-27) |
 | D9 | 2026-12-26 | Publishing | - | Push commits to main, but never run `gh release create` or change the repo's visibility; stop at a verified release zip |
 | D10 | 2026-12-26 | Sagitta / Rikaritta or the US release's Cheiron / Rosarita | in-game English profile names, US names of "So Long, My Love" | The game's own profile names (typos fixed: Sagitta, Reni Milchstrasse, Subaru Kujo): they match the Japanese voices. 王 is Wong: "Oh" reads as an interjection. Not asked; easy to swap later |
 | D11 | 2026-12-26 | Japanese kept in graphics besides the logo | redraw, keep | Exceptions to D5, not asked. G11 (風林火山心技体, order icons and effects): emblems, the English order name is game text beside them; phase 8 checks that the `EF_STD_075_taicho_*` effects never show without it. G15 (shop signs inside background art): scenery, no information for the player |

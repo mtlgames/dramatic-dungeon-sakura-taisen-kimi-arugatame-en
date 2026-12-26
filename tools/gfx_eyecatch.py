@@ -12,6 +12,7 @@ from scipy import ndimage
 import gfx
 
 BOX = (0, 13, 122, 34)  # x0, y0, x1, y1: the light strip where the Japanese sits
+ROOM = 149  # px: from x 2 to the save menu's frame at x 152
 
 
 def name(code):
@@ -62,9 +63,13 @@ def draw(old, text):
     filled[y0:y1] = cv2.inpaint(a[y0:y1].copy(), mask[y0:y1].copy(), 4, cv2.INPAINT_TELEA)
     new = Image.fromarray(filled)
     ink = gfx.mask(text, gfx.BIG)
-    assert ink.width <= 164, f"too wide: {text}"  # the strip runs across the screen; past here it meets the art
+    while ink.width > ROOM:  # take a column out of the widest gap
+        runs, n = ndimage.label(~np.array(ink).any(0))
+        size = np.bincount(runs)[1:]
+        assert n and size.max() > 1, f"too wide: {text}"
+        ink = Image.fromarray(np.delete(np.array(ink), np.flatnonzero(runs == 1 + size.argmax())[0], 1))
     box = ink.getbbox()
-    xy = (max(6, 61 - ink.width // 2), 23 - (box[1] + box[3]) // 2)
+    xy = (min(max(6, 61 - ink.width // 2), 2 + ROOM - ink.width), 23 - (box[1] + box[3]) // 2)
     top, bottom, edge = colours(px)
     shade = Image.new("L", new.size)
     shade.paste(ink, (xy[0] + 2, xy[1] + 2))

@@ -569,15 +569,15 @@
   "jp": "うん、いただくよ。",
   "page": 47,
   "speaker": "c2",
-  "en": "Sure, thank you. I was starving.",
-  "text": "Sure, thank you. I was starving."
+  "en": "Sure, thank you.",
+  "text": "Sure, thank you.[n]I was starving."
  },
  {
   "id": "ov18:003600",
   "jp": "おなかペコペコだったんだよ。",
   "page": 47,
   "speaker": "c2",
-  "en": " "
+  "en": "I was starving."
  },
  {
   "id": "ov18:003620",
@@ -599,15 +599,15 @@
   "jp": "ごめん、お腹すいてないよ。",
   "page": 49,
   "speaker": "c2",
-  "en": "Sorry, I'm not hungry. I just don't",
-  "text": "Sorry, I'm not hungry. I just don't have any appetite..."
+  "en": "Sorry, I'm not hungry.",
+  "text": "Sorry, I'm not hungry.[n]I just don't have any appetite..."
  },
  {
   "id": "ov18:003648",
   "jp": "なんだか食欲なくて……",
   "page": 49,
   "speaker": "c2",
-  "en": "have any appetite..."
+  "en": "I just don't have any appetite..."
  },
  {
   "id": "ov18:003660",
@@ -1425,15 +1425,15 @@
   "jp": "こんなところで",
   "page": 112,
   "speaker": "c2",
-  "en": "It's dangerous to play around in a",
-  "text": "It's dangerous to play around in a place like this!!"
+  "en": "This is no place for games.",
+  "text": "This is no place for games.[n]It's dangerous to play here!!"
  },
  {
   "id": "ov18:003f48",
   "jp": "遊んでたら、あぶないよ!!",
   "page": 112,
   "speaker": "c2",
-  "en": "place like this!!"
+  "en": "It's dangerous to play here!!"
  },
  {
   "id": "ov18:004024",
@@ -1470,15 +1470,15 @@
   "jp": "こんなところで、",
   "page": 116,
   "speaker": "c2",
-  "en": "To think I'd see you in a place like",
-  "text": "To think I'd see you in a place like this..."
+  "en": "In a place like this...",
+  "text": "In a place like this...[n]To think I'd see you here..."
  },
  {
   "id": "ov18:003f64",
   "jp": "会えるなんて……",
   "page": 116,
   "speaker": "c2",
-  "en": "this..."
+  "en": "To think I'd see you here..."
  },
  {
   "id": "ov18:004090",
@@ -1808,15 +1808,15 @@
   "jp": "それが、その日ごとに",
   "page": 143,
   "speaker": "c130",
-  "en": "But you see, each day has its own",
-  "text": "But you see, each day has its own medicine to take."
+  "en": "But what I take each day is set in",
+  "text": "But what I take each day is set in advance."
  },
  {
   "id": "ov18:0044c8",
   "jp": "飲む薬が決まっておるのじゃ。",
   "page": 143,
   "speaker": "c130",
-  "en": "medicine to take."
+  "en": "advance."
  },
  {
   "id": "ov18:0044e8",
@@ -1984,15 +1984,15 @@
   "jp": "なんでぼくが……？",
   "page": 159,
   "speaker": "c2",
-  "en": "Why me...? It has nothing to do with",
-  "text": "Why me...? It has nothing to do with me."
+  "en": "Why me...?",
+  "text": "Why me...?[n]It has nothing to do with me."
  },
  {
   "id": "ov18:004720",
   "jp": "関係ないじゃないか。",
   "page": 159,
   "speaker": "c2",
-  "en": "me."
+  "en": "It has nothing to do with me."
  },
  {
   "id": "ov18:004738",
@@ -2129,15 +2129,15 @@
   "jp": "はい……",
   "page": 186,
   "speaker": "c24",
-  "en": "Yes... I am a medical resident, after",
-  "text": "Yes... I am a medical resident, after all."
+  "en": "Yes... Well, I'm a medical resident.",
+  "text": "Yes... Well, I'm a medical resident."
  },
  {
   "id": "ov18:0048e0",
   "jp": "一応、研修医なので。",
   "page": 186,
   "speaker": "c24",
-  "en": "all."
+  "en": " "
  },
  {
   "id": "ov18:0048f8",
@@ -2692,15 +2692,15 @@
   "jp": "どうしよう、ダイアナさん？",
   "page": 229,
   "speaker": "c2",
-  "en": "What should we do, Diana-san? That's",
-  "text": "What should we do, Diana-san? That's what they say, but..."
+  "en": "What should we do, Diana-san?",
+  "text": "What should we do, Diana-san?[n]That's what they say, but..."
  },
  {
   "id": "ov18:004f9c",
   "jp": "ああ言ってますけど。",
   "page": 229,
   "speaker": "c2",
-  "en": "what they say, but..."
+  "en": "That's what they say, but..."
  },
  {
   "id": "ov18:004fb4",

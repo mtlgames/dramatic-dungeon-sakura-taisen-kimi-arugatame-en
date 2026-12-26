@@ -124,15 +124,15 @@
   "jp": "深川のお屋敷って、米田さんの",
   "page": 11,
   "speaker": "c8",
-  "en": "The Fukagawa manor... Yoneda-san",
-  "text": "The Fukagawa manor... Yoneda-san sent you there once, Ogami-san..."
+  "en": "Fukagawa Manor... Yoneda-san sent",
+  "text": "Fukagawa Manor... Yoneda-san sent you there once, Ogami-san..."
  },
  {
   "id": "ov01:003850",
   "jp": "命令で、前にも大神さんが……",
   "page": 11,
   "speaker": "c8",
-  "en": "sent you there once, Ogami-san..."
+  "en": "you there once, Ogami-san..."
  },
  {
   "id": "ov01:003870",
@@ -2777,30 +2777,30 @@
   "jp": "ボクは問題ない……",
   "page": 232,
   "speaker": "c15",
-  "en": "I have no problems... Captain, your",
-  "text": "I have no problems... Captain, your condition?"
+  "en": "I'm fine... How about you, Captain?",
+  "text": "I'm fine... How about you, Captain?"
  },
  {
   "id": "ov01:005b80",
   "jp": "隊長、調子は？",
   "page": 232,
   "speaker": "c15",
-  "en": "condition?"
+  "en": " "
  },
  {
   "id": "ov01:005b90",
   "jp": "ボクは問題ない。",
   "page": 233,
   "speaker": "c15",
-  "en": "I have no problems. I can move out at",
-  "text": "I have no problems. I can move out at any time."
+  "en": "I'm fine. Ready to move out anytime.",
+  "text": "I'm fine. Ready to move out anytime."
  },
  {
   "id": "ov01:005ba4",
   "jp": "いつでも出撃できるよ。",
   "page": 233,
   "speaker": "c15",
-  "en": "any time."
+  "en": " "
  },
  {
   "id": "ov01:005bbc",
@@ -4007,7 +4007,7 @@
   "speaker": "c30",
   "row": 1,
   "with": "向かっていただけますか？",
-  "en": "Ogami-san, Notre-Dame needs you."
+  "en": "Ogami-san, about Notre-Dame..."
  },
  {
   "id": "ov01:006c40",
@@ -4025,7 +4025,7 @@
   "speaker": "c1",
   "row": 2,
   "with": "ああ……了解だ！",
-  "en": "Taiga-san, Notre-Dame needs you."
+  "en": "Taiga-san, about Notre-Dame..."
  },
  {
   "id": "ov01:006c74",
@@ -4050,8 +4050,8 @@
   "jp": "ジャンヌは、南極の奥地……",
   "page": 349,
   "speaker": "c30",
-  "en": "Jeanne is deep in the South Pole...",
-  "text": "Jeanne is deep in the South Pole... underground, surrounded by ice."
+  "en": "Jeanne's far inland in Antarctica...",
+  "text": "Jeanne's far inland in Antarctica... underground, surrounded by ice."
  },
  {
   "id": "ov01:006cc0",

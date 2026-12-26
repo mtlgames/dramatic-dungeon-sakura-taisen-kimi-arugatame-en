@@ -146,15 +146,15 @@
   "jp": "『生命の霊薬』が持つ、",
   "page": 11,
   "speaker": "c15",
-  "en": "The Elixir of Life. It grants eternal",
-  "text": "The Elixir of Life. It grants eternal youth and immortality."
+  "en": "The Elixir of Life. It kept her from",
+  "text": "The Elixir of Life. It kept her from aging or dying."
  },
  {
   "id": "ov25:002484",
   "jp": "不老不死の効果によるもの。",
   "page": 11,
   "speaker": "c15",
-  "en": "youth and immortality."
+  "en": "aging or dying."
  },
  {
   "id": "ov25:0024a0",
@@ -1753,8 +1753,8 @@
   "jp": "ガハッ……!!",
   "page": 141,
   "speaker": "c100",
-  "en": "Gahah...!! No... way...",
-  "text": "Gahah...!! No... way..."
+  "en": "Gah...!! No... way...",
+  "text": "Gah...!! No... way..."
  },
  {
   "id": "ov25:0039dc",
@@ -2026,8 +2026,8 @@
   "jp": "ジャン……ヌ……",
   "page": 168,
   "speaker": "c99",
-  "en": "Jean...ne... Stop... this...",
-  "text": "Jean...ne... Stop... this..."
+  "en": "J... Jeanne... Stop... this...",
+  "text": "J... Jeanne... Stop... this..."
  },
  {
   "id": "ov25:003d5c",
@@ -2053,14 +2053,14 @@
   "id": "ov25:003d9c",
   "jp": "目を覚ませ！",
   "page": 171,
-  "en": "Wake up! Get a hold of yourself...!!",
-  "text": "Wake up! Get a hold of yourself...!!"
+  "en": "Wake up!",
+  "text": "Wake up![n]Get a hold of yourself...!!"
  },
  {
   "id": "ov25:003dac",
   "jp": "しっかりするんだ……!!",
   "page": 171,
-  "en": " "
+  "en": "Get a hold of yourself...!!"
  },
  {
   "id": "ov25:003dc4",

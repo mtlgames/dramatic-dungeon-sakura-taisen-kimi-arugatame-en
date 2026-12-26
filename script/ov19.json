@@ -552,15 +552,15 @@
   "jp": "わかりました！",
   "page": 43,
   "speaker": "c2",
-  "en": "Understood! I'll go and look for him.",
-  "text": "Understood! I'll go and look for him."
+  "en": "Understood!",
+  "text": "Understood![n]I'll go and look for him."
  },
  {
   "id": "ov19:0038cc",
   "jp": "探しに行ってきます。",
   "page": 43,
   "speaker": "c2",
-  "en": " "
+  "en": "I'll go and look for him."
  },
  {
   "id": "ov19:0038e4",
@@ -582,15 +582,15 @@
   "jp": "ぼくがですか……!?",
   "page": 45,
   "speaker": "c2",
-  "en": "You want me to go...!? But I only just",
-  "text": "You want me to go...!? But I only just got here..."
+  "en": "You want me to go...!?",
+  "text": "You want me to go...!?[n]But I only just got here..."
  },
  {
   "id": "ov19:003918",
   "jp": "いま来たばっかりなのに……",
   "page": 45,
   "speaker": "c2",
-  "en": "got here..."
+  "en": "But I only just got here..."
  },
  {
   "id": "ov19:003934",
@@ -745,15 +745,15 @@
   "jp": "よし……ここは代表して、",
   "page": 59,
   "speaker": "c22",
-  "en": "All right... I'll go, as the",
-  "text": "All right... I'll go, as the representative for everyone."
+  "en": "All right... I'll go. Consider yourselves",
+  "text": "All right... I'll go. Consider yourselves represented."
  },
  {
   "id": "ov19:003b5c",
   "jp": "あたしが行ってやるよ。",
   "page": 59,
   "speaker": "c22",
-  "en": "representative for everyone."
+  "en": "represented."
  },
  {
   "id": "ov19:003b74",
@@ -1624,15 +1624,15 @@
   "jp": "そんなのイヤです！",
   "page": 137,
   "speaker": "c2",
-  "en": "I don't want that! It looks like it'd",
-  "text": "I don't want that! It looks like it'd hurt!"
+  "en": "I don't want that!",
+  "text": "I don't want that![n]It looks like it'd hurt!"
  },
  {
   "id": "ov19:004618",
   "jp": "痛そうじゃないですか！",
   "page": 137,
   "speaker": "c2",
-  "en": "hurt!"
+  "en": "It looks like it'd hurt!"
  },
  {
   "id": "ov19:004630",
@@ -1936,15 +1936,15 @@
   "jp": "ぼくのために争わないで！",
   "page": 162,
   "speaker": "c2",
-  "en": "Don't fight over me! I'm counting on",
-  "text": "Don't fight over me! I'm counting on both of you!!"
+  "en": "Don't fight over me!",
+  "text": "Don't fight over me![n]I'm counting on both of you!!"
  },
  {
   "id": "ov19:004a00",
   "jp": "ふたりとも、頼りにしてます!!",
   "page": 162,
   "speaker": "c2",
-  "en": "both of you!!"
+  "en": "I'm counting on both of you!!"
  },
  {
   "id": "ov19:004a20",
@@ -1966,15 +1966,15 @@
   "jp": "昴は思った……",
   "page": 164,
   "speaker": "c25",
-  "en": "Subaru thought: It is not for Taiga's",
-  "text": "Subaru thought: It is not for Taiga's sake in particular."
+  "en": "Subaru thought: We are hardly",
+  "text": "Subaru thought: We are hardly fighting over Taiga."
  },
  {
   "id": "ov19:004a60",
   "jp": "別に大河のためではない、と。",
   "page": 164,
   "speaker": "c25",
-  "en": "sake in particular."
+  "en": "fighting over Taiga."
  },
  {
   "id": "ov19:004a80",
@@ -2834,15 +2834,15 @@
   "jp": "そうかぁ……？",
   "page": 237,
   "speaker": "c22",
-  "en": "You think so...? It's just some",
-  "text": "You think so...? It's just some timeworn ring, isn't it?"
+  "en": "You think so...? It's just a beat-up",
+  "text": "You think so...? It's just a beat-up old ring."
  },
  {
   "id": "ov19:005544",
   "jp": "ただの古ぼけた指輪だろ？",
   "page": 237,
   "speaker": "c22",
-  "en": "timeworn ring, isn't it?"
+  "en": "old ring."
  },
  {
   "id": "ov19:005560",
@@ -2909,15 +2909,15 @@
   "jp": "あたしの指輪と昴の指輪……",
   "page": 243,
   "speaker": "c22",
-  "en": "My ring and Subaru's ring... Which one",
-  "text": "My ring and Subaru's ring... Which one do you think is worth more?"
+  "en": "My ring and Subaru's... Which do you",
+  "text": "My ring and Subaru's... Which do you think is valuable?"
  },
  {
   "id": "ov19:005644",
   "jp": "どっちが価値があると思う？",
   "page": 243,
   "speaker": "c22",
-  "en": "do you think is worth more?"
+  "en": "think is valuable?"
  },
  {
   "id": "ov19:005660",

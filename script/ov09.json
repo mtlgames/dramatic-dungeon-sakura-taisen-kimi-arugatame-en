@@ -64,15 +64,15 @@
   "jp": "はい、行きましょう！",
   "page": 5,
   "speaker": "c2",
-  "en": "Yes, let's go! I want to see the New",
-  "text": "Yes, let's go! I want to see the New York sky too."
+  "en": "Yes, let's go!",
+  "text": "Yes, let's go![n]I want to see the New York sky too."
  },
  {
   "id": "ov09:0017b4",
   "jp": "ぼくも紐育の空が見たいです。",
   "page": 5,
   "speaker": "c2",
-  "en": "York sky too."
+  "en": "I want to see the New York sky too."
  },
  {
   "id": "ov09:0017d4",
@@ -299,15 +299,15 @@
   "jp": "差出人は……母さんだ。",
   "page": 22,
   "speaker": "c2",
-  "en": "The sender is... Mom. I'll gratefully",
-  "text": "The sender is... Mom. I'll gratefully accept it."
+  "en": "It's from... Mom. Thanks, Mom!",
+  "text": "It's from... Mom. Thanks, Mom!"
  },
  {
   "id": "ov09:001a98",
   "jp": "ありがたくもらっておこう。",
   "page": 22,
   "speaker": "c2",
-  "en": "accept it."
+  "en": " "
  },
  {
   "id": "ov09:001ab4",
@@ -1003,15 +1003,15 @@
   "jp": "わかりました、行きましょう！",
   "page": 74,
   "speaker": "c2",
-  "en": "I understand, let's go! It sounds like",
-  "text": "I understand, let's go! It sounds like fun."
+  "en": "I understand! Let's go!",
+  "text": "I understand! Let's go![n]It sounds like fun."
  },
  {
   "id": "ov09:002358",
   "jp": "楽しみですね。",
   "page": 74,
   "speaker": "c2",
-  "en": "fun."
+  "en": "It sounds like fun."
  },
  {
   "id": "ov09:002368",
@@ -1124,15 +1124,15 @@
   "jp": "はい、行きます！",
   "page": 84,
   "speaker": "c2",
-  "en": "Yes, I'll come! I can't wait, Subaru-san.",
-  "text": "Yes, I'll come! I can't wait, Subaru-san."
+  "en": "Yes, I'll come!",
+  "text": "Yes, I'll come![n]I can't wait, Subaru-san."
  },
  {
   "id": "ov09:0024cc",
   "jp": "楽しみですね、昴さん。",
   "page": 84,
   "speaker": "c2",
-  "en": " "
+  "en": "I can't wait, Subaru-san."
  },
  {
   "id": "ov09:0024e4",

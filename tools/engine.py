@@ -28,6 +28,9 @@ PATCHES = [
     (0x201E6CC, "0199002912db0c99ca00191c521a009991420bdc", "019a002a12db0c9ad200521a043bc0469a420bdb"),
     (0x2022142, "2028", "7f28"),                                # automatic line break: at our space
     (0x2022294, "2028", "7f28"),
+    # nicknamed items: "薬:" and "袋:" are copied as 4 bytes before the nickname; "Med:" and "Bag:" need their NUL: strcpy
+    (0x20667EC, "1a784a555978417099788170d978", "191cc8f0c1fbc046c046c046c046"), (0x20667FC, "c170", "c046"),
+    (0x20668F2, "1a784a555978417099788170d978", "191cc8f03efbc046c046c046c046"), (0x2066902, "c170", "c046"),
 ]
 # Menu code sizes windows and centres text as strlen * 6 px. CELLS returns the drawn width in 6 px cells instead
 # (skips colour codes); these strlen calls go there.

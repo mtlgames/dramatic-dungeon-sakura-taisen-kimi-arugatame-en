@@ -109,15 +109,15 @@
   "jp": "はい、いいですよ。",
   "page": 8,
   "speaker": "c2",
-  "en": "Yes, I'd be glad to. Let's go,",
-  "text": "Yes, I'd be glad to. Let's go, Diana-san."
+  "en": "Yes, I'd be glad to.",
+  "text": "Yes, I'd be glad to.[n]Let's go, Diana-san."
  },
  {
   "id": "ov08:001378",
   "jp": "行きましょう、ダイアナさん。",
   "page": 8,
   "speaker": "c2",
-  "en": "Diana-san."
+  "en": "Let's go, Diana-san."
  },
  {
   "id": "ov08:001398",
@@ -932,14 +932,14 @@
   "page": 71,
   "speaker": "c22",
   "en": "But listen, Shinjiro, that's the spirit.",
-  "text": "But listen, Shinjiro, that's the spirit. Keep it up from here on, too."
+  "text": "But listen, Shinjiro, that's the spirit. Keep it up!"
  },
  {
   "id": "ov08:001d80",
   "jp": "これからもがんばるんだよ。",
   "page": 71,
   "speaker": "c22",
-  "en": "Keep it up from here on, too."
+  "en": "Keep it up!"
  },
  {
   "id": "ov08:001d9c",

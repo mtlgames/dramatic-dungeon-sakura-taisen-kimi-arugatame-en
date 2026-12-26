@@ -1,5 +1,7 @@
 """Phase 7: the English build writes nothing outside redrawn files, text, pointer slots and engine patch sites."""
 import io
+import json
+import re
 import struct
 import sys
 from pathlib import Path
@@ -16,9 +18,10 @@ import engine  # noqa: E402
 import gfx  # noqa: E402
 import gfx_lips  # noqa: E402
 import insert  # noqa: E402
+import units  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
 from textfmt import (ARM9_BASE, ARM9_TEXT, MIC_LISTS, OVL_BASE, ROM, arm9_slots, cstr, entries,  # noqa: E402
-                     load_rom, mic_words, offset_table, pointers)
+                     load_rom, mic_words, offset_table, pointers, thumb_calls)
 
 sys.path.append(str(SCRIPTS))
 import jp_left  # noqa: E402
@@ -94,6 +97,32 @@ def test_pointers(roms):
                 if cstr(out, offset(struct.unpack_from("<I", out, r)[0])) != insert.to_game(text):
                     bad.append(f"{e['id']} slot {r:#x}")
     assert not bad, f"{len(bad)}: {bad[:10]}"
+
+
+def test_choices_are_whole():
+    """A choice is often the first line of the answer spoken next (one string): it must read as a phrase of its own."""
+    cut, n = [], 0
+    for ov, d in load_rom().items():
+        if ov[:2] != "ov":
+            continue
+        refs = pointers(d, OVL_BASE)
+        picks = {f"{ov}:{r1 - OVL_BASE:06x}" for _, to, _, r1 in thumb_calls(d, OVL_BASE)
+                 if to == boxgate.SET_CHOICE and r1 and r1 - OVL_BASE in refs}
+        for u in units.load(ov, json.loads((ROOT / f"script/{ov}.json").read_text(encoding="utf-8"))) if picks else ():
+            for i, p in enumerate(u["parts"]):
+                n += p["id"] in picks
+                # the line before the choice, and the choice itself when a line follows
+                ends = [q["en"] for q in u["parts"][max(i - 1, 0):i + 1] if q is not u["parts"][-1]]
+                if p["id"] in picks and not all(re.search(r"[.!?]\W*$", e) for e in ends):
+                    cut.append((p["id"], p["en"]))
+    assert n > 200 and not cut, cut
+
+
+def test_item_prefixes():
+    """"薬:" + nickname (8 bytes) goes in 16-byte buffers; "指輪:" and "封紙:" are copied as 6 bytes, "発明品:" as 8."""
+    en = build.script_text()
+    for i, room in (("177398", 5), ("1773a4", 5), ("1773ac", 7), ("1773a0", 7), ("1773b4", 7)):
+        assert len(insert.to_game(en[f"arm9:{i}"])) <= room, i
 
 
 def test_japanese_left(roms):
