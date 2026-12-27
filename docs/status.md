@@ -12,7 +12,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (QA tour).
 - **Next:** player bug reports (GitHub issues). A new release needs the user's word (never `gh release create` unasked).
   Not covered by playtesters: see `docs/bugs.md`. Tested in DeSmuME only.
-- **Disk was cleaned after v1.0** (`tools/clean.py`): fetch the emulator and patch tools again (AGENTS.md, Paths), then build.
+- **Disk was cleaned after v1.0** : rebuild (`tools/build.py`) before the QA gate or tests; fetch `xdelta3` again
+  (the skill's `fetch_emu.py xdelta3`) before a release. The emulator, warp states and QA records are still here.
 - **Any change to the build** makes the tour stale: run it again (AGENTS.md, QA tour), or `qa_gate.py waive` with the reason
   when the changed screens were checked some other way. Editing any English also makes that chapter's story verdict stale:
   `tools/review.py --story` reviews the changed chapters and writes the verdicts (never by hand); settle its Minor findings
