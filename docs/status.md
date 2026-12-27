@@ -5,13 +5,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 9. Release: done (2026-12-27). `tools/release.py --version 1.0 --force` exits 0:
   `release/SakuraTaisenKimiArugatame_EN_v1.0.zip` (xdelta + README, gitignored), patch re-applied and audited. 522 contact
   sheets have a current `ok` on the release build (scene tour re-run after the playtest fixes; the two Japanese background
-  signs codex flagged are ruled kept, D11). Not published: the user decides.
+  signs codex flagged are ruled kept, D11). Published 2026-12-27 as GitHub release `v1.0`, repo public (D14).
 - **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`), phase 2 (debug tool: `tools/debug/`; `docs/re/scripts.md`),
   phase 3 (identity build), phase 4 (extract to `script/*.json`), phase 5 (proportional ASCII engine, marker build, width
   gate; `docs/re/text.md`), phase 6 (translation, 16 graphics groups, word puzzles), phase 7 (insert, fit, check), phase 8
   (QA tour).
-- **Next:** nothing but the user's playtest and publishing (never `gh release create` unasked). Not covered by playtesters:
-  see `docs/bugs.md`. Tested in DeSmuME only.
+- **Next:** player bug reports (GitHub issues). A new release needs the user's word (never `gh release create` unasked).
+  Not covered by playtesters: see `docs/bugs.md`. Tested in DeSmuME only.
+- **Disk was cleaned after v1.0** (`tools/clean.py`): fetch the emulator and patch tools again (AGENTS.md, Paths), then build.
 - **Any change to the build** makes the tour stale: run it again (AGENTS.md, QA tour), or `qa_gate.py waive` with the reason
   when the changed screens were checked some other way. Editing any English also makes that chapter's story verdict stale:
   `tools/review.py --story` reviews the changed chapters and writes the verdicts (never by hand); settle its Minor findings
