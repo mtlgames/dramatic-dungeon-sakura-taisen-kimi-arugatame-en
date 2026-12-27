@@ -8,9 +8,11 @@ import argparse
 import functools
 import io
 import json
+import struct
 import sys
 from pathlib import Path
 
+import ndspy._common
 import ndspy.code
 import ndspy.rom
 
@@ -53,7 +55,18 @@ def build(text=None):
             rom.setFileByName(f, b)
     if text is not None:
         put_text(rom, {i: insert.to_game(t) for i, t in text.items()})
+        rom.iconBanner = banner(rom.iconBanner)
     return ndsrom.save(rom, orig)
+
+
+def banner(data):
+    """The console menu's title in English (the Japanese slot stays), with the banner's CRC-16."""
+    data = bytearray(data)
+    title = "Sakura Taisen\n~Kimi Arugatame~\nSEGA".encode("utf-16le").ljust(0x100, b"\0")
+    for lang in range(1, 6):
+        data[0x240 + lang * 0x100:0x340 + lang * 0x100] = title
+    struct.pack_into("<H", data, 2, ndspy._common.crc16(data[0x20:0x840]))
+    return bytes(data)
 
 
 @functools.lru_cache(maxsize=1)
