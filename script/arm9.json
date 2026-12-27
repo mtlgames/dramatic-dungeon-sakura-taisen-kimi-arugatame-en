@@ -2286,8 +2286,8 @@
  {
   "id": "arm9:164a4c",
   "jp": "    攻+%2d:防+%2d",
-  "en": "Attack +%2d: Defense +%2d",
-  "text": "    Attack +%2d: Defense +%2d"
+  "en": "Atk +%2d: Def +%2d",
+  "text": "    Atk +%2d: Def +%2d"
  },
  {
   "id": "arm9:164a60",
@@ -4038,7 +4038,7 @@
  {
   "id": "arm9:178608",
   "jp": "アイテムは 取りつけられなかった。",
-  "en": "The items couldn't be installed."
+  "en": "no items could be installed."
  },
  {
   "id": "arm9:17862c",
@@ -4053,7 +4053,7 @@
  {
   "id": "arm9:178654",
   "jp": "アイテムは 入らなかった。",
-  "en": "The items wouldn't fit."
+  "en": "the items wouldn't fit."
  },
  {
   "id": "arm9:178670",
@@ -4093,7 +4093,7 @@
  {
   "id": "arm9:1786f0",
   "jp": "アイテムは とり出せなかった。",
-  "en": "The items couldn't be taken out."
+  "en": "no items could be retrieved."
  },
  {
   "id": "arm9:178710",
@@ -4740,7 +4740,7 @@
  {
   "id": "arm9:1795d8",
   "jp": "どうぞ。[n]わたしの気持ちです。",
-  "en": "Here you are. It comes with my heart."
+  "en": "Here you are. It's from the heart."
  },
  {
   "id": "arm9:1795f8",
@@ -5005,7 +5005,7 @@
  {
   "id": "arm9:179df8",
   "jp": "壺から 手が抜けない!",
-  "en": "Your hand won't come out of the bag!"
+  "en": "Your hand won't come out of the jar!"
  },
  {
   "id": "arm9:179e10",
@@ -6322,8 +6322,8 @@
  {
   "id": "arm9:17b770",
   "jp": "シャンゼリゼにある地下水道。[n]地下水道がやられては、街の水が!![n]仲間とちからを合わせて突破だ!![n]",
-  "en": "Champs-Elysees underground waterways.[n]If lost, the city's water...! Team up with[n]your allies and break through!![n]",
-  "text": "Champs-Elysees underground waterways. If lost, the city's water...! Team up with your allies and break through!!"
+  "en": "Waterways under the Champs-Elysees. If[n]they go, Paris runs dry! Team up with[n]your allies and break through!![n]",
+  "text": "Waterways under the Champs-Elysees. If they go, Paris runs dry! Team up with your allies and break through!!"
  },
  {
   "id": "arm9:17b7d0",
@@ -6700,8 +6700,7 @@
  {
   "id": "arm9:17c4e0",
   "jp": "かなり強い風だ！ 飛ばされそうだ！",
-  "en": "That's a really strong wind! I'm about to be[n]blown away!",
-  "text": "That's a really strong wind! I'm about to be blown away!"
+  "en": "What a wind! It could blow me away!"
  },
  {
   "id": "arm9:17c504",
@@ -7076,12 +7075,12 @@
  {
   "id": "arm9:17cd48",
   "jp": "%dポイントのダメージを あたえた。",
-  "en": "%d points of damage."
+  "en": "%d damage."
  },
  {
   "id": "arm9:17cd6c",
   "jp": "%dポイントのダメージを 受けた。",
-  "en": "took %d points of damage."
+  "en": "took %d damage."
  },
  {
   "id": "arm9:17cd8c",
@@ -7096,12 +7095,12 @@
  {
   "id": "arm9:17cdb8",
   "jp": "%sを やっつけた！",
-  "en": "Took care of %s!"
+  "en": "took care of %s!"
  },
  {
   "id": "arm9:17cdcc",
   "jp": "%sを 倒した！",
-  "en": "Defeated %s!"
+  "en": "defeated %s!"
  },
  {
   "id": "arm9:17cddc",
@@ -8784,14 +8783,13 @@
  {
   "id": "arm9:185810",
   "jp": "壁の中にいる魔物を[n]無視して移動するように[n]なります。",
-  "en": "Lets you move while ignoring monsters[n]that are inside walls.",
-  "text": "Lets you move while ignoring monsters that are inside walls."
+  "en": "Ignores monsters inside walls while[n]moving.",
+  "text": "Ignores monsters inside walls while moving."
  },
  {
   "id": "arm9:185848",
   "jp": "水の中にいる魔物を[n]無視して移動するように[n]なります。",
-  "en": "Lets you move while ignoring monsters[n]that are in the water.",
-  "text": "Lets you move while ignoring monsters that are in the water."
+  "en": "Ignores monsters in water while moving."
  },
  {
   "id": "arm9:185880",
@@ -17540,7 +17538,7 @@
  {
   "id": "arm9:197794",
   "jp": "%sは ",
-  "en": "%s"
+  "en": "%s:"
  },
  {
   "id": "arm9:19779c",

@@ -6,7 +6,7 @@
 04	深川屋敷 地下	Fukagawa Manor|Cellar
 05	銀座 地下道	Ginza Underpass
 06	渋谷 大空洞	Great Shibuya|Cavern
-07	大河のアパート	Taiga's Flat
+07	大河のアパート	Taiga's|Apartment
 08	ビレッジ 地下道	Village|Underpass
 09	リトルリップ・シアター	Littlelip Theater
 10	セントラルパーク	Central Park
@@ -95,7 +95,7 @@
 96	ホテル	Hotel
 97	五番街	Fifth Avenue
 98	高級店	Luxury Shop
-99	高級アパート	Luxury Flat
+99	高級アパート	Luxury|Apartment
 A0	ROMANDO	ROMANDO
 A1	路地裏	Back Alley
 A2	ジャズバー	Jazz Bar
@@ -103,7 +103,7 @@ A3	法律事務所	Law Office
 A4	教会	Church
 A5	カフェレストラン	Cafe Restaurant
 A6	図書室	Library
-A7	ジェミニのアパート	Gemini's Flat
+A7	ジェミニのアパート	Gemini's|Apartment
 A8	マギーの店	Maggie's Shop
 A9	ウォール街	Wall Street
 B0	チャイナタウン	Chinatown
@@ -124,7 +124,7 @@ C4	水辺の橋	Riverside Bridge
 C5	サーカス	Circus
 C6	テルトル広場	Place du Tertre
 C7	カフェ	Cafe
-C8	大神のアパート	Ogami's Flat
+C8	大神のアパート	Ogami's|Apartment
 C9	花屋	Flower Shop
 D0	バー	Bar
 D1	リストランテ	Ristorante

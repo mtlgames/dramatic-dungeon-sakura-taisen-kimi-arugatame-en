@@ -39,3 +39,24 @@ line is unticked. Settled ones are summed up per round; wordings that are final 
 - [x] Phase 8, sixth story pass: every chapter ok; 8 Minor kept as they are, the lines follow the Japanese (citr:00185, 00345, 00697, 01161, 06531, arm9:19a7bc, 19a848, 1a5d14). From here on only Critical and Important findings are applied: each pass finds new Minor ones in lines earlier passes accepted.
 - [x] Phase 8, passes 7-14 on the voice and item chapters (four false entries removed: `docs/re/text.md` §Extraction): every Critical and Important finding applied, most Minor ones too; the rest kept as they are.
 - [x] Phase 8, menu fixes round: ov28:0030c0, 003458, 003694, 0038dc and ov29:002e3c applied. Declined: 特技 -> "Move" (arm9:177bd8, 1a15d4, 1a5c90): in a dungeon crawler "Move" reads as walking.
+- [x] arm9:17c4e0 - The wind threatens to blow the hero away - "I'm about to be blown away!" makes this warning sound more immediate than the final warning at arm9:17c428, weakening the escalation. - What a wind! It could blow me away!
+- [x] arm9:17cd48 - Amount of damage dealt - The assembled combat message reads "1 points of damage" on a one-point hit. - %d damage.
+- [x] arm9:17cd6c - Amount of damage received - The same singular agreement problem occurs in the incoming damage message. - took %d damage.
+- [x] arm9:185810 - Automatically ignores monsters inside walls while moving - "Lets you" makes an automatic movement behavior sound like an optional movement ability. - Ignores monsters inside walls while moving.
+- [x] arm9:185848 - Automatically ignores monsters in water while moving - The parallel description likewise obscures the automatic behavior. - Ignores monsters in water while moving.
+- [x] ov30:0024d8 - Shinjiro refuses in plain speech - Identical to the polite refusal at ov30:00251c, losing the distinction between the two sets of choices - No way!
+- [x] ov30:002504 - Shinjiro promises they will die together in plain speech - Identical to the more formal ov30:00254c, flattening the distinction between routes - We'll die together.
+- [x] ov30:002ee8 - Subaru pauses before expressing gratitude - The immediate delivery loses the hesitation that makes this unusually personal thank-you land - Subaru said... Thank you.
+- [x] ov29:002960 - Magical Angel Coquelicot's greatest feat - "Once-in-a-lifetime grand magic trick" sounds stiff for a child trying to keep up her circus act through fear. - The greatest trick Magical Angel Coquelicot will ever pull off...
+- [x] arm9:178608 - The items could not be installed - Capitalized continuation after "On %s," breaks the assembled log sentence - no items could be installed.
+- [x] arm9:178654 - The items would not fit - Capitalized continuation after "Inside %s," breaks the assembled log sentence - the items wouldn't fit.
+- [x] arm9:1786f0 - The items could not be retrieved - Capitalized continuation after "From inside %s," breaks the assembled log sentence - no items could be retrieved.
+- [x] arm9:1795d8 - A polite gift from the heart - "It comes with my heart" sounds unintentionally literal and loses the keeper's gentle delivery - Here you are. It's from the heart.
+- [x] arm9:179df8 - Hand stuck in a jar - The translation duplicates the bag message despite the different container in Japanese - Your hand won't come out of the jar!
+- [x] arm9:17b770 - Damage to the waterways threatens the city's water supply - "If lost, the city's water..." leaves the danger unclear in the mission introduction - Waterways under the Champs-Elysees. If they go, Paris runs dry! Team up with your allies and break through!!
+- [x] ov30:002aac - Subaru thinks Shinjiro has made the right choice, trailing off - The firm full stop loses the hesitation in Subaru's acceptance of being left to die - Subaru thought: That's for the best...
+- [x] (kept as is, phase 9: taste-level, not applied) arm9:179c04 - Initialize save data - On first boot, "reset" suggests the player already has progress that will be erased. - Save data will now be initialized. Press the A Button.
+- [x] (kept as is, phase 9: taste-level, not applied) arm9:179cc8 - Save initialization failed - The failure message needs to match the first-boot prompt. - Save data could not be initialized. The DS system or DS Card may be damaged.
+- [x] (kept as is, phase 9: taste-level, not applied) arm9:17c914 - Rika reports her unsuccessful food hunt - The impersonal reply loses Rika's distinctive self-reference and the disappointed contrast with her successful return. - Rika found... no food...
+- [x] (kept as is, phase 9: taste-level, not applied) arm9:1873d4 - One Kotodama disappears - Joined to the equipment name, "Kotodama dropped by one" sounds like a stat decrease rather than the loss of a letter. - Kotodama: 1 erased!
+- [x] (kept as is, phase 9: taste-level, not applied) arm9:1a892c - One Kotodama disappears - The second occurrence has the same misleading stat language. - Kotodama: 1 erased!

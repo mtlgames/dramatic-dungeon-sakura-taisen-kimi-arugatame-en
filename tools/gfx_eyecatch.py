@@ -66,8 +66,14 @@ def draw(old, text):
     while ink.width > ROOM:  # take a column out of the widest gap
         runs, n = ndimage.label(~np.array(ink).any(0))
         size = np.bincount(runs)[1:]
-        assert n and size.max() > 1, f"too wide: {text}"
-        ink = Image.fromarray(np.delete(np.array(ink), np.flatnonzero(runs == 1 + size.argmax())[0], 1))
+        a = np.array(ink)
+        if n and size.max() > 3:  # a word space never drops under 3 columns
+            cut = np.flatnonzero(runs == 1 + size.argmax())[0]
+        else:  # then from the longest run of equal columns (a hyphen, the arm of an E): the letters keep their shape
+            same, n = ndimage.label((a[:, 1:] == a[:, :-1]).all(0) & a[:, 1:].any(0))
+            assert n, f"too wide: {text}"
+            cut = np.flatnonzero(same == 1 + np.bincount(same)[1:].argmax())[0]
+        ink = Image.fromarray(np.delete(a, cut, 1))
     box = ink.getbbox()
     xy = (min(max(6, 61 - ink.width // 2), 2 + ROOM - ink.width), 23 - (box[1] + box[3]) // 2)
     top, bottom, edge = colours(px)

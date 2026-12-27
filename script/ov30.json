@@ -697,7 +697,7 @@
   "jp": "そんなこと、できないよ！",
   "page": 65,
   "speaker": "c2",
-  "en": "I can't do that!"
+  "en": "No way!"
  },
  {
   "id": "ov30:002564",
@@ -1160,15 +1160,15 @@
   "jp": "昴は思った。",
   "page": 151,
   "speaker": "c25",
-  "en": "Subaru thought: That is as it should",
-  "text": "Subaru thought: That is as it should be."
+  "en": "Subaru thought: That's for the best...",
+  "text": "Subaru thought: That's for the best..."
  },
  {
   "id": "ov30:002abc",
   "jp": "それでいい……と。",
   "page": 151,
   "speaker": "c25",
-  "en": "be."
+  "en": " "
  },
  {
   "id": "ov30:002ad0",
@@ -1201,7 +1201,7 @@
   "speaker": "c2",
   "row": 2,
   "with": "ジェミニ……",
-  "en": "When we die, we die together."
+  "en": "We'll die together."
  },
  {
   "id": "ov30:002b10",
@@ -1414,15 +1414,15 @@
   "jp": "ぼくは……ぼくたちは……",
   "page": 224,
   "speaker": "c2",
-  "en": "I... No, we... We will make it home alive, I",
-  "text": "I... No, we... We will make it home alive, I swear it!"
+  "en": "I... No, we... We are going to make it",
+  "text": "I... No, we... We are going to make it home alive, I swear it!"
  },
  {
   "id": "ov30:002d6c",
   "jp": "絶対に、生きて帰ってみせる！",
   "page": 224,
   "speaker": "c2",
-  "en": "swear it!"
+  "en": "home alive, I swear it!"
  },
  {
   "id": "ov30:002d8c",
@@ -1545,8 +1545,8 @@
   "jp": "昴は言った……",
   "page": 238,
   "speaker": "c25",
-  "en": "Subaru said: Thank you.",
-  "text": "Subaru said: Thank you."
+  "en": "Subaru said... Thank you.",
+  "text": "Subaru said... Thank you."
  },
  {
   "id": "ov30:002ef8",
