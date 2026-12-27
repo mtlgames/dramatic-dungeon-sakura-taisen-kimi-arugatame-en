@@ -131,8 +131,8 @@
   "jp": "チッ、つまらない男だね……",
   "page": 10,
   "speaker": "c19",
-  "en": "Tch, what a boring man... So long!",
-  "text": "Tch, what a boring man... So long!"
+  "en": "Tch. You're no fun... So long!",
+  "text": "Tch. You're no fun... So long!"
  },
  {
   "id": "ov12:001580",
@@ -429,15 +429,15 @@
   "jp": "まあ、せっかくだから……",
   "page": 34,
   "speaker": "c1",
-  "en": "Well, since she went to the trouble...",
-  "text": "Well, since she went to the trouble... I'll gratefully accept it."
+  "en": "Well, she went to all that trouble...",
+  "text": "Well, she went to all that trouble... Thanks, Sis!"
  },
  {
   "id": "ov12:00195c",
   "jp": "ありがたくもらっておこう。",
   "page": 34,
   "speaker": "c1",
-  "en": "I'll gratefully accept it."
+  "en": "Thanks, Sis!"
  },
  {
   "id": "ov12:001978",
@@ -1306,8 +1306,8 @@
   "jp": "あれは……だれだろう？",
   "page": 109,
   "speaker": "c1",
-  "en": "Who... is that? Okay, I'll call out loudly.",
-  "text": "Who... is that? Okay, I'll call out loudly."
+  "en": "Who... is that? I'll give a shout!",
+  "text": "Who... is that? I'll give a shout!"
  },
  {
   "id": "ov12:002458",

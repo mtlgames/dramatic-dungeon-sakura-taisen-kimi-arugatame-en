@@ -124,7 +124,7 @@ def main():
     boxes = sum(boxed({x[3] for c in calls.values() for x in c if len(x) > 3}).values(), [])
     todo |= {f"box_{n // a.block:02}": [CLOSE, FREE_WINDOW, *(x for b in boxes[n:n + a.block] for x in (b, (WAIT, 40, 0)))]
              for n in range(0, len(boxes), a.block)}
-    todo["pics_banners"] = [CLOSE, *(x for n in range(152) for x in ((BANNER, n, 1, f"@20:banner{n}"), (WAIT, 40, 0)))]
+    todo["pics_banners"] = [CLOSE, *(x for n in range(142) for x in ((BANNER, n, 1, f"@20:banner{n}"), (WAIT, 40, 0)))]
     todo["pics_cards"] = [CLOSE, *(x for n in CARDS for x in ((PICTURE, n, 1, f"@60:picture{n}"), (WAIT, 90, 0)))]
     todo["pics_puzzles"] = [CLOSE, *((PUZZLE, n, 0, f"@120:puzzle{n}") for n in range(8))]
     if a.what:

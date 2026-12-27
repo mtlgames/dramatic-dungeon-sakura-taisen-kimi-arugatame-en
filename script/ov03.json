@@ -321,8 +321,8 @@
   "jp": "ジャンヌ・ダルクは百年戦争で",
   "page": 26,
   "speaker": "c17",
-  "en": "Jeanne d'Arc broke through hopeless",
-  "text": "Jeanne d'Arc broke through hopeless odds in the Hundred Years' War..."
+  "en": "Jeanne d'Arc overcame impossible",
+  "text": "Jeanne d'Arc overcame impossible odds in the Hundred Years' War..."
  },
  {
   "id": "ov03:001d48",
@@ -1118,15 +1118,15 @@
   "jp": "どこか、心の中でそれを",
   "page": 91,
   "speaker": "c20",
-  "en": "It was as if, somewhere in his heart,",
-  "text": "It was as if, somewhere in his heart, he had been wishing for it..."
+  "en": "It was as if... deep down, Gilles-san",
+  "text": "It was as if... deep down, Gilles-san had wanted it destroyed..."
  },
  {
   "id": "ov03:0027f8",
   "jp": "望んでいたかのような……",
   "page": 91,
   "speaker": "c20",
-  "en": "he had been wishing for it..."
+  "en": "had wanted it destroyed..."
  },
  {
   "id": "ov03:002814",
@@ -1188,7 +1188,7 @@
   "speaker": "c20",
   "row": 2,
   "with": "でも大神さんと一緒なら……",
-  "en": "I am sure that all will be well."
+  "en": "All will be well, will it not?"
  },
  {
   "id": "ov03:0028ec",
@@ -1538,15 +1538,15 @@
   "jp": "これからは花組と星組全員から",
   "page": 129,
   "speaker": "c33",
-  "en": "You may now choose from all of the",
-  "text": "You may now choose from all of the Flower Division and Star Division."
+  "en": "You may now choose from both Flower",
+  "text": "You may now choose from both Flower Divisions and the Star Division."
  },
  {
   "id": "ov03:002d88",
   "jp": "お連れする仲間を選べます。",
   "page": 129,
   "speaker": "c33",
-  "en": "Flower Division and Star Division."
+  "en": "Divisions and the Star Division."
  },
  {
   "id": "ov03:002da4",
@@ -2225,7 +2225,7 @@
   "speaker": "c34",
   "row": 1,
   "with": "やっぱりやめておこーっと！",
-  "en": "You're Ogami-san's nephew, right?"
+  "en": "Ogami-san's nephew, all riiight!"
  },
  {
   "id": "ov03:003630",

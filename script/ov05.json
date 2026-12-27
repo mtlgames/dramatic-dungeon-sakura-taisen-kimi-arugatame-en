@@ -37,15 +37,15 @@
   "jp": "実は、例の深川屋敷に",
   "page": 4,
   "speaker": "c9",
-  "en": "I have heard that the Murasame",
-  "text": "I have heard that the Murasame Dagger is in that Fukagawa Manor..."
+  "en": "I hear the Murasame Dagger is at",
+  "text": "I hear the Murasame Dagger is at Fukagawa Manor, of all places..."
  },
  {
   "id": "ov05:001bc8",
   "jp": "村雨の短剣があると聞いて……",
   "page": 4,
   "speaker": "c9",
-  "en": "Dagger is in that Fukagawa Manor..."
+  "en": "Fukagawa Manor, of all places..."
  },
  {
   "id": "ov05:001be8",
@@ -972,15 +972,15 @@
   "jp": "結構いい服を作るのよねー。",
   "page": 86,
   "speaker": "c31",
-  "en": "Their clothes are pretty nice! I just",
-  "text": "Their clothes are pretty nice! I just have to see what they're like!"
+  "en": "Such nice clothes! I just have to see",
+  "text": "Such nice clothes! I just have to see what the designer looks like!"
  },
  {
   "id": "ov05:0027f8",
   "jp": "どんな人か見てみたくって！",
   "page": 86,
   "speaker": "c31",
-  "en": "have to see what they're like!"
+  "en": "what the designer looks like!"
  },
  {
   "id": "ov05:002814",
@@ -1597,8 +1597,8 @@
   "jp": "あれは……だれだろう？",
   "page": 139,
   "speaker": "c1",
-  "en": "Who... is that? Okay, I'll call out loudly.",
-  "text": "Who... is that? Okay, I'll call out loudly."
+  "en": "Who... is that? I'll give a shout!",
+  "text": "Who... is that? I'll give a shout!"
  },
  {
   "id": "ov05:002fe8",

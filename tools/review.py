@@ -42,7 +42,9 @@ def review(file, out, story):
     text = prompt(file, story)
     stamp = hashlib.sha1(text.encode()).hexdigest()
     report, key = out / f"{file.stem}.md", out / f"{file.stem}.sha1"
+    sent = out / f"{file.stem}.md.prompt.md"  # reviewed() compares its text with the chapter; only antigravity saves it itself
     if report.exists() and key.exists() and key.read_text() == stamp:
+        sent.write_text(text, encoding="utf-8")
         return f"{file.stem}: unchanged"
     key.unlink(missing_ok=True)
     want = re.search(r"## END - (\d+) entries", text)[1]
@@ -57,6 +59,7 @@ def review(file, out, story):
         got = report.read_text(encoding="utf-8") if report.exists() else ""
         if p.returncode == 0 and re.search(rf"ENTRIES\D*{want}\b", got):
             key.write_text(stamp)
+            sent.write_text(text, encoding="utf-8")
             return f"{file.stem}: done, {len(re.findall(r'(?:ov[0-9]+|arm9|citr|campdata):[0-9a-f]+', got))} ids named"
         why = (p.stderr or got)[-300:].replace("\n", " ")
     return f"{file.stem}: FAILED {why}"

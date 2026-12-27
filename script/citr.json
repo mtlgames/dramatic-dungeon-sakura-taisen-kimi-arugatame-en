@@ -730,28 +730,28 @@
  {
   "id": "citr:00145",
   "jp": "サムライの心を持つ大神一郎の甥。",
-  "en": "Ichiro Ogami's nephew, with the heart of a",
-  "text": "Ichiro Ogami's nephew, with the heart of a samurai. Skipped grades at the naval academy and graduated first. A navy ensign. Earnest like his uncle, and his body often won't obey him, too..."
+  "en": "A navy ensign with a samurai's heart.",
+  "text": "A navy ensign with a samurai's heart. Skipped grades at the naval academy and graduated top of his class. Earnest like his uncle Ichiro Ogami. His body often won't obey him either..."
  },
  {
   "id": "citr:00146",
   "jp": "海軍士官学校では飛び級を繰り返して",
-  "en": "samurai. Skipped grades at the naval"
+  "en": "Skipped grades at the naval academy and"
  },
  {
   "id": "citr:00147",
   "jp": "主席卒業。海軍少尉の階級を持つ。",
-  "en": "academy and graduated first. A navy"
+  "en": "graduated top of his class. Earnest like"
  },
  {
   "id": "citr:00148",
   "jp": "叔父譲りの真面目な性格。やはり、",
-  "en": "ensign. Earnest like his uncle, and his"
+  "en": "his uncle Ichiro Ogami. His body often"
  },
  {
   "id": "citr:00149",
   "jp": "体が勝手に動くことがしばしば……",
-  "en": "body often won't obey him, too..."
+  "en": "won't obey him either..."
  },
  {
   "id": "citr:00150",
@@ -1690,22 +1690,22 @@
   "id": "citr:00331",
   "jp": "マシンガンによる遠距離３方向攻撃。",
   "en": "Attacks in 3 directions at long range with",
-  "text": "Attacks in 3 directions at long range with a machine gun. The cross-shaped gun hidden under her skirt is aimed at monsters, but carelessly hits allies too."
+  "text": "Attacks in 3 directions at long range with a machine gun. She aims the cross-shaped gun hidden under her skirt at monsters, but hits allies by mistake."
  },
  {
   "id": "citr:00332",
   "jp": "スカートの下に隠し持つ十字架状の",
-  "en": "a machine gun. The cross-shaped gun"
+  "en": "a machine gun. She aims the cross-shaped"
  },
  {
   "id": "citr:00333",
   "jp": "マシンガンで魔物たちを狙い撃つが、",
-  "en": "hidden under her skirt is aimed at"
+  "en": "gun hidden under her skirt at monsters,"
  },
  {
   "id": "citr:00334",
   "jp": "うっかり仲間にも当たってしまう。",
-  "en": "monsters, but carelessly hits allies too."
+  "en": "but hits allies by mistake."
  },
  {
   "id": "citr:00335",
@@ -1895,23 +1895,23 @@
  {
   "id": "citr:00371",
   "jp": "ステッキによる隣接１マス攻撃。",
-  "en": "Attacks 1 adjacent tile with a wand. A",
-  "text": "Attacks 1 adjacent tile with a wand. A present of wonderful damage for the monsters who came to see Magical Angel Coquelicot's magic show of dreams."
+  "en": "Attacks 1 adjacent tile with a wand. For",
+  "text": "Attacks 1 adjacent tile with a wand. For the monsters at Magical Angel Coquelicot's dream magic show, a wand-erful gift of damage!"
  },
  {
   "id": "citr:00372",
   "jp": "マジカルエンジェル・コクリコの",
-  "en": "present of wonderful damage for the"
+  "en": "the monsters at Magical Angel Coquelicot's"
  },
  {
   "id": "citr:00373",
   "jp": "夢のマジックショーを見に来た魔物に",
-  "en": "monsters who came to see Magical Angel"
+  "en": "dream magic show, a wand-erful gift of"
  },
  {
   "id": "citr:00374",
   "jp": "ステキなダメージをプレゼント。",
-  "en": "Coquelicot's magic show of dreams."
+  "en": "damage!"
  },
  {
   "id": "citr:00375",
@@ -2071,28 +2071,28 @@
  {
   "id": "citr:00405",
   "jp": "日本の男爵家である北大路家の令嬢。",
-  "en": "Daughter of the Kitaojis, a Japanese",
-  "text": "Daughter of the Kitaojis, a Japanese baron's family. Long resident in France, yet purely Japanese: modest, quiet, a classic lady. A master archer. On stage, her graceful dances charm audiences."
+  "en": "Daughter of a Japanese baron. Despite",
+  "text": "Daughter of a Japanese baron. Despite her years in France, she's a true Yamato Nadeshiko, modest and quiet. A master archer whose graceful Japanese dances charm audiences."
  },
  {
   "id": "citr:00406",
   "jp": "フランス在住が長いが、純日本的性格。",
-  "en": "baron's family. Long resident in France,"
+  "en": "her years in France, she's a true Yamato"
  },
  {
   "id": "citr:00407",
   "jp": "奥ゆかしく物静かな典型的な大和撫子。",
-  "en": "yet purely Japanese: modest, quiet, a"
+  "en": "Nadeshiko, modest and quiet. A master"
  },
  {
   "id": "citr:00408",
   "jp": "弓道の名手。舞台の上では日本舞踊を",
-  "en": "classic lady. A master archer. On stage,"
+  "en": "archer whose graceful Japanese dances"
  },
  {
   "id": "citr:00409",
   "jp": "優雅に踊り、観客を魅了している。",
-  "en": "her graceful dances charm audiences."
+  "en": "charm audiences."
  },
  {
   "id": "citr:00410",
@@ -3362,7 +3362,7 @@
  {
   "id": "citr:00656",
   "jp": "『まいどありー！』",
-  "en": "\"Thank you for your business!\""
+  "en": "\"Thanks! Come again!\""
  },
  {
   "id": "citr:00657",
@@ -4816,7 +4816,7 @@
  {
   "id": "citr:00939",
   "jp": "属性　　：　ROMANDO出張所代理代行",
-  "en": "Type: ROMANDO Branch Deputy's Deputy"
+  "en": "Type: ROMANDO Acting Acting Manager"
  },
  {
   "id": "citr:00940",
@@ -19129,27 +19129,27 @@
   "id": "citr:03723",
   "jp": "ある錬金術師が巨神を作り出すために",
   "en": "A monster an alchemist made from a",
-  "text": "A monster an alchemist made from a secret medicinal herb in order to create a titan. When the titan it possessed runs out of power, it flutters off in search of something new to bond with."
+  "text": "A monster an alchemist made from a secret herb. It possesses matter to form a titan. When the titan runs out of power, it flutters off in search of a new host."
  },
  {
   "id": "citr:03724",
   "jp": "秘薬とされる草を元に生み出した魔物。",
-  "en": "secret medicinal herb in order to create a"
+  "en": "secret herb. It possesses matter to form"
  },
  {
   "id": "citr:03725",
   "jp": "憑依して形成した巨神の力が尽きると、",
-  "en": "titan. When the titan it possessed runs"
+  "en": "a titan. When the titan runs out of power,"
  },
  {
   "id": "citr:03726",
   "jp": "ひらひらと浮遊しはじめる。",
-  "en": "out of power, it flutters off in search of"
+  "en": "it flutters off in search of a new host."
  },
  {
   "id": "citr:03727",
   "jp": "結合物を探し求めているためである。",
-  "en": "something new to bond with."
+  "en": " "
  },
  {
   "id": "citr:03728",
@@ -19531,7 +19531,7 @@
   "id": "citr:03801",
   "jp": "オーク巨樹より生み出された魔植物。",
   "en": "A demon plant born of the giant oak. The",
-  "text": "A demon plant born of the giant oak. The deep, dark feelings of the oak, once the sacred tree of the Parisii, reached even its seeds and gave it an aggressive shape. It is born to bring calamity."
+  "text": "A demon plant born of the giant oak. The deep, dark feelings of the oak, once the sacred tree of the Parisii, reached its seeds and gave this plant its fierce form. It was born to bring calamity."
  },
  {
   "id": "citr:03802",
@@ -19541,17 +19541,17 @@
  {
   "id": "citr:03803",
   "jp": "深く強い負の感情が種子にまで伝わり、",
-  "en": "sacred tree of the Parisii, reached even"
+  "en": "sacred tree of the Parisii, reached its"
  },
  {
   "id": "citr:03804",
   "jp": "攻撃的な体の形状となった。",
-  "en": "its seeds and gave it an aggressive"
+  "en": "seeds and gave this plant its fierce form."
  },
  {
   "id": "citr:03805",
   "jp": "災厄を起こすために生まれている。",
-  "en": "shape. It is born to bring calamity."
+  "en": "It was born to bring calamity."
  },
  {
   "id": "citr:03806",
@@ -25082,18 +25082,18 @@
  {
   "id": "citr:04879",
   "jp": "杖に妖力を収束し、",
-  "en": "Gathers demonic power in its staff and",
-  "text": "Gathers demonic power in its staff and fires it as a bullet. If it hits, your body starts dancing on its own."
+  "en": "Fires a bullet of demonic power from its",
+  "text": "Fires a bullet of demonic power from its staff. If it hits, your body won't obey you. It starts dancing!"
  },
  {
   "id": "citr:04880",
   "jp": "弾丸として撃ち放ってくる。",
-  "en": "fires it as a bullet. If it hits, your body"
+  "en": "staff. If it hits, your body won't obey"
  },
  {
   "id": "citr:04881",
   "jp": "当たると、体が勝手に踊ってしまう。",
-  "en": "starts dancing on its own."
+  "en": "you. It starts dancing!"
  },
  {
   "id": "citr:04882",
@@ -26092,28 +26092,28 @@
  {
   "id": "citr:05075",
   "jp": "あなたも敵機を投げ飛ばしたいと、",
-  "en": "Have you ever dreamed of throwing enemy",
-  "text": "Have you ever dreamed of throwing enemy units yourself? With this weapon, your dream of throwing and destroying enemies is yours. Feel the difference true craftsmanship makes."
+  "en": "Ever dreamed of throwing enemy units",
+  "text": "Ever dreamed of throwing enemy units yourself? With this weapon, you can hurl them and smash them to bits! Feel the difference true craftsmanship makes."
  },
  {
   "id": "citr:05076",
   "jp": "あこがれたことはありませんか？",
-  "en": "units yourself? With this weapon, your"
+  "en": "yourself? With this weapon, you can hurl"
  },
  {
   "id": "citr:05077",
   "jp": "この兵器を使えば、夢の敵機投げ、",
-  "en": "dream of throwing and destroying enemies"
+  "en": "them and smash them to bits! Feel the"
  },
  {
   "id": "citr:05078",
   "jp": "敵機破壊があなたのモノに。",
-  "en": "is yours. Feel the difference true"
+  "en": "difference true craftsmanship makes."
  },
  {
   "id": "citr:05079",
   "jp": "一味違うこだわりを感じてください。",
-  "en": "craftsmanship makes."
+  "en": " "
  },
  {
   "id": "citr:05080",
@@ -26959,17 +26959,17 @@
   "id": "citr:05243",
   "jp": "渾身の力を剣に込めることで、",
   "en": "Puts all its strength into its sword,",
-  "text": "Puts all its strength into its sword, knocks you upward and sends your equipped shield flying to the ground."
+  "text": "Puts all its strength into its sword, knocks you upward and drops your equipped shield at your feet."
  },
  {
   "id": "citr:05244",
   "jp": "相手をかちあげ、装備している盾を",
-  "en": "knocks you upward and sends your"
+  "en": "knocks you upward and drops your"
  },
  {
   "id": "citr:05245",
   "jp": "その場に弾き飛ばして攻撃をする。",
-  "en": "equipped shield flying to the ground."
+  "en": "equipped shield at your feet."
  },
  {
   "id": "citr:05246",
@@ -27093,17 +27093,17 @@
   "id": "citr:05269",
   "jp": "渾身の力を剣に込めることで、",
   "en": "Puts all its strength into its sword,",
-  "text": "Puts all its strength into its sword, knocks you upward and sends your equipped weapon flying to the ground."
+  "text": "Puts all its strength into its sword, knocks you upward and drops your equipped weapon at your feet."
  },
  {
   "id": "citr:05270",
   "jp": "相手をかちあげ、装備する武器を",
-  "en": "knocks you upward and sends your"
+  "en": "knocks you upward and drops your"
  },
  {
   "id": "citr:05271",
   "jp": "その場に弾き飛ばす。",
-  "en": "equipped weapon flying to the ground."
+  "en": "equipped weapon at your feet."
  },
  {
   "id": "citr:05272",
@@ -30511,7 +30511,7 @@
   "id": "citr:05933",
   "jp": "風の力を極めた仙人が、邪な心に",
   "en": "A hermit who mastered the wind, but was",
-  "text": "A hermit who mastered the wind, but was ruled by an evil heart and became a fiend. Fed with demonic power, the Plantain Fan began to absorb his, and now it controls the fiend's will as it likes."
+  "text": "A hermit who mastered the wind, but was ruled by an evil heart and became a fiend. The Plantain Fan he fed with demonic power began draining his own power. Now it controls his every move."
  },
  {
   "id": "citr:05934",
@@ -30521,17 +30521,17 @@
  {
   "id": "citr:05935",
   "jp": "妖力を注がれたバショウセンが、逆に",
-  "en": "Fed with demonic power, the Plantain Fan"
+  "en": "The Plantain Fan he fed with demonic"
  },
  {
   "id": "citr:05936",
   "jp": "魔人の妖力を取り込みはじめ、魔人の",
-  "en": "began to absorb his, and now it controls"
+  "en": "power began draining his own power. Now it"
  },
  {
   "id": "citr:05937",
   "jp": "意思を自在にあやつるようになった。",
-  "en": "the fiend's will as it likes."
+  "en": "controls his every move."
  },
  {
   "id": "citr:05938",
@@ -30912,28 +30912,28 @@
  {
   "id": "citr:06011",
   "jp": "火力こそすべてを信念とする魔物。",
-  "en": "A monster that believes firepower is",
-  "text": "A monster that believes firepower is everything. With countless bombs and a tough act, it is now feared as a \"Demon King\". Even its heart goes baku-baku! What if they find out it's timid...?"
+  "en": "A monster that lives for firepower. Bombs",
+  "text": "A monster that lives for firepower. Bombs and bluster make it a feared \"Demon King\". The more they fear it, the harder its heart pounds. Baku-baku! What if they find out it's timid...?"
  },
  {
   "id": "citr:06012",
   "jp": "無数の爆弾と威圧的態度により、",
-  "en": "everything. With countless bombs and a"
+  "en": "and bluster make it a feared \"Demon King\"."
  },
  {
   "id": "citr:06013",
   "jp": "「魔王」と恐れられるようになった。",
-  "en": "tough act, it is now feared as a \"Demon"
+  "en": "The more they fear it, the harder its"
  },
  {
   "id": "citr:06014",
   "jp": "恐れられている分、内心はバクバク。",
-  "en": "King\". Even its heart goes baku-baku!"
+  "en": "heart pounds. Baku-baku! What if they"
  },
  {
   "id": "citr:06015",
   "jp": "気の弱さがバレたら、どうしよう……",
-  "en": "What if they find out it's timid...?"
+  "en": "find out it's timid...?"
  },
  {
   "id": "citr:06016",
@@ -31717,27 +31717,27 @@
   "id": "citr:06167",
   "jp": "気高き魔物貴族なのでおじゃる。",
   "en": "We are a proud monster noble, forsooth.",
-  "text": "We are a proud monster noble, forsooth. Lick Us and We are sweet... nay, thou shalt be sorry! Our alluring fluffy body bounces back all that flies at Us. Is Our court cap not charming?"
+  "text": "We are a proud monster noble, forsooth. Try to lick Us and taste sweet... nay, bitter defeat! Our fluffy body bounces back all that flies at Us. Is Our court cap not charming?"
  },
  {
   "id": "citr:06168",
   "jp": "なめると甘い……いや痛い目を見るで",
-  "en": "Lick Us and We are sweet... nay, thou"
+  "en": "Try to lick Us and taste sweet... nay,"
  },
  {
   "id": "citr:06169",
   "jp": "おじゃるよ。魅惑のふわふわボディで",
-  "en": "shalt be sorry! Our alluring fluffy body"
+  "en": "bitter defeat! Our fluffy body bounces"
  },
  {
   "id": "citr:06170",
   "jp": "飛んできた物をはね返すでおじゃる。",
-  "en": "bounces back all that flies at Us. Is Our"
+  "en": "back all that flies at Us. Is Our court cap"
  },
  {
   "id": "citr:06171",
   "jp": "烏帽子がチャーミングでおじゃろう？",
-  "en": "court cap not charming?"
+  "en": "not charming?"
  },
  {
   "id": "citr:06172",
@@ -31851,27 +31851,27 @@
   "id": "citr:06193",
   "jp": "気高き魔物貴族なのでおじゃる。",
   "en": "We are a proud monster noble, forsooth.",
-  "text": "We are a proud monster noble, forsooth. Lick Us and We are sweet... nay, thou shalt be sorry! Our alluring fluffy body bounces back all that flies at Us. We do not taste fruity, forsooth."
+  "text": "We are a proud monster noble, forsooth. Try to lick Us and taste sweet... nay, bitter defeat! Our fluffy body bounces back all that flies at Us. We do not taste fruity, forsooth."
  },
  {
   "id": "citr:06194",
   "jp": "なめると甘い……いや痛い目を見るで",
-  "en": "Lick Us and We are sweet... nay, thou"
+  "en": "Try to lick Us and taste sweet... nay,"
  },
  {
   "id": "citr:06195",
   "jp": "おじゃるよ。魅惑のふわふわボディで",
-  "en": "shalt be sorry! Our alluring fluffy body"
+  "en": "bitter defeat! Our fluffy body bounces"
  },
  {
   "id": "citr:06196",
   "jp": "飛んできたモノをはね返すでおじゃる。",
-  "en": "bounces back all that flies at Us. We do"
+  "en": "back all that flies at Us. We do not taste"
  },
  {
   "id": "citr:06197",
   "jp": "フルーティな味はしないでおじゃる。",
-  "en": "not taste fruity, forsooth."
+  "en": "fruity, forsooth."
  },
  {
   "id": "citr:06198",

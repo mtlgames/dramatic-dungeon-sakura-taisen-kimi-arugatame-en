@@ -191,15 +191,15 @@
   "jp": "ああ、そうか……巴里花組と",
   "page": 14,
   "speaker": "c1",
-  "en": "Oh, that's right... Paris and New York",
-  "text": "Oh, that's right... Paris and New York are meeting for the first time."
+  "en": "Oh, right... The Paris Flower Division",
+  "text": "Oh, right... The Paris Flower Division hasn't met the Star Division."
  },
  {
   "id": "ov24:003134",
   "jp": "紐育星組は初対面だったな。",
   "page": 14,
   "speaker": "c1",
-  "en": "are meeting for the first time."
+  "en": "hasn't met the Star Division."
  },
  {
   "id": "ov24:003150",
@@ -2114,15 +2114,15 @@
   "jp": "交代したい時は、作戦指令室で",
   "page": 156,
   "speaker": "c122",
-  "en": "When you want to trade places, just",
-  "text": "When you want to trade places, just have a word in the Command Room."
+  "en": "To trade places, talk to the other",
+  "text": "To trade places, talk to the other captain in the Command Room."
  },
  {
   "id": "ov24:004abc",
   "jp": "声をかけあっておくれ。",
   "page": 156,
   "speaker": "c122",
-  "en": "have a word in the Command Room."
+  "en": "captain in the Command Room."
  },
  {
   "id": "ov24:004ad4",

@@ -91,19 +91,21 @@ def pointers(d, base):
 
 
 def pointed_strings(d, base, lo=0, hi=None):
-    out = {}
-    for o, refs in pointers(d, base).items():
-        if not lo <= o < (hi or len(d)):
+    """Text offset -> its pointers. A word that leads inside another string is no pointer: code, or a table of small
+    numbers (file ids 0219 021A read as 021A0219)."""
+    out, end = {}, 0
+    for o, refs in sorted(pointers(d, base).items()):
+        if not lo <= o < (hi or len(d)) or o < end:
             continue
-        end = d.find(b"\0", o)
-        if end <= o:
+        stop = d.find(b"\0", o)
+        if stop <= o:
             continue
         try:
-            s = bytes(d[o:end]).decode("cp932")
+            s = bytes(d[o:stop]).decode("cp932")
         except UnicodeError:
             continue
         if JP.search(s) and VALID.fullmatch(s):
-            out[o] = refs
+            out[o], end = refs, stop
     return out
 
 

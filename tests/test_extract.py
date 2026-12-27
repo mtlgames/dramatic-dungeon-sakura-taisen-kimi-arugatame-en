@@ -92,12 +92,13 @@ def test_coverage(src):
 
 
 def test_no_partial_overlap(src):
-    """A pointer into the tail of another string is fine (shared suffix); any other overlap is a wrong boundary."""
+    """No string starts inside another: such a "pointer" is code or a table of file ids, and insert would overwrite it
+    (it broke the map of s066)."""
     for name in src:
         if name in ("campdata", "citr"):
             continue
         d, end = src[name], 0
         for off in sorted(e["off"] for e in entries(name, d)):
             stop = off + len(cstr(d, off))
-            assert off >= end or stop == end, f"{name}:{off:06x}"
-            end = max(end, stop)
+            assert off >= end, f"{name}:{off:06x}"
+            end = stop

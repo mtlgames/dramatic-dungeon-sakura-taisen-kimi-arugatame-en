@@ -631,7 +631,7 @@
   "id": "ov25:002b30",
   "jp": "はい……！",
   "page": 47,
-  "en": "Yes...!"
+  "en": "Yes, sir...!"
  },
  {
   "id": "ov25:002b3c",
@@ -712,7 +712,7 @@
   "id": "ov25:002c4c",
   "jp": "はい……！",
   "page": 53,
-  "en": "Yes...!"
+  "en": "Yes, sir...!"
  },
  {
   "id": "ov25:002c58",
@@ -790,7 +790,7 @@
   "id": "ov25:002d5c",
   "jp": "はい……！",
   "page": 60,
-  "en": "Yes...!"
+  "en": "Yes, ma'am...!"
  },
  {
   "id": "ov25:002d68",
@@ -1037,15 +1037,15 @@
   "jp": "フッ、南極に立つ弁護士なんて",
   "page": 77,
   "speaker": "c22",
-  "en": "Heh. I must be the first lawyer ever",
-  "text": "Heh. I must be the first lawyer ever to stand at the South Pole."
+  "en": "Heh. Bet I'll be the first lawyer to",
+  "text": "Heh. Bet I'll be the first lawyer to stand at the South Pole."
  },
  {
   "id": "ov25:0030e8",
   "jp": "あたしが初めてだろうね。",
   "page": 77,
   "speaker": "c22",
-  "en": "to stand at the South Pole."
+  "en": "stand at the South Pole."
  },
  {
   "id": "ov25:003104",

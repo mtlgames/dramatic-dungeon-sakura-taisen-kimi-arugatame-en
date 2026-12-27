@@ -526,15 +526,15 @@
   "jp": "エリカ、余計なことを",
   "page": 39,
   "speaker": "c122",
-  "en": "Erica, there's no need to say more",
-  "text": "Erica, there's no need to say more than you must."
+  "en": "Erica, do keep that to yourself.",
+  "text": "Erica, do keep that to yourself."
  },
  {
   "id": "ov23:004708",
   "jp": "お言いでないよ。",
   "page": 39,
   "speaker": "c122",
-  "en": "than you must."
+  "en": " "
  },
  {
   "id": "ov23:00471c",
@@ -872,7 +872,7 @@
   "speaker": "c1",
   "row": 1,
   "with": "では……",
-  "en": "R-Right..."
+  "en": "Y-Yes, ma'am..."
  },
  {
   "id": "ov23:004b9c",
@@ -932,15 +932,15 @@
   "jp": "はい！　やっぱり大神さん",
   "page": 69,
   "speaker": "c16",
-  "en": "Yes! You're worried about going alone",
-  "text": "Yes! You're worried about going alone too, right, Ogami-san?"
+  "en": "Yes! I'd worry about you going alone,",
+  "text": "Yes! I'd worry about you going alone, Ogami-san!"
  },
  {
   "id": "ov23:004c8c",
   "jp": "だけじゃ不安ですもんね！",
   "page": 69,
   "speaker": "c16",
-  "en": "too, right, Ogami-san?"
+  "en": "Ogami-san!"
  },
  {
   "id": "ov23:004ca8",
@@ -2001,15 +2001,15 @@
   "jp": "それほどでもないさ……",
   "page": 158,
   "speaker": "c19",
-  "en": "Nah, nothing to it... Not when it's",
-  "text": "Nah, nothing to it... Not when it's these hands of mine."
+  "en": "Nah, nothing to it... Not with hands as",
+  "text": "Nah, nothing to it... Not with hands as quick as mine."
  },
  {
   "id": "ov23:0059e0",
   "jp": "このアタシの手にかかればね。",
   "page": 158,
   "speaker": "c19",
-  "en": "these hands of mine."
+  "en": "quick as mine."
  },
  {
   "id": "ov23:005a00",
@@ -2305,15 +2305,15 @@
   "jp": "グリシーヌ・ブルーメールの",
   "page": 184,
   "speaker": "c17",
-  "en": "I shall make them rust upon the axe",
-  "text": "I shall make them rust upon the axe of Glycine Bleumer!!"
+  "en": "I shall feed them to the axe of",
+  "text": "I shall feed them to the axe of Glycine Bleumer!!"
  },
  {
   "id": "ov23:005db4",
   "jp": "斧のサビにしてくれよう!!",
   "page": 184,
   "speaker": "c17",
-  "en": "of Glycine Bleumer!!"
+  "en": "Glycine Bleumer!!"
  },
  {
   "id": "ov23:005dd0",
@@ -2395,14 +2395,14 @@
   "page": 191,
   "speaker": "c1",
   "en": "Glycine will pay for it!",
-  "text": "Glycine will pay for it![n]No, please, pay for it!!"
+  "text": "Glycine will pay for it![n]Please say you will!!"
  },
  {
   "id": "ov23:005f18",
   "jp": "いや、払ってくれ!!",
   "page": 191,
   "speaker": "c1",
-  "en": "No, please, pay for it!!"
+  "en": "Please say you will!!"
  },
  {
   "id": "ov23:005f2c",
@@ -2497,14 +2497,14 @@
   "page": 200,
   "speaker": "c1",
   "en": "Let's say Lobelia broke it all...",
-  "text": "Let's say Lobelia broke it all...[n]That actually feels natural!"
+  "text": "Let's say Lobelia broke it all...[n]Everyone would buy that!"
  },
  {
   "id": "ov23:006020",
   "jp": "それなら自然な気がする！",
   "page": 200,
   "speaker": "c1",
-  "en": "That actually feels natural!"
+  "en": "Everyone would buy that!"
  },
  {
   "id": "ov23:00603c",

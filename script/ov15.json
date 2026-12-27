@@ -162,14 +162,14 @@
   "page": 12,
   "speaker": "c13",
   "en": "She went into Fukagawa Manor all",
-  "text": "She went into Fukagawa Manor all alone, chasin' someone suspicious!"
+  "text": "She went into Fukagawa Manor all alone, chasin' someone shady!"
  },
  {
   "id": "ov15:00337c",
   "jp": "深川屋敷に入ってもうたんや！",
   "page": 12,
   "speaker": "c13",
-  "en": "alone, chasin' someone suspicious!"
+  "en": "alone, chasin' someone shady!"
  },
  {
   "id": "ov15:00339c",
@@ -330,15 +330,15 @@
   "jp": "そうそう、ウチよりも",
   "page": 27,
   "speaker": "c13",
-  "en": "Right, right, someone more suspicious",
-  "text": "Right, right, someone more suspicious than me? What a shocker..."
+  "en": "Right, right, someone shadier than me?",
+  "text": "Right, right, someone shadier than me? What a shocker..."
  },
  {
   "id": "ov15:003598",
   "jp": "怪しいなんてビックリや……",
   "page": 27,
   "speaker": "c13",
-  "en": "than me? What a shocker..."
+  "en": "What a shocker..."
  },
  {
   "id": "ov15:0035b4",
@@ -2041,15 +2041,15 @@
   "jp": "俺はバク弾魔……",
   "page": 156,
   "speaker": "c85",
-  "en": "I'm the Bomb Demon... Human",
-  "text": "I'm the Bomb Demon... Human \"nightmares\" are what I feed on."
+  "en": "I'm the Bomb Demon... A baku who feeds",
+  "text": "I'm the Bomb Demon... A baku who feeds on human nightmares!"
  },
  {
   "id": "ov15:004c2c",
   "jp": "人間の「悪夢」が俺の糧。",
   "page": 156,
   "speaker": "c85",
-  "en": "\"nightmares\" are what I feed on."
+  "en": "on human nightmares!"
  },
  {
   "id": "ov15:004c48",
@@ -2369,15 +2369,15 @@
   "jp": "「俺が呼んだクモとヘビ、",
   "page": 180,
   "speaker": "c85",
-  "en": "\"Of the spiders and snakes I called,",
-  "text": "\"Of the spiders and snakes I called, which were there more of-baku?\""
+  "en": "\"Did I call more spiders or more",
+  "text": "\"Did I call more spiders or more snakes-baku?\""
  },
  {
   "id": "ov15:005064",
   "jp": "　どっちが多かったバクか？」",
   "page": 180,
   "speaker": "c85",
-  "en": "which were there more of-baku?\""
+  "en": "snakes-baku?\""
  },
  {
   "id": "ov15:005084",

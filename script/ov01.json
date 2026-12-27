@@ -869,15 +869,15 @@
   "jp": "（……すみれさんも、かなり",
   "page": 68,
   "speaker": "c2",
-  "en": "(...Sumire-san's outfit looks pretty",
-  "text": "(...Sumire-san's outfit looks pretty chilly itself, though...)"
+  "en": "(...But won't Sumire-san freeze in that",
+  "text": "(...But won't Sumire-san freeze in that outfit...?)"
  },
  {
   "id": "ov01:004208",
   "jp": "　寒そうなかっこだけど……）",
   "page": 68,
   "speaker": "c2",
-  "en": "chilly itself, though...)"
+  "en": "outfit...?)"
  },
  {
   "id": "ov01:004228",
@@ -891,15 +891,15 @@
   "jp": "事前の準備が大切です。",
   "page": 70,
   "speaker": "c10",
-  "en": "Preparation is important. Let us",
-  "text": "Preparation is important. Let us proceed surely, without haste."
+  "en": "Preparation is vital. Let's take it one",
+  "text": "Preparation is vital. Let's take it one step at a time."
  },
  {
   "id": "ov01:004258",
   "jp": "あせらず確実にいきましょう。",
   "page": 70,
   "speaker": "c10",
-  "en": "proceed surely, without haste."
+  "en": "step at a time."
  },
  {
   "id": "ov01:004278",
@@ -3398,7 +3398,7 @@
   "id": "ov01:0063fc",
   "jp": "はい……！",
   "page": 285,
-  "en": "Yes...!"
+  "en": "Yes, sir...!"
  },
  {
   "id": "ov01:006408",
@@ -5082,15 +5082,15 @@
   "jp": "大神さん……この日をずっと、",
   "page": 441,
   "speaker": "c146",
-  "en": "Ogami-san... I have been dreaming of",
-  "text": "Ogami-san... I have been dreaming of this day all this time..."
+  "en": "Ogami-san... I have dreamed of this",
+  "text": "Ogami-san... I have dreamed of this day for so long..."
  },
  {
   "id": "ov01:007bac",
   "jp": "夢見ていました……",
   "page": 441,
   "speaker": "c146",
-  "en": "this day all this time..."
+  "en": "day for so long..."
  },
  {
   "id": "ov01:007bc0",

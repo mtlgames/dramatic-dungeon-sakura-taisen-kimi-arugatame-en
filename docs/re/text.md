@@ -21,7 +21,9 @@ Shift-JIS (cp932), NUL-terminated. CITR also holds ASCII names ("Ichiro Ogami");
 - Story overlays are listed in code order. Lines shown by `show_line` carry `page` (same number = same box page) and
   `speaker` (`cNN`: first argument of the last speaker call; which id is which character is not mapped yet).
 - `max` on ARM9 table entries = the field's byte limit.
-- A few pointers go into the tail of another string (shared suffix): both are entries; insert writes each.
+- No string shares another's tail. Five words look like pointers into the middle of an item description or a voice line
+  and aren't: code 0x200A308, jump table 0x201E998, number tables 0x21619E4, 0x2179004, 0x21ABB8C (map files 0219 021A).
+  Rewriting them hung s066 (wrong map size); `textfmt.pointed_strings` leaves them out.
 - No overlay word points at an ARM9 string.
 
 ## Not script

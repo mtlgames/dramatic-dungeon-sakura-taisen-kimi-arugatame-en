@@ -1585,8 +1585,8 @@
   "jp": "大神さん……でも、",
   "page": 167,
   "speaker": "c30",
-  "en": "Ogami-san... But then you'll die too...",
-  "text": "Ogami-san... But then you'll die too..."
+  "en": "Ogami-san... But then we'll both...",
+  "text": "Ogami-san... But then we'll both..."
  },
  {
   "id": "ov31:004c84",
@@ -1629,7 +1629,7 @@
   "speaker": "c31",
   "row": 2,
   "with": "大神さん……だって",
-  "en": "you'll die too at this rate, Ogami-san..."
+  "en": "at this rate, Ogami-san, we'll both..."
  },
  {
   "id": "ov31:004d08",
@@ -1687,15 +1687,15 @@
   "jp": "ですが、このままでは……",
   "page": 195,
   "speaker": "c33",
-  "en": "But at this rate... you will die as well,",
-  "text": "But at this rate... you will die as well, Ogami-san..."
+  "en": "But at this rate... Ogami-san, we will",
+  "text": "But at this rate... Ogami-san, we will both..."
  },
  {
   "id": "ov31:004db8",
   "jp": "大神さんまで……",
   "page": 195,
   "speaker": "c33",
-  "en": "Ogami-san..."
+  "en": "both..."
  },
  {
   "id": "ov31:004dcc",

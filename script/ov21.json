@@ -393,15 +393,15 @@
   "jp": "一郎叔父のほうこそ、",
   "page": 28,
   "speaker": "c2",
-  "en": "The same goes for you!",
-  "text": "The same goes for you![n]I'm so glad you're safe, Uncle Ichiro!!"
+  "en": "Uncle Ichiro!",
+  "text": "Uncle Ichiro![n]I'm so glad you're safe, too!!"
  },
  {
   "id": "ov21:002e58",
   "jp": "ご無事で何よりです!!",
   "page": 28,
   "speaker": "c2",
-  "en": "I'm so glad you're safe, Uncle Ichiro!!"
+  "en": "I'm so glad you're safe, too!!"
  },
  {
   "id": "ov21:002ebc",
@@ -3038,15 +3038,15 @@
   "jp": "心は同志……なんでしょうね。",
   "page": 234,
   "speaker": "c29",
-  "en": "So at heart, they're comrades... I",
-  "text": "So at heart, they're comrades... I suppose. Surely..."
+  "en": "They're comrades at heart... I'm sure",
+  "text": "They're comrades at heart... I'm sure of it."
  },
  {
   "id": "ov21:0050a4",
   "jp": "きっと……",
   "page": 234,
   "speaker": "c29",
-  "en": "suppose. Surely..."
+  "en": "of it."
  },
  {
   "id": "ov21:0050b0",

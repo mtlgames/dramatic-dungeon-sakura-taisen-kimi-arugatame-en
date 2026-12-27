@@ -515,15 +515,15 @@
   "jp": "それが……まだ来ないのよ。",
   "page": 40,
   "speaker": "c26",
-  "en": "Well... he still isn't here. I did contact",
-  "text": "Well... he still isn't here. I did contact him, but..."
+  "en": "Well... he still isn't here. I did call him,",
+  "text": "Well... he still isn't here. I did call him, but..."
  },
  {
   "id": "ov19:003854",
   "jp": "連絡はしたんだけど……",
   "page": 40,
   "speaker": "c26",
-  "en": "him, but..."
+  "en": "but..."
  },
  {
   "id": "ov19:00386c",
@@ -845,14 +845,14 @@
   "page": 68,
   "speaker": "c2",
   "en": "NO MA'AM!",
-  "text": "NO MA'AM![n]Why with you, Sagitta-san...?"
+  "text": "NO MA'AM![n]Why you, Sagitta-san...?"
  },
  {
   "id": "ov19:003cd0",
   "jp": "どうして、サジータさんと……",
   "page": 68,
   "speaker": "c2",
-  "en": "Why with you, Sagitta-san...?"
+  "en": "Why you, Sagitta-san...?"
  },
  {
   "id": "ov19:003cf0",
@@ -2789,8 +2789,8 @@
   "jp": "牛くんが、ゴミ呼ばわりして",
   "page": 234,
   "speaker": "c125",
-  "en": "Mr. Bull called it trash, got mad and",
-  "text": "Mr. Bull called it trash, got mad and threw it at me."
+  "en": "Bull-kun called it trash, got mad and",
+  "text": "Bull-kun called it trash, got mad and threw it at me."
  },
  {
   "id": "ov19:0054b8",
@@ -2909,15 +2909,15 @@
   "jp": "あたしの指輪と昴の指輪……",
   "page": 243,
   "speaker": "c22",
-  "en": "My ring and Subaru's... Which do you",
-  "text": "My ring and Subaru's... Which do you think is valuable?"
+  "en": "My ring or Subaru's... Which is worth",
+  "text": "My ring or Subaru's... Which is worth more?"
  },
  {
   "id": "ov19:005644",
   "jp": "どっちが価値があると思う？",
   "page": 243,
   "speaker": "c22",
-  "en": "think is valuable?"
+  "en": "more?"
  },
  {
   "id": "ov19:005660",
@@ -3247,7 +3247,7 @@
   "speaker": "c125",
   "row": 1,
   "with": "今日はボクのオゴリだよ！",
-  "en": "Oh, to make it up to you for coming..."
+  "en": "Oh, for all your trouble..."
  },
  {
   "id": "ov19:005a78",

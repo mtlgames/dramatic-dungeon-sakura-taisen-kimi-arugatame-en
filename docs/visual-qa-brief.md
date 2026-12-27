@@ -3,7 +3,7 @@
 You review contact sheets from the English build's QA tour and give each one a verdict. Read-only.
 
 Kinds of sheets (the yellow label over each tile is its frame):
-- `sNNN`, `m_*`, `t_*`, `boss*`, `shop*`, `r_*`: whole frames, DS top screen above the bottom screen.
+- `sNNN`, `m_*`, `t_*`, `boss*`, `shop*`, `bag*`, `step*` (step95: the end roll): whole frames, DS top screen above the bottom screen.
 - `ovNN_*`: every page of the story, cropped to the dialogue box at 2x. `ovNN_*/choices`: choice boxes, bottom screen.
 - `box_*`: strings shown by a debug viewer, up to 8 unrelated ones per window. Judge only the lettering: missing or
   garbled glyphs, Japanese, text past the frame. Their order, grouping and sense mean nothing.
@@ -43,6 +43,7 @@ Standing non-bugs, `ok`:
 - "Lv." for level, "BM" for Black Market, "......" for a silence; the red mark on the paper Seal lying on the floor;
 - foreign speech on purpose: Orihime ("siesta", "Nippon", "smooth shipping", stretched words), Coquelicot, Ci, Rikaritta;
 - the name-entry and password keyboards list kana: they are data;
+- in `step95`, credits scroll over both screens: a row cut at a screen's edge;
 - a sentence that goes on in the next box;
 - anything identical in the original's sheet.
 

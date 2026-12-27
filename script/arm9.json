@@ -5149,7 +5149,7 @@
   "speaker": "c27",
   "row": 2,
   "with": "今回のＳＯＳパスは、",
-  "en": ""
+  "en": "   [c:04]%s[c:01]"
  },
  {
   "id": "arm9:17a028",
@@ -5595,15 +5595,15 @@
   "jp": "前回クリアしたクエストの",
   "page": 67,
   "speaker": "c27",
-  "en": "I'll tell you the Completion Pass from",
-  "text": "I'll tell you the Completion Pass from the last quest you cleared again."
+  "en": "Here's the Completion Pass again for",
+  "text": "Here's the Completion Pass again for the last quest you cleared."
  },
  {
   "id": "arm9:17a5a0",
   "jp": "達成パスをもう一度教えるぞ。",
   "page": 67,
   "speaker": "c27",
-  "en": "the last quest you cleared again."
+  "en": "the last quest you cleared."
  },
  {
   "id": "arm9:17a5c0",
@@ -12531,7 +12531,7 @@
  {
   "id": "arm9:188e30",
   "jp": "にげサル",
-  "en": "Es-Ape"
+  "en": "EscApe"
  },
  {
   "id": "arm9:188e3c",
@@ -13248,7 +13248,7 @@
   "id": "arm9:1894cc",
   "jp": "戦況悪化……",
   "speaker": "c15",
-  "en": "The battle is worsening..."
+  "en": "Losing ground..."
  },
  {
   "id": "arm9:1894dc",
@@ -13265,13 +13265,13 @@
   "id": "arm9:1894fc",
   "jp": "戦況好転……",
   "speaker": "c15",
-  "en": "The battle is improving..."
+  "en": "Gaining ground..."
  },
  {
   "id": "arm9:18950c",
   "jp": "戦況悪化……",
   "speaker": "c15",
-  "en": "The battle is worsening..."
+  "en": "Losing ground..."
  },
  {
   "id": "arm9:18951c",
@@ -13298,7 +13298,7 @@
   "id": "arm9:18955c",
   "jp": "たーまやー！",
   "speaker": "c16",
-  "en": "Ooooh! Fireworks!"
+  "en": "Ooooh! Tamayaaa!"
  },
  {
   "id": "arm9:18956c",
@@ -13315,7 +13315,7 @@
   "id": "arm9:18958c",
   "jp": "かーぎやー！",
   "speaker": "c16",
-  "en": "Aaaah! Fireworks!"
+  "en": "Aaaah! Kagiyaaa!"
  },
  {
   "id": "arm9:18959c",
@@ -13452,7 +13452,7 @@
  {
   "id": "arm9:18972c",
   "jp": "ホットケー木",
-  "en": "Hotcake Tree"
+  "en": "Hotcaketree"
  },
  {
   "id": "arm9:18973c",
@@ -13508,7 +13508,7 @@
   "id": "arm9:1897cc",
   "jp": "ウワサですよ！",
   "speaker": "c31",
-  "en": "Rumor has it!"
+  "en": "Hot gossip!"
  },
  {
   "id": "arm9:1897dc",
@@ -13756,7 +13756,7 @@
   "id": "arm9:189abc",
   "jp": "海はいいなぁ～！",
   "speaker": "c27",
-  "en": "Ahh, the sea is wonderful!"
+  "en": "Ahh, the sea is great!"
  },
  {
   "id": "arm9:189ad0",
@@ -14089,7 +14089,7 @@
   "id": "arm9:189f80",
   "jp": "残業お願いします！",
   "speaker": "c30",
-  "en": "Overtime pay, please!"
+  "en": "Please work overtime!"
  },
  {
   "id": "arm9:189f94",
@@ -15449,7 +15449,7 @@
   "id": "arm9:18b79c",
   "jp": "お前の背中は、[n]俺にまかせておけ！",
   "speaker": "c27",
-  "en": "Just leave your back to me!"
+  "en": "I've got your back!"
  },
  {
   "id": "arm9:18b7d4",
@@ -15781,7 +15781,7 @@
   "id": "arm9:19453c",
   "jp": "アイリスといっしょに[n]がんばろうね！",
   "speaker": "c12",
-  "en": "Do your best together with Iris, okay!"
+  "en": "You and Iris can do it together!"
  },
  {
   "id": "arm9:194560",
@@ -15875,7 +15875,7 @@
   "id": "arm9:194758",
   "jp": "ジェミニ……[n]オレが守ってやる……！",
   "speaker": "c21",
-  "en": "Gemini... I'm going to protect you...!"
+  "en": "\"Gemini... I'll protect you...!\""
  },
  {
   "id": "arm9:19477c",
@@ -16029,8 +16029,8 @@
   "id": "arm9:194afc",
   "jp": "バカ……[n]寝言は……寝てから言いな……",
   "speaker": "c19",
-  "en": "Idiot... Save the sleep talk... for when[n]you're asleep...",
-  "text": "Idiot... Save the sleep talk... for when you're asleep..."
+  "en": "Idiot... Save the sleep talk... for[n]bedtime...",
+  "text": "Idiot... Save the sleep talk... for bedtime..."
  },
  {
   "id": "arm9:194b24",
@@ -16088,8 +16088,8 @@
   "id": "arm9:194c64",
   "jp": "お、大神ぃ……[n]友情は……いいなぁ……！",
   "speaker": "c27",
-  "en": "O-Ogamiii... Friendship... is a fine[n]thing...!",
-  "text": "O-Ogamiii... Friendship... is a fine thing...!"
+  "en": "O-Ogamiii... Friendship... sure is[n]great...!",
+  "text": "O-Ogamiii... Friendship... sure is great...!"
  },
  {
   "id": "arm9:194c8c",
@@ -16102,7 +16102,7 @@
   "id": "arm9:194cb4",
   "jp": "みんなが……[n]まだ、戦っているのに……！",
   "speaker": "c8",
-  "en": "Everyone is... still fighting...!"
+  "en": "But... everyone's still fighting...!"
  },
  {
   "id": "arm9:194cdc",
@@ -16309,8 +16309,7 @@
   "id": "arm9:19518c",
   "jp": "じゃ、またどこかで会おう！[n]アディオース！",
   "speaker": "c27",
-  "en": "Well, let's meet again somewhere![n]Adiooos!",
-  "text": "Well, let's meet again somewhere! Adiooos!"
+  "en": "Well, let's meet again somewhere! Adios!"
  },
  {
   "id": "arm9:1951b8",
@@ -16478,8 +16477,8 @@
   "id": "arm9:195604",
   "jp": "し、新次郎……[n]でっかい男になったなぁ……！",
   "speaker": "c27",
-  "en": "Sh-Shinjiro... What a big man you've[n]become...!",
-  "text": "Sh-Shinjiro... What a big man you've become...!"
+  "en": "Sh-Shinjiro... What a man you've[n]become...!",
+  "text": "Sh-Shinjiro... What a man you've become...!"
  },
  {
   "id": "arm9:195630",
@@ -16599,8 +16598,8 @@
   "id": "arm9:19591c",
   "jp": "はぅぅぅ……テキサスの[n]思い出が次々とぉ……",
   "speaker": "c21",
-  "en": "Ughhh... My Texas memories, one after[n]another...",
-  "text": "Ughhh... My Texas memories, one after another..."
+  "en": "Ughhh... My life in Texas is flashing[n]before my eyes...",
+  "text": "Ughhh... My life in Texas is flashing before my eyes..."
  },
  {
   "id": "arm9:195948",
@@ -16661,8 +16660,8 @@
   "id": "arm9:195aa8",
   "jp": "昴は……命をかけて……[n]大河を……守る……！",
   "speaker": "c25",
-  "en": "Subaru will... protect Taiga... at the[n]cost of life itself...!",
-  "text": "Subaru will... protect Taiga... at the cost of life itself...!"
+  "en": "Subaru will... protect Taiga... or die...[n]trying...!",
+  "text": "Subaru will... protect Taiga... or die... trying...!"
  },
  {
   "id": "arm9:195ad4",
@@ -16689,8 +16688,8 @@
   "id": "arm9:195b58",
   "jp": "お前と俺、二人きりか。[n]友情って、いいなぁ……",
   "speaker": "c27",
-  "en": "Just you and me, huh? Friendship is a[n]fine thing...",
-  "text": "Just you and me, huh? Friendship is a fine thing..."
+  "en": "Just you and me, huh? Ahh, friendship[n]is great...",
+  "text": "Just you and me, huh? Ahh, friendship is great..."
  },
  {
   "id": "arm9:195b88",
@@ -16855,8 +16854,8 @@
   "id": "arm9:195fd8",
   "jp": "ふとんがふっとんだーっ!![n]なんちて、なんちて！",
   "speaker": "c21",
-  "en": "My bed up and fled!! Just kidding, just[n]kidding!",
-  "text": "My bed up and fled!! Just kidding, just kidding!"
+  "en": "A bed flew overhead!! Just kidding,[n]just kidding!",
+  "text": "A bed flew overhead!! Just kidding, just kidding!"
  },
  {
   "id": "arm9:196008",
@@ -16864,11 +16863,6 @@
   "speaker": "c22",
   "en": "Here we go... I'll show you how I pass[n]judgment!",
   "text": "Here we go... I'll show you how I pass judgment!"
- },
- {
-  "id": "arm9:196021",
-  "jp": "裁き方を見せてやる！",
-  "en": "I'll show you how I pass judgment!"
  },
  {
   "id": "arm9:196038",
@@ -17166,8 +17160,8 @@
   "id": "arm9:196830",
   "jp": "リボルバーカノンも真っ青[n]ですぅ！　ヒューヒュー！",
   "speaker": "c34",
-  "en": "It'd make even the Revolver Cannon[n]turn paaale! Woo-woo!",
-  "text": "It'd make even the Revolver Cannon turn paaale! Woo-woo!"
+  "en": "Even the Revolver Cannon can't top[n]thaaat! Woo-woo!",
+  "text": "Even the Revolver Cannon can't top thaaat! Woo-woo!"
  },
  {
   "id": "arm9:196864",
@@ -17220,8 +17214,8 @@
   "id": "arm9:1969d0",
   "jp": "わたし、バカだなぁ……[n]どうしてこんな人のこと……",
   "speaker": "c36",
-  "en": "I'm such a fool... Why would I... for[n]someone like him...",
-  "text": "I'm such a fool... Why would I... for someone like him..."
+  "en": "I'm such a fool... Why a guy like him, of[n]all people...?",
+  "text": "I'm such a fool... Why a guy like him, of all people...?"
  },
  {
   "id": "arm9:196a04",
@@ -17255,8 +17249,8 @@
   "id": "arm9:196ad4",
   "jp": "しっかりしろ、新次郎！[n]逆転勝訴を目指すんだ……!!",
   "speaker": "c22",
-  "en": "Get a grip, Shinjiro! We're going for a[n]comeback verdict...!!",
-  "text": "Get a grip, Shinjiro! We're going for a comeback verdict...!!"
+  "en": "Get a grip, Shinjiro! We can still turn[n]this case around...!!",
+  "text": "Get a grip, Shinjiro! We can still turn this case around...!!"
  },
  {
   "id": "arm9:196b08",
@@ -17269,8 +17263,8 @@
   "id": "arm9:196b3c",
   "jp": "大河くんのことを考えていたら[n]……身体が勝手に……",
   "speaker": "c26",
-  "en": "I was thinking of Taiga-kun, and... my[n]body moved on its own...",
-  "text": "I was thinking of Taiga-kun, and... my body moved on its own..."
+  "en": "I was thinking of Taiga-kun... My[n]body... wouldn't obey me...",
+  "text": "I was thinking of Taiga-kun... My body... wouldn't obey me..."
  },
  {
   "id": "arm9:196b70",
@@ -17493,8 +17487,8 @@
   "id": "arm9:1971e4",
   "jp": "リカ、しんじろーが好き……[n]だから……死なせない……！",
   "speaker": "c23",
-  "en": "Rika likes Shinjiro... So... Rika won't let[n]you die...!",
-  "text": "Rika likes Shinjiro... So... Rika won't let you die...!"
+  "en": "Shinjiro... Rika likes you... Rika won't[n]let you die...!",
+  "text": "Shinjiro... Rika likes you... Rika won't let you die...!"
  },
  {
   "id": "arm9:19721c",
@@ -17816,7 +17810,7 @@
  {
   "id": "arm9:197998",
   "jp": "耐電",
-  "en": "No Zap"
+  "en": "vs Zap"
  },
  {
   "id": "arm9:1979a0",
@@ -20031,7 +20025,7 @@
  {
   "id": "arm9:198e60",
   "jp": "幻想の小太刀",
-  "en": "Phantom Kodachi"
+  "en": "Dream Kodachi"
  },
  {
   "id": "arm9:198e70",
@@ -21172,7 +21166,7 @@
  {
   "id": "arm9:199e48",
   "jp": "ダメージで金を獲得",
-  "en": "Gain money through damage"
+  "en": "Earn money when hit"
  },
  {
   "id": "arm9:199e5c",
@@ -21507,7 +21501,7 @@
  {
   "id": "arm9:19a3e4",
   "jp": "ダメージで経験値を獲得",
-  "en": "Gain experience through damage"
+  "en": "Earn experience when hit"
  },
  {
   "id": "arm9:19a3fc",
@@ -21782,7 +21776,7 @@
  {
   "id": "arm9:19a9a4",
   "jp": "必中＋快心だが、自分も痛恨に",
-  "en": "Sure critical hits, on you as well"
+  "en": "Never miss. Criticals go both ways"
  },
  {
   "id": "arm9:19a9c4",
@@ -22084,12 +22078,6 @@
   "text": "Use the \"Shoot\" command to attack distant monsters in a straight line. It can freeze the monster it hits."
  },
  {
-  "id": "arm9:1a017c",
-  "jp": "[n]ができる。[n]",
-  "en": "the monster it hits.[n]",
-  "text": "the monster it hits."
- },
- {
   "id": "arm9:1a018c",
   "jp": "毒キノコから抽出された[n]成分が含まれる薬。[n]飲むと乱心状態になって、[n]体が勝手に動いてしまう。[n]",
   "en": "Medicine made from poisonous[n]mushrooms. Drink it and you go into a[n]frenzy. Your body won't obey you![n]",
@@ -22100,18 +22088,6 @@
   "jp": "読むと、封紙から光があふれて[n]部屋内または周囲８マスにいる[n]敵味方全員の状態異常が回復[n]する。[n]",
   "en": "Read it and light pours from the seal,[n]curing the ailments of everyone, friend[n]or foe, in the room or on the 8 tiles[n]around you.[n]",
   "text": "Read it and light pours from the seal, curing the ailments of everyone, friend or foe, in the room or on the 8 tiles around you."
- },
- {
-  "id": "arm9:1a0219",
-  "jp": "８マスにいる[n]敵味方全員の状態異常が回復[n]する。[n]",
-  "en": "friend or foe, in the room or on the 8[n]tiles around you.[n]",
-  "text": "friend or foe, in the room or on the 8 tiles around you."
- },
- {
-  "id": "arm9:1a0225",
-  "jp": "[n]敵味方全員の状態異常が回復[n]する。[n]",
-  "en": "in the room or on the 8 tiles around you.[n]",
-  "text": "in the room or on the 8 tiles around you."
  },
  {
   "id": "arm9:1a024c",
@@ -22572,8 +22548,8 @@
  {
   "id": "arm9:1a2178",
   "jp": "このワナにかかると、[n]右から「毒の弾」が飛んでくる。[n]当たると腕力が１下がる。魔物[n]に当たると腕力がゼロになる。[n]",
-  "en": "Step on this trap and a \"Poison Bullet\"[n]comes flying from the right. It lowers[n]your Strength by 1. If it hits a monster,[n]its Strength drops to zero.[n]",
-  "text": "Step on this trap and a \"Poison Bullet\" comes flying from the right. It lowers your Strength by 1. If it hits a monster, its Strength drops to zero."
+  "en": "Step on this trap and a Poison Bullet[n]flies from the right. If it hits you, you[n]lose 1 Strength. If it hits a monster, its[n]Strength drops to zero.[n]",
+  "text": "Step on this trap and a Poison Bullet flies from the right. If it hits you, you lose 1 Strength. If it hits a monster, its Strength drops to zero."
  },
  {
   "id": "arm9:1a21e8",
@@ -23496,8 +23472,8 @@
  {
   "id": "arm9:1a6f00",
   "jp": "いざ倒れたとしても、[n]根性で再び立ち上がることができる霊水。[n]ただし、袋の中に入れておくと効果はない。[n]効果を発揮したとたん、単なる水になる。[n]大切に持っていよう。[n]",
-  "en": "Spirit water that lets you get back up[n]by sheer grit even if you fall. It has no[n]effect while kept in a bag, though. The[n]moment it works, it turns into mere[n]water. Take good care of it.[n]",
-  "text": "Spirit water that lets you get back up by sheer grit even if you fall. It has no effect while kept in a bag, though. The moment it works, it turns into mere water. Take good care of it."
+  "en": "Spirit water that lets you get back up[n]by sheer grit even if you fall. It has no[n]effect in a bag. The moment it works, it[n]turns into Plain Water. Take good care[n]of it.[n]",
+  "text": "Spirit water that lets you get back up by sheer grit even if you fall. It has no effect in a bag. The moment it works, it turns into Plain Water. Take good care of it."
  },
  {
   "id": "arm9:1a6fa4",
@@ -26255,8 +26231,8 @@
   "jp": "どっちも本物の俺だから、",
   "page": 162,
   "speaker": "c27",
-  "en": "They're both the real me, so treat us",
-  "text": "They're both the real me, so treat us the same as ever, all right?"
+  "en": "We're both the real me, so treat us",
+  "text": "We're both the real me, so treat us the same as ever, all right?"
  },
  {
   "id": "arm9:1ab004",
@@ -27625,29 +27601,29 @@
   "jp": "……紐育の見まわりをするなら",
   "page": 221,
   "speaker": "c1",
-  "en": "...If I'm going to patrol New York, I",
-  "text": "...If I'm going to patrol New York, I should switch with Shinjiro."
+  "en": "...For a patrol in New York, I should",
+  "text": "...For a patrol in New York, I should switch with Shinjiro."
  },
  {
   "id": "arm9:1ad7d4",
   "jp": "新次郎と交代しよう。",
   "page": 221,
   "speaker": "c1",
-  "en": "should switch with Shinjiro."
+  "en": "switch with Shinjiro."
  },
  {
   "id": "arm9:1ad7ec",
   "jp": "……帝都の見まわりをするなら",
   "page": 222,
   "speaker": "c2",
-  "en": "...If I'm going to patrol Tokyo,"
+  "en": "...For a patrol in Tokyo,"
  },
  {
   "id": "arm9:1ad80c",
   "jp": "……巴里の見まわりをするなら",
   "page": 222,
   "speaker": "c2",
-  "en": "...If I'm going to patrol Paris,"
+  "en": "...For a patrol in Paris,"
  },
  {
   "id": "arm9:1ad82c",
@@ -27791,7 +27767,7 @@
   "speaker": "c27",
   "row": 2,
   "with": "じゃあ、ちょっと待つッス!",
-  "en": "I'll give it my all!!"
+  "en": "I'll do my best, boss!!"
  },
  {
   "id": "arm9:1ad9ec",
@@ -27800,7 +27776,7 @@
   "speaker": "c27",
   "row": 2,
   "with": "じゃあ、ちょっと待つッス!",
-  "en": "I'll peel that Kotodama right off!"
+  "en": "Kotodama's coming off, boss!"
  },
  {
   "id": "arm9:1ada08",
@@ -27809,7 +27785,7 @@
   "speaker": "c27",
   "row": 2,
   "with": "じゃあ、ちょっと待つッス!",
-  "en": "I'll fix it right now!"
+  "en": "I'll fix it, boss!"
  },
  {
   "id": "arm9:1ada18",
@@ -28161,7 +28137,7 @@
  {
   "id": "arm9:1adec8",
   "jp": "金 [13] 0, 4;%d[13] 0,0; になりますぅ。",
-  "en": "That'll be [13] 0, 4;%d[13] 0,0; gold."
+  "en": "It's [13] 0, 4;%d[13] 0,0; gooold."
  },
  {
   "id": "arm9:1adeec",
@@ -28255,7 +28231,7 @@
   "speaker": "c27",
   "row": 1,
   "with": "また来てくれよな！",
-  "en": "Adiooos!"
+  "en": "Adios!"
  },
  {
   "id": "arm9:1ae038",

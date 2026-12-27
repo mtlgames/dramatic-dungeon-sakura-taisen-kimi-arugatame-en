@@ -33,3 +33,8 @@ line is unticked. Settled ones are summed up per round; wordings that are final 
   `tests/test_rom.py::test_choices_are_whole`). Story pass on the 22 changed chapters: all Minor applied but ov17:004248
   ("Captain" is a glossary term). Copies to other scenes undone: ov02:003480, ov03:0021a8, ov19:004b84.
 - [x] Phase 8, second story pass: all 41 findings applied (arm9:19a5fc, citr:02539 shortened to fit).
+- [x] Phase 8, third story pass: all 41 findings applied (ov31:004ce8 shortened to fit; ov05:002fd0 copied from ov12:002440).
+- [x] Phase 8, fourth story pass: 20 of 21 applied (arm9:19a9a4 reworded to fit). Kept: ov21:002ac4 (Sunnyside answers "Next time we settle this! Sunnyside...!!", the branch where Shinjiro gives his boss's name).
+- [x] Phase 8, fifth story pass: all 10 applied (arm9:18972c is "Hotcaketree", as in its book entry).
+- [x] Phase 8, sixth story pass: every chapter ok; 8 Minor kept as they are, the lines follow the Japanese (citr:00185, 00345, 00697, 01161, 06531, arm9:19a7bc, 19a848, 1a5d14). From here on only Critical and Important findings are applied: each pass finds new Minor ones in lines earlier passes accepted.
+- [x] Phase 8, passes 7-14 on the voice and item chapters (four false entries removed: `docs/re/text.md` §Extraction): every Critical and Important finding applied, most Minor ones too; the rest kept as they are.
