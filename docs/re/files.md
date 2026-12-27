@@ -12,7 +12,8 @@
 | `NCGR`/`NCLR`/`NCER`/`NANR` | standard Nitro 2D | verified by rendering |
 | `.ntft` + `.ntfp` | DS textures, format by palette size | verified by rendering |
 | `.nca` `.nci` `.nch` `.arc` | character / effect animation | not rendered; no text expected (guess) |
-| CPK `NFI\0` (ids 1564-1581), `CMAP` (1189, 1191, 1196), `fs/Japanese/*.bin`, `dwc/utility.bin` | unknown; `dwc` is Nintendo's Wi-Fi setup library | not reversed |
+| CPK `NFI\0` (ids 1564-1581), `CMAP` (1189, 1191, 1196), `fs/Japanese/*.bin` | unknown | not reversed |
+| `dwc/utility.bin` | Nintendo's Wi-Fi setup: text (`msg/*.bmg`) and pictures (`jb*`, `eb*`...) in seven languages, code in overlay 37 | language getter 0x2253F00 patched to English (`engine.OVL_PATCHES`) |
 | `scr/*.bin` (18) | dungeon parameters (no kana found) | guess |
 
 ## ROM rebuild

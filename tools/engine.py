@@ -31,6 +31,12 @@ PATCHES = [
     # nicknamed items: "薬:" and "袋:" are copied as 4 bytes before the nickname; "Med:" and "Bag:" need their NUL: strcpy
     (0x20667EC, "1a784a555978417099788170d978", "191cc8f0c1fbc046c046c046c046"), (0x20667FC, "c170", "c046"),
     (0x20668F2, "1a784a555978417099788170d978", "191cc8f03efbc046c046c046c046"), (0x2066902, "c170", "c046"),
+    # dungeon menu's status panel, 144 px at x 104: 200 px at x 48 from the start. Grown when drawn (fit.s), its text
+    # moved left and the face, placed before that, covered the name and level
+    (0x2074C80, "6821", "3021"), (0x2074C8E, "9021", "c821"), (0x2074C92, "943a", "cc3a"),
+    # headings "Options" (72 px) and "Hint" (48 px): text x 6 -> centred
+    (0x207FD84, "0621", "1121"), (0x2077A62, "0621", "0e21"),
+    (0x21783E0, "253032642e257300", "2532642e20257300"),       # hint list: "%02d.%s" -> "%2d. %s"
 ]
 # Menu code sizes windows and centres text as strlen * 6 px. CELLS returns the drawn width in 6 px cells instead
 # (skips colour codes); these strlen calls go there.
@@ -41,6 +47,9 @@ CELL_CALLS = [0x202172C, 0x2043FA2, 0x2043FAC, 0x2072EC8, 0x20742C0, 0x20748F4, 
               0x20DF16C, 0x20DF174, 0x20E93F6, 0x20E941E, 0x20EA3C6, 0x20EA62A]
 # the same calls in overlays ({overlay: addresses}): their copies of the "erase the Kotodama?" window
 OVL_CELL_CALLS = {9: [0x227D56E, 0x227D596], 10: [0x227D882, 0x227D8AA]}
+# {overlay: [(address, original bytes, new bytes)]}. 37 = Nintendo's Wi-Fi setup: dwc/utility.bin holds its text and
+# pictures in seven languages; the getter of the language the game asks for (0 = Japanese) returns 1 = English
+OVL_PATCHES = {37: [(0x2253F02, "0078", "0120")]}
 # Kotodama tags. The game takes the name's length for its slots on the gear (a rule) and for its coloured block (a look):
 # TAG_SLOTS returns the Japanese length from a table, so the rules stay; the blocks fit the English.
 TAG_NAMES, TAG_COUNT = 0x219EAB8, 115

@@ -124,7 +124,7 @@ def main():
     boxes = sum(boxed({x[3] for c in calls.values() for x in c if len(x) > 3}).values(), [])
     todo |= {f"box_{n // a.block:02}": [CLOSE, FREE_WINDOW, *(x for b in boxes[n:n + a.block] for x in (b, (WAIT, 40, 0)))]
              for n in range(0, len(boxes), a.block)}
-    todo["pics_banners"] = [CLOSE, *(x for n in range(142) for x in ((BANNER, n, 1, f"@20:banner{n}"), (WAIT, 40, 0)))]
+    todo["pics_banners"] = [CLOSE, *(x for n in range(140) for x in ((BANNER, n, 1, f"@20:banner{n}"), (WAIT, 40, 0)))]
     todo["pics_cards"] = [CLOSE, *(x for n in CARDS for x in ((PICTURE, n, 1, f"@60:picture{n}"), (WAIT, 90, 0)))]
     todo["pics_puzzles"] = [CLOSE, *((PUZZLE, n, 0, f"@120:puzzle{n}") for n in range(8))]
     if a.what:
@@ -138,9 +138,10 @@ def main():
             old.unlink()
         lst = out / "ops.txt"
         lst.write_text("".join(f"{f:x} {x:x} {y:x} {' '.join(i)}\n" for f, x, y, *i in todo[name]), encoding="utf-8")
+        idx = 65 if name == "pics_banners" else 50  # scene 50 keeps the top screen, where banners are, black
         code = run_cmd([sys.executable, "-X", "utf8", f"{SCRIPTS}/emu.py", a.rom, "--out", str(out), "--debugger", "--script",
                         "tools/debug/warp.lua", "--script", "tools/debug/drawlog.lua", "--script", "tools/debug/pages.lua",
-                        "--var", "SCENE='s050'", "--var", "IDX=50", "--var", f"PAGES='{lst.relative_to(ROOT).as_posix()}'",
+                        "--var", f"SCENE='s{idx:03}'", "--var", f"IDX={idx}","--var", f"PAGES='{lst.relative_to(ROOT).as_posix()}'",
                         "--mash", "30", "--frames", "60000"], str(out) + ".log", timeout=2400)
         log = out / "log.txt"
         return 0 if log.exists() and "PAGES done" in log.read_text(encoding="utf-8", errors="replace") else code or 1

@@ -14,9 +14,15 @@ sys.path.insert(0, str(ROOT / "tools"))
 from skill import SCRIPTS  # noqa: E402
 
 
+# full bags for the item list (stress.lua): the ten longest names, then item numbers from-to
+BAGS = {"bag1": [189, 187, 131, 181, 188, 186, 185, 136, 221, 39],
+        **{f"bag{n}": range(a, a + 20) for n, a in enumerate((1, 60, 100, 160, 255, 283), 2)}}
+STEPS = {"step7": (12000, 60), "step95": (30000, 90), "step96": (30000, 90)}  # (frames, frames per shot): credits, after
+
+
 def scenes():
     lines = (ROOT / "tools/debug/scenes.tsv").read_text(encoding="utf-8").splitlines()
-    return [ln.split("\t")[0] for ln in lines if ln.strip() and not ln.startswith("#")]
+    return [ln.split("\t")[0] for ln in lines if ln.strip() and not ln.startswith("#")] + [*BAGS, *STEPS]
 
 
 def main():
@@ -31,11 +37,17 @@ def main():
 
     def run(s):
         out = Path(a.out) / s
+        frames, every = (6600, 60) if s in BAGS else STEPS.get(s, (a.frames, a.shot_every))
         cmd = [sys.executable, "-X", "utf8", f"{SCRIPTS}/emu.py", a.rom, "--out", str(out), "--script",
-               "tools/debug/warp.lua", "--script", "tools/debug/drawlog.lua", "--var", f"SCENE='{s}'", "--frames",
-               str(a.frames), "--shot-every", str(a.shot_every), "--timeout", "1200"]  # slow when the machine is shared
+               "tools/debug/warp.lua", "--script", "tools/debug/drawlog.lua", "--var",
+               f"SCENE='{'m_item' if s in BAGS else s}'", "--frames", str(frames), "--shot-every", str(every),
+               "--timeout", "2400"]  # slow when the machine is shared
         if s.startswith("s"):  # story scenes and shops: page through the text
             cmd += ["--mash", "30"]
+        if s in STEPS:
+            cmd += ["--debugger"]
+        if s in BAGS:
+            cmd += ["--debugger", "--script", "tools/debug/stress.lua", "--var", f"ITEMS='{','.join(map(str, BAGS[s]))}'"]
         r = subprocess.run(cmd, cwd=ROOT, capture_output=True, encoding="utf-8", errors="replace")
         if r.returncode:
             print(s, "exit", r.returncode, (r.stdout + r.stderr)[-300:], flush=True)

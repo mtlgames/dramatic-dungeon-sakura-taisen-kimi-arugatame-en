@@ -2,43 +2,31 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Phase 7 is done: `tools/check.py --fit` (tests incl.
-  `tests/test_rom.py`: the English build writes only text, pointers, engine patch sites and redrawn files; width gate;
-  `tools/translated.py`). Review agent for phase 8 (harness setting): `antigravity:gemini-4-neon-high`.
-  Both phase 7 reviews' Critical and Important findings are fixed (second round: overlay `strlen` calls of the
-  Kotodama-erase window, `%s` width gate, centred `%s%s` item messages; see these in the phase 8 tour). `test_rom.py` now runs `jp_left.py` and checks
-  every pointer on the English build (`tests/jp_known.tsv` lists what stays). The ROM is a 128 MiB cart now (D12).
-  Its two Minor findings are open: location banners say `Combat Revue` for 帝撃 (`gfx/banners.tsv`), and
-  `test_gfx.py` has no `rectcover.py` check (some `docs/boxes.tsv` notes are still `x`).
-- **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`), phase 2 (debug tool: `tools/debug/`, 160 scenes, string
-  viewer; `docs/re/scripts.md`), phase 3 (identity build), phase 4 (extract to `script/*.json`), phase 5 (proportional
-  ASCII engine, marker build, width gate `tools/boxgate.py`; `docs/re/text.md`).
-- **Phase 6:** 15,498 units translated in 93 batches (`tools/batches.py`); 16 graphics groups redrawn or kept
-  (`docs/re/graphics.md`, `tools/gfx.py`, words in `gfx/*.tsv`); word puzzles rebuilt in English and played once in s076;
-  menu windows grow to their text; Kotodama tags are drawn at their English width (`docs/re/text.md` §English on top of
-  the engine). Every batch reviewed; every chapter passed by the story reviewer as it stands
-  (`work/qa/story/reports`, verdicts beside them; older rounds in `archive/`). Editing any English makes that chapter's
-  verdict stale: run `tools/review.py --story`, which reviews the changed chapters and writes the verdicts (never by
-  hand), settle its Minor findings in `docs/polish.md`, then run `tools/translated.py`. `batches.py fix` copies English to lines with the same Japanese
-  and speaker and prints each copy: read them, a reply can be wrong in the other scene.
-- **Next:** phase 8, the emulator tour: routes through changed scenes via the debug tool, visual-QA verdicts
-  (`qa_gate.py`), graphics rows in cold-boot shots, stress saves, `textcover.py`.
-- **To look at in phase 8:**
-  - `%s` lines at their longest value (Kotodama shop, rescue / quest cancel, battle record, grown menu windows).
-  - The reworded two-line pairs (arm9:17a028, 17a124, 17db04, 1aa390, 1ad968) and Kohran's `-kun` inventions.
-  - `release.py`: the patch now covers a 128 MiB output; check its size.
-  - Kotodama tag row of gear in the item window (tags past x 220 aren't drawn) and the slot rule.
-  - The password keyboard and revival passwords are kana (data, not text): they stay; check that the pages read well.
-  - Every word puzzle set, not only s076 (`docs/word-puzzles.md`); endings, credits and chapter cards in game.
-  - "Kotodama, boss?" (arm9:1ad954) follows a tag drawn on its own: check the gap (erase a Kotodama, New York shop).
-  - Profile pages show the name twice (Japanese and English lines in the original).
-  - A few log lines read "1 items": the count is a variable.
-- **Debug tool gaps:** ending/credits not reached; allies' dungeon lines (`voice`) never came up in play, their box is
-  read from code and shown through the string viewer; no save editor (stress cases by RAM writes); scenes run on
-  new-game flags.
-- **Open bugs:** none.
-- **For later:** the proof shots in `work/qa/shots/` and the review and story reports aren't in git, so the width gate
-  and `tools/translated.py` fail on a fresh clone until they are made again.
+- **Phase:** 9. Release: not started. Phase 8 is done: 170 scene runs, 56 page-viewer blocks, 522 contact sheets, all with
+  a current `ok` from codex on the build of 2026-12-27 (`qa_gate.py check`); every string shown or waived (`tools/cover.py`,
+  `docs/text_unshown.tsv`); `tools/check.py --fit` and the smoke test pass.
+- **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`), phase 2 (debug tool: `tools/debug/`; `docs/re/scripts.md`),
+  phase 3 (identity build), phase 4 (extract to `script/*.json`), phase 5 (proportional ASCII engine, marker build, width
+  gate; `docs/re/text.md`), phase 6 (translation, 16 graphics groups, word puzzles), phase 7 (insert, fit, check), phase 8
+  (QA tour).
+- **Next:** phase 9. `tools/release.py` doesn't exist yet: copy the skill's `assets/release.py` and fill in its CONFIG
+  (build, tests, smoke, jp_left, textcover, boxes, debug_off; xdelta for this 128 MiB image). It also wants
+  a README without template placeholders, 4 page screenshots in `docs/screenshots/`, an English menu title in the NDS banner
+  and `patchaudit.py` clean. Never `gh release create`.
+- **Any change to the build** makes the tour stale: run it again (AGENTS.md, QA tour), or `qa_gate.py waive` with the reason
+  when the changed screens were checked some other way. Editing any English also makes that chapter's story verdict stale:
+  `tools/review.py --story` reviews the changed chapters and writes the verdicts (never by hand); settle its Minor findings
+  in `docs/polish.md`, then `tools/translated.py`. `batches.py fix` copies English to lines with the same Japanese and
+  speaker and prints each copy: read them, a reply can be wrong in the other scene.
+- **Found by the tour and fixed:** s066 hung (five words that only looked like text pointers were rewritten:
+  `docs/re/text.md` §Extraction); choices cut mid-sentence; nicknamed item prefixes; the dungeon menu's face covered the name
+  and level; off-centre "Options" and "Hint"; the Wi-Fi setup screens were Japanese (now Nintendo's own English ones).
+- **Debug tool gaps:** allies' dungeon lines (`voice`) never came up in play, their box is read from code and shown through
+  the page viewer; no save editor (full bags by RAM writes); scenes run on new-game flags.
+- **Open bugs:** none known. Once in 18 runs on the final build the emulator itself crashed in s122 while the game wrote its
+  save (exit 3221225477); 17 re-runs of s122 were clean. Cause not found: if a save ever fails on hardware, start there.
+- **For later:** the tour, the proof shots in `work/qa/shots/` and the review and story reports aren't in git, so the phase 6
+  to 8 gates fail on a fresh clone until they are made again.
 - **Waiting on the user** (nothing holds up the work):
   - Names of the New York cast follow the game's own English profiles (Sagitta, Rikaritta), not the US release of
     "So Long, My Love" (Cheiron, Rosarita): D10. Say so if you prefer the US names.

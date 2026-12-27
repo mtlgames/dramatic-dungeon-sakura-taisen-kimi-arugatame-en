@@ -11,6 +11,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/sakura-kimi-arugatame_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 5000 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene; `docs/re/scripts.md`)
 - Scenes:   `python -X utf8 tools/debug/regen.py` (every scene from a cold boot -> `work/states/`, ~10 min)
 - Strings:  warp with `--var "SCENE='s050'" --var "VIEW='citr:100,ov14:22801c8'" --mash 40` (ids: warp.lua header; English: `tools/debug/view.py`); `--var BOOK=1` fills the three books
+- QA tour:  `tools/debug/pages.py ROM work/qa/tour` (every text page) and `tools/debug/tour.py ROM work/qa/tour/scenes --frames 5400` (every scene, full bags, credits; ~1 h), `tools/qa_sheets.py` (again with `--tour work/qa/tour/scenes`), the skill's `qa_gate.py init/todo/check` + `vqa.py codex`, `tools/cover.py`
 - Boxes:    `python -X utf8 tools/boxgate.py` (width gate: `docs/boxes.tsv`; `--groups` lists them). Marker build: `tools/build.py --marker`, `tools/debug/tour.py`, then `tools/boxlog.py LOGDIR... --check` and `tools/debug/marker_left.py LOGDIR...` (`docs/re/text.md` §Boxes)
 - Text:     `python -X utf8 tools/batches.py lint` (all English against every rule), `fix FILE` (id<TAB>English rows), `chapters` (story-pass files); `--help`
 - Graphics: `python -X utf8 tools/gfx.py GROUP` draws one group's English into `work/gfx/` (the build does all; words in `gfx/*.tsv`)

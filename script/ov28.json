@@ -748,15 +748,15 @@
   "jp": "アイリス、そんなの絶対いや！",
   "page": 86,
   "speaker": "c12",
-  "en": "No, Iris won't let that happen! At least",
-  "text": "No, Iris won't let that happen! At least you have to run, Big Brother!"
+  "en": "No, Iris won't let that happen! You",
+  "text": "No, Iris won't let that happen! You have to get out, Big Brother!"
  },
  {
   "id": "ov28:0030e0",
   "jp": "お兄ちゃんだけでも逃げて！",
   "page": 86,
   "speaker": "c12",
-  "en": "you have to run, Big Brother!"
+  "en": "have to get out, Big Brother!"
  },
  {
   "id": "ov28:0030fc",
@@ -1029,8 +1029,8 @@
   "jp": "でも、それでは……",
   "page": 112,
   "speaker": "c8",
-  "en": "But then... you'll die too, Ogami-san...",
-  "text": "But then... you'll die too, Ogami-san..."
+  "en": "But then... you too, Ogami-san...",
+  "text": "But then... you too, Ogami-san..."
  },
  {
   "id": "ov28:00346c",
@@ -1092,8 +1092,8 @@
   "jp": "かならず、ふたりで……",
   "page": 117,
   "speaker": "c1",
-  "en": "no matter what... we're going home",
-  "text": "no matter what... we're going home alive, together!"
+  "en": "No matter what... we're going home",
+  "text": "No matter what... we're going home alive, together!"
  },
  {
   "id": "ov28:003528",
@@ -1215,8 +1215,8 @@
   "jp": "でも……それじゃ、",
   "page": 148,
   "speaker": "c12",
-  "en": "But... then you'll die too, Big Brother...",
-  "text": "But... then you'll die too, Big Brother..."
+  "en": "But... then you too, Big Brother...",
+  "text": "But... then you too, Big Brother..."
  },
  {
   "id": "ov28:0036a8",
@@ -1419,15 +1419,15 @@
   "jp": "隊長が……無事で……",
   "page": 194,
   "speaker": "c9",
-  "en": "Captain, I am so glad... that you are",
-  "text": "Captain, I am so glad... that you are safe."
+  "en": "Captain... I am so glad... you are safe.",
+  "text": "Captain... I am so glad... you are safe."
  },
  {
   "id": "ov28:0038f4",
   "jp": "よかったですわ。",
   "page": 194,
   "speaker": "c9",
-  "en": "safe."
+  "en": " "
  },
  {
   "id": "ov28:003908",

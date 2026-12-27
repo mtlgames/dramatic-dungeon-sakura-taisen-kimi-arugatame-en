@@ -3682,17 +3682,17 @@
  {
   "id": "arm9:178124",
   "jp": "腕力 %3d/%3d  腹%3d/%3d",
-  "en": "Strength%3d/%3d Fullness%3d/%3d"
+  "en": "Strength %3d/%3d Fullness %3d/%3d"
  },
  {
   "id": "arm9:17813c",
   "jp": "経験 %7d  次 ----- ",
-  "en": "Experience%7d Next -----"
+  "en": "Experience %7d Next -----"
  },
  {
   "id": "arm9:178150",
   "jp": "経験 %7d  次%7d",
-  "en": "Experience%7d Next%7d"
+  "en": "Experience %7d Next %7d"
  },
  {
   "id": "arm9:178160",

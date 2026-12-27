@@ -777,8 +777,8 @@
   "jp": "かならず、ふたりで……",
   "page": 75,
   "speaker": "c1",
-  "en": "no matter what... we're going home",
-  "text": "no matter what... we're going home alive, together!"
+  "en": "No matter what... we're going home",
+  "text": "No matter what... we're going home alive, together!"
  },
  {
   "id": "ov29:0025f8",
@@ -1461,15 +1461,15 @@
   "jp": "チッ……カッコよく死なせて",
   "page": 234,
   "speaker": "c19",
-  "en": "Tch... You could've just let me die",
-  "text": "Tch... You could've just let me die looking cool."
+  "en": "Tch... You could've let me die in style.",
+  "text": "Tch... You could've let me die in style."
  },
  {
   "id": "ov29:002e58",
   "jp": "くれりゃよかったのにさ。",
   "page": 234,
   "speaker": "c19",
-  "en": "looking cool."
+  "en": " "
  },
  {
   "id": "ov29:002e74",

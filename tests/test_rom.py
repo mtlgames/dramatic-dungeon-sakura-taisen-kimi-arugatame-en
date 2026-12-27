@@ -162,7 +162,7 @@ def test_japanese_left(roms):
 def test_files(roms):
     orig, new, art = roms
     assert len(orig.files) == len(new.files)
-    overlays = {ov.fileID: i for i, ov in orig.loadArm9Overlays().items() if 1 <= i <= 34}
+    overlays = {ov.fileID: i for i, ov in orig.loadArm9Overlays().items() if 1 <= i <= 34 or i in engine.OVL_PATCHES}
     may = {orig.filenames.idOf(f) for f in [build.CPK, "text/CAMPDATA.DAT", "text/CITR.DAT", engine.FONT]
            + [f for f in art if isinstance(f, str)]} | set(overlays)
     assert [orig.filenames.filenameOf(i) for i, (a, b) in enumerate(zip(orig.files, new.files))
@@ -188,6 +188,10 @@ def test_overlays(roms):
             o = at - ov.ramAddress
             assert b[o:o + 4] == engine.bl(at, engine.CELLS), hex(at)
             bad -= set(range(o, o + 4))
+        for at, _, code in engine.OVL_PATCHES.get(i, []):
+            o, code = at - ov.ramAddress, bytes.fromhex(code)
+            assert b[o:o + len(code)] == code, hex(at)
+            bad -= set(range(o, o + len(code)))
         assert not bad, f"ov{i:02}: {[hex(x) for x in sorted(bad)[:10]]}"
 
 

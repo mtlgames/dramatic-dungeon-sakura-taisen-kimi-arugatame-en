@@ -38,3 +38,4 @@ line is unticked. Settled ones are summed up per round; wordings that are final 
 - [x] Phase 8, fifth story pass: all 10 applied (arm9:18972c is "Hotcaketree", as in its book entry).
 - [x] Phase 8, sixth story pass: every chapter ok; 8 Minor kept as they are, the lines follow the Japanese (citr:00185, 00345, 00697, 01161, 06531, arm9:19a7bc, 19a848, 1a5d14). From here on only Critical and Important findings are applied: each pass finds new Minor ones in lines earlier passes accepted.
 - [x] Phase 8, passes 7-14 on the voice and item chapters (four false entries removed: `docs/re/text.md` §Extraction): every Critical and Important finding applied, most Minor ones too; the rest kept as they are.
+- [x] Phase 8, menu fixes round: ov28:0030c0, 003458, 003694, 0038dc and ov29:002e3c applied. Declined: 特技 -> "Move" (arm9:177bd8, 1a15d4, 1a5c90): in a dungeon crawler "Move" reads as walking.

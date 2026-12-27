@@ -85,6 +85,13 @@ def put_text(rom, en):
                 assert ov.data[o:o + 4] == engine.bl(a, engine.STRLEN), hex(a)
                 ov.data[o:o + 4] = engine.bl(a, engine.CELLS)
         rom.files[ov.fileID] = ov.data
+    for i, patches in engine.OVL_PATCHES.items():
+        d = bytearray(ovs[i].data)
+        for a, old, new in patches:
+            o = a - ovs[i].ramAddress
+            assert d[o:o + len(old) // 2] == bytes.fromhex(old), hex(a)
+            d[o:o + len(new) // 2] = bytes.fromhex(new)
+        rom.files[ovs[i].fileID] = ovs[i].data = d
     rom.arm9OverlayTable = ndspy.code.saveOverlayTable(ovs)
     code = ndspy.code.MainCodeFile(rom.arm9, ARM9_BASE)
     data, block = insert.arm9(src["arm9"], en, engine.RES_BASE)

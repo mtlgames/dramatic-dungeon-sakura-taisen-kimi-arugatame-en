@@ -24,5 +24,5 @@ anything the sweep missed. All Japanese rows are to be redrawn unless marked kep
 
 English already: Presented by / Licensed by, PRESS START BUTTON, theatre signs, map caption.
 
-Not covered by the sweep (unknown formats, see `files.md`): CPK `NFI` and `CMAP` entries, `dwc/utility.bin`
-(Nintendo Wi-Fi setup screens), `.nca/.nci/.nch`. The `eyecatch_parts`, `face`, `itemwin`, `rmap` art has no text.
+Not covered by the sweep (unknown formats, see `files.md`): CPK `NFI` and `CMAP` entries,
+`.nca/.nci/.nch`. The Wi-Fi setup screens (`dwc/utility.bin`) are Nintendo's own English ones (`engine.OVL_PATCHES`). The `eyecatch_parts`, `face`, `itemwin`, `rmap` art has no text.
