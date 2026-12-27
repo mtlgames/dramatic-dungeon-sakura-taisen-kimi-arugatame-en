@@ -2,17 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started. Phase 8 is done: 170 scene runs, 56 page-viewer blocks, 522 contact sheets, all with
-  a current `ok` from codex on the build of 2026-12-27 (`qa_gate.py check`); every string shown or waived (`tools/cover.py`,
-  `docs/text_unshown.tsv`); `tools/check.py --fit` and the smoke test pass.
+- **Phase:** 9. Release: done (2026-12-27). `tools/release.py --version 1.0 --force` exits 0:
+  `release/SakuraTaisenKimiArugatame_EN_v1.0.zip` (xdelta + README, gitignored), patch re-applied and audited. 522 contact
+  sheets have a current `ok` on the release build (scene tour re-run after the playtest fixes; the two Japanese background
+  signs codex flagged are ruled kept, D11). Not published: the user decides.
 - **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`), phase 2 (debug tool: `tools/debug/`; `docs/re/scripts.md`),
   phase 3 (identity build), phase 4 (extract to `script/*.json`), phase 5 (proportional ASCII engine, marker build, width
   gate; `docs/re/text.md`), phase 6 (translation, 16 graphics groups, word puzzles), phase 7 (insert, fit, check), phase 8
   (QA tour).
-- **Next:** phase 9. `tools/release.py` doesn't exist yet: copy the skill's `assets/release.py` and fill in its CONFIG
-  (build, tests, smoke, jp_left, textcover, boxes, debug_off; xdelta for this 128 MiB image). It also wants
-  a README without template placeholders, 4 page screenshots in `docs/screenshots/`, an English menu title in the NDS banner
-  and `patchaudit.py` clean. Never `gh release create`.
+- **Next:** nothing but the user's playtest and publishing (never `gh release create` unasked). Not covered by playtesters:
+  see `docs/bugs.md`. Tested in DeSmuME only.
 - **Any change to the build** makes the tour stale: run it again (AGENTS.md, QA tour), or `qa_gate.py waive` with the reason
   when the changed screens were checked some other way. Editing any English also makes that chapter's story verdict stale:
   `tools/review.py --story` reviews the changed chapters and writes the verdicts (never by hand); settle its Minor findings
